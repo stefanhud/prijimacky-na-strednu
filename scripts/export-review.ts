@@ -90,8 +90,14 @@ function sjlMarkdown(): string {
         ? 'vlastný text'
         : `${text.source.author} (zomrel ${text.source.yearOfDeath}), ${text.source.work}, ${text.source.edition}`;
     out.push(`## Ukážka: ${text.title} · \`${text.id}\``, '', `_Zdroj: ${source}_`, '');
+    if (text.factSources) out.push(`_Fakty overené v zdrojoch: ${text.factSources.join(', ')}_`, '');
     // Hard line breaks keep the verses of a poem on separate lines.
     out.push(...text.body.map((p) => `> ${p.split('\n').join('  \n> ')}\n>`), '');
+    if (text.table) {
+      const row = (cells: string[]) => `| ${cells.join(' | ')} |`;
+      out.push(row(text.table.header), row(text.table.header.map(() => '---')), ...text.table.rows.map(row), '');
+    }
+    if (text.notes) out.push(...text.notes.map((n) => `_* ${n}_  `), '');
     text.taskIds.forEach((id, i) => {
       const task = SJL_TASKS.find((t) => t.id === id);
       if (task) out.push(taskMarkdown(task, `### Úloha ${i + 1} · \`${task.id}\``));

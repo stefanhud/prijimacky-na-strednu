@@ -235,6 +235,138 @@ C) Nevie si spomenúť, aký je deň.
 D) Smúti, že leto sa skončilo.";"Smúti, že leto sa skončilo.";"";"Otázka „kam sa to všetko stratilo dnes?“ nečaká odpoveď – je to básnická otázka. Vyjadruje ľútosť, že krásne letné dni sú preč.";"";"draft"
 "sjl-leto-6";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"otvorená";"stredná";"koniec-leta";"Vypíš z tretej strofy prídavné meno, ktoré je epitetom k slovu „plameňom“.";"";"zlatým";"zlatým plameňom";"Epiteton je básnický prívlastok. V spojení „zlatým plameňom“ je epitetom slovo „zlatým“.";"";"draft"
 "sjl-leto-7";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"otvorená";"ľahká";"koniec-leta";"Koľko veršov má celá báseň? Odpoveď napíš číslom.";"";"12";"";"Báseň má 3 strofy a každá strofa má 4 verše, spolu 12 veršov.";"Verš je jeden riadok básne, strofa je skupina veršov. Báseň má 3 strofy, ale 12 veršov.";"draft"
+"sjl-kruzky-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"kruzky";"V ktorý deň sa stretáva divadelný krúžok?";"A) v pondelok
+B) v utorok
+C) v stredu
+D) vo štvrtok";"v stredu";"";"V tabuľke je pri divadelnom krúžku uvedené: streda 14.30 – 16.00.";"";"draft"
+"sjl-kruzky-2";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"uzavretá";"ťažká";"kruzky";"Ktoré dva krúžky nemôže navštevovať ten istý žiak, lebo sa časovo prekrývajú?";"A) robotika a keramika
+B) šach a gitara
+C) volejbal a divadelný krúžok
+D) keramika a šach";"robotika a keramika";"";"Robotika (14.00 – 15.30) aj keramika (15.00 – 16.30) sú v pondelok a od 15.00 do 15.30 prebiehajú naraz. Šach sa vo štvrtok končí o 16.00 a gitara sa začína až o 16.15.";"Šach a gitara sú v ten istý deň, ale medzi nimi je 15 minút prestávka – neprekrývajú sa.";"draft"
+"sjl-kruzky-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"kruzky";"Ktorý krúžok sa koná v tej istej miestnosti ako šach?";"A) keramika
+B) robotika
+C) gitara
+D) volejbal";"robotika";"";"Šach aj robotika sú podľa tabuľky v učebni 12.";"";"draft"
+"sjl-kruzky-4";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"kruzky";"Ktoré tvrdenie vyplýva z textu?";"A) Na volejbal si treba priniesť vlastnú loptu.
+B) Poplatok sa platí každý mesiac.
+C) Na šachový krúžok sa môže prihlásiť aj ten, kto šach ešte nehral.
+D) Prihlášky sa odovzdávajú v telocvični.";"Na šachový krúžok sa môže prihlásiť aj ten, kto šach ešte nehral.";"";"V poznámke pod tabuľkou sa píše, že šachový krúžok je vhodný aj pre úplných začiatočníkov.";"Na volejbal treba podľa poznámky priniesť prezuvky a vodu, o lopte sa v texte nepíše.";"draft"
+"sjl-kruzky-5";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"uzavretá";"ľahká";"kruzky";"Aký je to druh textu?";"A) súvislý umelecký text
+B) nesúvislý text s tabuľkou
+C) úvaha
+D) rozprávanie";"nesúvislý text s tabuľkou";"";"Väčšinu informácií obsahuje tabuľka, nie súvislé vety a odseky. Takýto text je nesúvislý.";"";"draft"
+"sjl-kruzky-6";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"otvorená";"stredná";"kruzky";"Koľko eur zaplatí za polrok Jana, ktorá sa prihlási na volejbal a na šach? Odpoveď napíš číslom.";"";"40";"";"Volejbal stojí 25 € a šach 15 €. Spolu 25 + 15 = 40 €.";"";"draft"
+"sjl-kruzky-7";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"otvorená";"stredná";"kruzky";"Ktorý krúžok trvá najkratší čas? Napíš jeho názov.";"";"šach";"šachový krúžok";"Šach trvá od 15.00 do 16.00, teda hodinu. Všetky ostatné krúžky trvajú hodinu a pol.";"";"draft"
+"sjl-mlynar-1";"Slovenský jazyk a literatúra";"Literatúra – Literárne žánre";"uzavretá";"ľahká";"mlynar";"Do ktorého literárneho žánru patrí ukážka?";"A) povesť
+B) rozprávka
+C) bájka
+D) balada";"rozprávka";"";"Úvod „Kde bolo, tam bolo“, vietor, ktorý rozpráva ako človek, a dobrý koniec sú typické pre rozprávku.";"Povesť sa viaže na skutočné miesto alebo udalosť. V bájke vystupujú najmä zvieratá a na konci je ponaučenie.";"draft"
+"sjl-mlynar-2";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"mlynar";"Prečo prestal severný vietor fúkať?";"A) Lebo bola tuhá zima.
+B) Lebo ho mlynár urazil.
+C) Lebo mal pocit, že ho nikto nepočúva.
+D) Lebo zaspal na skale a nevedel sa zobudiť.";"Lebo mal pocit, že ho nikto nepočúva.";"";"Vietor mlynárovi povedal: „Lebo ma nikto nepočúva.“";"";"draft"
+"sjl-mlynar-3";"Slovenský jazyk a literatúra";"Literatúra – Štruktúra diela: dej, postavy, rozprávač";"uzavretá";"stredná";"mlynar";"Kto rozpráva príbeh?";"A) mlynár
+B) severný vietor
+C) rozprávač, ktorý nie je postavou príbehu
+D) ľudia z dediny";"rozprávač, ktorý nie je postavou príbehu";"";"Príbeh je rozprávaný v 3. osobe (er-forma): rozprávač o mlynárovi a vetre rozpráva zvonka, sám v príbehu nevystupuje.";"";"draft"
+"sjl-mlynar-4";"Slovenský jazyk a literatúra";"Literatúra – Štruktúra diela: dej, postavy, rozprávač";"uzavretá";"stredná";"mlynar";"Aký je mlynár?";"A) lenivý – čaká, kým sa problém vyrieši sám
+B) odvážny a vynaliezavý – nájde riešenie, ktoré pomôže celej dedine
+C) chamtivý – myslí iba na seba
+D) hádavý – s vetrom sa vadí";"odvážny a vynaliezavý – nájde riešenie, ktoré pomôže celej dedine";"";"Mlynár sa sám vydá na dlhú cestu za vetrom a vymyslí, ako ho presvedčiť. Pomôže tým celej dedine.";"";"draft"
+"sjl-mlynar-5";"Slovenský jazyk a literatúra";"Významová rovina – Tvorenie slov";"uzavretá";"stredná";"mlynar";"Ktoré slovo vzniklo odvodením od podstatného mena „mlyn“?";"A) múka
+B) mlynár
+C) mlátiť
+D) malina";"mlynár";"";"Pridaním prípony -ár k slovu mlyn vzniklo slovo mlynár – človek, ktorý pracuje v mlyne.";"";"draft"
+"sjl-mlynar-6";"Slovenský jazyk a literatúra";"Literatúra – Literárne žánre";"otvorená";"ľahká";"mlynar";"Vypíš z prvej vety ustálené spojenie, ktorým sa začínajú mnohé rozprávky.";"";"Kde bolo, tam bolo";"kde bolo tam bolo, kde bolo, tam bolo, za siedmimi horami, kde bolo tam bolo za siedmimi horami";"Rozprávky sa často začínajú ustáleným spojením „Kde bolo, tam bolo“.";"";"draft"
+"sjl-mlynar-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"mlynar";"Na akom hudobnom nástroji sľúbil mlynár hrať vetru?";"";"na píšťalke";"píšťalka, píšťalke";"Mlynár sľúbil: „Ak budeš znova fúkať, každý večer ti zahrám na píšťalke.“";"";"draft"
+"sjl-kluc-1";"Slovenský jazyk a literatúra";"Literatúra – Literárne druhy: lyrika, epika, dráma";"uzavretá";"ľahká";"kluc";"Do ktorého literárneho druhu patrí ukážka?";"A) epika
+B) lyrika
+C) dráma
+D) vecná literatúra";"dráma";"";"Text tvoria repliky postáv a scénické poznámky. Je určený na predvádzanie na javisku – je to dráma.";"";"draft"
+"sjl-kluc-2";"Slovenský jazyk a literatúra";"Literatúra – Štruktúra diela: dej, postavy, rozprávač";"uzavretá";"stredná";"kluc";"Ako sa nazývajú časti textu v zátvorkách, napríklad (Zohne sa pod stôl.)?";"A) repliky
+B) scénické poznámky
+C) monológy
+D) dejstvá";"scénické poznámky";"";"Scénické poznámky opisujú prostredie a konanie postáv. Herci ich nehovoria. Repliky sú slová, ktoré postavy hovoria.";"";"draft"
+"sjl-kluc-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"kluc";"Kde našla babka kľúč?";"A) v košíku
+B) pod stolom
+C) v ríbezľovom kríku v záhrade
+D) vo vrecku Tomášovej bundy";"v ríbezľovom kríku v záhrade";"";"Babka hovorí: „V záhrade, v ríbezľovom kríku.“ Kľúčik potom len vytiahla z košíka.";"Z košíka babka kľúčik iba vytiahla – našla ho v záhrade.";"draft"
+"sjl-kluc-4";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"stredná";"kluc";"Ktorý umelecký prostriedok je vo vete „Vyzerá to tu ako po zemetrasení.“?";"A) prirovnanie
+B) metafora
+C) personifikácia
+D) anafora";"prirovnanie";"";"Neporiadok v kuchyni sa porovnáva so stavom po zemetrasení pomocou slova „ako“. Je to prirovnanie.";"";"draft"
+"sjl-kluc-5";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"kluc";"Prečo sa Tomáš tak ponáhľa?";"A) Nechce jesť raňajky.
+B) Nechce, aby mama zistila, že stratil kľúč.
+C) O pol hodiny mu začína test a bez bicykla to do školy nestihne.
+D) Musí ísť pomôcť babke do záhrady.";"O pol hodiny mu začína test a bez bicykla to do školy nestihne.";"";"Tomáš hovorí, že o pol hodiny mu začína test a pešo to do školy nestihne.";"";"draft"
+"sjl-kluc-6";"Slovenský jazyk a literatúra";"Významová rovina – Tvorenie slov";"otvorená";"ľahká";"kluc";"Vypíš z úryvku zdrobneninu od slova „kľúč“.";"";"kľúčik";"";"Zdrobnenina vzniká príponou: kľúč – kľúčik. V úryvku: „vytiahne z košíka malý kľúčik“.";"";"draft"
+"sjl-kluc-7";"Slovenský jazyk a literatúra";"Literatúra – Štruktúra diela: dej, postavy, rozprávač";"otvorená";"ľahká";"kluc";"Koľko postáv vystupuje v úryvku? Odpoveď napíš číslom.";"";"3";"";"V úryvku vystupujú tri postavy: Tomáš, mama a babka.";"";"draft"
+"sjl-koncert-1";"Slovenský jazyk a literatúra";"Literatúra – Štruktúra diela: dej, postavy, rozprávač";"uzavretá";"stredná";"koncert";"Kto rozpráva príbeh?";"A) dievča, ktoré hrá na koncerte – príbeh je v 1. osobe
+B) rozprávač, ktorý nie je postavou príbehu – príbeh je v 3. osobe
+C) Kristína
+D) pani učiteľka";"dievča, ktoré hrá na koncerte – príbeh je v 1. osobe";"";"Rozprávačka hovorí o sebe: „Počula som… Ruky som mala studené…“ Príbeh je rozprávaný v 1. osobe (ich-forma).";"";"draft"
+"sjl-koncert-2";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"koncert";"Na akom hudobnom nástroji hrá rozprávačka?";"A) na klavíri
+B) na husliach
+C) na gitare
+D) na flaute";"na husliach";"";"V texte sa píše o husliach, sláčiku a strunách.";"";"draft"
+"sjl-koncert-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"ľahká";"koncert";"Ako sa rozprávačka cíti pred vystúpením?";"A) nudí sa
+B) je nervózna a bojí sa, že sa jej to nepodarí
+C) hnevá sa na Kristínu
+D) teší sa, že bude hrať ako prvá";"je nervózna a bojí sa, že sa jej to nepodarí";"";"Studené ruky, ťažké husle a to, že si nevie spomenúť na prvý tón, ukazujú, že má trému.";"";"draft"
+"sjl-koncert-4";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"stredná";"koncert";"Ktorý umelecký prostriedok obsahuje veta „prsty si pamätajú aj to, na čo hlava zabudla“?";"A) personifikácia
+B) prirovnanie
+C) anafora
+D) epiteton";"personifikácia";"";"Pamätať si vie človek, nie prsty. Veta pripisuje prstom ľudskú schopnosť – je to personifikácia.";"";"draft"
+"sjl-koncert-5";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Interpunkcia, priama reč";"uzavretá";"stredná";"koncert";"Ktorá z viet je zapísaná správne?";"A) „Dýchaj,“ pošepla mi Kristína.
+B) „Dýchaj“, pošepla mi Kristína.
+C) „Dýchaj.“ pošepla mi Kristína.
+D) „Dýchaj“ pošepla mi Kristína.";"„Dýchaj,“ pošepla mi Kristína.";"";"Ak za priamou rečou nasleduje uvádzacia veta, čiarku píšeme na konci priamej reči pred úvodzovky: „Dýchaj,“ pošepla mi Kristína.";"Čiarka patrí pred úvodzovky, nie za ne.";"draft"
+"sjl-koncert-6";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"otvorená";"stredná";"koncert";"Vypíš z prvého odseku prirovnanie, ktorým rozprávačka opisuje, aké ťažké jej pripadali husle.";"";"ťažké ako kufor";"ako kufor, husle mi zrazu pripadali ťažké ako kufor";"Prirovnanie porovnáva dve veci pomocou slova „ako“: husle jej pripadali ťažké ako kufor.";"";"draft"
+"sjl-koncert-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"koncert";"Ako sa volá dievča, ktoré malo hrať hneď po rozprávačke?";"";"Kristína";"";"V texte: „pošepla mi Kristína, ktorá mala hrať hneď po mne“.";"";"draft"
+"sjl-listy-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"listy";"Čo dáva listom zelenú farbu?";"A) karotenoidy
+B) chlorofyl
+C) voda
+D) slnečné svetlo";"chlorofyl";"";"Prvá veta textu: „Zelenú farbu dáva listom farbivo chlorofyl.“";"";"draft"
+"sjl-listy-2";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"listy";"Prečo v lete nevidíme v listoch žlté a oranžové farbivá?";"A) Lebo vznikajú až na jeseň.
+B) Lebo ich prekryje zelená farba chlorofylu.
+C) Lebo ich v lete zničí slnko.
+D) Lebo sú iba v koreňoch stromu.";"Lebo ich prekryje zelená farba chlorofylu.";"";"V druhom odseku sa píše, že chlorofylu je v liste oveľa viac a jeho zelená farba ostatné farbivá prekryje.";"Žlté a oranžové farbivá sú v listoch celý rok. Na jeseň nevznikajú, len sa ukážu, keď zmizne chlorofyl.";"draft"
+"sjl-listy-3";"Slovenský jazyk a literatúra";"Sloh – Jazykové štýly";"uzavretá";"ľahká";"listy";"Do ktorého jazykového štýlu patrí ukážka?";"A) náučný
+B) umelecký
+C) administratívny
+D) hovorový";"náučný";"";"Text vysvetľuje prírodný jav, používa odborné slová (chlorofyl, fotosyntéza, karotenoidy) a nevyjadruje pocity. Patrí do náučného štýlu.";"";"draft"
+"sjl-listy-4";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"uzavretá";"ťažká";"listy";"Ktorý slohový postup v texte prevláda?";"A) rozprávací
+B) výkladový
+C) úvahový
+D) informačný";"výkladový";"";"Text vysvetľuje príčiny a súvislosti – prečo a ako listy menia farbu. To je výkladový slohový postup.";"";"draft"
+"sjl-listy-5";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"stredná";"listy";"Ktoré tvrdenie je v súlade s textom?";"A) Všetky stromy majú na jeseň červené listy.
+B) Chlorofyl sa na jeseň mení na žlté farbivo.
+C) Strom zhadzuje listy, aby cez zimu nestrácal vodu.
+D) Fotosyntéza prebieha iba v noci.";"Strom zhadzuje listy, aby cez zimu nestrácal vodu.";"";"Posledný odsek: strom list oddelí, a tak cez zimu nestráca vodu cez listy.";"Chlorofyl sa nemení na žlté farbivo – rozkladá sa a žlté farbivá, ktoré v liste boli celý čas, sa ukážu.";"draft"
+"sjl-listy-6";"Slovenský jazyk a literatúra";"Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová";"otvorená";"stredná";"listy";"Vypíš z prvého odseku odborný názov procesu, pri ktorom rastlina pomocou slnečného svetla vyrába živiny.";"";"fotosyntéza";"";"Odborné slovo z prírodopisu: „Tomuto procesu hovoríme fotosyntéza.“";"";"draft"
+"sjl-listy-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"listy";"Ktorý strom uvádza text ako príklad stromu, ktorého listy sú na jeseň červené?";"";"javor";"javory";"V treťom odseku: „Niektoré stromy, napríklad javory, navyše na jeseň vytvárajú červené farbivá…“";"";"draft"
+"sjl-jarmok-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"jarmok";"O koľkej vystúpi školský spevácky zbor?";"A) o 15.00
+B) o 16.00
+C) o 17.00
+D) o 18.00";"o 16.00";"";"V pozvánke: „vystúpenie školského speváckeho zboru o 16.00“.";"";"draft"
+"sjl-jarmok-2";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"jarmok";"Na čo použijú výťažok z jarmoku?";"A) na výlet žiakov
+B) na nové lavice do jedálne
+C) na knihy do školskej knižnice
+D) na kostýmy pre spevácky zbor";"na knihy do školskej knižnice";"";"V pozvánke: „Výťažok z jarmoku použijeme na nákup kníh do školskej knižnice.“";"";"draft"
+"sjl-jarmok-3";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"uzavretá";"stredná";"jarmok";"Ktorým slohovým postupom je napísaná ukážka?";"A) rozprávacím
+B) informačným
+C) úvahovým
+D) výkladovým";"informačným";"";"Pozvánka stručne a presne oznamuje, čo sa bude diať, kde a kedy. Je napísaná informačným slohovým postupom.";"";"draft"
+"sjl-jarmok-4";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"jarmok";"Komu je pozvánka určená?";"A) iba žiakom školy
+B) rodičom, starým rodičom a priateľom školy
+C) iba učiteľom
+D) všetkým obyvateľom mesta";"rodičom, starým rodičom a priateľom školy";"";"Oslovenie na začiatku: „Milí rodičia, starí rodičia a priatelia našej školy“.";"";"draft"
+"sjl-jarmok-5";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Interpunkcia, priama reč";"uzavretá";"stredná";"jarmok";"Ktoré tvrdenie o oslovení na začiatku pozvánky je správne?";"A) Za oslovením je čiarka, preto text pokračuje malým písmenom.
+B) Za oslovením musí byť vždy bodka.
+C) Za oslovením je čiarka, preto text pokračuje veľkým písmenom.
+D) Oslovenie sa v pozvánke nepíše.";"Za oslovením je čiarka, preto text pokračuje malým písmenom.";"";"Za oslovením v liste alebo pozvánke môže byť čiarka. Text za ňou pokračuje na novom riadku malým písmenom: „srdečne vás pozývame…“";"";"draft"
+"sjl-jarmok-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"jarmok";"Koľko hodín bude jarmok trvať? Odpoveď napíš číslom.";"";"3";"";"Jarmok bude od 15.00 do 18.00, teda 3 hodiny.";"";"draft"
+"sjl-jarmok-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"jarmok";"V ktorý deň v týždni bude jarmok?";"";"v piatok";"piatok";"V pozvánke: „v piatok 11. decembra“.";"";"draft"
 "sjl-v-vybrane-1";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny";"uzavretá";"ľahká";"";"V ktorej vete je chyba v písaní i/y?";"A) Peter je bystrý chlapec a rád sa pýta.
 B) Na stole stála mysa s horúcou polievkou.
 C) Mamka kúpila voňavé mydlo.

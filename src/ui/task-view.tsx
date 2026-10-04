@@ -208,9 +208,9 @@ export function ReadingTextCard({ textId, initiallyOpen = true }: { textId: stri
         accessibilityRole="button"
         accessibilityState={{ expanded: open }}
         style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm, flex: 1, paddingRight: space.sm }}>
           <Icon name="book" color={p.main} size={18} />
-          <Txt variant="small" style={{ fontWeight: '700' }} color={p.softText}>
+          <Txt variant="small" style={{ fontWeight: '700', flexShrink: 1 }} color={p.softText}>
             {text.title}
           </Txt>
         </View>
@@ -218,10 +218,29 @@ export function ReadingTextCard({ textId, initiallyOpen = true }: { textId: stri
           {open ? 'Skryť' : 'Zobraziť text'}
         </Txt>
       </Pressable>
+      {open && text.body.map((paragraph, i) => <Paragraph key={i} text={paragraph} />)}
+      {open && text.table && (
+        <View style={[styles.table, { borderColor: c.border }]} accessibilityRole="summary">
+          {[text.table.header, ...text.table.rows].map((row, r) => (
+            <View
+              key={r}
+              style={[
+                styles.tableRow,
+                { borderTopColor: c.border, borderTopWidth: r === 0 ? 0 : 1, backgroundColor: r === 0 ? c.surfaceMuted : undefined },
+              ]}>
+              {row.map((cell, col) => (
+                <Txt key={col} variant="small" style={[styles.tableCell, (r === 0 || col === 0) && { fontWeight: '700' }]}>
+                  {cell}
+                </Txt>
+              ))}
+            </View>
+          ))}
+        </View>
+      )}
       {open &&
-        text.body.map((paragraph, i) => (
-          <Txt key={i} style={styles.readingText}>
-            {paragraph}
+        text.notes?.map((note, i) => (
+          <Txt key={i} variant="small" muted>
+            * {note}
           </Txt>
         ))}
       {open && text.source.kind === 'public-domain' && (
@@ -231,6 +250,26 @@ export function ReadingTextCard({ textId, initiallyOpen = true }: { textId: stri
       )}
     </View>
   );
+}
+
+/** Drama lines start with the speaker in capitals ("BABKA (vchádza): …"); stage directions are in parentheses. */
+const SPEAKER = /^([A-ZÁÄČĎÉÍĹĽŇÓÔŔŠŤÚÝŽ]{2,})(?=[ :(])/;
+
+function Paragraph({ text }: { text: string }) {
+  const c = useColors();
+  if (text.startsWith('(')) {
+    return <Txt style={[styles.readingText, { fontStyle: 'italic', color: c.textMuted }]}>{text}</Txt>;
+  }
+  const speaker = SPEAKER.exec(text);
+  if (speaker) {
+    return (
+      <Txt style={styles.readingText}>
+        <Txt style={[styles.readingText, { fontWeight: '700' }]}>{speaker[1]}</Txt>
+        {text.slice(speaker[1].length)}
+      </Txt>
+    );
+  }
+  return <Txt style={styles.readingText}>{text}</Txt>;
 }
 
 const styles = StyleSheet.create({
@@ -244,4 +283,7 @@ const styles = StyleSheet.create({
   feedbackIcon: { width: 30, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center' },
   reading: { borderRadius: radius.lg, borderWidth: 2, padding: space.lg, gap: space.md },
   readingText: { fontFamily: Platform.select({ ios: 'Georgia', default: 'serif' }), fontSize: 17, lineHeight: 27 },
+  table: { borderWidth: 1, borderRadius: radius.sm, overflow: 'hidden' },
+  tableRow: { flexDirection: 'row' },
+  tableCell: { flex: 1, paddingHorizontal: 6, paddingVertical: 6, fontSize: 13, lineHeight: 17 },
 });

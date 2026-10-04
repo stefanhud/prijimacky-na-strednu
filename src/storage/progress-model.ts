@@ -14,11 +14,21 @@ export interface MockResult {
   durationSec: number;
 }
 
+export interface ReminderSettings {
+  /** Opt-in: off until the user turns it on. */
+  enabled: boolean;
+  /** Local hour of the daily reminder. */
+  hour: number;
+}
+
 export interface Profile {
   /** Optional, only for the greeting. Stays on the device. */
   nickname: string;
   /** Tasks per day. */
   dailyGoal: number;
+  reminders: ReminderSettings;
+  /** The home-screen offer to turn on reminders was declined. */
+  reminderPromptDismissed: boolean;
 }
 
 export interface Progress {
@@ -50,7 +60,7 @@ export const emptyProgress = (): Progress => ({
   mocks: [],
   daily: {},
   mistakes: [],
-  profile: { nickname: '', dailyGoal: 10 },
+  profile: { nickname: '', dailyGoal: 10, reminders: { enabled: false, hour: 18 }, reminderPromptDismissed: false },
 });
 
 export const topicKey = (subject: Subject, topic: string) => `${subject}/${topic}`;
@@ -133,7 +143,11 @@ export function parseProgress(raw: string | null): Progress {
       mocks: data.mocks,
       daily: data.daily ?? {},
       mistakes: Array.isArray(data.mistakes) ? data.mistakes : [],
-      profile: { ...base.profile, ...data.profile },
+      profile: {
+        ...base.profile,
+        ...data.profile,
+        reminders: { ...base.profile.reminders, ...data.profile?.reminders },
+      },
     };
   } catch {
     return emptyProgress();

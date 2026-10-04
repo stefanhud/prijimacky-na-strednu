@@ -101,11 +101,23 @@ export function mathMockTest(random: Random = Math.random): SessionItem[] {
 }
 
 /**
+ * Three texts like in the real test: one umelecký, one vecný or nesúvislý, and one more of any
+ * genre, in random order.
+ */
+function pickTexts(random: Random) {
+  const [art, ...otherArt] = shuffle(READING_TEXTS.filter((t) => t.genre === 'umelecky'), random);
+  const [factual, ...otherFactual] = shuffle(READING_TEXTS.filter((t) => t.genre !== 'umelecky'), random);
+  const first = [art, factual].filter((t) => t !== undefined);
+  const rest = shuffle([...otherArt, ...otherFactual], random);
+  return shuffle([...first, ...rest].slice(0, SJL_MOCK_TEXTS_NEEDED), random);
+}
+
+/**
  * SJL mock test: 3 reading texts × 7 tasks (5 MC + 2 open each) + 9 standalone tasks,
  * drawn as 5 MC + 4 open so the whole test has the official 20 MC + 10 open.
  */
 export function sjlMockTest(random: Random = Math.random): SessionItem[] {
-  const texts = shuffle(READING_TEXTS, random).slice(0, SJL_MOCK_TEXTS_NEEDED);
+  const texts = pickTexts(random);
   const standalone = SJL_TASKS.filter((t) => !t.textId);
   const pick = (type: TaskType, count: number) => shuffle(standalone.filter((t) => t.type === type), random).slice(0, count);
   const free = shuffle([...pick('mc', SJL_STANDALONE_MIX.mc), ...pick('open', SJL_STANDALONE_MIX.open)], random);

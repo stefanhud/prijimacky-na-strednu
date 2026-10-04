@@ -46,6 +46,10 @@ describe('hand-written tasks', () => {
       assert.equal(tasks.filter((t) => t?.textId === text.id).length, 7, `${text.id}: tasks point back to the text`);
       for (const id of text.taskIds) assert.ok(SJL_TASKS.some((t) => t.id === id), id);
       if (text.source.kind === 'public-domain') assert.ok(text.source.yearOfDeath <= 1955, text.id);
+      if (text.table) {
+        for (const row of text.table.rows) assert.equal(row.length, text.table.header.length, `${text.id}: table row width`);
+      }
+      if (text.factSources) assert.ok(text.factSources.length >= 2, `${text.id}: facts need two independent sources`);
     }
   });
 

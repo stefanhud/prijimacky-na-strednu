@@ -67,6 +67,8 @@ Mobile app that prepares Slovak 9th graders for Testovanie 9 (17 March 2027) and
 
 Direction B, "bright and playful" (chosen 2026-10-04, inspired by the feel of Maturant but our own look): warm paper background, subject colours (math purple `#7F77DD`, SJL coral `#D85A30`), chunky elements with a darker 4 px bottom edge that sinks on press (`Chunky` in `src/ui/components.tsx`), SF Pro Rounded headings, SF Symbols icons (`src/ui/icon.tsx`), light haptics. Every colour has a dark-mode twin in `src/ui/theme.ts`. Motivation features: streak, daily goal, "Moje chyby", stars per topic – all stored on the device only.
 
+Reminders (`src/notifications/`): local notifications only, opt-in (offered once after 5 answered tasks), at most one per day at 16, 18 or 20 h, skipped on days the student already practised; only the next 7 days are scheduled and renewed on every app open, so they stop by themselves after a week of inactivity.
+
 ## Code map
 
 - `src/app/` – Expo Router screens (file = route, like Next.js `app/`); `(tabs)/` is the bottom tab bar

@@ -2,6 +2,8 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
 
+import { syncReminders } from '../notifications/reminders';
+
 import {
   applyAnswers,
   applyMock,
@@ -28,6 +30,8 @@ function update(change: (p: Progress) => Progress): Promise<Progress> {
   const next = queue.then(async () => {
     const updated = change(parseProgress(await AsyncStorage.getItem(KEY)));
     await AsyncStorage.setItem(KEY, JSON.stringify(updated));
+    // Practising today cancels today's reminder; settings changes take effect at once.
+    syncReminders(updated);
     return updated;
   });
   queue = next.catch(() => undefined);

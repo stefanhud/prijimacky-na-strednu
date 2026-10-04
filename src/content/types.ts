@@ -55,12 +55,27 @@ export type TextSource =
   | { kind: 'own' }
   | { kind: 'public-domain'; author: string; yearOfDeath: number; work: string; edition: string };
 
+/** umelecký = fiction, poetry, drama; vecný = article, informational or administrative text; nesúvislý = table, timetable, poster */
+export type TextGenre = 'umelecky' | 'vecny' | 'nesuvisly';
+
+export interface TextTable {
+  header: string[];
+  rows: string[][];
+}
+
 export interface ReadingText {
   id: string;
   title: string;
-  /** Paragraphs. */
+  genre: TextGenre;
+  /** Paragraphs. A "\n" inside a paragraph is a line break (verses, drama lines). */
   body: string[];
+  /** Nesúvislý text: a table shown after the paragraphs. */
+  table?: TextTable;
+  /** Small print shown after the table. */
+  notes?: string[];
   source: TextSource;
+  /** Vecný text about real facts: the two independent sources the facts were checked against. */
+  factSources?: string[];
   /** Task ids, in the order they appear in the test. */
   taskIds: string[];
 }

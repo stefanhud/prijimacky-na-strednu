@@ -6,10 +6,13 @@ import { READING_TEXTS, topicsWithContent } from '@/content';
 import { NOUNS, withCount } from '@/content/forms';
 import { SUBJECT_TITLES } from '@/content/topics';
 import type { Subject } from '@/content/types';
-import { answeredToday, streak, type Progress } from '@/storage/progress-model';
-import { useProgress } from '@/storage/progress';
-import { Card, Chunky, Pill, ProgressBar, Row, Screen, Txt } from '@/ui/components';
+import { formatHour } from '@/notifications/plan';
+import { remindersSupported } from '@/notifications/reminders';
+import { answeredToday, streak, totalAnswered, type Progress } from '@/storage/progress-model';
+import { saveProfile, useProgress } from '@/storage/progress';
+import { Button, Card, Chunky, Pill, ProgressBar, Row, Screen, Txt } from '@/ui/components';
 import { Icon, type IconName } from '@/ui/icon';
+import { enableReminders } from '@/ui/reminder-settings';
 import { radius, space, useColors, useSubjectPalette, TAB_BAR_TOP } from '@/ui/theme';
 
 const EXAM_DATE = new Date(2027, 2, 17); // 17. 3. 2027
@@ -25,7 +28,7 @@ export default function Home() {
   const math = useSubjectPalette('math');
   const sjl = useSubjectPalette('sjl');
   const insets = useSafeAreaInsets();
-  const [progress] = useProgress();
+  const [progress, reload] = useProgress();
   const days = daysUntilExam();
   const today = answeredToday(progress);
   const goal = progress.profile.dailyGoal;
@@ -74,6 +77,8 @@ export default function Home() {
         <SubjectTile subject="sjl" progress={progress} />
       </View>
 
+      {showReminderOffer(progress) && <ReminderOffer progress={progress} onDone={reload} />}
+
       {mistakes > 0 ? (
         <ListRow
           icon="mistakes"
@@ -92,6 +97,49 @@ export default function Home() {
         Neoficiálna cvičná aplikácia. Nie je spojená s NIVaM.
       </Txt>
     </Screen>
+  );
+}
+
+/** Offer reminders once, after the student has tried the app – never on the first launch. */
+function showReminderOffer(progress: Progress): boolean {
+  const { reminders, reminderPromptDismissed } = progress.profile;
+  return remindersSupported && !reminders.enabled && !reminderPromptDismissed && totalAnswered(progress) >= 5;
+}
+
+function ReminderOffer({ progress, onDone }: { progress: Progress; onDone: () => void }) {
+  const c = useColors();
+  const p = useSubjectPalette('math');
+  const hour = progress.profile.reminders.hour;
+  return (
+    <Card>
+      <Row>
+        <Icon name="bell" color={c.amber} size={20} />
+        <Txt variant="bodyStrong">Pripomenúť ti učenie?</Txt>
+      </Row>
+      <Txt variant="small" muted>
+        Raz denne o {formatHour(hour)}, a len keď v ten deň ešte nič nevyriešiš. Čas zmeníš v časti O aplikácii.
+      </Txt>
+      <Row style={{ gap: space.sm }}>
+        <Button
+          title="Teraz nie"
+          kind="secondary"
+          style={{ flex: 1 }}
+          onPress={() => saveProfile({ reminderPromptDismissed: true }).then(onDone)}
+        />
+        <Button
+          title="Zapnúť"
+          fill={p.main}
+          edge={p.edge}
+          style={{ flex: 1 }}
+          onPress={() =>
+            enableReminders(hour).then((ok) => {
+              if (!ok) return saveProfile({ reminderPromptDismissed: true }).then(onDone);
+              onDone();
+            })
+          }
+        />
+      </Row>
+    </Card>
   );
 }
 

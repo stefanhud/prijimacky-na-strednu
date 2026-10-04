@@ -9,6 +9,7 @@ import { DAILY_GOAL_OPTIONS } from '@/storage/progress-model';
 import { saveProfile, useProgress } from '@/storage/progress';
 import { Button, Card, Row, Screen, SectionTitle, Txt } from '@/ui/components';
 import { tap } from '@/ui/haptics';
+import { ReminderSettings } from '@/ui/reminder-settings';
 import { Icon } from '@/ui/icon';
 import { radius, roundedFont, space, useColors, useSubjectPalette, TAB_BAR_TOP } from '@/ui/theme';
 
@@ -88,6 +89,8 @@ export default function About() {
           })}
         </Row>
       </Card>
+
+      <ReminderSettings progress={progress} onChange={reload} />
 
       <SectionTitle>Neoficiálna aplikácia</SectionTitle>
       <Card>
