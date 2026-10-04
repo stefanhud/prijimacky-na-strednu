@@ -49,7 +49,7 @@ Mobile app that prepares Slovak 9th graders for Testovanie 9 (17 March 2027) and
 - Progress: success rate per topic, stored locally.
 - "O aplikácii": unofficial disclaimer and a link to the official past tests on nucem.sk.
 - Content: the 10 math generator templates and 8 sample math tasks; the SJL sample block (1 text + 7 tasks). Details are in the content plans below.
-- Done beyond the MVP (2026-10-04): 20 math templates (one per topic; topics without a template yet: tabuľky a diagramy, súradnice, závislosti z praxe, súmernosť, logické úlohy), 15 SJL texts (5 nesúvislé/vecné incl. a table, timetable and bar chart; poems, fairy tale, fable, drama, prose) + 14 standalone tasks with the SJL mock test. 8 SJL generators (`src/content/sjl/generators.ts`) compose tasks only from the hand-written lists in `src/content/sjl/word-lists.ts` (vybrané slová, koncovky, spodobovanie, veľké písmená, synonymá/antonymá, tvorenie slov, slovné druhy, podmet/prísudok); reviewers check the lists in `review/zoznamy-slov.md`. Reference sheets (`src/content/reference/`, route `/prehlad/[subject]`): math formulas with explanation and worked example (arithmetic re-checked in tests), SJL "Teória literatúry a jazyka" with own definitions and examples, mostly literal quotes from the app's texts (checked in tests); export `review/prehlad.md`. "Nahlásiť chybu" link under each task opens a pre-filled e-mail (`src/ui/report.ts`, address in FEEDBACK_EMAIL).
+- Done beyond the MVP (2026-10-04): 23 math templates (one per topic; the last 3 show a table or bar chart with the task via `Task.table` / `Task.chart`: tabuľky a diagramy, závislosti z praxe, súradnice) and 14 hand-written výroky / logické úlohy (`src/content/math/logic.ts`, puzzle answers brute-forced in tests; the math mock test takes 1 open + 1 MC of them); only súmernosť has no own content yet (needs drawings; reflections are covered text-only in súradnice), 15 SJL texts (5 nesúvislé/vecné incl. a table, timetable and bar chart; poems, fairy tale, fable, drama, prose) + 14 standalone tasks with the SJL mock test. 8 SJL generators (`src/content/sjl/generators.ts`) compose tasks only from the hand-written lists in `src/content/sjl/word-lists.ts` (vybrané slová, koncovky, spodobovanie, veľké písmená, synonymá/antonymá, tvorenie slov, slovné druhy, podmet/prísudok); reviewers check the lists in `review/zoznamy-slov.md`. Reference sheets (`src/content/reference/`, route `/prehlad/[subject]`): math formulas with explanation and worked example (arithmetic re-checked in tests), SJL "Teória literatúry a jazyka" with own definitions and examples, mostly literal quotes from the app's texts (checked in tests); export `review/prehlad.md`. "Nahlásiť chybu" link under each task opens a pre-filled e-mail (`src/ui/report.ts`, address in FEEDBACK_EMAIL).
 
 ## Content plans
 
@@ -73,7 +73,7 @@ Reminders (`src/notifications/`): local notifications only, opt-in (offered once
 ## Code map
 
 - `src/app/` – Expo Router screens (file = route, like Next.js `app/`); `(tabs)/` is the bottom tab bar
-- `src/content/` – topics, word-form tables, math templates and samples, SJL texts and tasks
+- `src/content/` – topics, word-form tables, math templates, samples and logic tasks, SJL texts and tasks
 - `src/engine/` – answer checking, drill / mock-test assembly, MC shuffling
 - `src/storage/` – AsyncStorage progress
 - `src/ui/` – shared components and theme

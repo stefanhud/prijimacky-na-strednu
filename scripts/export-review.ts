@@ -1,6 +1,6 @@
 /**
  * Exports all content into review/ for the teacher reviewers:
- *   review/matematika.md   – sample tasks, every template with its wording variants and example tasks
+ *   review/matematika.md   – sample tasks, logic tasks, every template with its wording variants and example tasks
  *   review/slovencina.md   – reading texts and their tasks
  *   review/tvary-slov.md   – the word-form tables used by the generators
  *   review/zoznamy-slov.md – the word lists and sentences behind the SJL generators
@@ -12,16 +12,16 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-import { MATH_SAMPLES, MATH_TEMPLATES, READING_TEXTS, SJL_GENERATORS, SJL_TASKS } from '../src/content';
+import { MATH_LOGIC, MATH_SAMPLES, MATH_TEMPLATES, READING_TEXTS, SJL_GENERATORS, SJL_TASKS } from '../src/content';
 import * as LISTS from '../src/content/sjl/word-lists';
 import { MATH_REFERENCE } from '../src/content/reference/math';
 import { SJL_REFERENCE } from '../src/content/reference/sjl';
 import type { RefSection } from '../src/content/reference/types';
-import { BAG_ITEMS, NOUNS, DIGIT_COUNT_WORDS } from '../src/content/forms';
+import { BAG_ITEMS, DIGIT_COUNT_WORDS, MONTHS, NOUNS, QUADRANTS, QUADRANTS_IN, SPORTS, WEEKDAYS } from '../src/content/forms';
 import { generateTask } from '../src/content/math/template';
 import { SUBJECT_TITLES } from '../src/content/topics';
 import type { Task, TaskType } from '../src/content/types';
-import { DIFFICULTY, LETTERS, TYPE, taskMarkdown, topicLabel } from './format-task';
+import { dataMarkdown, dataText, DIFFICULTY, LETTERS, TYPE, taskMarkdown, topicLabel } from './format-task';
 
 const OUT = join(__dirname, '..', 'review');
 /** Fixed seeds, so the examples stay the same between exports. */
@@ -51,6 +51,11 @@ function mathMarkdown(): string {
     '## Ukážkové úlohy',
     '',
     ...MATH_SAMPLES.map((t, i) => taskMarkdown(t, `### Úloha ${i + 1} · \`${t.id}\``)),
+    '## Výroky a logické úlohy',
+    '',
+    'Ručne písané úlohy (správne odpovede hádaniek testy overujú vyskúšaním všetkých možností). V cvičnom teste je vždy jedna otvorená a jedna uzavretá z nich.',
+    '',
+    ...MATH_LOGIC.map((t) => taskMarkdown(t, `### \`${t.id}\``)),
     '## Šablóny generátora',
     '',
     'Pri šablónach kontrolujte hlavne **znenia situácií** (každá úloha zo šablóny použije jedno z nich) a **príklady úloh** pod nimi. Správnu odpoveď vždy počíta kód; testy ju pri každej úlohe nezávisle prepočítajú zo zadania.',
@@ -99,13 +104,7 @@ function sjlMarkdown(): string {
     if (text.factSources) out.push(`_Fakty overené v zdrojoch: ${text.factSources.join(', ')}_`, '');
     // Hard line breaks keep the verses of a poem on separate lines.
     out.push(...text.body.map((p) => `> ${p.split('\n').join('  \n> ')}\n>`), '');
-    if (text.table) {
-      const row = (cells: string[]) => `| ${cells.join(' | ')} |`;
-      out.push(row(text.table.header), row(text.table.header.map(() => '---')), ...text.table.rows.map(row), '');
-    }
-    if (text.chart) {
-      out.push(`**Graf: ${text.chart.title}**`, '', '| | počet |', '| --- | --- |', ...text.chart.bars.map((b) => `| ${b.label} | ${b.value} |`), '');
-    }
+    out.push(...dataMarkdown(text));
     if (text.notes) out.push(...text.notes.map((n) => `_* ${n}_  `), '');
     text.taskIds.forEach((id, i) => {
       const task = SJL_TASKS.find((t) => t.id === id);
@@ -171,6 +170,30 @@ function formsMarkdown(): string {
     '|---|---|---|---|',
     ...Object.entries(DIGIT_COUNT_WORDS).map(([n, w]) => `| ${n} | ${w.nomPl} | ${w.genPl} | ${w.codeAdj} |`),
     '',
+    '## Mesiace (popis v grafe · „O koľko kníh viac si požičali … ako …?“)',
+    '',
+    '| nominatív | s predložkou |',
+    '|---|---|',
+    ...MONTHS.map((m) => `| ${m.nom} | ${m.in} |`),
+    '',
+    '## Dni v týždni (riadok tabuľky · „O koľko stupňov bolo ráno … teplejšie?“)',
+    '',
+    '| nominatív | s predložkou |',
+    '|---|---|',
+    ...WEEKDAYS.map((d) => `| ${d.nom} | ${d.in} |`),
+    '',
+    '## Športy v ankete (riadok tabuľky · „Koľko percent žiakov si vybralo …?“)',
+    '',
+    '| nominatív | akuzatív |',
+    '|---|---|',
+    ...SPORTS.map((s) => `| ${s.nom} | ${s.acc} |`),
+    '',
+    '## Kvadranty (možnosť odpovede · vysvetlenie „Bod leží …“)',
+    '',
+    '| nominatív | s predložkou |',
+    '|---|---|',
+    ...QUADRANTS.map((q, i) => `| ${q} | ${QUADRANTS_IN[i]} |`),
+    '',
   );
   return out.join('\n');
 }
@@ -184,7 +207,7 @@ function csv(tasks: Task[]): string {
     TYPE[t.type],
     DIFFICULTY[t.difficulty],
     t.textId ?? '',
-    t.prompt,
+    [dataText(t), t.prompt].filter(Boolean).join('\n\n'),
     t.type === 'mc' ? t.options.map((o, i) => `${LETTERS[i]}) ${o}`).join('\n') : '',
     t.correct,
     t.type === 'open' ? (t.acceptedAnswers ?? []).join(', ') : '',
@@ -204,7 +227,7 @@ writeFileSync(join(OUT, 'slovencina.md'), sjlMarkdown());
 writeFileSync(join(OUT, 'tvary-slov.md'), formsMarkdown());
 writeFileSync(join(OUT, 'zoznamy-slov.md'), wordListsMarkdown());
 writeFileSync(join(OUT, 'prehlad.md'), referenceMarkdown());
-writeFileSync(join(OUT, 'ulohy.csv'), csv([...MATH_SAMPLES, ...generated, ...SJL_TASKS]));
+writeFileSync(join(OUT, 'ulohy.csv'), csv([...MATH_SAMPLES, ...MATH_LOGIC, ...generated, ...SJL_TASKS]));
 console.log(`Hotovo: ${OUT}/ (matematika.md, slovencina.md, tvary-slov.md, zoznamy-slov.md, prehlad.md, ulohy.csv)`);
 
 function wordListsMarkdown(): string {

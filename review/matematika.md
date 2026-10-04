@@ -96,6 +96,183 @@ A) 4,5 l · B) 45 l · C) 450 l · D) 4 500 l
 **Vysvetlenie:** 60 · 30 · 25 = 45 000 cm³ = 45 l (1 l = 1 000 cm³).  
 **Typická chyba:** Posun desatinnej čiarky pri premene jednotiek: 1 l = 1 000 cm³, nie 100 ani 10 000.
 
+## Výroky a logické úlohy
+
+Ručne písané úlohy (správne odpovede hádaniek testy overujú vyskúšaním všetkých možností). V cvičnom teste je vždy jedna otvorená a jedna uzavretá z nich.
+
+### `m-vyrok-1`
+
+uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: stredná · stav: draft
+
+Ktoré tvrdenie je negáciou výroku „Aspoň dvaja žiaci prišli na výlet bicyklom.“?
+
+A) Najviac jeden žiak prišiel na výlet bicyklom. · B) Aspoň dvaja žiaci neprišli na výlet bicyklom. · C) Najviac dvaja žiaci prišli na výlet bicyklom. · D) Žiadny žiak neprišiel na výlet bicyklom.
+
+**Správna odpoveď:** A) Najviac jeden žiak prišiel na výlet bicyklom.  
+**Vysvetlenie:** „Aspoň dvaja“ znamená 2, 3, 4 … žiakov. Negácia musí zahŕňať všetky ostatné prípady, teda 0 alebo 1 žiaka – to je „najviac jeden“.  
+**Typická chyba:** „Najviac dvaja“ zahŕňa aj prípad, keď prišli práve dvaja – vtedy by platil pôvodný výrok aj „negácia“. „Žiadny žiak“ vynecháva prípad s jedným žiakom.
+
+### `m-vyrok-2`
+
+uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: stredná · stav: draft
+
+Ktoré tvrdenie je negáciou výroku „Žiadne prvočíslo nie je párne.“?
+
+A) Aspoň jedno prvočíslo je párne. · B) Všetky prvočísla sú párne. · C) Aspoň jedno prvočíslo nie je párne. · D) Žiadne prvočíslo nie je nepárne.
+
+**Správna odpoveď:** A) Aspoň jedno prvočíslo je párne.  
+**Vysvetlenie:** Výrok „Žiadne … nie je párne“ neplatí, keď existuje aspoň jedno párne prvočíslo. Negácia je preto „Aspoň jedno prvočíslo je párne.“ Mimochodom, negácia je pravdivá: 2 je párne prvočíslo.  
+**Typická chyba:** „Všetky prvočísla sú párne“ je opačný extrém, nie negácia – stačí jedno párne prvočíslo, aby pôvodný výrok neplatil.
+
+### `m-vyrok-3`
+
+uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: ľahká · stav: draft
+
+Ktorý z výrokov je pravdivý?
+
+A) Každé číslo deliteľné šiestimi je deliteľné aj tromi. · B) Každé číslo deliteľné tromi je deliteľné aj šiestimi. · C) Súčet dvoch nepárnych čísel je nepárne číslo. · D) Každý obdĺžnik je štvorec.
+
+**Správna odpoveď:** A) Každé číslo deliteľné šiestimi je deliteľné aj tromi.  
+**Vysvetlenie:** 6 = 2 · 3, preto každý násobok čísla 6 je aj násobkom čísla 3. Ostatné výroky vyvráti jeden protipríklad: 9 je deliteľné tromi, ale nie šiestimi; 3 + 5 = 8 je párne; obdĺžnik so stranami 2 cm a 3 cm nie je štvorec.  
+**Typická chyba:** Keď platí „ak 6, tak 3“, nemusí platiť opačné „ak 3, tak 6“. Výrok o „každom“ vyvráti jediný protipríklad.
+
+### `m-vyrok-4`
+
+uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: stredná · stav: draft
+
+Ktorý z výrokov je nepravdivý?
+
+A) Existuje trojuholník, ktorý má dva pravé uhly. · B) Niektoré obdĺžniky sú štvorce. · C) Každý štvorec je obdĺžnik. · D) Súčet vnútorných uhlov každého trojuholníka je 180°.
+
+**Správna odpoveď:** A) Existuje trojuholník, ktorý má dva pravé uhly.  
+**Vysvetlenie:** Dva pravé uhly majú spolu 180°. Na tretí uhol trojuholníka by nezostalo nič, preto taký trojuholník neexistuje. Ostatné výroky sú pravdivé.  
+**Typická chyba:** „Každý štvorec je obdĺžnik“ je pravda: štvorec má štyri pravé uhly a protiľahlé strany rovnako dlhé, je to špeciálny obdĺžnik.
+
+### `m-vyrok-5`
+
+otvorená · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: stredná · stav: draft
+
+Koľko z týchto piatich výrokov je pravdivých?  
+(1) 2³ = 6  
+(2) 0,5 = 1/2  
+(3) Číslo 1 je prvočíslo.  
+(4) −3 < −2  
+(5) 25 % z 80 je 20.
+
+**Správna odpoveď:** 3  
+**Vysvetlenie:** (1) nepravda, 2³ = 2 · 2 · 2 = 8. (2) pravda. (3) nepravda, prvočíslo má práve dva delitele, číslo 1 má len jeden. (4) pravda, −3 leží na číselnej osi vľavo od −2. (5) pravda, 80 : 4 = 20. Pravdivé sú 3 výroky.  
+**Typická chyba:** 2³ nie je 2 · 3. A pri záporných číslach je menšie to, ktoré je ďalej od nuly: −3 < −2.
+
+### `m-vyrok-6`
+
+uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: stredná · stav: draft
+
+Platí výrok: „Ak prší, Jana ide do školy autobusom.“ Dnes ide Jana do školy pešo. Čo z toho určite vyplýva?
+
+A) Dnes neprší. · B) Dnes prší. · C) Jana chodí autobusom, iba keď prší. · D) Zajtra pôjde Jana autobusom.
+
+**Správna odpoveď:** A) Dnes neprší.  
+**Vysvetlenie:** Keby pršalo, Jana by išla autobusom. Ide však pešo, takže dnes pršať nemôže.  
+**Typická chyba:** Výrok nehovorí, že Jana chodí autobusom iba vtedy, keď prší. Autobusom môže ísť aj za pekného počasia – to však dnes nie je náš prípad.
+
+### `m-vyrok-7`
+
+uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: stredná · stav: draft
+
+Ktoré tvrdenie je negáciou výroku „Najviac traja žiaci dostali jednotku.“?
+
+A) Aspoň štyria žiaci dostali jednotku. · B) Aspoň traja žiaci dostali jednotku. · C) Viac ako štyria žiaci dostali jednotku. · D) Najviac traja žiaci nedostali jednotku.
+
+**Správna odpoveď:** A) Aspoň štyria žiaci dostali jednotku.  
+**Vysvetlenie:** „Najviac traja“ znamená 0, 1, 2 alebo 3 žiaci. Negácia sú všetky ostatné možnosti: 4, 5, 6 … žiakov, teda „aspoň štyria“.  
+**Typická chyba:** „Aspoň traja“ zahŕňa aj prípad troch žiakov, ktorý patrí k pôvodnému výroku. „Viac ako štyria“ zase vynecháva prípad štyroch žiakov.
+
+### `m-logika-1`
+
+uzavretá · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: stredná · stav: draft
+
+Ivana riešila rovnicu 2 · (x − 3) = 10 takto:  
+1. krok: 2x − 3 = 10  
+2. krok: 2x = 13  
+3. krok: x = 6,5  
+V ktorom kroku urobila chybu?
+
+A) v 1. kroku · B) v 2. kroku · C) v 3. kroku · D) Neurobila žiadnu chybu.
+
+**Správna odpoveď:** A) v 1. kroku  
+**Vysvetlenie:** Pri roznásobení zátvorky treba dvomi vynásobiť obe čísla v zátvorke: 2x − 6 = 10. Potom 2x = 16 a x = 8. Kontrola: 2 · (8 − 3) = 10.  
+**Typická chyba:** Kroky 2 a 3 sú správne vypočítané z chybného prvého kroku – chyba sa len „prenáša“ ďalej. Dosadením x = 6,5 do pôvodnej rovnice zistíš, že nesedí: 2 · 3,5 = 7.
+
+### `m-logika-2`
+
+uzavretá · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: stredná · stav: draft
+
+Matej počítal hodnotu výrazu 18 − 6 : 3 + 1 takto:  
+1. krok: 18 − 6 = 12  
+2. krok: 12 : 3 = 4  
+3. krok: 4 + 1 = 5  
+Čo platí o jeho postupe?
+
+A) Chyba je už v 1. kroku. · B) Chyba je až v 2. kroku. · C) Chyba je až v 3. kroku. · D) Postup je správny.
+
+**Správna odpoveď:** A) Chyba je už v 1. kroku.  
+**Vysvetlenie:** Delenie má prednosť pred odčítaním. Najprv 6 : 3 = 2, potom 18 − 2 + 1 = 17.  
+**Typická chyba:** Výraz sa nepočíta zľava doprava bez ohľadu na operácie: násobenie a delenie idú pred sčítaním a odčítaním.
+
+### `m-logika-3`
+
+otvorená · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: stredná · stav: draft
+
+V triede je 28 žiakov. Na futbalový krúžok chodí 17 z nich, na šachový 12 a 5 žiakov nechodí ani na jeden z týchto krúžkov. Koľko žiakov chodí na oba krúžky?
+
+**Správna odpoveď:** 6  
+**Vysvetlenie:** Aspoň na jeden krúžok chodí 28 − 5 = 23 žiakov. Keď sčítame 17 + 12 = 29, žiakov s oboma krúžkami sme započítali dvakrát. Na oba krúžky preto chodí 29 − 23 = 6 žiakov.  
+**Typická chyba:** Súčet 17 + 12 = 29 je viac ako počet žiakov v triede – to je znak, že niektorí žiaci chodia na oba krúžky. Nezabudni odpočítať aj 5 žiakov bez krúžku.
+
+### `m-logika-4`
+
+uzavretá · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: ťažká · stav: draft
+
+Koláč zjedol jeden z troch kamarátov. Adam povedal: „Zjedol ho Boris.“ Boris povedal: „Ja som ho nezjedol.“ Cyril povedal: „Ja som ho nezjedol.“ Pravdu hovorí iba jeden z nich. Kto zjedol koláč?
+
+A) Cyril · B) Adam · C) Boris · D) Nedá sa to určiť.
+
+**Správna odpoveď:** A) Cyril  
+**Vysvetlenie:** Vyskúšaj všetky možnosti. Ak zjedol koláč Adam, pravdu hovoria Boris aj Cyril. Ak Boris, pravdu hovoria Adam aj Cyril. Ak Cyril, pravdu hovorí iba Boris – to je jediná možnosť, ktorá sedí.  
+**Typická chyba:** Nestačí uveriť prvému tvrdeniu. Pri každej možnosti spočítaj, koľko kamarátov hovorí pravdu – musí to byť práve jeden.
+
+### `m-logika-5`
+
+uzavretá · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: ľahká · stav: draft
+
+Eva je staršia ako Fero. Gabo je mladší ako Fero. Hana je staršia ako Eva. Kto z nich je najmladší?
+
+A) Gabo · B) Fero · C) Eva · D) Hana
+
+**Správna odpoveď:** A) Gabo  
+**Vysvetlenie:** Zoraď ich od najstaršieho: Hana, Eva, Fero, Gabo. Najmladší je Gabo.  
+**Typická chyba:** Pomôže, keď si každú vetu zapíšeš značkami (E > F, G < F, H > E) a mená postupne zoradíš na čiare.
+
+### `m-logika-6`
+
+otvorená · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: stredná · stav: draft
+
+Myslím si dvojciferné číslo. Jeho ciferný súčet je 9 a cifra na mieste desiatok je o 5 väčšia ako cifra na mieste jednotiek. Ktoré číslo si myslím?
+
+**Správna odpoveď:** 72  
+**Vysvetlenie:** Cifry dávajú spolu 9 a líšia sa o 5. Desiatky: (9 + 5) : 2 = 7, jednotky: 9 − 7 = 2. Číslo je 72. Kontrola: 7 + 2 = 9 a 7 − 2 = 5.  
+**Typická chyba:** Číslo 27 má tiež ciferný súčet 9, ale väčšia cifra musí byť na mieste desiatok.
+
+### `m-logika-7`
+
+otvorená · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: ťažká · stav: draft
+
+V zásuvke je 6 červených a 4 modré ponožky. Koľko ponožiek najmenej treba potme vytiahnuť, aby medzi nimi boli určite dve modré?
+
+**Správna odpoveď:** 8  
+**Vysvetlenie:** V najhoršom prípade najprv vytiahneš všetkých 6 červených. Ďalšie 2 ponožky už musia byť modré: 6 + 2 = 8.  
+**Typická chyba:** „Určite“ znamená aj pri najväčšej smole. Dve ponožky stačia len vtedy, keď máš šťastie.
+
 ## Šablóny generátora
 
 Pri šablónach kontrolujte hlavne **znenia situácií** (každá úloha zo šablóny použije jedno z nich) a **príklady úloh** pod nimi. Správnu odpoveď vždy počíta kód; testy ju pri každej úlohe nezávisle prepočítajú zo zadania.
@@ -1721,3 +1898,342 @@ A) 39 cm² · B) 78 cm² · C) 3 cm² · D) 252 cm²
 **Správna odpoveď:** A) 39 cm²  
 **Vysvetlenie:** S = (a + c) · v : 2 = (14 + 12) · 3 : 2 = 39. Odpoveď: 39 cm².  
 **Typická chyba:** Obsah lichobežníka je (a + c) · v : 2 – súčet základní krát výška a deleno dvomi.
+
+### Čítanie z tabuliek a diagramov · `tabulky-diagramy`
+
+- **Parametre:** stĺpcový diagram 4–5 mesiacov po sebe (12–75 kníh, rôzne hodnoty); anketa 4–5 športov, spolu 25–80 žiakov (každý šport aspoň 3, rôzne počty); ranné teploty 5 dní od −8 °C do 7 °C
+- **Obmedzenia:** priemer vychádza celé číslo; percento vybraného športu je celé číslo; pri teplotách je teplejší deň nad nulou a chladnejší pod nulou
+- **Nesprávne možnosti z typických chýb:** zabudnutý mesiac pri súčte; súčet namiesto rozdielu; priemer ako (najväčšia + najmenšia) : 2; počet žiakov namiesto percent; zlé znamienko pri záporných teplotách
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Diagram ukazuje, koľko kníh si žiaci 9. A požičali v školskej knižnici v jednotlivých mesiacoch. Koľko kníh si požičali spolu za tieto mesiace?
+2. Diagram ukazuje, koľko kníh si žiaci 9. A požičali v školskej knižnici v jednotlivých mesiacoch. O koľko kníh viac si požičali {m1} ako {m2}?
+3. Diagram ukazuje, koľko kníh si žiaci 9. A požičali v školskej knižnici v jednotlivých mesiacoch. Koľko kníh si v priemere požičali za jeden mesiac?
+4. Všetci žiaci 9. ročníka odpovedali v ankete na otázku, ktorý šport majú najradšej. Každý vybral jeden šport. Výsledky sú v tabuľke. Koľko percent žiakov si vybralo {sport}?
+5. Všetci žiaci 9. ročníka odpovedali v ankete na otázku, ktorý šport majú najradšej. Každý vybral jeden šport. Výsledky sú v tabuľke. Koľko žiakov si nevybralo ani {s1}, ani {s2}?
+6. V tabuľke sú ranné teploty vzduchu namerané počas jedného týždňa. O koľko stupňov Celzia bolo ráno {d1} teplejšie ako {d2}?
+
+**Príklady úloh:**
+
+#### `tabulky-diagramy:open:101`
+
+otvorená · Vzťahy, tabuľky, diagramy – Čítanie údajov z tabuliek a diagramov · náročnosť: ľahká · stav: draft
+
+**Graf: Počet požičaných kníh**
+
+| | počet |
+| --- | --- |
+| december | 53 |
+| január | 36 |
+| február | 56 |
+| marec | 49 |
+| apríl | 73 |
+
+Diagram ukazuje, koľko kníh si žiaci 9. A požičali v školskej knižnici v jednotlivých mesiacoch. Koľko kníh si požičali spolu za tieto mesiace?
+
+**Správna odpoveď:** 267  
+**Vysvetlenie:** Sčítaj všetky stĺpce: 53 + 36 + 56 + 49 + 73 = 267.  
+**Typická chyba:** Pri sčítaní nevynechaj žiadny mesiac – ľahko sa prehliadne prvý alebo posledný stĺpec.
+
+#### `tabulky-diagramy:open:202`
+
+otvorená · Vzťahy, tabuľky, diagramy – Čítanie údajov z tabuliek a diagramov · náročnosť: ľahká · stav: draft
+
+**Graf: Počet požičaných kníh**
+
+| | počet |
+| --- | --- |
+| september | 24 |
+| október | 54 |
+| november | 51 |
+| december | 56 |
+
+Diagram ukazuje, koľko kníh si žiaci 9. A požičali v školskej knižnici v jednotlivých mesiacoch. Koľko kníh si požičali spolu za tieto mesiace?
+
+**Správna odpoveď:** 185  
+**Vysvetlenie:** Sčítaj všetky stĺpce: 24 + 54 + 51 + 56 = 185.  
+**Typická chyba:** Pri sčítaní nevynechaj žiadny mesiac – ľahko sa prehliadne prvý alebo posledný stĺpec.
+
+#### `tabulky-diagramy:open:303`
+
+otvorená · Vzťahy, tabuľky, diagramy – Čítanie údajov z tabuliek a diagramov · náročnosť: stredná · stav: draft
+
+| Deň | Teplota ráno |
+| --- | --- |
+| pondelok | 4 °C |
+| utorok | −3 °C |
+| streda | 0 °C |
+| štvrtok | −3 °C |
+| piatok | 2 °C |
+
+V tabuľke sú ranné teploty vzduchu namerané počas jedného týždňa. O koľko stupňov Celzia bolo ráno v pondelok teplejšie ako v utorok?
+
+**Správna odpoveď:** 7 °C  
+**Vysvetlenie:** V pondelok bolo 4 °C, v utorok −3 °C. Rozdiel: 4 − (−3) = 4 + 3 = 7, teda o 7 °C.  
+**Typická chyba:** Od −3 °C po 0 °C je to 3 °C, od 0 °C po 4 °C je to 4 °C. Keď je jedna teplota pod nulou a druhá nad nulou, tieto dve časti sa sčítajú: 3 + 4 = 7.
+
+#### `tabulky-diagramy:mc:404`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Čítanie údajov z tabuliek a diagramov · náročnosť: stredná · stav: draft
+
+**Graf: Počet požičaných kníh**
+
+| | počet |
+| --- | --- |
+| október | 73 |
+| november | 13 |
+| december | 64 |
+| január | 30 |
+
+Diagram ukazuje, koľko kníh si žiaci 9. A požičali v školskej knižnici v jednotlivých mesiacoch. Koľko kníh si v priemere požičali za jeden mesiac?
+
+A) 45 · B) 43 · C) 180 · D) 47
+
+**Správna odpoveď:** A) 45  
+**Vysvetlenie:** Súčet: 73 + 13 + 64 + 30 = 180. Počet mesiacov je 4, priemer = 180 : 4 = 45.  
+**Typická chyba:** Priemer je súčet všetkých hodnôt delený ich počtom, nie priemer najväčšej a najmenšej hodnoty.
+
+#### `tabulky-diagramy:mc:505`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Čítanie údajov z tabuliek a diagramov · náročnosť: ľahká · stav: draft
+
+**Graf: Počet požičaných kníh**
+
+| | počet |
+| --- | --- |
+| december | 18 |
+| január | 68 |
+| február | 35 |
+| marec | 45 |
+| apríl | 37 |
+
+Diagram ukazuje, koľko kníh si žiaci 9. A požičali v školskej knižnici v jednotlivých mesiacoch. Koľko kníh si požičali spolu za tieto mesiace?
+
+A) 203 · B) 166 · C) 185 · D) 213
+
+**Správna odpoveď:** A) 203  
+**Vysvetlenie:** Sčítaj všetky stĺpce: 18 + 68 + 35 + 45 + 37 = 203.  
+**Typická chyba:** Pri sčítaní nevynechaj žiadny mesiac – ľahko sa prehliadne prvý alebo posledný stĺpec.
+
+#### `tabulky-diagramy:mc:606`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Čítanie údajov z tabuliek a diagramov · náročnosť: stredná · stav: draft
+
+| Deň | Teplota ráno |
+| --- | --- |
+| pondelok | 1 °C |
+| utorok | 6 °C |
+| streda | −7 °C |
+| štvrtok | −1 °C |
+| piatok | −5 °C |
+
+V tabuľke sú ranné teploty vzduchu namerané počas jedného týždňa. O koľko stupňov Celzia bolo ráno v pondelok teplejšie ako v piatok?
+
+A) 6 °C · B) 4 °C · C) 13 °C · D) 8 °C
+
+**Správna odpoveď:** A) 6 °C  
+**Vysvetlenie:** V pondelok bolo 1 °C, v piatok −5 °C. Rozdiel: 1 − (−5) = 1 + 5 = 6, teda o 6 °C.  
+**Typická chyba:** Od −5 °C po 0 °C je to 5 °C, od 0 °C po 1 °C je to 1 °C. Keď je jedna teplota pod nulou a druhá nad nulou, tieto dve časti sa sčítajú: 5 + 1 = 6.
+
+### Závislosti z praxe · `zavislosti`
+
+- **Parametre:** tarify: poplatok A 3–10 €, B o 2–8 € vyšší, minúta 6–12 centov (A) a 2–5 centov (B), 40–200 minút; taxi: nástupné 1,50–3,50 €, 0,60–1,20 € za km, 3–25 km; autobus: 5 zastávok, 3–11 min medzi nimi, 3 spoje s odstupom 20–45 min
+- **Obmedzenia:** ceny sú v celých centoch; tarify sa vyrovnajú pri celom počte minút (20–300); pri spojoch sa jazda môže v špičke predĺžiť o 0–2 min na úsek; najneskorší spoj nikdy nie je posledný v tabuľke
+- **Nesprávne možnosti z typických chýb:** zabudnutý mesačný poplatok alebo nástupné; delenie rozdielu poplatkov jednou cenou namiesto rozdielu cien; odčítanie časov ako desatinných čísel (8.05 − 7.48 = 57); spoj, ktorý príde neskoro
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Mobilný operátor ponúka dva tarify. Ich ceny sú v tabuľke. Koľko eur zaplatí {name} za mesiac v tarife {tarif}, ak prevolá {minutes}?
+2. Mobilný operátor ponúka dva tarify. Ich ceny sú v tabuľke. Pri koľkých minútach hovoru za mesiac stojí tarif A rovnako veľa ako tarif B?
+3. Taxislužba účtuje jazdu podľa cenníka v tabuľke. Koľko eur stojí jazda dlhá {km}?
+4. Taxislužba účtuje jazdu podľa cenníka v tabuľke. Jazda stála {price}. Koľko kilometrov bola jazda dlhá?
+5. V tabuľke je časť cestovného poriadku autobusovej linky 3. Koľko minút trvá cesta {k}. spojom zo zastávky {a} na zastávku {b}?
+6. V tabuľke je časť cestovného poriadku autobusovej linky 3. {name} musí byť na zastávke {b} najneskôr o {t}. O koľkej najneskôr môže odísť autobusom zo zastávky {a}? _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `zavislosti:open:101`
+
+otvorená · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: ľahká · stav: draft
+
+|  | Tarif A | Tarif B |
+| --- | --- | --- |
+| Mesačný poplatok | 7,00 € | 13,00 € |
+| Cena za 1 minútu hovoru | 0,08 € | 0,04 € |
+
+Mobilný operátor ponúka dva tarify. Ich ceny sú v tabuľke. Koľko eur zaplatí Sofia za mesiac v tarife B, ak prevolá 135 minút?
+
+**Správna odpoveď:** 18,40 €  
+**Vysvetlenie:** Mesačný poplatok 13,00 € + 135 · 0,04 € = 13,00 € + 5,40 € = 18,40 €.  
+**Typická chyba:** K cene za minúty treba pripočítať aj mesačný poplatok – platí sa, aj keď nevoláš.
+
+#### `zavislosti:open:202`
+
+otvorená · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: ľahká · stav: draft
+
+|  | Tarif A | Tarif B |
+| --- | --- | --- |
+| Mesačný poplatok | 4,00 € | 9,00 € |
+| Cena za 1 minútu hovoru | 0,08 € | 0,03 € |
+
+Mobilný operátor ponúka dva tarify. Ich ceny sú v tabuľke. Koľko eur zaplatí Samuel za mesiac v tarife A, ak prevolá 120 minút?
+
+**Správna odpoveď:** 13,60 €  
+**Vysvetlenie:** Mesačný poplatok 4,00 € + 120 · 0,08 € = 4,00 € + 9,60 € = 13,60 €.  
+**Typická chyba:** K cene za minúty treba pripočítať aj mesačný poplatok – platí sa, aj keď nevoláš.
+
+#### `zavislosti:open:303`
+
+otvorená · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: stredná · stav: draft
+
+| Zastávka | 1. spoj | 2. spoj | 3. spoj |
+| --- | --- | --- | --- |
+| Lesná | 6.50 | 7.15 | 7.40 |
+| Námestie | 6.57 | 7.24 | 7.47 |
+| Sídlisko Juh | 7.05 | 7.32 | 7.55 |
+| Nemocnica | 7.12 | 7.40 | 8.02 |
+| Kúpalisko | 7.20 | 7.49 | 8.10 |
+
+V tabuľke je časť cestovného poriadku autobusovej linky 3. Koľko minút trvá cesta 3. spojom zo zastávky Námestie na zastávku Nemocnica?
+
+**Správna odpoveď:** 15 min  
+**Vysvetlenie:** Autobus odchádza zo zastávky Námestie o 7.47 a na zastávku Nemocnica príde o 8.02. Od 7.47 do 8.00 je to 13 min, od 8.00 do 8.02 2 min, spolu 15 min.  
+**Typická chyba:** Časy sa neodčítajú ako desatinné čísla: 8.02 − 7.47 nie je 55 min, lebo hodina má 60 minút, nie 100.
+
+#### `zavislosti:mc:404`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: ľahká · stav: draft
+
+| Cenník | Cena |
+| --- | --- |
+| Nástupné | 1,50 € |
+| Každý kilometer jazdy | 0,70 € |
+
+Taxislužba účtuje jazdu podľa cenníka v tabuľke. Koľko eur stojí jazda dlhá 14 km?
+
+A) 11,30 € · B) 9,80 € · C) 30,80 € · D) 10,60 €
+
+**Správna odpoveď:** A) 11,30 €  
+**Vysvetlenie:** Nástupné 1,50 € + 14 · 0,70 € = 1,50 € + 9,80 € = 11,30 €.  
+**Typická chyba:** Nástupné sa platí len raz za jazdu, nie za každý kilometer.
+
+#### `zavislosti:mc:505`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: ľahká · stav: draft
+
+|  | Tarif A | Tarif B |
+| --- | --- | --- |
+| Mesačný poplatok | 7,00 € | 9,00 € |
+| Cena za 1 minútu hovoru | 0,12 € | 0,03 € |
+
+Mobilný operátor ponúka dva tarify. Ich ceny sú v tabuľke. Koľko eur zaplatí Sofia za mesiac v tarife A, ak prevolá 125 minút?
+
+A) 22,00 € · B) 15,00 € · C) 12,75 € · D) 10,75 €
+
+**Správna odpoveď:** A) 22,00 €  
+**Vysvetlenie:** Mesačný poplatok 7,00 € + 125 · 0,12 € = 7,00 € + 15,00 € = 22,00 €.  
+**Typická chyba:** K cene za minúty treba pripočítať aj mesačný poplatok – platí sa, aj keď nevoláš.
+
+#### `zavislosti:mc:606`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: stredná · stav: draft
+
+| Zastávka | 1. spoj | 2. spoj | 3. spoj |
+| --- | --- | --- | --- |
+| Železničná stanica | 7.05 | 7.30 | 7.55 |
+| Kúpalisko | 7.16 | 7.43 | 8.06 |
+| Lesná | 7.19 | 7.47 | 8.09 |
+| Sídlisko Juh | 7.30 | 7.59 | 8.20 |
+| Nemocnica | 7.34 | 8.03 | 8.24 |
+
+V tabuľke je časť cestovného poriadku autobusovej linky 3. Nina musí byť na zastávke Nemocnica najneskôr o 7.50. O koľkej najneskôr môže odísť autobusom zo zastávky Železničná stanica?
+
+A) 7.05 · B) 7.30 · C) 7.34 · D) 7.00
+
+**Správna odpoveď:** A) 7.05  
+**Vysvetlenie:** 1. spoj príde na zastávku Nemocnica o 7.34, to stihne. 2. spoj príde až o 8.03, to je neskoro. Musí teda ísť 1. spojom, ktorý odchádza zo zastávky Železničná stanica o 7.05.  
+**Typická chyba:** Pozri sa, kedy spoj príde na zastávku Nemocnica – nie kedy odchádza. 2. spoj príde o 8.03, čo je po 7.50.
+
+### Pravouhlá súradnicová sústava · `suradnice`
+
+- **Parametre:** súradnice celé čísla od −8 po 8 (nie 0); posun o 1–6 jednotiek; vzdialenosť na priamke rovnobežnej s osou (body na opačných stranách osi) a vzdialenosť podľa Pytagorovej vety (3-4-5, 6-8-10)
+- **Obmedzenia:** pri súmernostiach |x| ≠ |y|, aby sa zámena súradníc líšila od správneho obrazu; body v úlohe o vzdialenosti ležia v rozsahu −9 až 9
+- **Nesprávne možnosti z typických chýb:** zámena osi x a y; zmena znamienka oboch súradníc pri osovej súmernosti; posun opačným smerom; sčítanie súradníc s rôznymi znamienkami bez absolútnej hodnoty; dx + dy namiesto Pytagorovej vety
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. V ktorom kvadrante pravouhlej súradnicovej sústavy leží bod A{a}? _(len uzavretá)_
+2. Bod B je obrazom bodu A{a} v osovej súmernosti podľa osi {axis}. {question}
+3. Bod B je obrazom bodu A{a} v stredovej súmernosti so stredom v začiatku súradnicovej sústavy O[0; 0]. {question}
+4. Bod A{a} posunieme o {dx} {horizontal} a o {dy} {vertical}. Tak vznikne bod B. {question}
+5. Body A{a} a B{b} ležia na priamke rovnobežnej s osou {axis}. Jednotka na oboch osiach má dĺžku 1 cm. Akú dĺžku má úsečka AB?
+6. Aká je vzdialenosť bodov A{a} a B{b}? Jednotka na oboch osiach má dĺžku 1 cm.
+
+**Príklady úloh:**
+
+#### `suradnice:open:101`
+
+otvorená · Vzťahy, tabuľky, diagramy – Pravouhlá súradnicová sústava · náročnosť: stredná · stav: draft
+
+Bod B je obrazom bodu A[5; 4] v osovej súmernosti podľa osi y. Akú y-ovú súradnicu má bod B?
+
+**Správna odpoveď:** 4  
+**Vysvetlenie:** V osovej súmernosti podľa osi y sa y-ová súradnica nemení a x-ová zmení znamienko: A[5; 4] → B[−5; 4].  
+**Typická chyba:** Pri osovej súmernosti podľa osi y sa mení len znamienko x-ovej súradnice. Obraz je na opačnej strane osi y, rovnako ďaleko od nej.
+
+#### `suradnice:open:202`
+
+otvorená · Vzťahy, tabuľky, diagramy – Pravouhlá súradnicová sústava · náročnosť: stredná · stav: draft
+
+Bod B je obrazom bodu A[−2; −3] v osovej súmernosti podľa osi x. Akú y-ovú súradnicu má bod B?
+
+**Správna odpoveď:** 3  
+**Vysvetlenie:** V osovej súmernosti podľa osi x sa x-ová súradnica nemení a y-ová zmení znamienko: A[−2; −3] → B[−2; 3].  
+**Typická chyba:** Pri osovej súmernosti podľa osi x sa mení len znamienko y-ovej súradnice. Obraz je na opačnej strane osi x, rovnako ďaleko od nej.
+
+#### `suradnice:open:303`
+
+otvorená · Vzťahy, tabuľky, diagramy – Pravouhlá súradnicová sústava · náročnosť: ťažká · stav: draft
+
+Aká je vzdialenosť bodov A[8; −2] a B[5; −6]? Jednotka na oboch osiach má dĺžku 1 cm.
+
+**Správna odpoveď:** 5 cm  
+**Vysvetlenie:** Rozdiel x-ových súradníc je 3, rozdiel y-ových 4. To sú odvesny pravouhlého trojuholníka a vzdialenosť bodov je jeho prepona: √(3² + 4²) = √25 = 5, teda 5 cm.  
+**Typická chyba:** Vzdialenosť nie je súčet rozdielov (3 + 4 = 7). Body nespája lomená čiara, ale úsečka – použi Pytagorovu vetu.
+
+#### `suradnice:mc:404`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Pravouhlá súradnicová sústava · náročnosť: stredná · stav: draft
+
+Bod B je obrazom bodu A[−2; 4] v stredovej súmernosti so stredom v začiatku súradnicovej sústavy O[0; 0]. Aké súradnice má bod B?
+
+A) [2; −4] · B) [2; 4] · C) [−2; −4] · D) [4; −2]
+
+**Správna odpoveď:** A) [2; −4]  
+**Vysvetlenie:** V stredovej súmernosti so stredom O[0; 0] zmenia znamienko obe súradnice: A[−2; 4] → B[2; −4].  
+**Typická chyba:** Stredová súmernosť podľa začiatku O otočí bod o 180°: obe súradnice zmenia znamienko. Ak zmeníš len jednu, dostaneš osovú súmernosť.
+
+#### `suradnice:mc:505`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Pravouhlá súradnicová sústava · náročnosť: ľahká · stav: draft
+
+V ktorom kvadrante pravouhlej súradnicovej sústavy leží bod A[−5; −8]?
+
+A) III. kvadrant · B) IV. kvadrant · C) II. kvadrant · D) I. kvadrant
+
+**Správna odpoveď:** A) III. kvadrant  
+**Vysvetlenie:** Prvá súradnica (x = −5) je záporná, druhá (y = −8) je záporná. Bod preto leží v III. kvadrante.  
+**Typická chyba:** Kvadranty sa číslujú proti smeru hodinových ručičiek: I. vpravo hore, II. vľavo hore, III. vľavo dole, IV. vpravo dole. Prvá súradnica je vždy x.
+
+#### `suradnice:mc:606`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Pravouhlá súradnicová sústava · náročnosť: ťažká · stav: draft
+
+Aká je vzdialenosť bodov A[−4; 2] a B[−8; −1]? Jednotka na oboch osiach má dĺžku 1 cm.
+
+A) 5 cm · B) 7 cm · C) 25 cm · D) 1 cm
+
+**Správna odpoveď:** A) 5 cm  
+**Vysvetlenie:** Rozdiel x-ových súradníc je 4, rozdiel y-ových 3. To sú odvesny pravouhlého trojuholníka a vzdialenosť bodov je jeho prepona: √(4² + 3²) = √25 = 5, teda 5 cm.  
+**Typická chyba:** Vzdialenosť nie je súčet rozdielov (4 + 3 = 7). Body nespája lomená čiara, ale úsečka – použi Pytagorovu vetu.

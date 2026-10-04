@@ -3,7 +3,8 @@ import { Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-na
 
 import { findText } from '@/content';
 import { answerPraise } from '@/content/praise';
-import type { Task, TextChart } from '@/content/types';
+import { fmtNum } from '@/content/format';
+import type { Subject, Task, TextChart, TextTable } from '@/content/types';
 import type { CheckResult } from '@/engine/check';
 import type { SessionItem } from '@/engine/session';
 
@@ -36,6 +37,8 @@ export function TaskView({ item, answer, onChange, revealed, result, onSubmitEdi
     <View style={{ gap: space.lg }}>
       {task.textId && <ReadingTextCard textId={task.textId} />}
       <Txt style={styles.prompt}>{task.prompt}</Txt>
+      {task.table && <DataTable table={task.table} />}
+      {task.chart && <BarChart chart={task.chart} subject={task.subject} />}
       {task.type === 'mc' ? (
         <McOptions options={item.options ?? task.options} task={task} answer={answer} onChange={onChange} revealed={revealed} />
       ) : (
@@ -237,25 +240,8 @@ export function ReadingTextCard({ textId, initiallyOpen = true }: { textId: stri
         </Txt>
       </Pressable>
       {open && text.body.map((paragraph, i) => <Paragraph key={i} text={paragraph} />)}
-      {open && text.table && (
-        <View style={[styles.table, { borderColor: c.border }]} accessibilityRole="summary">
-          {[text.table.header, ...text.table.rows].map((row, r) => (
-            <View
-              key={r}
-              style={[
-                styles.tableRow,
-                { borderTopColor: c.border, borderTopWidth: r === 0 ? 0 : 1, backgroundColor: r === 0 ? c.surfaceMuted : undefined },
-              ]}>
-              {row.map((cell, col) => (
-                <Txt key={col} variant="small" style={[styles.tableCell, (r === 0 || col === 0) && { fontWeight: '700' }]}>
-                  {cell}
-                </Txt>
-              ))}
-            </View>
-          ))}
-        </View>
-      )}
-      {open && text.chart && <BarChart chart={text.chart} />}
+      {open && text.table && <DataTable table={text.table} />}
+      {open && text.chart && <BarChart chart={text.chart} subject="sjl" />}
       {open &&
         text.notes?.map((note, i) => (
           <Txt key={i} variant="small" muted>
@@ -271,13 +257,39 @@ export function ReadingTextCard({ textId, initiallyOpen = true }: { textId: stri
   );
 }
 
-/** Horizontal bars drawn with plain views (no chart library needed). */
-function BarChart({ chart }: { chart: TextChart }) {
+/** A small table: the header row and the first column are bold. */
+function DataTable({ table }: { table: TextTable }) {
   const c = useColors();
-  const p = useSubjectPalette('sjl');
+  return (
+    <View style={[styles.table, { borderColor: c.border, backgroundColor: c.surface }]} accessibilityRole="summary">
+      {[table.header, ...table.rows].map((row, r) => (
+        <View
+          key={r}
+          style={[
+            styles.tableRow,
+            { borderTopColor: c.border, borderTopWidth: r === 0 ? 0 : 1, backgroundColor: r === 0 ? c.surfaceMuted : undefined },
+          ]}>
+          {row.map((cell, col) => (
+            <Txt key={col} variant="small" style={[styles.tableCell, (r === 0 || col === 0) && { fontWeight: '700' }]}>
+              {cell}
+            </Txt>
+          ))}
+        </View>
+      ))}
+    </View>
+  );
+}
+
+/** Horizontal bars drawn with plain views (no chart library needed). */
+function BarChart({ chart, subject }: { chart: TextChart; subject: Subject }) {
+  const c = useColors();
+  const p = useSubjectPalette(subject);
   const max = Math.max(...chart.bars.map((b) => b.value));
   return (
-    <View style={[styles.chart, { borderColor: c.border }]} accessibilityRole="image" accessibilityLabel={chart.title}>
+    <View
+      style={[styles.chart, { borderColor: c.border, backgroundColor: c.surface }]}
+      accessibilityRole="image"
+      accessibilityLabel={`${chart.title}: ${chart.bars.map((b) => `${b.label} ${fmtNum(b.value)}`).join(', ')}`}>
       <Txt variant="small" style={{ fontWeight: '700' }}>
         {chart.title}
       </Txt>
@@ -290,7 +302,7 @@ function BarChart({ chart }: { chart: TextChart }) {
             <View style={[styles.bar, { width: `${(bar.value / max) * 100}%`, backgroundColor: p.main }]} />
           </View>
           <Txt variant="small" style={styles.barValue}>
-            {bar.value}
+            {fmtNum(bar.value)}
           </Txt>
         </View>
       ))}
@@ -339,5 +351,5 @@ const styles = StyleSheet.create({
   barLabel: { width: 96, fontSize: 13 },
   barTrack: { flex: 1, height: 18 },
   bar: { height: '100%', borderRadius: 4 },
-  barValue: { width: 30, textAlign: 'right', fontWeight: '700', fontVariant: ['tabular-nums'] },
+  barValue: { minWidth: 30, textAlign: 'right', fontWeight: '700', fontVariant: ['tabular-nums'] },
 });

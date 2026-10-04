@@ -1,6 +1,6 @@
 import { findText } from '../src/content';
 import { findTopic, areasOf } from '../src/content/topics';
-import type { Task } from '../src/content/types';
+import type { Task, TextChart, TextTable } from '../src/content/types';
 
 export const LETTERS = ['A', 'B', 'C', 'D'];
 export const DIFFICULTY = { 1: 'ľahká', 2: 'stredná', 3: 'ťažká' } as const;
@@ -12,6 +12,24 @@ export function topicLabel(task: Task): string {
   return `${area} – ${topic}`;
 }
 
+/** A table or chart shown with a task or a reading text, as Markdown. */
+export function dataMarkdown(data: { table?: TextTable; chart?: TextChart }): string[] {
+  const row = (cells: string[]) => `| ${cells.join(' | ')} |`;
+  const out: string[] = [];
+  if (data.table) out.push(row(data.table.header), row(data.table.header.map(() => '---')), ...data.table.rows.map(row), '');
+  if (data.chart) {
+    out.push(`**Graf: ${data.chart.title}**`, '', '| | počet |', '| --- | --- |', ...data.chart.bars.map((b) => `| ${b.label} | ${b.value} |`), '');
+  }
+  return out;
+}
+
+/** The same data as plain text (for the CSV). */
+export function dataText(data: { table?: TextTable; chart?: TextChart }): string {
+  if (data.table) return [data.table.header, ...data.table.rows].map((r) => r.join(' | ')).join('\n');
+  if (data.chart) return [data.chart.title, ...data.chart.bars.map((b) => `${b.label}: ${b.value}`)].join('\n');
+  return '';
+}
+
 /** One task as a Markdown block for the review sheet. */
 export function taskMarkdown(task: Task, heading = `#### ${task.id}`): string {
   const lines = [
@@ -20,7 +38,8 @@ export function taskMarkdown(task: Task, heading = `#### ${task.id}`): string {
     `${TYPE[task.type]} · ${topicLabel(task)} · náročnosť: ${DIFFICULTY[task.difficulty]} · stav: ${task.reviewStatus}` +
       (task.textId ? ` · ukážka: ${findText(task.textId)?.title ?? task.textId}` : ''),
     '',
-    task.prompt,
+    ...dataMarkdown(task),
+    task.prompt.replace(/\n/g, '  \n'),
     '',
   ];
   if (task.type === 'mc') {

@@ -1,4 +1,5 @@
 import {
+  MATH_LOGIC,
   MATH_SAMPLES,
   READING_TEXTS,
   SJL_GENERATORS,
@@ -94,7 +95,9 @@ export function mistakesDrill(ids: string[], random: Random = Math.random): Sess
 export function mathMockTest(random: Random = Math.random): SessionItem[] {
   const { open, mc } = MOCK_FORMAT.math;
   const pick = (type: TaskType, count: number) => {
-    const fixed = MATH_SAMPLES.filter((t) => t.type === type);
+    // All samples of this type plus one logic task (výroky / logické úlohy are hand-written).
+    const logic = shuffle(MATH_LOGIC.filter((t) => t.type === type), random).slice(0, 1);
+    const fixed = [...MATH_SAMPLES.filter((t) => t.type === type), ...logic];
     const templates = [...shuffle(MATH_TEMPLATES, random), ...shuffle(MATH_TEMPLATES, random)];
     const fill = generated(templates, count - fixed.length, random, Array(count).fill(type));
     return shuffle([...fixed, ...fill], random);

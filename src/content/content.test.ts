@@ -3,14 +3,14 @@ import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
 
 import { checkAnswer, parseNumber } from '../engine/check';
-import { MATH_SAMPLES, READING_TEXTS, SJL_TASKS, findTask, mockTestAvailable, topicsWithContent } from '.';
+import { MATH_LOGIC, MATH_SAMPLES, READING_TEXTS, SJL_TASKS, findTask, mockTestAvailable, topicsWithContent } from '.';
 import { countClass, NOUNS, withCount } from './forms';
 import { fmtMoney, fmtNum } from './format';
 import { enumerate } from './math/templates/sucinove-pravidlo';
 import { MATH_TOPICS, SJL_TOPICS, topicArea } from './topics';
 import type { Task } from './types';
 
-const ALL: Task[] = [...MATH_SAMPLES, ...SJL_TASKS];
+const ALL: Task[] = [...MATH_SAMPLES, ...MATH_LOGIC, ...SJL_TASKS];
 
 describe('hand-written tasks', () => {
   test('ids are unique', () => {
@@ -86,6 +86,74 @@ describe('math sample answers re-computed', () => {
   test('5 – priemer', () => assert.equal(fmtNum(answer('m-ukazka-5')), fmtNum(5 * 2.2 - 4 * 2.5)));
   test('7 – nepriama úmernosť', () => assert.equal(answer('m-ukazka-7'), (6 * 10) / 4));
   test('8 – kváder', () => assert.equal(answer('m-ukazka-8'), (60 * 30 * 25) / 1000));
+});
+
+describe('logic tasks re-computed', () => {
+  const answer = (id: string) => findTask(id)!.correct;
+  const permutations = <T,>(items: T[]): T[][] =>
+    items.length <= 1 ? [items] : items.flatMap((x, i) => permutations([...items.slice(0, i), ...items.slice(i + 1)]).map((p) => [x, ...p]));
+
+  test('every logic task is on vyroky or logicke-ulohy, both topics have enough for a drill', () => {
+    for (const t of MATH_LOGIC) assert.ok(['vyroky', 'logicke-ulohy'].includes(t.topic), t.id);
+    assert.ok(MATH_LOGIC.filter((t) => t.topic === 'vyroky').length >= 6);
+    assert.ok(MATH_LOGIC.filter((t) => t.topic === 'logicke-ulohy').length >= 6);
+  });
+
+  test('výrok 5 – count of true statements', () => {
+    const truths = [2 ** 3 === 6, 0.5 === 1 / 2, false /* 1 has a single divisor */, -3 < -2, 0.25 * 80 === 20];
+    assert.equal(answer('m-vyrok-5'), String(truths.filter(Boolean).length));
+  });
+
+  test('logika 1 – the first step is wrong and the right root is 8', () => {
+    assert.equal(2 * (8 - 3), 10);
+    assert.notEqual(2 * (6.5 - 3), 10);
+    assert.equal(answer('m-logika-1'), 'v 1. kroku');
+  });
+
+  test('logika 2 – order of operations', () => {
+    assert.equal(18 - 6 / 3 + 1, 17);
+    assert.equal(answer('m-logika-2'), 'Chyba je už v 1. kroku.');
+  });
+
+  test('logika 3 – inclusion–exclusion by brute force', () => {
+    const fits = [];
+    for (let both = 0; both <= 12; both++) if (17 + 12 - both + 5 === 28) fits.push(both);
+    assert.deepEqual(fits, [Number(answer('m-logika-3'))]);
+  });
+
+  test('logika 4 – exactly one suspect makes exactly one statement true', () => {
+    const fits = ['Adam', 'Boris', 'Cyril'].filter((eater) => [eater === 'Boris', eater !== 'Boris', eater !== 'Cyril'].filter(Boolean).length === 1);
+    assert.deepEqual(fits, [answer('m-logika-4')]);
+  });
+
+  test('logika 5 – the only consistent order', () => {
+    // order[0] is the oldest
+    const orders = permutations(['Eva', 'Fero', 'Gabo', 'Hana']).filter((o) => {
+      const older = (a: string, b: string) => o.indexOf(a) < o.indexOf(b);
+      return older('Eva', 'Fero') && older('Fero', 'Gabo') && older('Hana', 'Eva');
+    });
+    assert.equal(orders.length, 1);
+    assert.equal(orders[0][3], answer('m-logika-5'));
+  });
+
+  test('logika 6 – the only two-digit number', () => {
+    const fits = [];
+    for (let n = 10; n <= 99; n++) {
+      const [d, u] = [Math.floor(n / 10), n % 10];
+      if (d + u === 9 && d - u === 5) fits.push(n);
+    }
+    assert.deepEqual(fits, [Number(answer('m-logika-6'))]);
+  });
+
+  test('logika 7 – worst case over every drawing order', () => {
+    // Every order of 6 red and 4 blue socks (which 4 of the 10 draws are blue); when is the 2nd blue drawn?
+    let worst = 0;
+    for (let mask = 0; mask < 1 << 10; mask++) {
+      const blue = [...Array(10).keys()].filter((i) => mask & (1 << i));
+      if (blue.length === 4) worst = Math.max(worst, blue[1] + 1);
+    }
+    assert.equal(answer('m-logika-7'), String(worst));
+  });
 });
 
 describe('topics', () => {

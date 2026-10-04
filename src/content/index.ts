@@ -1,3 +1,4 @@
+import { MATH_LOGIC } from './math/logic';
 import { MATH_SAMPLES } from './math/samples';
 import { generateTask, parseTaskId, type MathTemplate } from './math/template';
 import { MATH_TEMPLATES } from './math/templates';
@@ -7,14 +8,14 @@ import { SJL_TASKS } from './sjl/tasks';
 import { topicsOf, type Topic } from './topics';
 import type { ReadingText, Subject, Task } from './types';
 
-export { MATH_SAMPLES, MATH_TEMPLATES, READING_TEXTS, SJL_GENERATORS, SJL_TASKS };
+export { MATH_LOGIC, MATH_SAMPLES, MATH_TEMPLATES, READING_TEXTS, SJL_GENERATORS, SJL_TASKS };
 
 /** All generators; topic ids are unique across subjects. */
 const ALL_GENERATORS: MathTemplate[] = [...MATH_TEMPLATES, ...SJL_GENERATORS];
 
-/** Hand-written tasks (math samples + SJL tasks). */
+/** Hand-written tasks (math samples and logic tasks, SJL tasks). */
 export function staticTasks(subject: Subject): Task[] {
-  return subject === 'math' ? MATH_SAMPLES : SJL_TASKS;
+  return subject === 'math' ? [...MATH_SAMPLES, ...MATH_LOGIC] : SJL_TASKS;
 }
 
 export function templatesForTopic(topicId: string): MathTemplate[] {
@@ -31,7 +32,7 @@ export function findText(id: string): ReadingText | undefined {
 
 /** Any task by id, including generated ones ("zlava-zdrazenie:mc:12345" is rebuilt from its seed). */
 export function findTask(id: string): Task | undefined {
-  const fixed = [...MATH_SAMPLES, ...SJL_TASKS].find((t) => t.id === id);
+  const fixed = [...staticTasks('math'), ...SJL_TASKS].find((t) => t.id === id);
   if (fixed) return fixed;
   const parsed = parseTaskId(id);
   const template = parsed && findTemplate(parsed.templateId);

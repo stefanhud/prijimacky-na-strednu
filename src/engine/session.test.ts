@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
 
-import { READING_TEXTS, topicsWithContent } from '../content';
+import { MATH_LOGIC, READING_TEXTS, topicsWithContent } from '../content';
 import { createRng } from '../content/math/rng';
 import { DRILL_LENGTH, mathMockTest, mistakesDrill, sjlMockTest, textDrill, topicDrill } from './session';
 import {
@@ -28,6 +28,8 @@ describe('math mock test', () => {
       );
       assert.equal(new Set(items.map((i) => i.task.id)).size, 30, 'no duplicate tasks');
       assert.equal(new Set(items.map((i) => i.task.area)).size, 5, 'all five areas');
+      const logic = items.filter((i) => MATH_LOGIC.some((t) => t.id === i.task.id));
+      assert.deepEqual(logic.map((i) => i.task.type).sort(), ['mc', 'open'], 'one hand-written logic task of each type');
       for (const item of items) {
         if (item.task.type === 'mc') {
           assert.deepEqual([...item.options!].sort(), [...item.task.options].sort(), 'options are a permutation');

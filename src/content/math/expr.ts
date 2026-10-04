@@ -16,6 +16,13 @@ export function sup(n: number): string {
     .join('');
 }
 
+/** Minutes after midnight → "7.05" (Slovak notation: hours, dot, minutes). */
+export function clock(minutes: number): string {
+  const h = Math.floor(minutes / 60) % 24;
+  const m = minutes % 60;
+  return `${h}.${String(m).padStart(2, '0')}`;
+}
+
 /** Keeps a short expression on one line in the app. */
 export function noWrap(text: string): string {
   return text.replace(/ /g, NBSP);

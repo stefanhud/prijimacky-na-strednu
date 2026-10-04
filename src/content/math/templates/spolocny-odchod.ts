@@ -1,5 +1,6 @@
 import { fill, fmtNum } from '../../format';
 import { NOUNS, withCount } from '../../forms';
+import { clock } from '../expr';
 import { gcd, lcm } from '../rng';
 import { retry, variantsFor, type MathTemplate, type Variant } from '../template';
 
@@ -62,13 +63,6 @@ export function factorize(n: number): string {
     if (e) parts.push(`${p}${e > 1 ? SUPERSCRIPT[e] : ''}`);
   }
   return parts.join(' · ');
-}
-
-/** Minutes after midnight → "7.05" */
-function clock(minutes: number): string {
-  const h = Math.floor(minutes / 60) % 24;
-  const m = minutes % 60;
-  return `${h}.${String(m).padStart(2, '0')}`;
 }
 
 export const spolocnyOdchod: MathTemplate = {

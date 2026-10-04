@@ -13,16 +13,19 @@ import { pytagorovaVeta } from './pytagorova-veta';
 import { rovnica } from './rovnica';
 import { slovneUlohy } from './slovne-ulohy';
 import { spolocnyOdchod } from './spolocny-odchod';
+import { suradnice } from './suradnice';
 import { sucinovePravidlo } from './sucinove-pravidlo';
+import { tabulkyDiagramy } from './tabulky-diagramy';
 import { uhly } from './uhly';
 import { vyrazy } from './vyrazy';
 import { zaokruhlovanie } from './zaokruhlovanie';
+import { zavislosti } from './zavislosti';
 import { zlavaZdrazenie } from './zlava-zdrazenie';
 import { zlomky } from './zlomky';
 
 /**
  * Generator templates. The first 10 are the ones listed in docs/obsah-matematika.md;
- * the second 10 cover further topics of the plan's topic map.
+ * the rest cover further topics of the plan's topic map (the last 3 show a table or a chart).
  */
 export const MATH_TEMPLATES: MathTemplate[] = [
   zlavaZdrazenie,
@@ -45,4 +48,7 @@ export const MATH_TEMPLATES: MathTemplate[] = [
   kruh,
   uhly,
   obvodObsah,
+  tabulkyDiagramy,
+  zavislosti,
+  suradnice,
 ];

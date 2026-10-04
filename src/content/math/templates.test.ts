@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
 
 import { checkAnswer, parseFraction, parseNumber } from '../../engine/check';
-import { BAG_ITEMS } from '../forms';
+import { BAG_ITEMS, MONTHS, QUADRANTS, SPORTS, WEEKDAYS } from '../forms';
 import type { Task, TaskType } from '../types';
 import { gcd, lcm } from './rng';
 import { generateTask, type MathTemplate } from './template';
@@ -30,9 +30,9 @@ function allTasks(template: MathTemplate): Task[] {
 }
 
 describe('all templates', () => {
-  test('there are 20 templates with 3–6 wording variants each, each on a different topic', () => {
-    assert.equal(MATH_TEMPLATES.length, 20);
-    assert.equal(new Set(MATH_TEMPLATES.map((t) => t.topic)).size, 20);
+  test('there are 23 templates with 3–6 wording variants each, each on a different topic', () => {
+    assert.equal(MATH_TEMPLATES.length, 23);
+    assert.equal(new Set(MATH_TEMPLATES.map((t) => t.topic)).size, 23);
     for (const t of MATH_TEMPLATES) {
       assert.ok(t.variants.length >= 3 && t.variants.length <= 6, `${t.id} has ${t.variants.length} variants`);
     }
@@ -58,8 +58,8 @@ describe('all templates', () => {
           assert.ok(checkAnswer(task, task.correct).correct, `${task.id}: own answer "${task.correct}" rejected`);
         }
         // Distractors must not have the same value as the answer (e.g. 45 l vs 45,0 l, 2/4 vs 1/2).
-        // Expressions like "4x − 7" are not numbers; they are compared as text above.
-        if (task.type === 'mc' && !/x/.test(task.correct)) {
+        // Expressions like "4x − 7" and points like "[3; −2]" are not numbers; they are compared as text above.
+        if (task.type === 'mc' && !/x|\[/.test(task.correct)) {
           const v = task.correct.includes('/') ? fractionValue(task.correct) : parseNumber(task.correct);
           for (const o of task.options.filter((o) => o !== task.correct)) {
             const ov = o.includes('/') ? fractionValue(o) : parseNumber(o);
@@ -361,6 +361,119 @@ describe('answers re-solved from the prompt – second batch', () => {
       else if (/Trojuholník/.test(task.prompt)) expected = (n[0] * n[1]) / 2;
       else expected = ((n[0] + n[1]) * n[2]) / 2;
       assert.ok(close(value(task), expected), `${task.id}: ${task.prompt} → ${task.correct}`);
+    }
+  });
+});
+
+/** "7.48" → minutes after midnight */
+const minutesOf = (clockText: string) => {
+  const [h, m] = clockText.split('.').map(Number);
+  return h * 60 + m;
+};
+const plain = (text: string) => text.replace(/ /g, ' ');
+
+describe('answers re-solved from the prompt and its table or chart', () => {
+  test('tabulky-diagramy', () => {
+    for (const task of allTasks(byId('tabulky-diagramy'))) {
+      const prompt = plain(task.prompt);
+      let expected: number;
+      if (task.chart) {
+        const values = task.chart.bars.map((b) => b.value);
+        const of = (phrase: string) => task.chart!.bars.find((b) => b.label === MONTHS.find((m) => m.in === phrase)!.nom)!.value;
+        const diff = /si požičali (.+) ako (.+)\?$/.exec(prompt);
+        const sum = values.reduce((a, b) => a + b, 0);
+        if (/spolu/.test(prompt)) expected = sum;
+        else if (/v priemere/.test(prompt)) expected = sum / values.length;
+        else expected = of(diff![1]) - of(diff![2]);
+        assert.ok(Number.isInteger(expected) && expected > 0, `${task.id}: ${expected}`);
+      } else {
+        const rows = task.table!.rows;
+        const cell = (label: string) => parseNumber(rows.find((r) => r[0] === label)![1])!;
+        if (/teploty/.test(prompt)) {
+          const m = /ráno (.+) teplejšie ako (.+)\?$/.exec(prompt)!;
+          const day = (phrase: string) => WEEKDAYS.find((d) => d.in === phrase)!.nom;
+          expected = cell(day(m[1])) - cell(day(m[2]));
+          assert.ok(cell(day(m[1])) > 0 && cell(day(m[2])) < 0, task.id);
+        } else {
+          const sport = (acc: string) => SPORTS.find((s) => s.acc === acc)!.nom;
+          const total = rows.reduce((a, r) => a + Number(r[1]), 0);
+          const pct = /si vybralo (.+)\?$/.exec(prompt);
+          const rest = /ani (.+), ani (.+)\?$/.exec(prompt);
+          expected = rest ? total - cell(sport(rest[1])) - cell(sport(rest[2])) : (cell(sport(pct![1])) / total) * 100;
+          assert.ok(Number.isInteger(expected), `${task.id}: ${expected}`);
+        }
+      }
+      assert.equal(value(task), expected, `${task.id}: ${task.prompt} → ${task.correct}`);
+    }
+  });
+
+  test('zavislosti', () => {
+    for (const task of allTasks(byId('zavislosti'))) {
+      const prompt = plain(task.prompt);
+      const t = task.table!;
+      if (/tarif/.test(prompt)) {
+        const [feeA, feeB] = t.rows[0].slice(1).map((c) => parseNumber(c)!);
+        const [perA, perB] = t.rows[1].slice(1).map((c) => parseNumber(c)!);
+        const cost = (tarif: string, m: number) => (tarif === 'A' ? feeA + perA * m : feeB + perB * m);
+        const used = /v tarife ([AB]), ak prevolá (\d+)/.exec(prompt);
+        if (used) {
+          assert.ok(close(value(task), cost(used[1], Number(used[2]))), `${task.id}: ${task.correct}`);
+        } else {
+          const x = value(task);
+          assert.ok(close(cost('A', x), cost('B', x)), `${task.id}: ${x} minút`);
+          assert.ok(!close(cost('A', x + 1), cost('B', x + 1)), task.id);
+        }
+      } else if (/Taxislužba/.test(prompt)) {
+        const [start, per] = t.rows.map((r) => parseNumber(r[1])!);
+        const km = /dlhá (\d+) km/.exec(prompt);
+        if (km) assert.ok(close(value(task), start + per * Number(km[1])), `${task.id}: ${task.correct}`);
+        else assert.ok(close(start + per * value(task), parseNumber(/stála (.+?) €/.exec(prompt)![1])!), task.id);
+      } else {
+        const at = (stop: string, column: number) => minutesOf(t.rows.find((r) => r[0] === stop)![column]);
+        const duration = /(\d)\. spojom zo zastávky (.+) na zastávku (.+)\?$/.exec(prompt);
+        if (duration) {
+          const k = Number(duration[1]);
+          assert.equal(value(task), at(duration[3], k) - at(duration[2], k), `${task.id}: ${task.correct}`);
+        } else {
+          const m = /na zastávke (.+) najneskôr o (\d+\.\d+)\. .* zo zastávky (.+)\?$/.exec(prompt)!;
+          const columns = [1, 2, 3].filter((k) => at(m[1], k) <= minutesOf(m[2]));
+          const latest = Math.max(...columns);
+          assert.ok(latest < 3, `${task.id}: the last bus should be too late`);
+          assert.equal(task.correct, t.rows.find((r) => r[0] === m[3])![latest], task.id);
+        }
+      }
+    }
+  });
+
+  test('suradnice', () => {
+    for (const task of allTasks(byId('suradnice'))) {
+      const prompt = plain(task.prompt);
+      const points = [...prompt.matchAll(/([AB])\[(−?\d+); (−?\d+)\]/g)].map((m) => [parseNumber(m[2])!, parseNumber(m[3])!]);
+      const [x, y] = points[0];
+      let image: number[] | null = null;
+      if (/kvadrante/.test(prompt)) {
+        const q = x > 0 ? (y > 0 ? 0 : 3) : y > 0 ? 1 : 2;
+        assert.equal(task.correct, QUADRANTS[q], task.id);
+        continue;
+      }
+      if (/podľa osi x/.test(prompt)) image = [x, -y];
+      else if (/podľa osi y/.test(prompt)) image = [-x, y];
+      else if (/stredovej/.test(prompt)) image = [-x, -y];
+      else if (/posunieme/.test(prompt)) {
+        const m = /o (\d+) jednot\S* (doprava|doľava) a o (\d+) jednot\S* (nahor|nadol)/.exec(prompt)!;
+        image = [x + (m[2] === 'doprava' ? 1 : -1) * Number(m[1]), y + (m[4] === 'nahor' ? 1 : -1) * Number(m[3])];
+      }
+      if (image) {
+        if (task.type === 'mc') {
+          assert.equal(plain(task.correct), `[${image[0]}; ${image[1]}]`.replace(/-/g, '−'), `${task.id}: ${prompt}`);
+        } else {
+          const asked = /Akú (x|y)-ovú/.exec(prompt)![1];
+          assert.equal(value(task), image[asked === 'x' ? 0 : 1], `${task.id}: ${prompt}`);
+        }
+      } else {
+        const [bx, by] = points[1];
+        assert.equal(value(task), Math.hypot(bx - x, by - y), `${task.id}: ${prompt}`);
+      }
     }
   });
 });

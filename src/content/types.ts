@@ -28,6 +28,9 @@ interface TaskBase {
   commonMistake?: string;
   /** SJL: the reading text this task belongs to. */
   textId?: string;
+  /** A table or bar chart shown with the task (e.g. math: reading data from a chart). */
+  table?: TextTable;
+  chart?: TextChart;
   reviewStatus: ReviewStatus;
   /** Set on generated tasks: the template that produced the task. */
   templateId?: string;

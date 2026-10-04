@@ -58,6 +58,8 @@ export const NOUNS = {
   rok: { one: 'rok', few: 'roky', many: 'rokov' },
   /** nominatív: je tam 1 kniha, 2 knihy, 5 kníh */
   kniha: { one: 'kniha', few: 'knihy', many: 'kníh' },
+  /** akuzatív: posunieme o 1 jednotku, o 2 jednotky, o 5 jednotiek */
+  jednotka: { one: 'jednotku', few: 'jednotky', many: 'jednotiek' },
   /** akuzatív: posuň o 1 miesto, o 2 miesta, o 5 miest */
   miesto: { one: 'miesto', few: 'miesta', many: 'miest' },
   /** akuzatív: kniha má 1 stranu, 2 strany, 5 strán */
@@ -132,3 +134,43 @@ export const ROUNDING_PLACES = {
   desatiny: 'desatiny',
   stotiny: 'stotiny',
 } as const;
+
+/** Months: nominatív for chart labels, and the phrase with "v/vo" + lokál ("vo februári"). */
+export const MONTHS: { nom: string; in: string }[] = [
+  { nom: 'september', in: 'v septembri' },
+  { nom: 'október', in: 'v októbri' },
+  { nom: 'november', in: 'v novembri' },
+  { nom: 'december', in: 'v decembri' },
+  { nom: 'január', in: 'v januári' },
+  { nom: 'február', in: 'vo februári' },
+  { nom: 'marec', in: 'v marci' },
+  { nom: 'apríl', in: 'v apríli' },
+  { nom: 'máj', in: 'v máji' },
+  { nom: 'jún', in: 'v júni' },
+];
+
+/** Weekdays: nominatív for table labels, and "v/vo" + akuzatív ("vo štvrtok"). */
+export const WEEKDAYS: { nom: string; in: string }[] = [
+  { nom: 'pondelok', in: 'v pondelok' },
+  { nom: 'utorok', in: 'v utorok' },
+  { nom: 'streda', in: 'v stredu' },
+  { nom: 'štvrtok', in: 'vo štvrtok' },
+  { nom: 'piatok', in: 'v piatok' },
+  { nom: 'sobota', in: 'v sobotu' },
+  { nom: 'nedeľa', in: 'v nedeľu' },
+];
+
+/** Sports for survey tables: nominatív label and akuzatív ("si vybralo futbal"). */
+export const SPORTS: { nom: string; acc: string }[] = [
+  { nom: 'futbal', acc: 'futbal' },
+  { nom: 'volejbal', acc: 'volejbal' },
+  { nom: 'basketbal', acc: 'basketbal' },
+  { nom: 'florbal', acc: 'florbal' },
+  { nom: 'hokej', acc: 'hokej' },
+  { nom: 'plávanie', acc: 'plávanie' },
+  { nom: 'tenis', acc: 'tenis' },
+];
+
+/** Quadrants of the coordinate system: nominatív (answer options) and "v" + lokál. */
+export const QUADRANTS = ['I. kvadrant', 'II. kvadrant', 'III. kvadrant', 'IV. kvadrant'];
+export const QUADRANTS_IN = ['v I. kvadrante', 'v II. kvadrante', 'v III. kvadrante', 'v IV. kvadrante'];
