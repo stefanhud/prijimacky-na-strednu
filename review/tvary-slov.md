@@ -16,6 +16,10 @@ Kód nikdy netvorí tvary slov podľa pravidiel – berie ich len z týchto tabu
 | bod | bod | body | bodov |
 | tema | téma | témy | tém |
 | ukazka | ukážka | ukážky | ukážok |
+| rok | rok | roky | rokov |
+| kniha | kniha | knihy | kníh |
+| miesto | miesto | miesta | miest |
+| strana | stranu | strany | strán |
 
 ## Predmety vo vrecku (akuzatív: „vložila do vrecka …“, „vytiahne …“)
 

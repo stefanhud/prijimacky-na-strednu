@@ -1,16 +1,29 @@
 import type { MathTemplate } from '../template';
+import { kruh } from './kruh';
 import { kvaderLitre } from './kvader-litre';
+import { mocniny } from './mocniny';
 import { nepriamaUmernost } from './nepriama-umernost';
+import { obvodObsah } from './obvod-obsah';
 import { pomer } from './pomer';
+import { poradieOperacii } from './poradie-operacii';
 import { pravdepodobnost } from './pravdepodobnost';
+import { premenaJednotiek } from './premena-jednotiek';
 import { priemer } from './priemer';
 import { pytagorovaVeta } from './pytagorova-veta';
 import { rovnica } from './rovnica';
+import { slovneUlohy } from './slovne-ulohy';
 import { spolocnyOdchod } from './spolocny-odchod';
 import { sucinovePravidlo } from './sucinove-pravidlo';
+import { uhly } from './uhly';
+import { vyrazy } from './vyrazy';
+import { zaokruhlovanie } from './zaokruhlovanie';
 import { zlavaZdrazenie } from './zlava-zdrazenie';
+import { zlomky } from './zlomky';
 
-/** The 10 generator templates from docs/obsah-matematika.md, in the plan's order. */
+/**
+ * Generator templates. The first 10 are the ones listed in docs/obsah-matematika.md;
+ * the second 10 cover further topics of the plan's topic map.
+ */
 export const MATH_TEMPLATES: MathTemplate[] = [
   zlavaZdrazenie,
   pomer,
@@ -22,4 +35,14 @@ export const MATH_TEMPLATES: MathTemplate[] = [
   pravdepodobnost,
   sucinovePravidlo,
   spolocnyOdchod,
+  poradieOperacii,
+  zaokruhlovanie,
+  zlomky,
+  mocniny,
+  vyrazy,
+  slovneUlohy,
+  premenaJednotiek,
+  kruh,
+  uhly,
+  obvodObsah,
 ];

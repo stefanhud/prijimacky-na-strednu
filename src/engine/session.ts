@@ -86,8 +86,8 @@ export function mistakesDrill(ids: string[], random: Random = Math.random): Sess
 
 /**
  * Math mock test in the official format: 15 open tasks, then 15 MC tasks.
- * Uses all 8 hand-written samples and fills the rest from the 10 templates, so every template
- * appears at least twice.
+ * Uses all 8 hand-written samples and fills the rest from the templates: 11 open and 11 MC tasks,
+ * each drawn from a different template (in random order), so a test covers most topics.
  */
 export function mathMockTest(random: Random = Math.random): SessionItem[] {
   const { open, mc } = MOCK_FORMAT.math;

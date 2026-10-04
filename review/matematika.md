@@ -909,3 +909,815 @@ A) 8.25 · B) 15.25 · C) 6.09 · D) 6.53
 **Správna odpoveď:** A) 8.25  
 **Vysvetlenie:** Hľadáš najmenší spoločný násobok čísel 20 a 28. 20 = 2² · 5, 28 = 2² · 7, teda n(20, 28) = 2² · 5 · 7 = 140. Od 6.05 uplynie 140 minút, teda odídu znova naraz o 8.25.  
 **Typická chyba:** Súčin 20 · 28 = 560 je tiež spoločný násobok, ale nie najmenší. D(20, 28) = 4 je najväčší spoločný deliteľ, nie násobok.
+
+### Poradie počtových operácií · `poradie-operacii`
+
+- **Parametre:** celé čísla do 40; tvary a + b · c − d, (a + b) · c − d : e, a − b · (c − d) : e, −a + b · (−c) − (−d)
+- **Obmedzenia:** všetky medzivýsledky aj výsledok sú celé čísla
+- **Nesprávne možnosti z typických chýb:** počítanie zľava doprava bez prednosti násobenia; ignorovaná zátvorka; chyba v znamienku pri zápornom čísle
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Vypočítaj hodnotu výrazu {expr}. _(len otvorená)_
+2. Aká je hodnota výrazu {expr}? _(len otvorená)_
+3. Ktoré číslo je výsledkom výpočtu {expr}? _(len uzavretá)_
+4. Koľko je {expr}? _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `poradie-operacii:open:101`
+
+otvorená · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: ľahká · stav: draft
+
+Aká je hodnota výrazu 24 + 6 · 7 − 12?
+
+**Správna odpoveď:** 54  
+**Vysvetlenie:** Najprv násobíme: 6 · 7 = 42. Potom sčítame a odčítame zľava doprava: 24 + 42 − 12 = 54.  
+**Typická chyba:** Násobenie a delenie má prednosť pred sčítaním a odčítaním. Nepočítaj len zľava doprava.
+
+#### `poradie-operacii:open:202`
+
+otvorená · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: ľahká · stav: draft
+
+Vypočítaj hodnotu výrazu 29 + 3 · 5 − 11.
+
+**Správna odpoveď:** 33  
+**Vysvetlenie:** Najprv násobíme: 3 · 5 = 15. Potom sčítame a odčítame zľava doprava: 29 + 15 − 11 = 33.  
+**Typická chyba:** Násobenie a delenie má prednosť pred sčítaním a odčítaním. Nepočítaj len zľava doprava.
+
+#### `poradie-operacii:open:303`
+
+otvorená · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: ťažká · stav: draft
+
+Aká je hodnota výrazu −17 + 4 · (−6) − (−8)?
+
+**Správna odpoveď:** −33  
+**Vysvetlenie:** Násobenie: 4 · (−6) = −24. Odčítať záporné číslo znamená pripočítať: −(−8) = +8. Spolu: −17 − 24 + 8 = −33.  
+**Typická chyba:** Súčin kladného a záporného čísla je záporný. Mínus pred zátvorkou so záporným číslom dáva plus.
+
+#### `poradie-operacii:mc:404`
+
+uzavretá · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: stredná · stav: draft
+
+Koľko je (14 + 3) · 3 − 24 : 4?
+
+A) 45 · B) 17 · C) 46 · D) 44
+
+**Správna odpoveď:** A) 45  
+**Vysvetlenie:** Zátvorka: 14 + 3 = 17. Násobenie a delenie: 17 · 3 = 51 a 24 : 4 = 6. Nakoniec: 51 − 6 = 45.  
+**Typická chyba:** Najprv vypočítaj zátvorku, potom násob a deľ, a až nakoniec sčítaj a odčítaj.
+
+#### `poradie-operacii:mc:505`
+
+uzavretá · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: ľahká · stav: draft
+
+Ktoré číslo je výsledkom výpočtu 27 + 6 · 2 − 27?
+
+A) 12 · B) 39 · C) 66 · D) 8
+
+**Správna odpoveď:** A) 12  
+**Vysvetlenie:** Najprv násobíme: 6 · 2 = 12. Potom sčítame a odčítame zľava doprava: 27 + 12 − 27 = 12.  
+**Typická chyba:** Násobenie a delenie má prednosť pred sčítaním a odčítaním. Nepočítaj len zľava doprava.
+
+#### `poradie-operacii:mc:606`
+
+uzavretá · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: ťažká · stav: draft
+
+Ktoré číslo je výsledkom výpočtu −13 + 9 · (−2) − (−10)?
+
+A) −21 · B) 15 · C) −41 · D) 18
+
+**Správna odpoveď:** A) −21  
+**Vysvetlenie:** Násobenie: 9 · (−2) = −18. Odčítať záporné číslo znamená pripočítať: −(−10) = +10. Spolu: −13 − 18 + 10 = −21.  
+**Typická chyba:** Súčin kladného a záporného čísla je záporný. Mínus pred zátvorkou so záporným číslom dáva plus.
+
+### Zaokrúhľovanie · `zaokruhlovanie`
+
+- **Parametre:** číslo 1 000 – 9 999 s tromi desatinnými miestami; zaokrúhľuje sa na tisícky, stovky, desiatky, jednotky, desatiny alebo stotiny
+- **Obmedzenia:** posledná cifra nie je 0 a číslo nie je už zaokrúhlené na dané miesto
+- **Nesprávne možnosti z typických chýb:** odseknutie namiesto zaokrúhlenia; zaokrúhlenie vždy nahor; zaokrúhlenie na susedné miesto
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Zaokrúhli číslo {x} na {place}.
+2. Aké číslo dostaneš, keď číslo {x} zaokrúhliš na {place}?
+3. Na počítadle kilometrov bicykla je údaj {x}. Zaokrúhli ho na {place}.
+
+**Príklady úloh:**
+
+#### `zaokruhlovanie:open:101`
+
+otvorená · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: ľahká · stav: draft
+
+Zaokrúhli číslo 7 883,217 na jednotky.
+
+**Správna odpoveď:** 7 883  
+**Vysvetlenie:** Rozhoduje prvá cifra za miestom, na ktoré zaokrúhľuješ: 2. Je menšia ako 5, preto zaokrúhľuješ nadol: 7 883.  
+**Typická chyba:** Zaokrúhľovanie nie je odseknutie čísla. Ak je prvá cifra za daným miestom 5 alebo viac, zaokrúhli nahor.
+
+#### `zaokruhlovanie:open:202`
+
+otvorená · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: ľahká · stav: draft
+
+Zaokrúhli číslo 9 670,357 na stovky.
+
+**Správna odpoveď:** 9 700  
+**Vysvetlenie:** Rozhoduje prvá cifra za miestom, na ktoré zaokrúhľuješ: 7. Je to 5 alebo viac, preto zaokrúhľuješ nahor: 9 700.  
+**Typická chyba:** Zaokrúhľovanie nie je odseknutie čísla. Ak je prvá cifra za daným miestom 5 alebo viac, zaokrúhli nahor.
+
+#### `zaokruhlovanie:open:303`
+
+otvorená · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: ľahká · stav: draft
+
+Na počítadle kilometrov bicykla je údaj 8 232,505 km. Zaokrúhli ho na desiatky.
+
+**Správna odpoveď:** 8 230 km  
+**Vysvetlenie:** Rozhoduje prvá cifra za miestom, na ktoré zaokrúhľuješ: 2. Je menšia ako 5, preto zaokrúhľuješ nadol: 8 230 km.  
+**Typická chyba:** Zaokrúhľovanie nie je odseknutie čísla. Ak je prvá cifra za daným miestom 5 alebo viac, zaokrúhli nahor.
+
+#### `zaokruhlovanie:mc:404`
+
+uzavretá · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: ľahká · stav: draft
+
+Aké číslo dostaneš, keď číslo 9 074,528 zaokrúhliš na tisícky?
+
+A) 9 000 · B) 10 000 · C) 9 100 · D) 8 000
+
+**Správna odpoveď:** A) 9 000  
+**Vysvetlenie:** Rozhoduje prvá cifra za miestom, na ktoré zaokrúhľuješ: 0. Je menšia ako 5, preto zaokrúhľuješ nadol: 9 000.  
+**Typická chyba:** Zaokrúhľovanie nie je odseknutie čísla. Ak je prvá cifra za daným miestom 5 alebo viac, zaokrúhli nahor.
+
+#### `zaokruhlovanie:mc:505`
+
+uzavretá · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: ľahká · stav: draft
+
+Zaokrúhli číslo 8 846,619 na jednotky.
+
+A) 8 847 · B) 8 846 · C) 8 846,6 · D) 8 850
+
+**Správna odpoveď:** A) 8 847  
+**Vysvetlenie:** Rozhoduje prvá cifra za miestom, na ktoré zaokrúhľuješ: 6. Je to 5 alebo viac, preto zaokrúhľuješ nahor: 8 847.  
+**Typická chyba:** Zaokrúhľovanie nie je odseknutie čísla. Ak je prvá cifra za daným miestom 5 alebo viac, zaokrúhli nahor.
+
+#### `zaokruhlovanie:mc:606`
+
+uzavretá · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: stredná · stav: draft
+
+Na počítadle kilometrov bicykla je údaj 6 215,358 km. Zaokrúhli ho na stotiny.
+
+A) 6 215,36 km · B) 6 215,35 km · C) 6 215,4 km · D) 6 215,37 km
+
+**Správna odpoveď:** A) 6 215,36 km  
+**Vysvetlenie:** Rozhoduje prvá cifra za miestom, na ktoré zaokrúhľuješ: 8. Je to 5 alebo viac, preto zaokrúhľuješ nahor: 6 215,36 km.  
+**Typická chyba:** Zaokrúhľovanie nie je odseknutie čísla. Ak je prvá cifra za daným miestom 5 alebo viac, zaokrúhli nahor.
+
+### Počítanie so zlomkami · `zlomky`
+
+- **Parametre:** menovatele 2–12, pravé zlomky v základnom tvare; sčítanie, odčítanie, násobenie, delenie; zlomok z čísla (žiaci, strany, kilometre)
+- **Obmedzenia:** výsledok je kladný zlomok v základnom tvare, ktorý nie je celé číslo (najviac 100/60); pri zlomku z čísla vyjde celé číslo
+- **Nesprávne možnosti z typických chýb:** sčítané čitatele aj menovatele; zlá operácia; prevrátený nesprávny zlomok; pri zlomku z čísla len delenie menovateľom
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Vypočítaj {expr}. Výsledok zapíš ako zlomok v základnom tvare. _(len otvorená)_
+2. Ktorý zlomok je výsledkom {expr}? _(len uzavretá)_
+3. Koľko je {expr}? _(len uzavretá)_
+4. Školu navštevuje {n} žiakov. Na nejaký krúžok chodí {frac} z nich. Koľko žiakov chodí na krúžok?
+5. Kniha má {pages}. Jakub už prečítal {frac} knihy. Koľko strán už prečítal?
+6. Cesta na chatu meria {km}. Prvý deň prešli {frac} cesty. Koľko kilometrov prešli prvý deň?
+
+**Príklady úloh:**
+
+#### `zlomky:open:101`
+
+otvorená · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: stredná · stav: draft
+
+Vypočítaj 1/6 + 1/2. Výsledok zapíš ako zlomok v základnom tvare.
+
+**Správna odpoveď:** 2/3  
+**Vysvetlenie:** Spoločný menovateľ je 6: 1/6 = 1/6 a 1/2 = 3/6. Súčet: 1/6 + 3/6 = 4/6 = 2/3.  
+**Typická chyba:** Zlomky s rôznymi menovateľmi najprv uprav na spoločného menovateľa. Čitatele a menovatele sa nesčítavajú zvlášť.
+
+#### `zlomky:open:202`
+
+otvorená · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: stredná · stav: draft
+
+Vypočítaj 5/7 + 1/6. Výsledok zapíš ako zlomok v základnom tvare.
+
+**Správna odpoveď:** 37/42  
+**Vysvetlenie:** Spoločný menovateľ je 42: 5/7 = 30/42 a 1/6 = 7/42. Súčet: 30/42 + 7/42 = 37/42.  
+**Typická chyba:** Zlomky s rôznymi menovateľmi najprv uprav na spoločného menovateľa. Čitatele a menovatele sa nesčítavajú zvlášť.
+
+#### `zlomky:open:303`
+
+otvorená · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: ľahká · stav: draft
+
+Cesta na chatu meria 287 km. Prvý deň prešli 3/7 cesty. Koľko kilometrov prešli prvý deň?
+
+**Správna odpoveď:** 123 km  
+**Vysvetlenie:** 3/7 z čísla 287: najprv vydeľ menovateľom, 287 : 7 = 41, potom vynásob čitateľom, 41 · 3 = 123.  
+**Typická chyba:** Výsledok 41 je len 1/7. Treba ho ešte vynásobiť čitateľom 3.
+
+#### `zlomky:mc:404`
+
+uzavretá · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: ťažká · stav: draft
+
+Koľko je 1/3 : 2/3?
+
+A) 1/2 · B) 2/9 · C) 4/5 · D) 1/3
+
+**Správna odpoveď:** A) 1/2  
+**Vysvetlenie:** Delíme tak, že násobíme prevrátenou hodnotou deliteľa: 1/3 · 3/2 = 3/6 = 1/2.  
+**Typická chyba:** Pri delení prevráť druhý zlomok (deliteľa), nie prvý, a potom násob.
+
+#### `zlomky:mc:505`
+
+uzavretá · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: ťažká · stav: draft
+
+Ktorý zlomok je výsledkom 6/7 : 1/3?
+
+A) 18/7 · B) 2/7 · C) 7/18 · D) 9/8
+
+**Správna odpoveď:** A) 18/7  
+**Vysvetlenie:** Delíme tak, že násobíme prevrátenou hodnotou deliteľa: 6/7 · 3/1 = 18/7.  
+**Typická chyba:** Pri delení prevráť druhý zlomok (deliteľa), nie prvý, a potom násob.
+
+#### `zlomky:mc:606`
+
+uzavretá · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: ľahká · stav: draft
+
+Cesta na chatu meria 168 km. Prvý deň prešli 6/7 cesty. Koľko kilometrov prešli prvý deň?
+
+A) 144 km · B) 24 km · C) 196 km · D) 1 008 km
+
+**Správna odpoveď:** A) 144 km  
+**Vysvetlenie:** 6/7 z čísla 168: najprv vydeľ menovateľom, 168 : 7 = 24, potom vynásob čitateľom, 24 · 6 = 144.  
+**Typická chyba:** Výsledok 24 je len 1/7. Treba ho ešte vynásobiť čitateľom 6.
+
+### Mocniny a odmocniny · `mocniny`
+
+- **Parametre:** a² + b³ − √c (a 2–12, b 2–5, c štvorec 4–144); (−a)² + (−b)³; k · 10ⁿ (k s jedným desatinným miestom, n 2–5)
+- **Obmedzenia:** výsledok je celé číslo
+- **Nesprávne možnosti z typických chýb:** násobenie exponentom; zlé znamienko pri mocnine záporného čísla; posun desatinnej čiarky o zlý počet miest
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Vypočítaj: {expr} _(len otvorená)_
+2. Aká je hodnota výrazu {expr}? _(len uzavretá)_
+3. Vypočítaj: {expr}
+4. Zapíš číslo {expr} bez použitia mocniny. _(len otvorená)_
+5. Ktoré číslo sa rovná {expr}? _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `mocniny:open:101`
+
+otvorená · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: ľahká · stav: draft
+
+Vypočítaj: 10² + 4³ − √81
+
+**Správna odpoveď:** 155  
+**Vysvetlenie:** 10² = 10 · 10 = 100, 4³ = 4 · 4 · 4 = 64, √81 = 9 (lebo 9 · 9 = 81). Spolu 100 + 64 − 9 = 155.  
+**Typická chyba:** Mocnina nie je násobenie exponentom: 10² = 10 · 10, nie 10 · 2.
+
+#### `mocniny:open:202`
+
+otvorená · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: ľahká · stav: draft
+
+Vypočítaj: 12² + 2³ − √49
+
+**Správna odpoveď:** 145  
+**Vysvetlenie:** 12² = 12 · 12 = 144, 2³ = 2 · 2 · 2 = 8, √49 = 7 (lebo 7 · 7 = 49). Spolu 144 + 8 − 7 = 145.  
+**Typická chyba:** Mocnina nie je násobenie exponentom: 12² = 12 · 12, nie 12 · 2.
+
+#### `mocniny:open:303`
+
+otvorená · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: stredná · stav: draft
+
+Zapíš číslo 8,2 · 10³ bez použitia mocniny.
+
+**Správna odpoveď:** 8 200  
+**Vysvetlenie:** 10³ = 1 000. Násobiť číslom 1 000 znamená posunúť desatinnú čiarku o 3 miesta doprava: 8,2 · 1 000 = 8 200.  
+**Typická chyba:** Desatinnú čiarku posuň o 3 miesta doprava. Ak k číslu 82 pripíšeš nuly podľa exponentu, zabudneš, že 8,2 má jedno desatinné miesto.
+
+#### `mocniny:mc:404`
+
+uzavretá · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: stredná · stav: draft
+
+Vypočítaj: (−9)² + (−2)³
+
+A) 73 · B) −89 · C) 89 · D) −24
+
+**Správna odpoveď:** A) 73  
+**Vysvetlenie:** Párna mocnina záporného čísla je kladná: (−9)² = 81. Nepárna mocnina záporného čísla je záporná: (−2)³ = −8. Spolu 81 + (−8) = 73.  
+**Typická chyba:** (−9)² nie je −81: záporné číslo umocnené na druhú dáva kladný výsledok.
+
+#### `mocniny:mc:505`
+
+uzavretá · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: ľahká · stav: draft
+
+Aká je hodnota výrazu 11² + 4³ − √9?
+
+A) 182 · B) 31 · C) 134 · D) 183
+
+**Správna odpoveď:** A) 182  
+**Vysvetlenie:** 11² = 11 · 11 = 121, 4³ = 4 · 4 · 4 = 64, √9 = 3 (lebo 3 · 3 = 9). Spolu 121 + 64 − 3 = 182.  
+**Typická chyba:** Mocnina nie je násobenie exponentom: 11² = 11 · 11, nie 11 · 2.
+
+#### `mocniny:mc:606`
+
+uzavretá · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: stredná · stav: draft
+
+Ktoré číslo sa rovná 6,2 · 10⁵?
+
+A) 620 000 · B) 6 200 000 · C) 62 000 · D) 310
+
+**Správna odpoveď:** A) 620 000  
+**Vysvetlenie:** 10⁵ = 100 000. Násobiť číslom 100 000 znamená posunúť desatinnú čiarku o 5 miest doprava: 6,2 · 100 000 = 620 000.  
+**Typická chyba:** Desatinnú čiarku posuň o 5 miest doprava. Ak k číslu 62 pripíšeš nuly podľa exponentu, zabudneš, že 6,2 má jedno desatinné miesto.
+
+### Úprava výrazov s premennou · `vyrazy`
+
+- **Parametre:** a · (bx + c) − d · (ex + f); a, d od 2 do 5, b, e od 1 do 4, c, f od −9 do 9 (nie 0); x pri výpočte hodnoty od −5 do 5
+- **Obmedzenia:** po úprave zostane člen s x aj číslo (px + q, p ≠ 0, q ≠ 0)
+- **Nesprávne možnosti z typických chýb:** mínus pred zátvorkou zmení znamienko len prvého člena; vynásobený len prvý člen zátvorky; zlé znamienko pri x
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Ktorý výraz dostaneš po úprave výrazu {expr}? _(len uzavretá)_
+2. Ktorý výraz sa rovná výrazu {expr}? _(len uzavretá)_
+3. Uprav výraz {expr} a vypočítaj jeho hodnotu pre x = {v}. _(len otvorená)_
+4. Aká je hodnota výrazu {expr} pre x = {v}? _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `vyrazy:open:101`
+
+otvorená · Čísla a počtové výkony – Výrazy s premennou, úpravy mnohočlenov · náročnosť: ťažká · stav: draft
+
+Uprav výraz 2 · (4x + 5) − 3 · (3x + 6) a vypočítaj jeho hodnotu pre x = −1.
+
+**Správna odpoveď:** −7  
+**Vysvetlenie:** Roznásob zátvorky: 8x + 10 − 9x − 18 = −x − 8. Pre x = −1: −1 · (−1) + (−8) = −7.  
+**Typická chyba:** Mínus pred zátvorkou mení znamienko všetkých členov v zátvorke, nielen prvého. Číslom pred zátvorkou vynásob každý člen.
+
+#### `vyrazy:open:202`
+
+otvorená · Čísla a počtové výkony – Výrazy s premennou, úpravy mnohočlenov · náročnosť: ťažká · stav: draft
+
+Uprav výraz 2 · (4x − 2) − 3 · (2x − 5) a vypočítaj jeho hodnotu pre x = −1.
+
+**Správna odpoveď:** 9  
+**Vysvetlenie:** Roznásob zátvorky: 8x − 4 − 6x + 15 = 2x + 11. Pre x = −1: 2 · (−1) + 11 = 9.  
+**Typická chyba:** Mínus pred zátvorkou mení znamienko všetkých členov v zátvorke, nielen prvého. Číslom pred zátvorkou vynásob každý člen.
+
+#### `vyrazy:open:303`
+
+otvorená · Čísla a počtové výkony – Výrazy s premennou, úpravy mnohočlenov · náročnosť: ťažká · stav: draft
+
+Uprav výraz 5 · (4x + 4) − 3 · (3x − 3) a vypočítaj jeho hodnotu pre x = 3.
+
+**Správna odpoveď:** 62  
+**Vysvetlenie:** Roznásob zátvorky: 20x + 20 − 9x + 9 = 11x + 29. Pre x = 3: 11 · 3 + 29 = 62.  
+**Typická chyba:** Mínus pred zátvorkou mení znamienko všetkých členov v zátvorke, nielen prvého. Číslom pred zátvorkou vynásob každý člen.
+
+#### `vyrazy:mc:404`
+
+uzavretá · Čísla a počtové výkony – Výrazy s premennou, úpravy mnohočlenov · náročnosť: stredná · stav: draft
+
+Ktorý výraz dostaneš po úprave výrazu 3 · (4x − 2) − 3 · (3x − 7)?
+
+A) 3x + 15 · B) 3x − 27 · C) 3x + 5 · D) 21x + 15
+
+**Správna odpoveď:** A) 3x + 15  
+**Vysvetlenie:** Roznásob zátvorky: 12x − 6 − 9x + 21. Spoj členy s x a čísla: 3x + 15.  
+**Typická chyba:** Mínus pred zátvorkou mení znamienko všetkých členov v zátvorke, nielen prvého. Číslom pred zátvorkou vynásob každý člen.
+
+#### `vyrazy:mc:505`
+
+uzavretá · Čísla a počtové výkony – Výrazy s premennou, úpravy mnohočlenov · náročnosť: stredná · stav: draft
+
+Ktorý výraz dostaneš po úprave výrazu 2 · (4x − 5) − 5 · (2x − 5)?
+
+A) −2x + 15 · B) −2x − 35 · C) −2x · D) 18x + 15
+
+**Správna odpoveď:** A) −2x + 15  
+**Vysvetlenie:** Roznásob zátvorky: 8x − 10 − 10x + 25. Spoj členy s x a čísla: −2x + 15.  
+**Typická chyba:** Mínus pred zátvorkou mení znamienko všetkých členov v zátvorke, nielen prvého. Číslom pred zátvorkou vynásob každý člen.
+
+#### `vyrazy:mc:606`
+
+uzavretá · Čísla a počtové výkony – Výrazy s premennou, úpravy mnohočlenov · náročnosť: stredná · stav: draft
+
+Ktorý výraz dostaneš po úprave výrazu 5 · (3x − 9) − 3 · (x + 3)?
+
+A) 12x − 54 · B) 12x − 36 · C) 12x − 12 · D) 18x − 54
+
+**Správna odpoveď:** A) 12x − 54  
+**Vysvetlenie:** Roznásob zátvorky: 15x − 45 − 3x − 9. Spoj členy s x a čísla: 12x − 54.  
+**Typická chyba:** Mínus pred zátvorkou mení znamienko všetkých členov v zátvorke, nielen prvého. Číslom pred zátvorkou vynásob každý člen.
+
+### Slovné úlohy riešené rovnicou · `slovne-ulohy`
+
+- **Parametre:** vek (syn 8–15 rokov, rozdiel 22–35 rokov), peniaze (10–60 €, rozdiel 4–30 €), knihy (2- až 4-krát viac), obdĺžnik (šírka 4–30 cm, rozdiel 2–15 cm)
+- **Obmedzenia:** hľadané číslo je celé; ručne napísané situácie, čísla generuje kód
+- **Nesprávne možnosti z typických chýb:** odpoveď na inú veličinu (vek mamy, dĺžka); zabudnuté delenie dvomi; delenie počtom násobkov namiesto počtu dielov
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Mama je o {diff} staršia ako jej syn Lukáš. Spolu majú {sum}. Koľko rokov má Lukáš?
+2. Peter a Jana dostali spolu {sum}. Jana dostala o {diff} viac ako Peter. Koľko eur dostal Peter?
+3. V triednej knižnici je spolu {sum} – romány a encyklopédie. Románov je {times} viac ako encyklopédií. Koľko encyklopédií je v knižnici?
+4. Obvod obdĺžnika je {perimeter}. Jeho dĺžka je o {diff} väčšia ako šírka. Aká je šírka obdĺžnika?
+
+**Príklady úloh:**
+
+#### `slovne-ulohy:open:101`
+
+otvorená · Čísla a počtové výkony – Slovné úlohy riešené rovnicou · náročnosť: stredná · stav: draft
+
+Mama je o 29 rokov staršia ako jej syn Lukáš. Spolu majú 57 rokov. Koľko rokov má Lukáš?
+
+**Správna odpoveď:** 14  
+**Vysvetlenie:** Ak má Lukáš x rokov, mama má x + 29. Spolu: x + (x + 29) = 57, teda 2x = 57 − 29 = 28 a x = 14.  
+**Typická chyba:** 43 rokov má mama, nie Lukáš. Odpovedz na to, na čo sa úloha pýta.
+
+#### `slovne-ulohy:open:202`
+
+otvorená · Čísla a počtové výkony – Slovné úlohy riešené rovnicou · náročnosť: stredná · stav: draft
+
+Mama je o 25 rokov staršia ako jej syn Lukáš. Spolu majú 55 rokov. Koľko rokov má Lukáš?
+
+**Správna odpoveď:** 15  
+**Vysvetlenie:** Ak má Lukáš x rokov, mama má x + 25. Spolu: x + (x + 25) = 55, teda 2x = 55 − 25 = 30 a x = 15.  
+**Typická chyba:** 40 rokov má mama, nie Lukáš. Odpovedz na to, na čo sa úloha pýta.
+
+#### `slovne-ulohy:open:303`
+
+otvorená · Čísla a počtové výkony – Slovné úlohy riešené rovnicou · náročnosť: ťažká · stav: draft
+
+Obvod obdĺžnika je 112 cm. Jeho dĺžka je o 6 cm väčšia ako šírka. Aká je šírka obdĺžnika?
+
+**Správna odpoveď:** 25 cm  
+**Vysvetlenie:** Šírka je x, dĺžka x + 6. Obvod: 2 · (x + x + 6) = 112, teda 2x + 6 = 56, 2x = 50 a x = 25.  
+**Typická chyba:** Obvod obdĺžnika je 2 · (dĺžka + šírka). Najprv ho vydeľ dvomi: 112 : 2 = 56.
+
+#### `slovne-ulohy:mc:404`
+
+uzavretá · Čísla a počtové výkony – Slovné úlohy riešené rovnicou · náročnosť: stredná · stav: draft
+
+Peter a Jana dostali spolu 117 €. Jana dostala o 7 € viac ako Peter. Koľko eur dostal Peter?
+
+A) 55 € · B) 62 € · C) 110 € · D) 56 €
+
+**Správna odpoveď:** A) 55 €  
+**Vysvetlenie:** Ak dostal Peter x €, Jana dostala x + 7. Spolu: x + (x + 7) = 117, teda 2x = 110 a x = 55.  
+**Typická chyba:** Nestačí odčítať rozdiel: 117 − 7 = 110 sú peniaze oboch, keby dostali rovnako. Ešte treba deliť dvomi.
+
+#### `slovne-ulohy:mc:505`
+
+uzavretá · Čísla a počtové výkony – Slovné úlohy riešené rovnicou · náročnosť: stredná · stav: draft
+
+Mama je o 29 rokov staršia ako jej syn Lukáš. Spolu majú 57 rokov. Koľko rokov má Lukáš?
+
+A) 14 · B) 43 · C) 28 · D) 15
+
+**Správna odpoveď:** A) 14  
+**Vysvetlenie:** Ak má Lukáš x rokov, mama má x + 29. Spolu: x + (x + 29) = 57, teda 2x = 57 − 29 = 28 a x = 14.  
+**Typická chyba:** 43 rokov má mama, nie Lukáš. Odpovedz na to, na čo sa úloha pýta.
+
+#### `slovne-ulohy:mc:606`
+
+uzavretá · Čísla a počtové výkony – Slovné úlohy riešené rovnicou · náročnosť: ťažká · stav: draft
+
+Obvod obdĺžnika je 104 cm. Jeho dĺžka je o 14 cm väčšia ako šírka. Aká je šírka obdĺžnika?
+
+A) 19 cm · B) 33 cm · C) 26 cm · D) 45 cm
+
+**Správna odpoveď:** A) 19 cm  
+**Vysvetlenie:** Šírka je x, dĺžka x + 14. Obvod: 2 · (x + x + 14) = 104, teda 2x + 14 = 52, 2x = 38 a x = 19.  
+**Typická chyba:** Obvod obdĺžnika je 2 · (dĺžka + šírka). Najprv ho vydeľ dvomi: 104 : 2 = 52.
+
+### Premena jednotiek · `premena-jednotiek`
+
+- **Parametre:** dĺžka (km, m, dm, cm, mm), hmotnosť (t, kg, g), čas (h, min, s), obsah (ha, m², dm², cm²), objem (m³, dm³, cm³, l, ml); oboma smermi
+- **Obmedzenia:** zadané číslo má najviac 2 desatinné miesta, výsledok najviac 3; pri čase vyjde celé číslo
+- **Nesprávne možnosti z typických chýb:** zlý prevodový vzťah (napr. 1 m² = 10 dm², 1 h = 100 min); násobenie namiesto delenia
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Premeň {value} na {to}.
+2. Doplň chýbajúce číslo: {value} = ? {to}
+3. Vyjadri {value} v jednotkách {to}.
+
+**Príklady úloh:**
+
+#### `premena-jednotiek:open:101`
+
+otvorená · Geometria a meranie – Jednotky dĺžky, obsahu, objemu, hmotnosti, času · náročnosť: ľahká · stav: draft
+
+Doplň chýbajúce číslo: 540 mm = ? cm
+
+**Správna odpoveď:** 54 cm  
+**Vysvetlenie:** 1 cm = 10 mm, preto delíme: 540 : 10 = 54. Odpoveď: 54 cm.  
+**Typická chyba:** Pri premene na menšiu jednotku násob, pri premene na väčšiu jednotku deľ.
+
+#### `premena-jednotiek:open:202`
+
+otvorená · Geometria a meranie – Jednotky dĺžky, obsahu, objemu, hmotnosti, času · náročnosť: ľahká · stav: draft
+
+Doplň chýbajúce číslo: 220 cm = ? m
+
+**Správna odpoveď:** 2,2 m  
+**Vysvetlenie:** 1 m = 100 cm, preto delíme: 220 : 100 = 2,2. Odpoveď: 2,2 m.  
+**Typická chyba:** Pri premene na menšiu jednotku násob, pri premene na väčšiu jednotku deľ.
+
+#### `premena-jednotiek:open:303`
+
+otvorená · Geometria a meranie – Jednotky dĺžky, obsahu, objemu, hmotnosti, času · náročnosť: ľahká · stav: draft
+
+Doplň chýbajúce číslo: 350 l = ? m³
+
+**Správna odpoveď:** 0,35 m³  
+**Vysvetlenie:** 1 m³ = 1 000 l, preto delíme: 350 : 1 000 = 0,35. Odpoveď: 0,35 m³.  
+**Typická chyba:** Pri premene na menšiu jednotku násob, pri premene na väčšiu jednotku deľ.
+
+#### `premena-jednotiek:mc:404`
+
+uzavretá · Geometria a meranie – Jednotky dĺžky, obsahu, objemu, hmotnosti, času · náročnosť: ľahká · stav: draft
+
+Doplň chýbajúce číslo: 15 kg = ? t
+
+A) 0,015 t · B) 0,15 t · C) 15 000 t · D) 0,0015 t
+
+**Správna odpoveď:** A) 0,015 t  
+**Vysvetlenie:** 1 t = 1 000 kg, preto delíme: 15 : 1 000 = 0,015. Odpoveď: 0,015 t.  
+**Typická chyba:** Pri premene na menšiu jednotku násob, pri premene na väčšiu jednotku deľ.
+
+#### `premena-jednotiek:mc:505`
+
+uzavretá · Geometria a meranie – Jednotky dĺžky, obsahu, objemu, hmotnosti, času · náročnosť: ľahká · stav: draft
+
+Doplň chýbajúce číslo: 520 m = ? km
+
+A) 0,52 km · B) 5,2 km · C) 52 km · D) 520 000 km
+
+**Správna odpoveď:** A) 0,52 km  
+**Vysvetlenie:** 1 km = 1 000 m, preto delíme: 520 : 1 000 = 0,52. Odpoveď: 0,52 km.  
+**Typická chyba:** Pri premene na menšiu jednotku násob, pri premene na väčšiu jednotku deľ.
+
+#### `premena-jednotiek:mc:606`
+
+uzavretá · Geometria a meranie – Jednotky dĺžky, obsahu, objemu, hmotnosti, času · náročnosť: ľahká · stav: draft
+
+Doplň chýbajúce číslo: 8,94 dm³ = ? cm³
+
+A) 8 940 cm³ · B) 894 cm³ · C) 89,4 cm³ · D) 89 400 cm³
+
+**Správna odpoveď:** A) 8 940 cm³  
+**Vysvetlenie:** 1 dm³ = 1 000 cm³, preto násobíme: 8,94 · 1 000 = 8 940. Odpoveď: 8 940 cm³.  
+**Typická chyba:** Pri premene na menšiu jednotku násob, pri premene na väčšiu jednotku deľ.
+
+### Obvod a obsah kruhu · `kruh`
+
+- **Parametre:** polomer alebo priemer (celé číslo, priemer párny); koleso 40–70 cm, stôl 40–70 cm, záhon 4–10 m, kruh 2–20 cm; π = 3,14
+- **Obmedzenia:** výsledok má najviac 2 desatinné miesta
+- **Nesprávne možnosti z typických chýb:** priemer použitý ako polomer; zabudnutá dvojka v 2πr; obsah namiesto obvodu a naopak
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Koleso bicykla má priemer {size}. Akú dráhu prejde, keď sa raz otočí? Počítaj s π = 3,14.
+2. Vypočítaj obvod kruhu s polomerom {size}. Počítaj s π = 3,14.
+3. Okrúhly stôl má polomer {size}. Aký veľký je obsah jeho dosky? Počítaj s π = 3,14.
+4. Kruhový záhon má priemer {size}. Aký veľký je jeho obsah? Počítaj s π = 3,14.
+
+**Príklady úloh:**
+
+#### `kruh:open:101`
+
+otvorená · Geometria a meranie – Kruh a kružnica: obvod a obsah · náročnosť: ľahká · stav: draft
+
+Koleso bicykla má priemer 56 cm. Akú dráhu prejde, keď sa raz otočí? Počítaj s π = 3,14.
+
+**Správna odpoveď:** 175,84 cm  
+**Vysvetlenie:** Pri jednom otočení prejde koleso dĺžku svojho obvodu. o = π · d = 3,14 · 56 = 175,84. Odpoveď: 175,84 cm.  
+**Typická chyba:** Obvod je π · d, alebo 2 · π · r. Ak dosadíš priemer do 2 · π · r, vyjde dvojnásobok.
+
+#### `kruh:open:202`
+
+otvorená · Geometria a meranie – Kruh a kružnica: obvod a obsah · náročnosť: ľahká · stav: draft
+
+Koleso bicykla má priemer 46 cm. Akú dráhu prejde, keď sa raz otočí? Počítaj s π = 3,14.
+
+**Správna odpoveď:** 144,44 cm  
+**Vysvetlenie:** Pri jednom otočení prejde koleso dĺžku svojho obvodu. o = π · d = 3,14 · 46 = 144,44. Odpoveď: 144,44 cm.  
+**Typická chyba:** Obvod je π · d, alebo 2 · π · r. Ak dosadíš priemer do 2 · π · r, vyjde dvojnásobok.
+
+#### `kruh:open:303`
+
+otvorená · Geometria a meranie – Kruh a kružnica: obvod a obsah · náročnosť: stredná · stav: draft
+
+Kruhový záhon má priemer 6 m. Aký veľký je jeho obsah? Počítaj s π = 3,14.
+
+**Správna odpoveď:** 28,26 m²  
+**Vysvetlenie:** Polomer je polovica priemeru: r = 6 : 2 = 3. S = π · r² = 3,14 · 3 · 3 = 28,26. Odpoveď: 28,26 m².  
+**Typická chyba:** Do vzorca S = π · r² dosaď polomer, nie priemer. S priemerom vyjde štvornásobok.
+
+#### `kruh:mc:404`
+
+uzavretá · Geometria a meranie – Kruh a kružnica: obvod a obsah · náročnosť: ľahká · stav: draft
+
+Vypočítaj obvod kruhu s polomerom 19 cm. Počítaj s π = 3,14.
+
+A) 119,32 cm · B) 59,66 cm · C) 238,64 cm · D) 1 133,54 cm
+
+**Správna odpoveď:** A) 119,32 cm  
+**Vysvetlenie:** o = 2 · π · r = 2 · 3,14 · 19 = 119,32. Odpoveď: 119,32 cm.  
+**Typická chyba:** Obvod kruhu je 2 · π · r. Bez dvojky vypočítaš len polovicu obvodu.
+
+#### `kruh:mc:505`
+
+uzavretá · Geometria a meranie – Kruh a kružnica: obvod a obsah · náročnosť: ľahká · stav: draft
+
+Koleso bicykla má priemer 56 cm. Akú dráhu prejde, keď sa raz otočí? Počítaj s π = 3,14.
+
+A) 175,84 cm · B) 87,92 cm · C) 351,68 cm · D) 2 461,76 cm
+
+**Správna odpoveď:** A) 175,84 cm  
+**Vysvetlenie:** Pri jednom otočení prejde koleso dĺžku svojho obvodu. o = π · d = 3,14 · 56 = 175,84. Odpoveď: 175,84 cm.  
+**Typická chyba:** Obvod je π · d, alebo 2 · π · r. Ak dosadíš priemer do 2 · π · r, vyjde dvojnásobok.
+
+#### `kruh:mc:606`
+
+uzavretá · Geometria a meranie – Kruh a kružnica: obvod a obsah · náročnosť: stredná · stav: draft
+
+Kruhový záhon má priemer 8 m. Aký veľký je jeho obsah? Počítaj s π = 3,14.
+
+A) 50,24 m² · B) 200,96 m² · C) 25,12 m² · D) 12,56 m²
+
+**Správna odpoveď:** A) 50,24 m²  
+**Vysvetlenie:** Polomer je polovica priemeru: r = 8 : 2 = 4. S = π · r² = 3,14 · 4 · 4 = 50,24. Odpoveď: 50,24 m².  
+**Typická chyba:** Do vzorca S = π · r² dosaď polomer, nie priemer. S priemerom vyjde štvornásobok.
+
+### Uhly · `uhly`
+
+- **Parametre:** súčet uhlov v trojuholníku (α, β 25°–100°), vedľajšie uhly (20°–160°, nie 90°), vrcholové uhly, uhly v rovnoramennom trojuholníku (uhol pri hlavnom vrchole párny, 20°–140°)
+- **Obmedzenia:** všetky uhly sú celé stupne; tretí uhol trojuholníka má aspoň 15°
+- **Nesprávne možnosti z typických chýb:** súčet 360° namiesto 180°; zámena vedľajších a vrcholových uhlov; doplnok do 90°
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. V trojuholníku ABC má uhol α veľkosť {a} a uhol β veľkosť {b}. Akú veľkosť má uhol γ?
+2. Uhly α a β sú vedľajšie. Uhol α má veľkosť {a}. Akú veľkosť má uhol β?
+3. Dve priamky sa pretínajú a zvierajú štyri uhly. Jeden z nich má veľkosť {a}. Akú veľkosť má uhol k nemu vrcholový?
+4. V rovnoramennom trojuholníku má uhol oproti základni veľkosť {a}. Akú veľkosť má každý z uhlov pri základni?
+
+**Príklady úloh:**
+
+#### `uhly:open:101`
+
+otvorená · Geometria a meranie – Uhly · náročnosť: ľahká · stav: draft
+
+V trojuholníku ABC má uhol α veľkosť 83° a uhol β veľkosť 66°. Akú veľkosť má uhol γ?
+
+**Správna odpoveď:** 31°  
+**Vysvetlenie:** Súčet vnútorných uhlov trojuholníka je 180°. γ = 180° − 83° − 66° = 31°.  
+**Typická chyba:** Súčet uhlov v trojuholníku je 180°, nie 360° (360° je súčet uhlov v štvoruholníku).
+
+#### `uhly:open:202`
+
+otvorená · Geometria a meranie – Uhly · náročnosť: ľahká · stav: draft
+
+V trojuholníku ABC má uhol α veľkosť 98° a uhol β veľkosť 41°. Akú veľkosť má uhol γ?
+
+**Správna odpoveď:** 41°  
+**Vysvetlenie:** Súčet vnútorných uhlov trojuholníka je 180°. γ = 180° − 98° − 41° = 41°.  
+**Typická chyba:** Súčet uhlov v trojuholníku je 180°, nie 360° (360° je súčet uhlov v štvoruholníku).
+
+#### `uhly:open:303`
+
+otvorená · Geometria a meranie – Uhly · náročnosť: stredná · stav: draft
+
+V rovnoramennom trojuholníku má uhol oproti základni veľkosť 118°. Akú veľkosť má každý z uhlov pri základni?
+
+**Správna odpoveď:** 31°  
+**Vysvetlenie:** Uhly pri základni rovnoramenného trojuholníka sú zhodné a spolu s uhlom oproti základni majú 180°. (180° − 118°) : 2 = 31°.  
+**Typická chyba:** Zvyšok do 180° (62°) sa delí medzi dva rovnaké uhly pri základni.
+
+#### `uhly:mc:404`
+
+uzavretá · Geometria a meranie – Uhly · náročnosť: ľahká · stav: draft
+
+Uhly α a β sú vedľajšie. Uhol α má veľkosť 146°. Akú veľkosť má uhol β?
+
+A) 34° · B) 56° · C) 214° · D) 146°
+
+**Správna odpoveď:** A) 34°  
+**Vysvetlenie:** Vedľajšie uhly majú spolu 180°. β = 180° − 146° = 34°.  
+**Typická chyba:** Vedľajšie uhly majú súčet 180°. Rovnakú veľkosť majú vrcholové uhly.
+
+#### `uhly:mc:505`
+
+uzavretá · Geometria a meranie – Uhly · náročnosť: ľahká · stav: draft
+
+V trojuholníku ABC má uhol α veľkosť 91° a uhol β veľkosť 64°. Akú veľkosť má uhol γ?
+
+A) 25° · B) 205° · C) 155° · D) 27°
+
+**Správna odpoveď:** A) 25°  
+**Vysvetlenie:** Súčet vnútorných uhlov trojuholníka je 180°. γ = 180° − 91° − 64° = 25°.  
+**Typická chyba:** Súčet uhlov v trojuholníku je 180°, nie 360° (360° je súčet uhlov v štvoruholníku).
+
+#### `uhly:mc:606`
+
+uzavretá · Geometria a meranie – Uhly · náročnosť: stredná · stav: draft
+
+V rovnoramennom trojuholníku má uhol oproti základni veľkosť 90°. Akú veľkosť má každý z uhlov pri základni?
+
+A) 45° · B) 90° · C) 30° · D) 55°
+
+**Správna odpoveď:** A) 45°  
+**Vysvetlenie:** Uhly pri základni rovnoramenného trojuholníka sú zhodné a spolu s uhlom oproti základni majú 180°. (180° − 90°) : 2 = 45°.  
+**Typická chyba:** Zvyšok do 180° (90°) sa delí medzi dva rovnaké uhly pri základni.
+
+### Obvod a obsah rovinných útvarov · `obvod-obsah`
+
+- **Parametre:** obdĺžnik (záhrada 8–40 m × 5–30 m; podlaha 2–6,5 m po 0,5), štvorec z obvodu (strana 3–25 m), trojuholník (a 4–20 cm, vₐ 3–15 cm), lichobežník (a 6–20 cm, c < a, v 3–12 cm)
+- **Obmedzenia:** výsledok má najviac 2 desatinné miesta
+- **Nesprávne možnosti z typických chýb:** obsah namiesto obvodu a naopak; zabudnuté delenie dvomi pri trojuholníku a lichobežníku; obvod ako a + b
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Záhrada má tvar obdĺžnika s rozmermi {a} a {b}. Koľko metrov pletiva treba na jej oplotenie?
+2. Podlaha izby má tvar obdĺžnika s rozmermi {a} a {b}. Aký veľký je jej obsah?
+3. Pozemok tvaru štvorca má obvod {o}. Aký veľký je jeho obsah?
+4. Trojuholník má stranu a = {a} a výšku na túto stranu vₐ = {v}. Vypočítaj obsah trojuholníka.
+5. Lichobežník má základne a = {a}, c = {c} a výšku v = {v}. Vypočítaj obsah lichobežníka.
+
+**Príklady úloh:**
+
+#### `obvod-obsah:open:101`
+
+otvorená · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: ľahká · stav: draft
+
+Záhrada má tvar obdĺžnika s rozmermi 33 m a 19 m. Koľko metrov pletiva treba na jej oplotenie?
+
+**Správna odpoveď:** 104 m  
+**Vysvetlenie:** Pletivo vedie okolo celej záhrady, ide o obvod obdĺžnika: o = 2 · (a + b) = 2 · (33 + 19) = 104. Odpoveď: 104 m.  
+**Typická chyba:** Na oplotenie treba obvod, nie obsah. Obvod obdĺžnika je 2 · (a + b), nie len a + b.
+
+#### `obvod-obsah:open:202`
+
+otvorená · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: ľahká · stav: draft
+
+Záhrada má tvar obdĺžnika s rozmermi 39 m a 10 m. Koľko metrov pletiva treba na jej oplotenie?
+
+**Správna odpoveď:** 98 m  
+**Vysvetlenie:** Pletivo vedie okolo celej záhrady, ide o obvod obdĺžnika: o = 2 · (a + b) = 2 · (39 + 10) = 98. Odpoveď: 98 m.  
+**Typická chyba:** Na oplotenie treba obvod, nie obsah. Obvod obdĺžnika je 2 · (a + b), nie len a + b.
+
+#### `obvod-obsah:open:303`
+
+otvorená · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: stredná · stav: draft
+
+Lichobežník má základne a = 18 cm, c = 7 cm a výšku v = 8 cm. Vypočítaj obsah lichobežníka.
+
+**Správna odpoveď:** 100 cm²  
+**Vysvetlenie:** S = (a + c) · v : 2 = (18 + 7) · 8 : 2 = 100. Odpoveď: 100 cm².  
+**Typická chyba:** Obsah lichobežníka je (a + c) · v : 2 – súčet základní krát výška a deleno dvomi.
+
+#### `obvod-obsah:mc:404`
+
+uzavretá · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: ľahká · stav: draft
+
+Podlaha izby má tvar obdĺžnika s rozmermi 6 m a 2,5 m. Aký veľký je jej obsah?
+
+A) 15 m² · B) 17 m² · C) 8,5 m² · D) 30 m²
+
+**Správna odpoveď:** A) 15 m²  
+**Vysvetlenie:** Obsah obdĺžnika: S = a · b = 6 · 2,5 = 15. Odpoveď: 15 m².  
+**Typická chyba:** Obsah obdĺžnika je a · b. Vzorec 2 · (a + b) je obvod.
+
+#### `obvod-obsah:mc:505`
+
+uzavretá · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: ľahká · stav: draft
+
+Záhrada má tvar obdĺžnika s rozmermi 36 m a 18 m. Koľko metrov pletiva treba na jej oplotenie?
+
+A) 108 m · B) 648 m · C) 54 m · D) 90 m
+
+**Správna odpoveď:** A) 108 m  
+**Vysvetlenie:** Pletivo vedie okolo celej záhrady, ide o obvod obdĺžnika: o = 2 · (a + b) = 2 · (36 + 18) = 108. Odpoveď: 108 m.  
+**Typická chyba:** Na oplotenie treba obvod, nie obsah. Obvod obdĺžnika je 2 · (a + b), nie len a + b.
+
+#### `obvod-obsah:mc:606`
+
+uzavretá · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: stredná · stav: draft
+
+Lichobežník má základne a = 14 cm, c = 12 cm a výšku v = 3 cm. Vypočítaj obsah lichobežníka.
+
+A) 39 cm² · B) 78 cm² · C) 3 cm² · D) 252 cm²
+
+**Správna odpoveď:** A) 39 cm²  
+**Vysvetlenie:** S = (a + c) · v : 2 = (14 + 12) · 3 : 2 = 39. Odpoveď: 39 cm².  
+**Typická chyba:** Obsah lichobežníka je (a + c) · v : 2 – súčet základní krát výška a deleno dvomi.

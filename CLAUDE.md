@@ -49,6 +49,7 @@ Mobile app that prepares Slovak 9th graders for Testovanie 9 (17 March 2027) and
 - Progress: success rate per topic, stored locally.
 - "O aplikácii": unofficial disclaimer and a link to the official past tests on nucem.sk.
 - Content: the 10 math generator templates and 8 sample math tasks; the SJL sample block (1 text + 7 tasks). Details are in the content plans below.
+- Done beyond the MVP (2026-10-04): 20 math templates (one per topic; topics without a template yet: tabuľky a diagramy, súradnice, závislosti z praxe, súmernosť, logické úlohy), 9 SJL texts + 14 standalone tasks with the SJL mock test.
 
 ## Content plans
 

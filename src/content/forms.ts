@@ -54,6 +54,14 @@ export const NOUNS = {
   tema: { one: 'téma', few: 'témy', many: 'tém' },
   /** nominatív: 1 ukážka, 2 ukážky, 5 ukážok */
   ukazka: { one: 'ukážka', few: 'ukážky', many: 'ukážok' },
+  /** nominatív / akuzatív: má 1 rok, 2 roky, 5 rokov; je o 22 rokov starší */
+  rok: { one: 'rok', few: 'roky', many: 'rokov' },
+  /** nominatív: je tam 1 kniha, 2 knihy, 5 kníh */
+  kniha: { one: 'kniha', few: 'knihy', many: 'kníh' },
+  /** akuzatív: posuň o 1 miesto, o 2 miesta, o 5 miest */
+  miesto: { one: 'miesto', few: 'miesta', many: 'miest' },
+  /** akuzatív: kniha má 1 stranu, 2 strany, 5 strán */
+  strana: { one: 'stranu', few: 'strany', many: 'strán' },
 } satisfies Record<string, CountForms>;
 
 /**
@@ -110,4 +118,17 @@ export const NUMBER_CONDITIONS = {
   parne: { genPl: 'párnych', lastDigitRule: 'Číslo je párne, ak končí párnou cifrou.' },
   neparne: { genPl: 'nepárnych', lastDigitRule: 'Číslo je nepárne, ak končí nepárnou cifrou.' },
   delitelne5: { genPl: 'deliteľných piatimi', lastDigitRule: 'Číslo je deliteľné piatimi, ak končí cifrou 0 alebo 5.' },
+} as const;
+
+/** Word problems: "trikrát viac ako". */
+export const TIMES_WORDS: Record<number, string> = { 2: 'dvakrát', 3: 'trikrát', 4: 'štyrikrát', 5: 'päťkrát' };
+
+/** Rounding: "zaokrúhli na stovky" (akuzatív pl.). */
+export const ROUNDING_PLACES = {
+  tisicky: 'tisícky',
+  stovky: 'stovky',
+  desiatky: 'desiatky',
+  jednotky: 'jednotky',
+  desatiny: 'desatiny',
+  stotiny: 'stotiny',
 } as const;

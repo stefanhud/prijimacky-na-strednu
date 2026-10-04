@@ -30,10 +30,11 @@ function allTasks(template: MathTemplate): Task[] {
 }
 
 describe('all templates', () => {
-  test('there are 10 templates with 3–5 wording variants each', () => {
-    assert.equal(MATH_TEMPLATES.length, 10);
+  test('there are 20 templates with 3–6 wording variants each, each on a different topic', () => {
+    assert.equal(MATH_TEMPLATES.length, 20);
+    assert.equal(new Set(MATH_TEMPLATES.map((t) => t.topic)).size, 20);
     for (const t of MATH_TEMPLATES) {
-      assert.ok(t.variants.length >= 3 && t.variants.length <= 5, `${t.id} has ${t.variants.length} variants`);
+      assert.ok(t.variants.length >= 3 && t.variants.length <= 6, `${t.id} has ${t.variants.length} variants`);
     }
   });
 
@@ -57,7 +58,8 @@ describe('all templates', () => {
           assert.ok(checkAnswer(task, task.correct).correct, `${task.id}: own answer "${task.correct}" rejected`);
         }
         // Distractors must not have the same value as the answer (e.g. 45 l vs 45,0 l, 2/4 vs 1/2).
-        if (task.type === 'mc') {
+        // Expressions like "4x − 7" are not numbers; they are compared as text above.
+        if (task.type === 'mc' && !/x/.test(task.correct)) {
           const v = task.correct.includes('/') ? fractionValue(task.correct) : parseNumber(task.correct);
           for (const o of task.options.filter((o) => o !== task.correct)) {
             const ov = o.includes('/') ? fractionValue(o) : parseNumber(o);
@@ -218,11 +220,147 @@ describe('answers re-solved from the prompt', () => {
   });
 });
 
-/** "3 · (x − 4)" → (x) => 3 * (x - 4) */
+/** "3 · (x − 4)", "5² + 2³ − √49", "3,2 · 10⁴", "18 : 2" → (x) => value */
 function toJs(side: string): (x: number) => number {
+  const SUP: Record<string, string> = { '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9' };
   const js = side
+    .replace(/\u00a0/g, ' ')
     .replace(/−/g, '-')
     .replace(/·/g, '*')
+    .replace(/:/g, '/')
+    .replace(/(\d),(\d)/g, '$1.$2')
+    .replace(/√(\d+)/g, 'Math.sqrt($1)')
+    .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]+/g, (m) => `**${[...m].map((c) => SUP[c]).join('')}`)
     .replace(/(\d)x/g, '$1*x');
   return new Function('x', `return ${js};`) as (x: number) => number;
 }
+
+/** The part of the prompt after `after` up to the final "." or "?". */
+function exprAfter(prompt: string, after: RegExp): string {
+  const m = new RegExp(`${after.source}(.+?)[.?]?$`).exec(prompt.replace(/\u00a0/g, ' '));
+  assert.ok(m, `no expression in "${prompt}"`);
+  return m[1].replace(/ pre x = .*$/, '').replace(/ a vypočítaj.*$/, '');
+}
+
+describe('answers re-solved from the prompt – second batch', () => {
+  test('poradie-operacii', () => {
+    for (const task of allTasks(byId('poradie-operacii'))) {
+      const expr = exprAfter(task.prompt, /(?:výrazu|výpočtu|Koľko je) /);
+      assert.equal(toJs(expr)(0), value(task), `${task.id}: ${expr}`);
+    }
+  });
+
+  test('zaokruhlovanie', () => {
+    const STEP: Record<string, number> = { tisícky: 1000, stovky: 100, desiatky: 10, jednotky: 1, desatiny: 0.1, stotiny: 0.01 };
+    for (const task of allTasks(byId('zaokruhlovanie'))) {
+      const x = numbersIn(task.prompt)[0];
+      const place = /na (tisícky|stovky|desiatky|jednotky|desatiny|stotiny)/.exec(task.prompt)![1];
+      const step = STEP[place];
+      const expected = Math.round(Math.floor(x / step + 0.5 + 1e-9) * step * 1000) / 1000;
+      assert.ok(close(value(task), expected), `${task.id}: ${x} → ${place}: ${task.correct} ≠ ${expected}`);
+    }
+  });
+
+  test('zlomky', () => {
+    for (const task of allTasks(byId('zlomky'))) {
+      const op = /(\d+)\/(\d+) ([+−·:]) (\d+)\/(\d+)/.exec(task.prompt.replace(/\u00a0/g, ' '));
+      if (op) {
+        const [a, b, , c, d] = [op[1], op[2], op[3], op[4], op[5]].map(Number);
+        const sign = op[3];
+        const exact = sign === '+' ? a / b + c / d : sign === '−' ? a / b - c / d : sign === '·' ? (a / b) * (c / d) : a / b / (c / d);
+        const f = parseFraction(task.correct)!;
+        assert.equal(gcd(f.num, f.den), 1, `${task.id}: not in lowest terms`);
+        assert.ok(close(f.num / f.den, exact), `${task.id}: ${task.prompt} → ${task.correct}`);
+      } else {
+        const frac = /(\d+)\/(\d+)/.exec(task.prompt)!;
+        const n = numbersIn(task.prompt.replace(frac[0], ''))[0];
+        assert.equal(value(task), (n * Number(frac[1])) / Number(frac[2]), `${task.id}: ${task.prompt}`);
+      }
+    }
+  });
+
+  test('mocniny', () => {
+    for (const task of allTasks(byId('mocniny'))) {
+      const expr = exprAfter(task.prompt, /(?:Vypočítaj: |výrazu |Zapíš číslo |rovná )/).replace(/ bez použitia mocniny$/, '');
+      assert.ok(close(toJs(expr)(0), value(task)), `${task.id}: ${expr} → ${task.correct}`);
+    }
+  });
+
+  test('vyrazy', () => {
+    for (const task of allTasks(byId('vyrazy'))) {
+      const expr = exprAfter(task.prompt, /(?:výrazu |Uprav výraz )/);
+      const f = toJs(expr);
+      if (task.type === 'mc') {
+        const same = (o: string) => [-3, -1, 0, 2, 5].every((x) => close(toJs(o)(x), f(x)));
+        assert.ok(same(task.correct), `${task.id}: ${task.correct} is not ${expr}`);
+        for (const o of task.options.filter((o) => o !== task.correct)) assert.ok(!same(o), `${task.id}: distractor ${o} is equivalent`);
+      } else {
+        const v = Number(/x = ([−-]?\d+)/.exec(task.prompt)![1].replace('−', '-'));
+        assert.equal(value(task), f(v), `${task.id}: ${expr} at ${v}`);
+      }
+    }
+  });
+
+  test('slovne-ulohy', () => {
+    const TIMES: Record<string, number> = { dvakrát: 2, trikrát: 3, štyrikrát: 4, päťkrát: 5 };
+    for (const task of allTasks(byId('slovne-ulohy'))) {
+      const n = numbersIn(task.prompt);
+      let expected: number;
+      if (/Mama/.test(task.prompt)) expected = (n[1] - n[0]) / 2;
+      else if (/Peter a Jana/.test(task.prompt)) expected = (n[0] - n[1]) / 2;
+      else if (/knižnici/.test(task.prompt)) expected = n[0] / (TIMES[/(\S+krát)/.exec(task.prompt)![1]] + 1);
+      else expected = (n[0] / 2 - n[1]) / 2;
+      assert.ok(Number.isInteger(expected) && expected > 0, task.id);
+      assert.equal(value(task), expected, `${task.id}: ${task.prompt}`);
+    }
+  });
+
+  test('premena-jednotiek', () => {
+    const TO_BASE: Record<string, number> = {
+      km: 1000, m: 1, dm: 0.1, cm: 0.01, mm: 0.001, t: 1000, kg: 1, g: 0.001, h: 3600, min: 60, s: 1,
+      ha: 10000, 'm²': 1, 'dm²': 0.01, 'cm²': 0.0001, 'm³': 1000, l: 1, 'dm³': 1, ml: 0.001, 'cm³': 0.001,
+    };
+    for (const task of allTasks(byId('premena-jednotiek'))) {
+      const m = /(\d[\d\u00a0,]*)\u00a0(\S+?)(?: na | = \? | v jednotkách )(\S+?)\.?$/.exec(task.prompt);
+      assert.ok(m, task.prompt);
+      const v = parseNumber(m[1])!;
+      const expected = (v * TO_BASE[m[2]]) / TO_BASE[m[3]];
+      assert.ok(close(value(task), expected), `${task.id}: ${task.prompt} → ${task.correct} ≠ ${expected}`);
+    }
+  });
+
+  test('kruh', () => {
+    for (const task of allTasks(byId('kruh'))) {
+      const size = numbersIn(task.prompt.replace('3,14', ''))[0];
+      const r = /polomer/.test(task.prompt) ? size : size / 2;
+      const expected = /obvod|dráhu/.test(task.prompt) ? 2 * 3.14 * r : 3.14 * r * r;
+      assert.ok(close(value(task), expected), `${task.id}: ${task.prompt} → ${task.correct}`);
+    }
+  });
+
+  test('uhly', () => {
+    for (const task of allTasks(byId('uhly'))) {
+      const n = numbersIn(task.prompt);
+      let expected: number;
+      if (/trojuholníku ABC/.test(task.prompt)) expected = 180 - n[0] - n[1];
+      else if (/vedľajšie/.test(task.prompt)) expected = 180 - n[0];
+      else if (/vrcholový/.test(task.prompt)) expected = n[0];
+      else expected = (180 - n[0]) / 2;
+      assert.equal(value(task), expected, `${task.id}: ${task.prompt}`);
+      assert.ok(expected > 0 && expected < 180);
+    }
+  });
+
+  test('obvod-obsah', () => {
+    for (const task of allTasks(byId('obvod-obsah'))) {
+      const n = numbersIn(task.prompt);
+      let expected: number;
+      if (/oplotenie/.test(task.prompt)) expected = 2 * (n[0] + n[1]);
+      else if (/Podlaha/.test(task.prompt)) expected = n[0] * n[1];
+      else if (/štvorca/.test(task.prompt)) expected = (n[0] / 4) ** 2;
+      else if (/Trojuholník/.test(task.prompt)) expected = (n[0] * n[1]) / 2;
+      else expected = ((n[0] + n[1]) * n[2]) / 2;
+      assert.ok(close(value(task), expected), `${task.id}: ${task.prompt} → ${task.correct}`);
+    }
+  });
+});
