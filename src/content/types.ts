@@ -63,6 +63,12 @@ export interface TextTable {
   rows: string[][];
 }
 
+/** Nesúvislý text: a horizontal bar chart. */
+export interface TextChart {
+  title: string;
+  bars: { label: string; value: number }[];
+}
+
 export interface ReadingText {
   id: string;
   title: string;
@@ -71,6 +77,8 @@ export interface ReadingText {
   body: string[];
   /** Nesúvislý text: a table shown after the paragraphs. */
   table?: TextTable;
+  /** Nesúvislý text: a bar chart shown after the paragraphs. */
+  chart?: TextChart;
   /** Small print shown after the table. */
   notes?: string[];
   source: TextSource;

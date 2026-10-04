@@ -155,4 +155,101 @@ export const READING_TEXTS: ReadingText[] = [
     ],
     taskIds: ['sjl-jarmok-1', 'sjl-jarmok-2', 'sjl-jarmok-3', 'sjl-jarmok-4', 'sjl-jarmok-5', 'sjl-jarmok-6', 'sjl-jarmok-7'],
   },
+  {
+    // Nesúvislý text (graf). Made-up survey data.
+    id: 'prieskum',
+    title: 'Ako chodia deviataci do školy',
+    genre: 'nesuvisly',
+    source: { kind: 'own' },
+    body: [
+      'Žiaci 9. A urobili v októbri prieskum medzi všetkými deviatakmi svojej školy. Na otázku „Ako sa najčastejšie dopravuješ do školy?“ odpovedalo 120 žiakov. Každý mohol vybrať iba jednu možnosť.',
+    ],
+    chart: {
+      title: 'Počet žiakov podľa spôsobu dopravy',
+      bars: [
+        { label: 'pešo', value: 42 },
+        { label: 'autobusom', value: 35 },
+        { label: 'autom', value: 25 },
+        { label: 'na bicykli', value: 12 },
+        { label: 'na kolobežke', value: 6 },
+      ],
+    },
+    notes: ['Autom znamená, že žiaka do školy odvezie niekto z rodiny.'],
+    taskIds: ['sjl-prieskum-1', 'sjl-prieskum-2', 'sjl-prieskum-3', 'sjl-prieskum-4', 'sjl-prieskum-5', 'sjl-prieskum-6', 'sjl-prieskum-7'],
+  },
+  {
+    // Nesúvislý text (cestovný poriadok). Made-up city bus line.
+    id: 'linka7',
+    title: 'Mestská autobusová linka 7 – pracovné dni',
+    genre: 'nesuvisly',
+    source: { kind: 'own' },
+    body: ['Odchody spojov zo zastávok smerom na železničnú stanicu.'],
+    table: {
+      header: ['Zastávka', '1. spoj', '2. spoj', '3. spoj'],
+      rows: [
+        ['Sídlisko Juh', '6.40', '7.10', '7.40'],
+        ['Nemocnica', '6.46', '7.16', '7.46'],
+        ['Námestie', '6.52', '7.22', '7.52'],
+        ['Základná škola', '6.55', '7.25', '7.55'],
+        ['Železničná stanica', '7.03', '7.33', '8.03'],
+      ],
+    },
+    notes: ['2. spoj nepremáva počas školských prázdnin.', 'Na zastávke Nemocnica autobus stojí len na znamenie.'],
+    taskIds: ['sjl-linka7-1', 'sjl-linka7-2', 'sjl-linka7-3', 'sjl-linka7-4', 'sjl-linka7-5', 'sjl-linka7-6', 'sjl-linka7-7'],
+  },
+  {
+    // Own fable (bájka): animals with human traits and a moral at the end.
+    id: 'liska-jezko',
+    title: 'Líška a ježko',
+    genre: 'umelecky',
+    source: { kind: 'own' },
+    body: [
+      'Na okraji lesa žil malý ježko. Líška sa mu každé ráno posmievala: „Pozri sa na seba! Si celý pichľavý ako stará kefa. Mňa obdivuje celý les pre môj nádherný hrdzavý kožuch.“',
+      'Ježko mlčal a ďalej zbieral jablká.',
+      'Raz prišli do lesa poľovníci so psami. Psy zavetrili líšku a rozbehli sa za ňou. Líška utekala, až jej jazyk visel, a jej nádherný kožuch sa zachytával o kroviny. Ježko sa len stočil do klbka. Psy ho obňuchali, popichali si nosy a odbehli preč.',
+      'Keď bolo po všetkom, uťahaná líška sa dovliekla k ježkovi. „Prepáč,“ povedala potichu. „Tvoje pichliače sú lepšie ako môj kožuch.“',
+      'Nesúď nikoho podľa výzoru – čo sa ti zdá smiešne, môže byť jeho najväčšou silou.',
+    ],
+    taskIds: ['sjl-liska-1', 'sjl-liska-2', 'sjl-liska-3', 'sjl-liska-4', 'sjl-liska-5', 'sjl-liska-6', 'sjl-liska-7'],
+  },
+  {
+    // Own poem (lyrika): združený rým AABB, personifikácia, prirovnanie, metafora, básnická otázka.
+    id: 'prvy-sneh',
+    title: 'Prvý sneh',
+    genre: 'umelecky',
+    source: { kind: 'own' },
+    body: [
+      'Celú noc sneh tíško padal,\nzáhrady do periny ukladal,\nzasypal aj polia, hory,\nploty, cesty, tiché dvory.',
+      'Mráz na okno kreslí kvet\nbiely ako celý svet.\nSánky letia z kopca dolu\nso smiechom a s krikom spolu.',
+      'Kto by doma v posteli spal,\nkeď sa vonku sneh s ním hral?\nZima, zima, biela pani,\nvitaj u nás, vitaj s nami!',
+    ],
+    taskIds: ['sjl-sneh-1', 'sjl-sneh-2', 'sjl-sneh-3', 'sjl-sneh-4', 'sjl-sneh-5', 'sjl-sneh-6', 'sjl-sneh-7'],
+  },
+  {
+    // Own reflective essay (úvaha) in the first person.
+    id: 'mobil',
+    title: 'Potrebujem mobil aj pri večeri?',
+    genre: 'vecny',
+    source: { kind: 'own' },
+    body: [
+      'Minulý týždeň som si všimla zvláštnu vec. Pri večeri sedela celá naša rodina za stolom, no nikto sa nerozprával. Otec čítal správy, brat hral hru a ja som odpisovala kamarátke. Iba mama sa na nás pozerala a mlčala.',
+      'Mobil je užitočný pomocník. Nájdem v ňom cestovný poriadok, môžem sa učiť slovíčka a rýchlo sa dohodnúť s kamarátmi. Lenže kedy prestáva byť pomocníkom a začína byť pánom? Myslím si, že vtedy, keď pre neho prestaneme vnímať ľudí okolo seba.',
+      'Niekde som čítala, že ľudia sa na mobil pozrú viackrát za deň, než by si mysleli. Vyskúšala som to na sebe a pri štyridsiatke som prestala počítať.',
+      'Preto sme si doma dohodli jednoduché pravidlo: pri jedle mobily odkladáme do košíka na chodbe. Prvé dni to bolo zvláštne. Teraz sa pri večeri znova smejeme a rozprávame. Mobil počká. Ľudia okolo nás niekedy nie.',
+    ],
+    taskIds: ['sjl-mobil-1', 'sjl-mobil-2', 'sjl-mobil-3', 'sjl-mobil-4', 'sjl-mobil-5', 'sjl-mobil-6', 'sjl-mobil-7'],
+  },
+  {
+    // Own instructions (návod, opis pracovného postupu).
+    id: 'palacinky',
+    title: 'Palacinky',
+    genre: 'vecny',
+    source: { kind: 'own' },
+    body: [
+      'Suroviny (na 8 palaciniek): 250 ml mlieka, 1 vajce, 120 g hladkej múky, štipka soli, trochu oleja na panvicu.',
+      'Postup:\n1. Do misy vylej mlieko, pridaj vajce a soľ a všetko vymiešaj metličkou.\n2. Postupne prisýpaj múku a stále miešaj, kým nevznikne hladké cesto bez hrudiek.\n3. Cesto nechaj 15 minút odpočívať.\n4. Panvicu potri tenkou vrstvou oleja a dobre ju zohrej.\n5. Naberačkou vlej trochu cesta do stredu panvice a panvicou krúž, aby sa cesto rozlialo po celom dne.\n6. Keď sa okraje palacinky začnú odlupovať, palacinku obráť a opeč ešte asi pol minúty.\n7. Hotové palacinky natri džemom alebo naplň tvarohom a zviň.',
+      'Tip: Prvá palacinka sa často nepodarí. Netráp sa – panvica sa ešte len zohrieva.',
+    ],
+    taskIds: ['sjl-palacinky-1', 'sjl-palacinky-2', 'sjl-palacinky-3', 'sjl-palacinky-4', 'sjl-palacinky-5', 'sjl-palacinky-6', 'sjl-palacinky-7'],
+  },
 ];

@@ -850,6 +850,558 @@ V ktorý deň v týždni bude jarmok?
 **Uznať aj:** piatok  
 **Vysvetlenie:** V pozvánke: „v piatok 11. decembra“.  
 
+## Ukážka: Ako chodia deviataci do školy · `prieskum`
+
+_Zdroj: vlastný text_
+
+> Žiaci 9. A urobili v októbri prieskum medzi všetkými deviatakmi svojej školy. Na otázku „Ako sa najčastejšie dopravuješ do školy?“ odpovedalo 120 žiakov. Každý mohol vybrať iba jednu možnosť.
+>
+
+**Graf: Počet žiakov podľa spôsobu dopravy**
+
+| | počet |
+| --- | --- |
+| pešo | 42 |
+| autobusom | 35 |
+| autom | 25 |
+| na bicykli | 12 |
+| na kolobežke | 6 |
+
+_* Autom znamená, že žiaka do školy odvezie niekto z rodiny._  
+
+### Úloha 1 · `sjl-prieskum-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ako chodia deviataci do školy
+
+Ako sa do školy dopravuje najviac deviatakov?
+
+A) pešo · B) autobusom · C) autom · D) na bicykli
+
+**Správna odpoveď:** A) pešo  
+**Vysvetlenie:** Najdlhší stĺpec v grafe patrí možnosti pešo – 42 žiakov.  
+
+### Úloha 2 · `sjl-prieskum-2`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Ako chodia deviataci do školy
+
+Koľko žiakov chodí do školy autobusom?
+
+A) 25 · B) 35 · C) 42 · D) 12
+
+**Správna odpoveď:** B) 35  
+**Vysvetlenie:** V grafe je pri možnosti autobusom hodnota 35.  
+
+### Úloha 3 · `sjl-prieskum-3`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: stredná · stav: draft · ukážka: Ako chodia deviataci do školy
+
+Ktoré tvrdenie o prieskume je pravdivé?
+
+A) Autobusom chodí viac žiakov ako pešo. · B) Na bicykli a na kolobežke chodí spolu menej žiakov ako autom. · C) Autom chodí do školy polovica deviatakov. · D) Na kolobežke nechodí do školy nikto.
+
+**Správna odpoveď:** B) Na bicykli a na kolobežke chodí spolu menej žiakov ako autom.  
+**Vysvetlenie:** Na bicykli a na kolobežke chodí spolu 12 + 6 = 18 žiakov, autom 25 žiakov. Ostatné tvrdenia grafu nezodpovedajú.  
+
+### Úloha 4 · `sjl-prieskum-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Ako chodia deviataci do školy
+
+Prečo je súčet všetkých hodnôt v grafe presne 120?
+
+A) Lebo každý zo 120 žiakov vybral iba jednu možnosť. · B) Lebo prieskum trval 120 dní. · C) Lebo každý žiak odpovedal dvakrát. · D) Lebo v škole je 120 bicyklov.
+
+**Správna odpoveď:** A) Lebo každý zo 120 žiakov vybral iba jednu možnosť.  
+**Vysvetlenie:** V texte sa píše, že odpovedalo 120 žiakov a každý mohol vybrať iba jednu možnosť. Každý žiak je teda v grafe započítaný práve raz.  
+
+### Úloha 5 · `sjl-prieskum-5`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: stredná · stav: draft · ukážka: Ako chodia deviataci do školy
+
+Čo sa z grafu nedá zistiť?
+
+A) Koľko žiakov chodí do školy pešo. · B) Či žiaci, ktorí chodia autobusom, chodia radi. · C) Ktorý spôsob dopravy je najmenej častý. · D) Koľko žiakov v prieskume odpovedalo.
+
+**Správna odpoveď:** B) Či žiaci, ktorí chodia autobusom, chodia radi.  
+**Vysvetlenie:** Graf ukazuje iba počty žiakov pri jednotlivých spôsoboch dopravy. O tom, či ich cesta baví, nehovorí nič.  
+
+### Úloha 6 · `sjl-prieskum-6`
+
+otvorená · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: stredná · stav: draft · ukážka: Ako chodia deviataci do školy
+
+O koľko viac deviatakov chodí do školy pešo ako na bicykli? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 30  
+**Vysvetlenie:** Pešo chodí 42 žiakov, na bicykli 12. Rozdiel: 42 − 12 = 30.  
+
+### Úloha 7 · `sjl-prieskum-7`
+
+otvorená · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ťažká · stav: draft · ukážka: Ako chodia deviataci do školy
+
+Koľko percent deviatakov chodí do školy pešo? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 35  
+**Vysvetlenie:** Pešo chodí 42 zo 120 žiakov: 42 : 120 = 0,35, čo je 35 %.  
+
+## Ukážka: Mestská autobusová linka 7 – pracovné dni · `linka7`
+
+_Zdroj: vlastný text_
+
+> Odchody spojov zo zastávok smerom na železničnú stanicu.
+>
+
+| Zastávka | 1. spoj | 2. spoj | 3. spoj |
+| --- | --- | --- | --- |
+| Sídlisko Juh | 6.40 | 7.10 | 7.40 |
+| Nemocnica | 6.46 | 7.16 | 7.46 |
+| Námestie | 6.52 | 7.22 | 7.52 |
+| Základná škola | 6.55 | 7.25 | 7.55 |
+| Železničná stanica | 7.03 | 7.33 | 8.03 |
+
+_* 2. spoj nepremáva počas školských prázdnin._  
+_* Na zastávke Nemocnica autobus stojí len na znamenie._  
+
+### Úloha 1 · `sjl-linka7-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Mestská autobusová linka 7 – pracovné dni
+
+O koľkej odchádza 3. spoj zo zastávky Námestie?
+
+A) 7.22 · B) 7.52 · C) 7.46 · D) 7.55
+
+**Správna odpoveď:** B) 7.52  
+**Vysvetlenie:** V riadku Námestie a stĺpci 3. spoj je čas 7.52.  
+
+### Úloha 2 · `sjl-linka7-2`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ťažká · stav: draft · ukážka: Mestská autobusová linka 7 – pracovné dni
+
+Jakub nastupuje na zastávke Sídlisko Juh a v škole musí byť najneskôr o 7.30. Ktorým najneskorším spojom môže ísť?
+
+A) 1. spoj · B) 2. spoj · C) 3. spoj · D) Nestihne žiadny spoj.
+
+**Správna odpoveď:** B) 2. spoj  
+**Vysvetlenie:** 2. spoj príde na zastávku Základná škola o 7.25, teda Jakub to stihne. 3. spoj príde až o 7.55.  
+**Typická chyba:** Čas 7.10 je odchod zo Sídliska Juh. Pozri sa, kedy spoj príde na zastávku Základná škola.
+
+### Úloha 3 · `sjl-linka7-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Mestská autobusová linka 7 – pracovné dni
+
+Ktoré spoje premávajú počas školských prázdnin?
+
+A) iba 2. spoj · B) 1. a 3. spoj · C) všetky tri spoje · D) žiadny spoj
+
+**Správna odpoveď:** B) 1. a 3. spoj  
+**Vysvetlenie:** Podľa poznámky 2. spoj počas školských prázdnin nepremáva. Premávajú teda 1. a 3. spoj.  
+
+### Úloha 4 · `sjl-linka7-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Mestská autobusová linka 7 – pracovné dni
+
+Čo znamená poznámka, že na zastávke Nemocnica autobus stojí len na znamenie?
+
+A) Autobus tam zastaví, len ak niekto chce vystúpiť alebo nastúpiť. · B) Autobus tam nikdy nezastavuje. · C) Autobus tam vždy čaká päť minút. · D) Zastávka je zrušená.
+
+**Správna odpoveď:** A) Autobus tam zastaví, len ak niekto chce vystúpiť alebo nastúpiť.  
+**Vysvetlenie:** Zastávka na znamenie znamená, že vodič zastaví, iba ak cestujúci dá znamenie, že chce vystúpiť, alebo ak niekto čaká na zastávke.  
+
+### Úloha 5 · `sjl-linka7-5`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Mestská autobusová linka 7 – pracovné dni
+
+Pre ktoré dni platí tento cestovný poriadok?
+
+A) pre pracovné dni · B) pre víkendy · C) iba pre soboty · D) pre všetky dni v týždni
+
+**Správna odpoveď:** A) pre pracovné dni  
+**Vysvetlenie:** V nadpise cestovného poriadku je uvedené: pracovné dni.  
+
+### Úloha 6 · `sjl-linka7-6`
+
+otvorená · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: stredná · stav: draft · ukážka: Mestská autobusová linka 7 – pracovné dni
+
+Koľko minút trvá cesta 1. spojom zo zastávky Sídlisko Juh na železničnú stanicu? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 23  
+**Vysvetlenie:** 1. spoj odchádza zo Sídliska Juh o 6.40 a na železničnú stanicu príde o 7.03. To je 23 minút.  
+
+### Úloha 7 · `sjl-linka7-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Mestská autobusová linka 7 – pracovné dni
+
+Ktorá zastávka je medzi zastávkami Nemocnica a Základná škola? Napíš jej názov.
+
+**Správna odpoveď:** Námestie  
+**Vysvetlenie:** V cestovnom poriadku idú zastávky za sebou: Nemocnica, Námestie, Základná škola.  
+
+## Ukážka: Líška a ježko · `liska-jezko`
+
+_Zdroj: vlastný text_
+
+> Na okraji lesa žil malý ježko. Líška sa mu každé ráno posmievala: „Pozri sa na seba! Si celý pichľavý ako stará kefa. Mňa obdivuje celý les pre môj nádherný hrdzavý kožuch.“
+>
+> Ježko mlčal a ďalej zbieral jablká.
+>
+> Raz prišli do lesa poľovníci so psami. Psy zavetrili líšku a rozbehli sa za ňou. Líška utekala, až jej jazyk visel, a jej nádherný kožuch sa zachytával o kroviny. Ježko sa len stočil do klbka. Psy ho obňuchali, popichali si nosy a odbehli preč.
+>
+> Keď bolo po všetkom, uťahaná líška sa dovliekla k ježkovi. „Prepáč,“ povedala potichu. „Tvoje pichliače sú lepšie ako môj kožuch.“
+>
+> Nesúď nikoho podľa výzoru – čo sa ti zdá smiešne, môže byť jeho najväčšou silou.
+>
+
+### Úloha 1 · `sjl-liska-1`
+
+uzavretá · Literatúra – Literárne žánre · náročnosť: ľahká · stav: draft · ukážka: Líška a ježko
+
+Do ktorého literárneho žánru patrí ukážka?
+
+A) bájka · B) rozprávka · C) povesť · D) balada
+
+**Správna odpoveď:** A) bájka  
+**Vysvetlenie:** Je to krátky príbeh, v ktorom vystupujú zvieratá s ľudskými vlastnosťami, a na konci je ponaučenie. Takýto žáner je bájka.  
+**Typická chyba:** V rozprávke býva čarovný prvok a dobro víťazí nad zlom; bájka je kratšia a končí ponaučením.
+
+### Úloha 2 · `sjl-liska-2`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Líška a ježko
+
+Ktorá vlastnosť líšky sa v bájke kritizuje?
+
+A) pýcha a posmievanie sa iným · B) lenivosť · C) zbabelosť · D) lakomosť
+
+**Správna odpoveď:** A) pýcha a posmievanie sa iným  
+**Vysvetlenie:** Líška sa pýši svojím kožuchom a posmieva sa ježkovi. Práve to sa jej nakoniec vypomstí.  
+
+### Úloha 3 · `sjl-liska-3`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Líška a ježko
+
+Ako sa ježko zachránil pred psami?
+
+A) Stočil sa do klbka. · B) Ušiel do nory. · C) Schoval sa za líšku. · D) Vyliezol na strom.
+
+**Správna odpoveď:** A) Stočil sa do klbka.  
+**Vysvetlenie:** V treťom odseku: „Ježko sa len stočil do klbka.“ Psy si o jeho pichliače popichali nosy.  
+
+### Úloha 4 · `sjl-liska-4`
+
+uzavretá · Významová rovina – Tvorenie slov · náročnosť: ľahká · stav: draft · ukážka: Líška a ježko
+
+Ktoré slovo z bájky je zdrobnenina?
+
+A) kožuch · B) ježko · C) jazyk · D) poľovník
+
+**Správna odpoveď:** B) ježko  
+**Vysvetlenie:** Slovo ježko je zdrobnenina od slova jež (príponou -ko).  
+
+### Úloha 5 · `sjl-liska-5`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Líška a ježko
+
+Ktorá časť bájky obsahuje ponaučenie?
+
+A) prvá veta · B) posledná veta · C) rozhovor líšky s ježkom · D) opis poľovačky
+
+**Správna odpoveď:** B) posledná veta  
+**Vysvetlenie:** Ponaučenie bájky je v poslednej vete: „Nesúď nikoho podľa výzoru…“  
+
+### Úloha 6 · `sjl-liska-6`
+
+otvorená · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Líška a ježko
+
+Vypíš z prvého odseku prirovnanie, ktorým líška opisuje ježka.
+
+**Správna odpoveď:** pichľavý ako stará kefa  
+**Uznať aj:** ako stará kefa, si celý pichľavý ako stará kefa, celý pichľavý ako stará kefa  
+**Vysvetlenie:** Prirovnanie porovnáva dve veci pomocou slova „ako“: ježko je pichľavý ako stará kefa.  
+
+### Úloha 7 · `sjl-liska-7`
+
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft · ukážka: Líška a ježko
+
+Akej farby je líščí kožuch? Vypíš z textu prídavné meno.
+
+**Správna odpoveď:** hrdzavý  
+**Uznať aj:** hrdzavom  
+**Vysvetlenie:** Líška hovorí o svojom „nádhernom hrdzavom kožuchu“. Farbu vyjadruje prídavné meno hrdzavý.  
+
+## Ukážka: Prvý sneh · `prvy-sneh`
+
+_Zdroj: vlastný text_
+
+> Celú noc sneh tíško padal,  
+> záhrady do periny ukladal,  
+> zasypal aj polia, hory,  
+> ploty, cesty, tiché dvory.
+>
+> Mráz na okno kreslí kvet  
+> biely ako celý svet.  
+> Sánky letia z kopca dolu  
+> so smiechom a s krikom spolu.
+>
+> Kto by doma v posteli spal,  
+> keď sa vonku sneh s ním hral?  
+> Zima, zima, biela pani,  
+> vitaj u nás, vitaj s nami!
+>
+
+### Úloha 1 · `sjl-sneh-1`
+
+uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Prvý sneh
+
+Aký rým je v prvej strofe básne?
+
+A) striedavý · B) združený · C) obkročný · D) prerývaný
+
+**Správna odpoveď:** B) združený  
+**Vysvetlenie:** Rýmujú sa dva susedné verše: padal – ukladal, hory – dvory. Schéma AABB je združený rým.  
+**Typická chyba:** Striedavý rým (ABAB) by bol, keby sa rýmoval 1. verš s 3. a 2. so 4.
+
+### Úloha 2 · `sjl-sneh-2`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Prvý sneh
+
+Ktorý umelecký prostriedok je vo verši „Mráz na okno kreslí kvet“?
+
+A) personifikácia · B) prirovnanie · C) anafora · D) hyperbola
+
+**Správna odpoveď:** A) personifikácia  
+**Vysvetlenie:** Kresliť vie človek, nie mráz. Básnik mrazu pripisuje ľudskú činnosť – je to personifikácia.  
+
+### Úloha 3 · `sjl-sneh-3`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ťažká · stav: draft · ukážka: Prvý sneh
+
+Spojenie „biela pani“ v poslednej strofe pomenúva zimu. Aký je to umelecký prostriedok?
+
+A) metafora · B) prirovnanie · C) anafora · D) hyperbola
+
+**Správna odpoveď:** A) metafora  
+**Vysvetlenie:** Zima sa nazýva „bielou paňou“ na základe podobnosti, bez slova „ako“. Takéto prenesené pomenovanie je metafora.  
+**Typická chyba:** Prirovnanie by obsahovalo slovo „ako“, napríklad „zima je ako biela pani“.
+
+### Úloha 4 · `sjl-sneh-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: ľahká · stav: draft · ukážka: Prvý sneh
+
+Akú náladu má báseň?
+
+A) smutnú a beznádejnú · B) radostnú a hravú · C) nahnevanú · D) strašidelnú
+
+**Správna odpoveď:** B) radostnú a hravú  
+**Vysvetlenie:** Báseň opisuje sánkovanie so smiechom a krikom a končí sa zvolaním „vitaj u nás“ – nálada je radostná.  
+
+### Úloha 5 · `sjl-sneh-5`
+
+uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft · ukážka: Prvý sneh
+
+Koľko strof má báseň?
+
+A) 2 · B) 3 · C) 4 · D) 12
+
+**Správna odpoveď:** B) 3  
+**Vysvetlenie:** Báseň má tri strofy, každá má štyri verše.  
+**Typická chyba:** 12 je počet veršov, nie strof.
+
+### Úloha 6 · `sjl-sneh-6`
+
+otvorená · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Prvý sneh
+
+Vypíš z druhej strofy prirovnanie.
+
+**Správna odpoveď:** biely ako celý svet  
+**Uznať aj:** ako celý svet, kvet biely ako celý svet  
+**Vysvetlenie:** Prirovnanie spája dve veci slovom „ako“: kvet je biely ako celý svet.  
+
+### Úloha 7 · `sjl-sneh-7`
+
+otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft · ukážka: Prvý sneh
+
+Vypíš z prvej strofy slovo, ktoré sa rýmuje so slovom „padal“.
+
+**Správna odpoveď:** ukladal  
+**Vysvetlenie:** Prvé dva verše sa končia slovami padal – ukladal, ktoré sa rýmujú.  
+
+## Ukážka: Potrebujem mobil aj pri večeri? · `mobil`
+
+_Zdroj: vlastný text_
+
+> Minulý týždeň som si všimla zvláštnu vec. Pri večeri sedela celá naša rodina za stolom, no nikto sa nerozprával. Otec čítal správy, brat hral hru a ja som odpisovala kamarátke. Iba mama sa na nás pozerala a mlčala.
+>
+> Mobil je užitočný pomocník. Nájdem v ňom cestovný poriadok, môžem sa učiť slovíčka a rýchlo sa dohodnúť s kamarátmi. Lenže kedy prestáva byť pomocníkom a začína byť pánom? Myslím si, že vtedy, keď pre neho prestaneme vnímať ľudí okolo seba.
+>
+> Niekde som čítala, že ľudia sa na mobil pozrú viackrát za deň, než by si mysleli. Vyskúšala som to na sebe a pri štyridsiatke som prestala počítať.
+>
+> Preto sme si doma dohodli jednoduché pravidlo: pri jedle mobily odkladáme do košíka na chodbe. Prvé dni to bolo zvláštne. Teraz sa pri večeri znova smejeme a rozprávame. Mobil počká. Ľudia okolo nás niekedy nie.
+>
+
+### Úloha 1 · `sjl-mobil-1`
+
+uzavretá · Sloh – Slohové postupy a útvary · náročnosť: stredná · stav: draft · ukážka: Potrebujem mobil aj pri večeri?
+
+Ktorý slohový postup v texte prevláda?
+
+A) rozprávací · B) úvahový · C) informačný · D) výkladový
+
+**Správna odpoveď:** B) úvahový  
+**Vysvetlenie:** Autorka premýšľa o probléme, kladie otázky, vyjadruje svoj názor a hľadá riešenie. To je úvahový slohový postup.  
+**Typická chyba:** Text sa začína krátkym zážitkom (rozprávanie), ale hlavnou časťou je uvažovanie o probléme.
+
+### Úloha 2 · `sjl-mobil-2`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Potrebujem mobil aj pri večeri?
+
+Aký názor má autorka textu na mobily?
+
+A) Mobily sú zbytočné a treba ich zakázať. · B) Mobil je užitočný, ale nemal by nám brániť vnímať ľudí okolo nás. · C) Mobil treba používať čo najčastejšie. · D) Na mobile záleží viac ako na rodine.
+
+**Správna odpoveď:** B) Mobil je užitočný, ale nemal by nám brániť vnímať ľudí okolo nás.  
+**Vysvetlenie:** Autorka píše, že mobil je užitočný pomocník, no prestáva ním byť, keď pre neho nevnímame ľudí okolo seba.  
+
+### Úloha 3 · `sjl-mobil-3`
+
+uzavretá · Čítanie s porozumením – Fakt a názor, porovnanie textov · náročnosť: stredná · stav: draft · ukážka: Potrebujem mobil aj pri večeri?
+
+Ktorá veta vyjadruje názor autorky?
+
+A) Otec čítal správy, brat hral hru. · B) Myslím si, že vtedy, keď pre neho prestaneme vnímať ľudí okolo seba. · C) Pri jedle mobily odkladáme do košíka na chodbe. · D) Nájdem v ňom cestovný poriadok.
+
+**Správna odpoveď:** B) Myslím si, že vtedy, keď pre neho prestaneme vnímať ľudí okolo seba.  
+**Vysvetlenie:** Slová „Myslím si“ uvádzajú osobný názor. Ostatné vety opisujú, čo sa stalo alebo čo mobil dokáže.  
+
+### Úloha 4 · `sjl-mobil-4`
+
+uzavretá · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: stredná · stav: draft · ukážka: Potrebujem mobil aj pri večeri?
+
+Ako sa nazýva otázka „Lenže kedy prestáva byť pomocníkom a začína byť pánom?“, na ktorú autorka nečaká odpoveď od čitateľa?
+
+A) rečnícka otázka · B) oznamovacia veta · C) rozkazovacia veta · D) želacia veta
+
+**Správna odpoveď:** A) rečnícka otázka  
+**Vysvetlenie:** Autorka otázku kladie, aby čitateľa podnietila premýšľať. Odpoveď si dá sama. Takáto otázka je rečnícka.  
+
+### Úloha 5 · `sjl-mobil-5`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Potrebujem mobil aj pri večeri?
+
+Čo urobila rodina, aby sa pri jedle znova rozprávala?
+
+A) Vypli doma internet. · B) Pri jedle odkladajú mobily do košíka na chodbe. · C) Predali svoje mobily. · D) Každý jedáva v inej izbe.
+
+**Správna odpoveď:** B) Pri jedle odkladajú mobily do košíka na chodbe.  
+**Vysvetlenie:** V poslednom odseku: „pri jedle mobily odkladáme do košíka na chodbe“.  
+
+### Úloha 6 · `sjl-mobil-6`
+
+otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: stredná · stav: draft · ukážka: Potrebujem mobil aj pri večeri?
+
+Autorka v druhom odseku stavia proti sebe dve slová: mobil môže byť pomocníkom alebo… Vypíš druhé slovo.
+
+**Správna odpoveď:** pánom  
+**Uznať aj:** pán  
+**Vysvetlenie:** Autorka sa pýta, kedy mobil „prestáva byť pomocníkom a začína byť pánom“. Slová pomocník a pán tu majú opačný význam.  
+
+### Úloha 7 · `sjl-mobil-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Potrebujem mobil aj pri večeri?
+
+Pri akom počte prestala autorka počítať, koľkokrát sa pozrela na mobil? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 40  
+**Vysvetlenie:** V treťom odseku: „pri štyridsiatke som prestala počítať“.  
+
+## Ukážka: Palacinky · `palacinky`
+
+_Zdroj: vlastný text_
+
+> Suroviny (na 8 palaciniek): 250 ml mlieka, 1 vajce, 120 g hladkej múky, štipka soli, trochu oleja na panvicu.
+>
+> Postup:  
+> 1. Do misy vylej mlieko, pridaj vajce a soľ a všetko vymiešaj metličkou.  
+> 2. Postupne prisýpaj múku a stále miešaj, kým nevznikne hladké cesto bez hrudiek.  
+> 3. Cesto nechaj 15 minút odpočívať.  
+> 4. Panvicu potri tenkou vrstvou oleja a dobre ju zohrej.  
+> 5. Naberačkou vlej trochu cesta do stredu panvice a panvicou krúž, aby sa cesto rozlialo po celom dne.  
+> 6. Keď sa okraje palacinky začnú odlupovať, palacinku obráť a opeč ešte asi pol minúty.  
+> 7. Hotové palacinky natri džemom alebo naplň tvarohom a zviň.
+>
+> Tip: Prvá palacinka sa často nepodarí. Netráp sa – panvica sa ešte len zohrieva.
+>
+
+### Úloha 1 · `sjl-palacinky-1`
+
+uzavretá · Sloh – Slohové postupy a útvary · náročnosť: ľahká · stav: draft · ukážka: Palacinky
+
+Aký slohový útvar je ukážka?
+
+A) návod (opis pracovného postupu) · B) rozprávanie · C) úvaha · D) správa
+
+**Správna odpoveď:** A) návod (opis pracovného postupu)  
+**Vysvetlenie:** Text uvádza suroviny a krok za krokom opisuje, ako palacinky pripraviť. Je to návod – opis pracovného postupu.  
+
+### Úloha 2 · `sjl-palacinky-2`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft · ukážka: Palacinky
+
+V akom slovesnom spôsobe sú slovesá vylej, pridaj a vymiešaj?
+
+A) oznamovací spôsob · B) rozkazovací spôsob · C) podmieňovací spôsob · D) oznamovací spôsob, budúci čas
+
+**Správna odpoveď:** B) rozkazovací spôsob  
+**Vysvetlenie:** Návod čitateľa vyzýva, čo má urobiť, preto sú slovesá v rozkazovacom spôsobe.  
+
+### Úloha 3 · `sjl-palacinky-3`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Palacinky
+
+Čo treba urobiť s cestom, keď je hladké a bez hrudiek?
+
+A) hneď ho vyliať na panvicu · B) nechať ho 15 minút odpočívať · C) pridať do neho džem · D) dať ho na noc do chladničky
+
+**Správna odpoveď:** B) nechať ho 15 minút odpočívať  
+**Vysvetlenie:** Tretí krok postupu: „Cesto nechaj 15 minút odpočívať.“  
+
+### Úloha 4 · `sjl-palacinky-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Palacinky
+
+Prečo sa prvá palacinka často nepodarí?
+
+A) Cesto je príliš husté. · B) Panvica ešte nie je dosť zohriata. · C) V ceste chýba vajce. · D) V ceste je málo soli.
+
+**Správna odpoveď:** B) Panvica ešte nie je dosť zohriata.  
+**Vysvetlenie:** V tipe na konci sa píše: „panvica sa ešte len zohrieva“.  
+
+### Úloha 5 · `sjl-palacinky-5`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Palacinky
+
+Kedy treba palacinku obrátiť?
+
+A) hneď po vliatí cesta · B) keď sa jej okraje začnú odlupovať · C) po 15 minútach · D) keď začne dymiť olej
+
+**Správna odpoveď:** B) keď sa jej okraje začnú odlupovať  
+**Vysvetlenie:** Šiesty krok: „Keď sa okraje palacinky začnú odlupovať, palacinku obráť…“  
+
+### Úloha 6 · `sjl-palacinky-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Palacinky
+
+Koľko gramov múky treba na 8 palaciniek? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 120  
+**Vysvetlenie:** Medzi surovinami je uvedené: 120 g hladkej múky.  
+
+### Úloha 7 · `sjl-palacinky-7`
+
+otvorená · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft · ukážka: Palacinky
+
+Vypíš z postupu kuchynskú pomôcku, ktorou vlievaš cesto do panvice. Napíš ju v základnom tvare (v nominatíve).
+
+**Správna odpoveď:** naberačka  
+**Vysvetlenie:** V piatom kroku: „Naberačkou vlej trochu cesta…“ Slovo naberačkou je inštrumentál, základný tvar je naberačka.  
+**Typická chyba:** Základný tvar podstatného mena je nominatív jednotného čísla (kto? čo?) – naberačka.
+
 ## Voľné úlohy
 
 ### `sjl-v-vybrane-1`

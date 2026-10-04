@@ -97,6 +97,9 @@ function sjlMarkdown(): string {
       const row = (cells: string[]) => `| ${cells.join(' | ')} |`;
       out.push(row(text.table.header), row(text.table.header.map(() => '---')), ...text.table.rows.map(row), '');
     }
+    if (text.chart) {
+      out.push(`**Graf: ${text.chart.title}**`, '', '| | počet |', '| --- | --- |', ...text.chart.bars.map((b) => `| ${b.label} | ${b.value} |`), '');
+    }
     if (text.notes) out.push(...text.notes.map((n) => `_* ${n}_  `), '');
     text.taskIds.forEach((id, i) => {
       const task = SJL_TASKS.find((t) => t.id === id);

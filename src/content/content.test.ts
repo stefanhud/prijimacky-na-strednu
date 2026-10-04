@@ -50,6 +50,7 @@ describe('hand-written tasks', () => {
         for (const row of text.table.rows) assert.equal(row.length, text.table.header.length, `${text.id}: table row width`);
       }
       if (text.factSources) assert.ok(text.factSources.length >= 2, `${text.id}: facts need two independent sources`);
+      if (text.chart) assert.ok(text.chart.bars.every((b) => Number.isInteger(b.value) && b.value >= 0), `${text.id}: chart values`);
     }
   });
 

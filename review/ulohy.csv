@@ -517,6 +517,138 @@ C) Za oslovením je čiarka, preto text pokračuje veľkým písmenom.
 D) Oslovenie sa v pozvánke nepíše.";"Za oslovením je čiarka, preto text pokračuje malým písmenom.";"";"Za oslovením v liste alebo pozvánke môže byť čiarka. Text za ňou pokračuje na novom riadku malým písmenom: „srdečne vás pozývame…“";"";"draft"
 "sjl-jarmok-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"jarmok";"Koľko hodín bude jarmok trvať? Odpoveď napíš číslom.";"";"3";"";"Jarmok bude od 15.00 do 18.00, teda 3 hodiny.";"";"draft"
 "sjl-jarmok-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"jarmok";"V ktorý deň v týždni bude jarmok?";"";"v piatok";"piatok";"V pozvánke: „v piatok 11. decembra“.";"";"draft"
+"sjl-prieskum-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"prieskum";"Ako sa do školy dopravuje najviac deviatakov?";"A) pešo
+B) autobusom
+C) autom
+D) na bicykli";"pešo";"";"Najdlhší stĺpec v grafe patrí možnosti pešo – 42 žiakov.";"";"draft"
+"sjl-prieskum-2";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"uzavretá";"ľahká";"prieskum";"Koľko žiakov chodí do školy autobusom?";"A) 25
+B) 35
+C) 42
+D) 12";"35";"";"V grafe je pri možnosti autobusom hodnota 35.";"";"draft"
+"sjl-prieskum-3";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"uzavretá";"stredná";"prieskum";"Ktoré tvrdenie o prieskume je pravdivé?";"A) Autobusom chodí viac žiakov ako pešo.
+B) Na bicykli a na kolobežke chodí spolu menej žiakov ako autom.
+C) Autom chodí do školy polovica deviatakov.
+D) Na kolobežke nechodí do školy nikto.";"Na bicykli a na kolobežke chodí spolu menej žiakov ako autom.";"";"Na bicykli a na kolobežke chodí spolu 12 + 6 = 18 žiakov, autom 25 žiakov. Ostatné tvrdenia grafu nezodpovedajú.";"";"draft"
+"sjl-prieskum-4";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"prieskum";"Prečo je súčet všetkých hodnôt v grafe presne 120?";"A) Lebo každý zo 120 žiakov vybral iba jednu možnosť.
+B) Lebo prieskum trval 120 dní.
+C) Lebo každý žiak odpovedal dvakrát.
+D) Lebo v škole je 120 bicyklov.";"Lebo každý zo 120 žiakov vybral iba jednu možnosť.";"";"V texte sa píše, že odpovedalo 120 žiakov a každý mohol vybrať iba jednu možnosť. Každý žiak je teda v grafe započítaný práve raz.";"";"draft"
+"sjl-prieskum-5";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"uzavretá";"stredná";"prieskum";"Čo sa z grafu nedá zistiť?";"A) Koľko žiakov chodí do školy pešo.
+B) Či žiaci, ktorí chodia autobusom, chodia radi.
+C) Ktorý spôsob dopravy je najmenej častý.
+D) Koľko žiakov v prieskume odpovedalo.";"Či žiaci, ktorí chodia autobusom, chodia radi.";"";"Graf ukazuje iba počty žiakov pri jednotlivých spôsoboch dopravy. O tom, či ich cesta baví, nehovorí nič.";"";"draft"
+"sjl-prieskum-6";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"otvorená";"stredná";"prieskum";"O koľko viac deviatakov chodí do školy pešo ako na bicykli? Odpoveď napíš číslom.";"";"30";"";"Pešo chodí 42 žiakov, na bicykli 12. Rozdiel: 42 − 12 = 30.";"";"draft"
+"sjl-prieskum-7";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"otvorená";"ťažká";"prieskum";"Koľko percent deviatakov chodí do školy pešo? Odpoveď napíš číslom.";"";"35";"";"Pešo chodí 42 zo 120 žiakov: 42 : 120 = 0,35, čo je 35 %.";"";"draft"
+"sjl-linka7-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"linka7";"O koľkej odchádza 3. spoj zo zastávky Námestie?";"A) 7.22
+B) 7.52
+C) 7.46
+D) 7.55";"7.52";"";"V riadku Námestie a stĺpci 3. spoj je čas 7.52.";"";"draft"
+"sjl-linka7-2";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"uzavretá";"ťažká";"linka7";"Jakub nastupuje na zastávke Sídlisko Juh a v škole musí byť najneskôr o 7.30. Ktorým najneskorším spojom môže ísť?";"A) 1. spoj
+B) 2. spoj
+C) 3. spoj
+D) Nestihne žiadny spoj.";"2. spoj";"";"2. spoj príde na zastávku Základná škola o 7.25, teda Jakub to stihne. 3. spoj príde až o 7.55.";"Čas 7.10 je odchod zo Sídliska Juh. Pozri sa, kedy spoj príde na zastávku Základná škola.";"draft"
+"sjl-linka7-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"linka7";"Ktoré spoje premávajú počas školských prázdnin?";"A) iba 2. spoj
+B) 1. a 3. spoj
+C) všetky tri spoje
+D) žiadny spoj";"1. a 3. spoj";"";"Podľa poznámky 2. spoj počas školských prázdnin nepremáva. Premávajú teda 1. a 3. spoj.";"";"draft"
+"sjl-linka7-4";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"linka7";"Čo znamená poznámka, že na zastávke Nemocnica autobus stojí len na znamenie?";"A) Autobus tam zastaví, len ak niekto chce vystúpiť alebo nastúpiť.
+B) Autobus tam nikdy nezastavuje.
+C) Autobus tam vždy čaká päť minút.
+D) Zastávka je zrušená.";"Autobus tam zastaví, len ak niekto chce vystúpiť alebo nastúpiť.";"";"Zastávka na znamenie znamená, že vodič zastaví, iba ak cestujúci dá znamenie, že chce vystúpiť, alebo ak niekto čaká na zastávke.";"";"draft"
+"sjl-linka7-5";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"uzavretá";"ľahká";"linka7";"Pre ktoré dni platí tento cestovný poriadok?";"A) pre pracovné dni
+B) pre víkendy
+C) iba pre soboty
+D) pre všetky dni v týždni";"pre pracovné dni";"";"V nadpise cestovného poriadku je uvedené: pracovné dni.";"";"draft"
+"sjl-linka7-6";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"otvorená";"stredná";"linka7";"Koľko minút trvá cesta 1. spojom zo zastávky Sídlisko Juh na železničnú stanicu? Odpoveď napíš číslom.";"";"23";"";"1. spoj odchádza zo Sídliska Juh o 6.40 a na železničnú stanicu príde o 7.03. To je 23 minút.";"";"draft"
+"sjl-linka7-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"linka7";"Ktorá zastávka je medzi zastávkami Nemocnica a Základná škola? Napíš jej názov.";"";"Námestie";"";"V cestovnom poriadku idú zastávky za sebou: Nemocnica, Námestie, Základná škola.";"";"draft"
+"sjl-liska-1";"Slovenský jazyk a literatúra";"Literatúra – Literárne žánre";"uzavretá";"ľahká";"liska-jezko";"Do ktorého literárneho žánru patrí ukážka?";"A) bájka
+B) rozprávka
+C) povesť
+D) balada";"bájka";"";"Je to krátky príbeh, v ktorom vystupujú zvieratá s ľudskými vlastnosťami, a na konci je ponaučenie. Takýto žáner je bájka.";"V rozprávke býva čarovný prvok a dobro víťazí nad zlom; bájka je kratšia a končí ponaučením.";"draft"
+"sjl-liska-2";"Slovenský jazyk a literatúra";"Literatúra – Štruktúra diela: dej, postavy, rozprávač";"uzavretá";"stredná";"liska-jezko";"Ktorá vlastnosť líšky sa v bájke kritizuje?";"A) pýcha a posmievanie sa iným
+B) lenivosť
+C) zbabelosť
+D) lakomosť";"pýcha a posmievanie sa iným";"";"Líška sa pýši svojím kožuchom a posmieva sa ježkovi. Práve to sa jej nakoniec vypomstí.";"";"draft"
+"sjl-liska-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"liska-jezko";"Ako sa ježko zachránil pred psami?";"A) Stočil sa do klbka.
+B) Ušiel do nory.
+C) Schoval sa za líšku.
+D) Vyliezol na strom.";"Stočil sa do klbka.";"";"V treťom odseku: „Ježko sa len stočil do klbka.“ Psy si o jeho pichliače popichali nosy.";"";"draft"
+"sjl-liska-4";"Slovenský jazyk a literatúra";"Významová rovina – Tvorenie slov";"uzavretá";"ľahká";"liska-jezko";"Ktoré slovo z bájky je zdrobnenina?";"A) kožuch
+B) ježko
+C) jazyk
+D) poľovník";"ježko";"";"Slovo ježko je zdrobnenina od slova jež (príponou -ko).";"";"draft"
+"sjl-liska-5";"Slovenský jazyk a literatúra";"Literatúra – Štruktúra diela: dej, postavy, rozprávač";"uzavretá";"ľahká";"liska-jezko";"Ktorá časť bájky obsahuje ponaučenie?";"A) prvá veta
+B) posledná veta
+C) rozhovor líšky s ježkom
+D) opis poľovačky";"posledná veta";"";"Ponaučenie bájky je v poslednej vete: „Nesúď nikoho podľa výzoru…“";"";"draft"
+"sjl-liska-6";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"otvorená";"stredná";"liska-jezko";"Vypíš z prvého odseku prirovnanie, ktorým líška opisuje ježka.";"";"pichľavý ako stará kefa";"ako stará kefa, si celý pichľavý ako stará kefa, celý pichľavý ako stará kefa";"Prirovnanie porovnáva dve veci pomocou slova „ako“: ježko je pichľavý ako stará kefa.";"";"draft"
+"sjl-liska-7";"Slovenský jazyk a literatúra";"Tvarová rovina – Prídavné mená, zámená, číslovky";"otvorená";"stredná";"liska-jezko";"Akej farby je líščí kožuch? Vypíš z textu prídavné meno.";"";"hrdzavý";"hrdzavom";"Líška hovorí o svojom „nádhernom hrdzavom kožuchu“. Farbu vyjadruje prídavné meno hrdzavý.";"";"draft"
+"sjl-sneh-1";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"uzavretá";"stredná";"prvy-sneh";"Aký rým je v prvej strofe básne?";"A) striedavý
+B) združený
+C) obkročný
+D) prerývaný";"združený";"";"Rýmujú sa dva susedné verše: padal – ukladal, hory – dvory. Schéma AABB je združený rým.";"Striedavý rým (ABAB) by bol, keby sa rýmoval 1. verš s 3. a 2. so 4.";"draft"
+"sjl-sneh-2";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"stredná";"prvy-sneh";"Ktorý umelecký prostriedok je vo verši „Mráz na okno kreslí kvet“?";"A) personifikácia
+B) prirovnanie
+C) anafora
+D) hyperbola";"personifikácia";"";"Kresliť vie človek, nie mráz. Básnik mrazu pripisuje ľudskú činnosť – je to personifikácia.";"";"draft"
+"sjl-sneh-3";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"ťažká";"prvy-sneh";"Spojenie „biela pani“ v poslednej strofe pomenúva zimu. Aký je to umelecký prostriedok?";"A) metafora
+B) prirovnanie
+C) anafora
+D) hyperbola";"metafora";"";"Zima sa nazýva „bielou paňou“ na základe podobnosti, bez slova „ako“. Takéto prenesené pomenovanie je metafora.";"Prirovnanie by obsahovalo slovo „ako“, napríklad „zima je ako biela pani“.";"draft"
+"sjl-sneh-4";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"ľahká";"prvy-sneh";"Akú náladu má báseň?";"A) smutnú a beznádejnú
+B) radostnú a hravú
+C) nahnevanú
+D) strašidelnú";"radostnú a hravú";"";"Báseň opisuje sánkovanie so smiechom a krikom a končí sa zvolaním „vitaj u nás“ – nálada je radostná.";"";"draft"
+"sjl-sneh-5";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"uzavretá";"ľahká";"prvy-sneh";"Koľko strof má báseň?";"A) 2
+B) 3
+C) 4
+D) 12";"3";"";"Báseň má tri strofy, každá má štyri verše.";"12 je počet veršov, nie strof.";"draft"
+"sjl-sneh-6";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"otvorená";"stredná";"prvy-sneh";"Vypíš z druhej strofy prirovnanie.";"";"biely ako celý svet";"ako celý svet, kvet biely ako celý svet";"Prirovnanie spája dve veci slovom „ako“: kvet je biely ako celý svet.";"";"draft"
+"sjl-sneh-7";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"otvorená";"ľahká";"prvy-sneh";"Vypíš z prvej strofy slovo, ktoré sa rýmuje so slovom „padal“.";"";"ukladal";"";"Prvé dva verše sa končia slovami padal – ukladal, ktoré sa rýmujú.";"";"draft"
+"sjl-mobil-1";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"uzavretá";"stredná";"mobil";"Ktorý slohový postup v texte prevláda?";"A) rozprávací
+B) úvahový
+C) informačný
+D) výkladový";"úvahový";"";"Autorka premýšľa o probléme, kladie otázky, vyjadruje svoj názor a hľadá riešenie. To je úvahový slohový postup.";"Text sa začína krátkym zážitkom (rozprávanie), ale hlavnou časťou je uvažovanie o probléme.";"draft"
+"sjl-mobil-2";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"mobil";"Aký názor má autorka textu na mobily?";"A) Mobily sú zbytočné a treba ich zakázať.
+B) Mobil je užitočný, ale nemal by nám brániť vnímať ľudí okolo nás.
+C) Mobil treba používať čo najčastejšie.
+D) Na mobile záleží viac ako na rodine.";"Mobil je užitočný, ale nemal by nám brániť vnímať ľudí okolo nás.";"";"Autorka píše, že mobil je užitočný pomocník, no prestáva ním byť, keď pre neho nevnímame ľudí okolo seba.";"";"draft"
+"sjl-mobil-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Fakt a názor, porovnanie textov";"uzavretá";"stredná";"mobil";"Ktorá veta vyjadruje názor autorky?";"A) Otec čítal správy, brat hral hru.
+B) Myslím si, že vtedy, keď pre neho prestaneme vnímať ľudí okolo seba.
+C) Pri jedle mobily odkladáme do košíka na chodbe.
+D) Nájdem v ňom cestovný poriadok.";"Myslím si, že vtedy, keď pre neho prestaneme vnímať ľudí okolo seba.";"";"Slová „Myslím si“ uvádzajú osobný názor. Ostatné vety opisujú, čo sa stalo alebo čo mobil dokáže.";"";"draft"
+"sjl-mobil-4";"Slovenský jazyk a literatúra";"Skladobná rovina – Druhy viet, jednoduchá veta a súvetie";"uzavretá";"stredná";"mobil";"Ako sa nazýva otázka „Lenže kedy prestáva byť pomocníkom a začína byť pánom?“, na ktorú autorka nečaká odpoveď od čitateľa?";"A) rečnícka otázka
+B) oznamovacia veta
+C) rozkazovacia veta
+D) želacia veta";"rečnícka otázka";"";"Autorka otázku kladie, aby čitateľa podnietila premýšľať. Odpoveď si dá sama. Takáto otázka je rečnícka.";"";"draft"
+"sjl-mobil-5";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"mobil";"Čo urobila rodina, aby sa pri jedle znova rozprávala?";"A) Vypli doma internet.
+B) Pri jedle odkladajú mobily do košíka na chodbe.
+C) Predali svoje mobily.
+D) Každý jedáva v inej izbe.";"Pri jedle odkladajú mobily do košíka na chodbe.";"";"V poslednom odseku: „pri jedle mobily odkladáme do košíka na chodbe“.";"";"draft"
+"sjl-mobil-6";"Slovenský jazyk a literatúra";"Významová rovina – Synonymá, antonymá, homonymá";"otvorená";"stredná";"mobil";"Autorka v druhom odseku stavia proti sebe dve slová: mobil môže byť pomocníkom alebo… Vypíš druhé slovo.";"";"pánom";"pán";"Autorka sa pýta, kedy mobil „prestáva byť pomocníkom a začína byť pánom“. Slová pomocník a pán tu majú opačný význam.";"";"draft"
+"sjl-mobil-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"mobil";"Pri akom počte prestala autorka počítať, koľkokrát sa pozrela na mobil? Odpoveď napíš číslom.";"";"40";"";"V treťom odseku: „pri štyridsiatke som prestala počítať“.";"";"draft"
+"sjl-palacinky-1";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"uzavretá";"ľahká";"palacinky";"Aký slohový útvar je ukážka?";"A) návod (opis pracovného postupu)
+B) rozprávanie
+C) úvaha
+D) správa";"návod (opis pracovného postupu)";"";"Text uvádza suroviny a krok za krokom opisuje, ako palacinky pripraviť. Je to návod – opis pracovného postupu.";"";"draft"
+"sjl-palacinky-2";"Slovenský jazyk a literatúra";"Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob";"uzavretá";"stredná";"palacinky";"V akom slovesnom spôsobe sú slovesá vylej, pridaj a vymiešaj?";"A) oznamovací spôsob
+B) rozkazovací spôsob
+C) podmieňovací spôsob
+D) oznamovací spôsob, budúci čas";"rozkazovací spôsob";"";"Návod čitateľa vyzýva, čo má urobiť, preto sú slovesá v rozkazovacom spôsobe.";"";"draft"
+"sjl-palacinky-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"palacinky";"Čo treba urobiť s cestom, keď je hladké a bez hrudiek?";"A) hneď ho vyliať na panvicu
+B) nechať ho 15 minút odpočívať
+C) pridať do neho džem
+D) dať ho na noc do chladničky";"nechať ho 15 minút odpočívať";"";"Tretí krok postupu: „Cesto nechaj 15 minút odpočívať.“";"";"draft"
+"sjl-palacinky-4";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"palacinky";"Prečo sa prvá palacinka často nepodarí?";"A) Cesto je príliš husté.
+B) Panvica ešte nie je dosť zohriata.
+C) V ceste chýba vajce.
+D) V ceste je málo soli.";"Panvica ešte nie je dosť zohriata.";"";"V tipe na konci sa píše: „panvica sa ešte len zohrieva“.";"";"draft"
+"sjl-palacinky-5";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"palacinky";"Kedy treba palacinku obrátiť?";"A) hneď po vliatí cesta
+B) keď sa jej okraje začnú odlupovať
+C) po 15 minútach
+D) keď začne dymiť olej";"keď sa jej okraje začnú odlupovať";"";"Šiesty krok: „Keď sa okraje palacinky začnú odlupovať, palacinku obráť…“";"";"draft"
+"sjl-palacinky-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"palacinky";"Koľko gramov múky treba na 8 palaciniek? Odpoveď napíš číslom.";"";"120";"";"Medzi surovinami je uvedené: 120 g hladkej múky.";"";"draft"
+"sjl-palacinky-7";"Slovenský jazyk a literatúra";"Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor";"otvorená";"stredná";"palacinky";"Vypíš z postupu kuchynskú pomôcku, ktorou vlievaš cesto do panvice. Napíš ju v základnom tvare (v nominatíve).";"";"naberačka";"";"V piatom kroku: „Naberačkou vlej trochu cesta…“ Slovo naberačkou je inštrumentál, základný tvar je naberačka.";"Základný tvar podstatného mena je nominatív jednotného čísla (kto? čo?) – naberačka.";"draft"
 "sjl-v-vybrane-1";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny";"uzavretá";"ľahká";"";"V ktorej vete je chyba v písaní i/y?";"A) Peter je bystrý chlapec a rád sa pýta.
 B) Na stole stála mysa s horúcou polievkou.
 C) Mamka kúpila voňavé mydlo.

@@ -24,6 +24,7 @@ const ICONS = {
   chart: { ios: 'chart.bar.fill', md: 'bar_chart' },
   bolt: { ios: 'bolt.fill', md: 'bolt' },
   bell: { ios: 'bell.fill', md: 'notifications' },
+  flag: { ios: 'flag', md: 'flag' },
 } satisfies Record<string, { ios: SFSymbol; md: AndroidSymbol }>;
 
 export type IconName = keyof typeof ICONS;

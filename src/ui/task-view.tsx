@@ -3,11 +3,12 @@ import { Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-na
 
 import { findText } from '@/content';
 import { answerPraise } from '@/content/praise';
-import type { Task } from '@/content/types';
+import type { Task, TextChart } from '@/content/types';
 import type { CheckResult } from '@/engine/check';
 import type { SessionItem } from '@/engine/session';
 
 import { Chunky, Txt } from './components';
+import { reportTask } from './report';
 import { Icon } from './icon';
 import { radius, roundedFont, space, useColors, useSubjectPalette } from './theme';
 
@@ -24,9 +25,11 @@ interface TaskViewProps {
   revealed?: boolean;
   result?: CheckResult;
   onSubmitEditing?: () => void;
+  /** The "Nahlásiť chybu" link; off during a running mock test. */
+  allowReport?: boolean;
 }
 
-export function TaskView({ item, answer, onChange, revealed, result, onSubmitEditing }: TaskViewProps) {
+export function TaskView({ item, answer, onChange, revealed, result, onSubmitEditing, allowReport = true }: TaskViewProps) {
   const c = useColors();
   const { task } = item;
   return (
@@ -39,11 +42,26 @@ export function TaskView({ item, answer, onChange, revealed, result, onSubmitEdi
         <OpenInput task={task} answer={answer} onChange={onChange} revealed={revealed} result={result} onSubmitEditing={onSubmitEditing} />
       )}
       {revealed && result && <Feedback task={task} result={result} />}
-      {SHOW_TASK_IDS && (
-        <Txt variant="caption" color={c.textFaint} selectable>
-          Kód úlohy: {task.id}
-        </Txt>
-      )}
+      <View style={styles.footer}>
+        {SHOW_TASK_IDS && (
+          <Txt variant="caption" color={c.textFaint} selectable style={{ flex: 1 }}>
+            Kód úlohy: {task.id}
+          </Txt>
+        )}
+        {allowReport && (
+          <Pressable
+            onPress={() => reportTask(task, answer).catch(() => undefined)}
+            accessibilityRole="button"
+            accessibilityLabel="Nahlásiť chybu v úlohe"
+            hitSlop={8}
+            style={({ pressed }) => [styles.report, pressed && { opacity: 0.6 }]}>
+            <Icon name="flag" color={c.textMuted} size={13} />
+            <Txt variant="caption" muted>
+              Nahlásiť chybu
+            </Txt>
+          </Pressable>
+        )}
+      </View>
     </View>
   );
 }
@@ -237,6 +255,7 @@ export function ReadingTextCard({ textId, initiallyOpen = true }: { textId: stri
           ))}
         </View>
       )}
+      {open && text.chart && <BarChart chart={text.chart} />}
       {open &&
         text.notes?.map((note, i) => (
           <Txt key={i} variant="small" muted>
@@ -248,6 +267,33 @@ export function ReadingTextCard({ textId, initiallyOpen = true }: { textId: stri
           {text.source.author}: {text.source.work}
         </Txt>
       )}
+    </View>
+  );
+}
+
+/** Horizontal bars drawn with plain views (no chart library needed). */
+function BarChart({ chart }: { chart: TextChart }) {
+  const c = useColors();
+  const p = useSubjectPalette('sjl');
+  const max = Math.max(...chart.bars.map((b) => b.value));
+  return (
+    <View style={[styles.chart, { borderColor: c.border }]} accessibilityRole="image" accessibilityLabel={chart.title}>
+      <Txt variant="small" style={{ fontWeight: '700' }}>
+        {chart.title}
+      </Txt>
+      {chart.bars.map((bar) => (
+        <View key={bar.label} style={styles.barRow}>
+          <Txt variant="small" style={styles.barLabel}>
+            {bar.label}
+          </Txt>
+          <View style={styles.barTrack}>
+            <View style={[styles.bar, { width: `${(bar.value / max) * 100}%`, backgroundColor: p.main }]} />
+          </View>
+          <Txt variant="small" style={styles.barValue}>
+            {bar.value}
+          </Txt>
+        </View>
+      ))}
     </View>
   );
 }
@@ -273,6 +319,8 @@ function Paragraph({ text }: { text: string }) {
 }
 
 const styles = StyleSheet.create({
+  footer: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: space.sm },
+  report: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingVertical: 4 },
   prompt: { fontSize: 20, lineHeight: 28, fontWeight: '700', fontFamily: roundedFont },
   option: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.md, minHeight: 60, borderRadius: radius.lg },
   bubble: { width: 32, height: 32, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },
@@ -286,4 +334,10 @@ const styles = StyleSheet.create({
   table: { borderWidth: 1, borderRadius: radius.sm, overflow: 'hidden' },
   tableRow: { flexDirection: 'row' },
   tableCell: { flex: 1, paddingHorizontal: 6, paddingVertical: 6, fontSize: 13, lineHeight: 17 },
+  chart: { borderWidth: 1, borderRadius: radius.sm, padding: space.md, gap: space.sm },
+  barRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
+  barLabel: { width: 96, fontSize: 13 },
+  barTrack: { flex: 1, height: 18 },
+  bar: { height: '100%', borderRadius: 4 },
+  barValue: { width: 30, textAlign: 'right', fontWeight: '700', fontVariant: ['tabular-nums'] },
 });

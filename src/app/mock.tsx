@@ -235,6 +235,7 @@ export default function Mock() {
           item={item}
           answer={answers[index] ?? ''}
           onChange={(a) => setAnswers((prev) => prev.map((x, i) => (i === index ? a : x)))}
+          allowReport={false}
         />
       </Screen>
       <View style={[styles.footer, { borderTopColor: c.border, paddingBottom: space.sm + insets.bottom }]}>
