@@ -55,7 +55,7 @@ Test má 30 úloh na 90 minút: 15 otvorených s krátkou číselnou odpoveďou 
 | Geometria a meranie | Pytagorova veta | Generátor |
 | Geometria a meranie | Kruh a kružnica: obvod a obsah | Generátor |
 | Geometria a meranie | Kocka, kváder, hranol: povrch a objem | Generátor |
-| Geometria a meranie | Osová a stredová súmernosť | Ručne |
+| Geometria a meranie | Osová a stredová súmernosť | Generátor + obrázok v štvorcovej sieti |
 | Kombinatorika, pravdepodobnosť, štatistika | Vypisovanie možností, súčinové pravidlo | Generátor |
 | Kombinatorika, pravdepodobnosť, štatistika | Pravdepodobnosť jednoduchých javov | Generátor |
 | Kombinatorika, pravdepodobnosť, štatistika | Aritmetický priemer, modus, medián | Generátor |

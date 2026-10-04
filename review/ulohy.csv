@@ -491,6 +491,56 @@ D) I. kvadrant";"III. kvadrant";"";"Prvá súradnica (x = −5) je záporná, dr
 B) 7 cm
 C) 25 cm
 D) 1 cm";"5 cm";"";"Rozdiel x-ových súradníc je 4, rozdiel y-ových 3. To sú odvesny pravouhlého trojuholníka a vzdialenosť bodov je jeho prepona: √(4² + 3²) = √25 = 5, teda 5 cm.";"Vzdialenosť nie je súčet rozdielov (4 + 3 = 7). Body nespája lomená čiara, ale úsečka – použi Pytagorovu vetu.";"draft"
+"sumernost:open:101";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"otvorená";"stredná";"";"· · · · · · · ·
+· · · · █ · · ·
+· · · · █ █ · ·
+· · · █ █ █ · ·
+─────────────── o
+· · · ░ █ ░ · ·
+· · · · █ █ · ·
+· · · · █ · · ·
+· · · · · · · ·
+
+Koľko štvorčekov treba ešte vyfarbiť, aby bol útvar osovo súmerný podľa vyznačenej osi o?";"";"2";"";"Obraz každého štvorčeka leží na opačnej strane osi o, v rovnakej vzdialenosti od nej. Treba doplniť 2 štvorčeky – v riešení sú vyznačené svetlejšie.";"Vzdialenosť od osi počítaj po štvorčekoch: štvorček tesne pri osi má obraz tesne pri osi na druhej strane.";"draft"
+"sumernost:open:202";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"otvorená";"stredná";"";"· · · · · · · ·
+· · · · · · · ·
+· · · █ █ · · ·
+· · █ █ █ · · ·
+─────────────── o
+· · ░ ░ ░ · · ·
+· · · ░ ░ · · ·
+· · · · · · · ·
+· · · · · · · ·
+
+Koľko štvorčekov treba ešte vyfarbiť, aby bol útvar osovo súmerný podľa vyznačenej osi o?";"";"5";"";"Obraz každého štvorčeka leží na opačnej strane osi o, v rovnakej vzdialenosti od nej. Treba doplniť 5 štvorčekov – v riešení sú vyznačené svetlejšie.";"Vzdialenosť od osi počítaj po štvorčekoch: štvorček tesne pri osi má obraz tesne pri osi na druhej strane.";"draft"
+"sumernost:open:303";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"otvorená";"stredná";"";"Koľko osí súmernosti má rôznostranný trojuholník?";"";"0";"";"Útvar „rôznostranný trojuholník“ má 0 osí súmernosti.";"Uhlopriečky obdĺžnika a rovnobežníka nie sú osi súmernosti – preložením podľa nich sa útvar neprekryje.";"draft"
+"sumernost:mc:404";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"uzavretá";"stredná";"";"· · · · · · ·
+· · · █ · · ·
+· · █ █ █ · ·
+· █ █ · █ █ ·
+· · █ █ █ · ·
+· · · █ · · ·
+· · · · · · ·
+
+Ktoré tvrdenie o útvare v štvorcovej sieti platí?";"A) Je osovo aj stredovo súmerný.
+B) Je osovo súmerný, ale nie je stredovo súmerný.
+C) Nie je osovo ani stredovo súmerný.
+D) Je stredovo súmerný, ale nie je osovo súmerný.";"Je osovo aj stredovo súmerný.";"";"Útvar má 4 osi súmernosti a je stredovo súmerný (po otočení o 180° sa kryje sám so sebou).";"Útvar je stredovo súmerný, ak sa po otočení o 180° okolo stredu kryje sám so sebou. Osovo súmerný je, ak sa kryje po preložení podľa priamky.";"draft"
+"sumernost:mc:505";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"uzavretá";"stredná";"";"· · · · · ·
+· · · █ █ ·
+· · · █ · ·
+· █ █ █ · ·
+· █ · · · ·
+· · · · · ·
+
+Koľko osí súmernosti má útvar vyfarbený v štvorcovej sieti?";"A) 1
+B) 4
+C) 2
+D) 0";"1";"";"Útvar má 1 os súmernosti a nie je stredovo súmerný (po otočení o 180° sa sám so sebou nekryje). Útvar v štvorcovej sieti môže mať os zvislú, vodorovnú alebo na uhlopriečke.";"Over každú os: ak útvar podľa nej preložíš, musí sa presne prekryť.";"draft"
+"sumernost:mc:606";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"uzavretá";"stredná";"";"Ktorý z týchto útvarov je stredovo súmerný?";"A) kosoštvorec, ktorý nie je štvorcom
+B) rovnostranný trojuholník
+C) rovnoramenný trojuholník, ktorý nie je rovnostranný
+D) pravouhlý lichobežník";"kosoštvorec, ktorý nie je štvorcom";"";"Útvar „kosoštvorec, ktorý nie je štvorcom“ sa po otočení o 180° okolo stredu kryje sám so sebou. Stredovo súmerné sú štvorec, obdĺžnik, kosoštvorec, rovnobežník a pravidelný šesťuholník; trojuholník ani lichobežník nie.";"Rovnobežník nemá os súmernosti, ale stredovo súmerný je – stredom je priesečník uhlopriečok.";"draft"
 "sjl-vybrane-slova:open:101";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny";"otvorená";"ľahká";"";"Doplň i, í, y alebo ý: Cez okno fúkal studený v_etor.";"";"i";"vietor";"vietor: Vietor nie je vybrané slovo, píšeme i.";"Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.";"draft"
 "sjl-vybrane-slova:open:202";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny";"otvorená";"ľahká";"";"Doplň i, í, y alebo ý: Starý otec je úplne l_sý.";"";"y";"lysý";"lysý: Lysý je vybrané slovo po l.";"Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.";"draft"
 "sjl-vybrane-slova:open:303";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny";"otvorená";"ľahká";"";"Doplň i, í, y alebo ý: Ako sa naz_va tvoj pes?";"";"ý";"nazýva";"nazýva: Nazývať sa je vybrané slovo po z.";"Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.";"draft"

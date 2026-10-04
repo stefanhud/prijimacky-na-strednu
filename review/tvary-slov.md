@@ -21,6 +21,8 @@ Kód nikdy netvorí tvary slov podľa pravidiel – berie ich len z týchto tabu
 | jednotka | jednotku | jednotky | jednotiek |
 | miesto | miesto | miesta | miest |
 | strana | stranu | strany | strán |
+| stvorcek | štvorček | štvorčeky | štvorčekov |
+| os | os | osi | osí |
 
 ## Predmety vo vrecku (akuzatív: „vložila do vrecka …“, „vytiahne …“)
 

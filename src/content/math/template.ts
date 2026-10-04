@@ -1,5 +1,5 @@
 import { topicArea } from '../topics';
-import type { AnswerKind, Difficulty, Subject, Task, TaskType, TextChart, TextTable } from '../types';
+import type { AnswerKind, Difficulty, GridFigure, Subject, Task, TaskType, TextChart, TextTable } from '../types';
 import { createRng, type Rng } from './rng';
 
 export interface Variant {
@@ -28,6 +28,7 @@ export interface Generated {
   /** Data shown with the task. */
   table?: TextTable;
   chart?: TextChart;
+  grid?: GridFigure;
 }
 
 /** A task generator. Used for math (number templates) and SJL (word-list generators). */
@@ -96,6 +97,7 @@ export function generateTask(template: MathTemplate, type: TaskType, seed: numbe
     templateId: template.id,
     ...(g.table ? { table: g.table } : null),
     ...(g.chart ? { chart: g.chart } : null),
+    ...(g.grid ? { grid: g.grid } : null),
   };
   if (type === 'mc') {
     return { ...base, type: 'mc', options: [g.correct, ...pickDistractors(g.correct, g.distractors)] };

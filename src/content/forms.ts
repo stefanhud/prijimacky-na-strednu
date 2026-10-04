@@ -64,6 +64,10 @@ export const NOUNS = {
   miesto: { one: 'miesto', few: 'miesta', many: 'miest' },
   /** akuzatív: kniha má 1 stranu, 2 strany, 5 strán */
   strana: { one: 'stranu', few: 'strany', many: 'strán' },
+  /** nominatív / akuzatív: 1 štvorček, 2 štvorčeky, 5 štvorčekov */
+  stvorcek: { one: 'štvorček', few: 'štvorčeky', many: 'štvorčekov' },
+  /** akuzatív: má 1 os, 2 osi, 6 osí */
+  os: { one: 'os', few: 'osi', many: 'osí' },
 } satisfies Record<string, CountForms>;
 
 /**

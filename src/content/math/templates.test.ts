@@ -30,9 +30,9 @@ function allTasks(template: MathTemplate): Task[] {
 }
 
 describe('all templates', () => {
-  test('there are 23 templates with 3–6 wording variants each, each on a different topic', () => {
-    assert.equal(MATH_TEMPLATES.length, 23);
-    assert.equal(new Set(MATH_TEMPLATES.map((t) => t.topic)).size, 23);
+  test('there are 24 templates with 3–6 wording variants each, each on a different topic', () => {
+    assert.equal(MATH_TEMPLATES.length, 24);
+    assert.equal(new Set(MATH_TEMPLATES.map((t) => t.topic)).size, 24);
     for (const t of MATH_TEMPLATES) {
       assert.ok(t.variants.length >= 3 && t.variants.length <= 6, `${t.id} has ${t.variants.length} variants`);
     }
@@ -473,6 +473,70 @@ describe('answers re-solved from the prompt and its table or chart', () => {
       } else {
         const [bx, by] = points[1];
         assert.equal(value(task), Math.hypot(bx - x, by - y), `${task.id}: ${prompt}`);
+      }
+    }
+  });
+});
+
+describe('súmernosť: answers re-computed from the drawn grid', () => {
+  // Independent check: normalise a cell set (shift to 0,0, sort) and compare with its transforms.
+  const norm = (cells: [number, number][]) => {
+    const mx = Math.min(...cells.map(([x]) => x));
+    const my = Math.min(...cells.map(([, y]) => y));
+    return cells.map(([x, y]) => `${x - mx}:${y - my}`).sort().join(' ');
+  };
+  const transforms: Record<string, (c: [number, number]) => [number, number]> = {
+    v: ([x, y]) => [-x, y],
+    h: ([x, y]) => [x, -y],
+    d1: ([x, y]) => [y, x],
+    d2: ([x, y]) => [-y, -x],
+    r180: ([x, y]) => [-x, -y],
+  };
+  const has = (cells: [number, number][], t: string) => norm(cells) === norm(cells.map(transforms[t]));
+  // A polygon's textbook facts, written independently of the vertex computation.
+  const AXES: Record<string, number> = {
+    štvorec: 4,
+    'obdĺžnik, ktorý nie je štvorcom': 2,
+    'kosoštvorec, ktorý nie je štvorcom': 2,
+    'rovnobežník, ktorý nie je obdĺžnikom ani kosoštvorcom': 0,
+    'rovnoramenný lichobežník': 1,
+    'pravouhlý lichobežník': 0,
+    'rovnostranný trojuholník': 3,
+    'rovnoramenný trojuholník, ktorý nie je rovnostranný': 1,
+    'rôznostranný trojuholník': 0,
+    'pravidelný šesťuholník': 6,
+  };
+  const CENTRAL = ['štvorec', 'obdĺžnik, ktorý nie je štvorcom', 'kosoštvorec, ktorý nie je štvorcom', 'rovnobežník, ktorý nie je obdĺžnikom ani kosoštvorcom', 'pravidelný šesťuholník'];
+
+  test('every task', () => {
+    for (const task of allTasks(byId('sumernost'))) {
+      const g = task.grid;
+      if (/vyfarbiť/.test(task.prompt)) {
+        assert.ok(g && g.solution, task.id);
+        const image = ([x, y]: [number, number]): [number, number] =>
+          g.center ? [2 * g.center[0] - 1 - x, 2 * g.center[1] - 1 - y] : g.axis!.dir === 'v' ? [2 * g.axis!.at - 1 - x, y] : [x, 2 * g.axis!.at - 1 - y];
+        const all = [...g.cells, ...g.solution];
+        const keys = new Set(all.map(([x, y]) => `${x},${y}`));
+        assert.ok(all.every((c) => keys.has(image(c).join(','))), `${task.id}: completed figure is not symmetric`);
+        assert.ok(g.solution.every((c) => !g.cells.some((d) => d[0] === c[0] && d[1] === c[1])), task.id);
+        // Nothing extra was added: every added cell is the image of a drawn one.
+        assert.ok(g.solution.every((c) => g.cells.some((d) => image(d).join(',') === c.join(','))), task.id);
+        assert.equal(value(task), g.solution.length, task.id);
+        for (const [x, y] of all) assert.ok(x >= 0 && y >= 0 && x < g.cols && y < g.rows, `${task.id}: outside the grid`);
+      } else if (g) {
+        const axes = ['v', 'h', 'd1', 'd2'].filter((t) => has(g.cells, t)).length;
+        const central = has(g.cells, 'r180');
+        if (/Koľko osí/.test(task.prompt)) assert.equal(value(task), axes, task.id);
+        else {
+          const expected = axes && central ? 'aj stredovo' : axes ? 'ale nie je stredovo' : central ? 'ale nie je osovo' : 'ani';
+          assert.ok(task.correct.includes(expected), `${task.id}: ${task.correct}`);
+        }
+      } else if (/stredovo súmerný\?$/.test(task.prompt)) {
+        assert.ok(CENTRAL.includes(task.correct), task.id);
+        for (const o of (task as { options: string[] }).options.filter((o) => o !== task.correct)) assert.ok(!CENTRAL.includes(o), o);
+      } else {
+        const name = /má (.+)\?$/.exec(task.prompt)![1];
+        assert.equal(value(task), AXES[name], task.id);
       }
     }
   });

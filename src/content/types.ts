@@ -31,6 +31,8 @@ interface TaskBase {
   /** A table or bar chart shown with the task (e.g. math: reading data from a chart). */
   table?: TextTable;
   chart?: TextChart;
+  /** A figure on a square grid (math: súmernosť). */
+  grid?: GridFigure;
   reviewStatus: ReviewStatus;
   /** Set on generated tasks: the template that produced the task. */
   templateId?: string;
@@ -64,6 +66,25 @@ export type TextGenre = 'umelecky' | 'vecny' | 'nesuvisly';
 export interface TextTable {
   header: string[];
   rows: string[][];
+}
+
+/** A cell of a square grid: [column, row], counted from 0 at the top left. */
+export type GridCell = [number, number];
+
+/**
+ * A figure drawn on a square grid. A cell [x, y] covers the square from grid point [x, y] to
+ * [x + 1, y + 1]; axes and centres lie on grid lines and grid points.
+ */
+export interface GridFigure {
+  cols: number;
+  rows: number;
+  cells: GridCell[];
+  /** Axis of symmetry on a grid line: vertical at x = at, or horizontal at y = at. */
+  axis?: { dir: 'v' | 'h'; at: number };
+  /** Centre of a point reflection, a grid point [x, y] (marked S). */
+  center?: [number, number];
+  /** Cells shown only with the solution (the part the student had to add). */
+  solution?: GridCell[];
 }
 
 /** Nesúvislý text: a horizontal bar chart. */
