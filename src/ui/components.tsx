@@ -5,7 +5,6 @@ import {
   StyleSheet,
   Text,
   View,
-  type PressableProps,
   type ScrollViewProps,
   type StyleProp,
   type TextProps,
@@ -13,9 +12,10 @@ import {
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { radius, space, useColors } from './theme';
+import { tap } from './haptics';
+import { EDGE, radius, roundedFont, space, useColors } from './theme';
 
-type TextVariant = 'title' | 'heading' | 'body' | 'bodyStrong' | 'small' | 'caption';
+type TextVariant = 'display' | 'title' | 'heading' | 'body' | 'bodyStrong' | 'small' | 'caption';
 
 export function Txt({
   variant = 'body',
@@ -42,7 +42,7 @@ export function Screen({
       ref={ref}
       style={{ flex: 1, backgroundColor: c.background }}
       contentContainerStyle={[
-        { padding: space.lg, paddingBottom: space.lg + insets.bottom, gap: space.md },
+        { padding: space.lg, paddingBottom: space.xl + insets.bottom, gap: space.md },
         contentContainerStyle,
       ]}
       keyboardShouldPersistTaps="handled"
@@ -53,6 +53,113 @@ export function Screen({
   );
 }
 
+/**
+ * The app's signature element: a block with a darker bottom edge that sinks when pressed.
+ * Used for buttons, subject tiles, answer options and list rows.
+ */
+export function Chunky({
+  children,
+  onPress,
+  fill,
+  edge,
+  border,
+  disabled,
+  style,
+  accessibilityLabel,
+  accessibilityRole = 'button',
+  accessibilityState,
+  haptic = true,
+}: {
+  children: ReactNode;
+  onPress?: () => void;
+  fill: string;
+  edge: string;
+  /** Optional outline in the same weight as the edge (white cards). */
+  border?: string;
+  disabled?: boolean;
+  style?: StyleProp<ViewStyle>;
+  accessibilityLabel?: string;
+  accessibilityRole?: 'button' | 'radio';
+  accessibilityState?: { checked?: boolean; disabled?: boolean; selected?: boolean };
+  haptic?: boolean;
+}) {
+  const base: ViewStyle = {
+    backgroundColor: fill,
+    borderRadius: radius.lg,
+    borderBottomColor: edge,
+    ...(border ? { borderColor: border, borderWidth: 2, borderBottomColor: edge } : null),
+  };
+  if (!onPress) {
+    return <View style={[base, { borderBottomWidth: EDGE }, style]}>{children}</View>;
+  }
+  return (
+    <Pressable
+      onPress={() => {
+        if (haptic) tap();
+        onPress();
+      }}
+      disabled={disabled}
+      accessibilityRole={accessibilityRole}
+      accessibilityLabel={accessibilityLabel}
+      accessibilityState={{ disabled: !!disabled, ...accessibilityState }}
+      style={({ pressed }) => [
+        base,
+        { borderBottomWidth: pressed ? (border ? 2 : 0) : EDGE, marginTop: pressed ? EDGE - (border ? 2 : 0) : 0 },
+        disabled && { opacity: 0.45 },
+        style,
+      ]}>
+      {children}
+    </Pressable>
+  );
+}
+
+export function Button({
+  title,
+  onPress,
+  kind = 'primary',
+  fill,
+  edge,
+  disabled,
+  icon,
+  style,
+}: {
+  title: string;
+  onPress: () => void;
+  kind?: 'primary' | 'secondary' | 'ghost';
+  /** Primary colours (usually the subject palette). */
+  fill?: string;
+  edge?: string;
+  disabled?: boolean;
+  icon?: ReactNode;
+  style?: StyleProp<ViewStyle>;
+}) {
+  const c = useColors();
+  if (kind === 'ghost') {
+    return (
+      <Pressable onPress={onPress} accessibilityRole="button" style={({ pressed }) => [styles.ghost, pressed && { opacity: 0.6 }, style]}>
+        <Text style={[styles.buttonText, { color: fill ?? c.textMuted }]}>{title}</Text>
+      </Pressable>
+    );
+  }
+  const primary = kind === 'primary';
+  return (
+    <Chunky
+      onPress={onPress}
+      disabled={disabled}
+      fill={primary ? (fill ?? c.text) : c.surface}
+      edge={primary ? (edge ?? c.textMuted) : c.borderStrong}
+      border={primary ? undefined : c.border}
+      accessibilityLabel={title}
+      style={[{ borderRadius: radius.md }, style]}>
+      <View style={styles.buttonInner}>
+        {icon}
+        <Text style={[styles.buttonText, { color: primary ? c.onColor : c.text }]}>{title}</Text>
+      </View>
+    </Chunky>
+  );
+}
+
+/** White card. With onPress it becomes a chunky, pressable row. */
 export function Card({
   children,
   onPress,
@@ -65,68 +172,29 @@ export function Card({
   accessibilityLabel?: string;
 }) {
   const c = useColors();
-  const base = [styles.card, { backgroundColor: c.surface, borderColor: c.border }, style];
-  if (!onPress) return <View style={base}>{children}</View>;
-  return (
-    <Pressable
-      onPress={onPress}
-      accessibilityRole="button"
-      accessibilityLabel={accessibilityLabel}
-      style={({ pressed }) => [base, pressed && { opacity: 0.7 }]}>
-      {children}
-    </Pressable>
-  );
+  if (onPress) {
+    return (
+      <Chunky onPress={onPress} fill={c.surface} edge={c.border} border={c.border} accessibilityLabel={accessibilityLabel} style={[styles.card, style]}>
+        {children}
+      </Chunky>
+    );
+  }
+  return <View style={[styles.card, { backgroundColor: c.surface, borderColor: c.border, borderWidth: 2 }, style]}>{children}</View>;
 }
 
-export function Button({
-  title,
-  onPress,
-  kind = 'primary',
-  color,
-  disabled,
-  style,
-  ...rest
-}: Omit<PressableProps, 'style' | 'children'> & {
-  title: string;
-  kind?: 'primary' | 'secondary' | 'ghost';
-  /** Accent colour for the primary button (e.g. the subject colour). */
-  color?: string;
-  style?: StyleProp<ViewStyle>;
-}) {
-  const c = useColors();
-  const accent = color ?? c.primary;
-  const look =
-    kind === 'primary'
-      ? { backgroundColor: accent, borderColor: accent }
-      : kind === 'secondary'
-        ? { backgroundColor: c.surface, borderColor: c.border }
-        : { backgroundColor: 'transparent', borderColor: 'transparent' };
-  const textColor = kind === 'primary' ? c.onPrimary : kind === 'secondary' ? c.text : accent;
-  return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityState={{ disabled: !!disabled }}
-      disabled={disabled}
-      onPress={onPress}
-      style={({ pressed }) => [styles.button, look, (pressed || disabled) && { opacity: disabled ? 0.4 : 0.75 }, style]}
-      {...rest}>
-      <Text style={[styles.buttonText, { color: textColor }]}>{title}</Text>
-    </Pressable>
-  );
-}
-
-export function ProgressBar({ value, color }: { value: number; color?: string }) {
+export function ProgressBar({ value, color, track, height = 12 }: { value: number; color: string; track?: string; height?: number }) {
   const c = useColors();
   return (
-    <View style={[styles.track, { backgroundColor: c.surfaceMuted }]}>
-      <View style={[styles.fill, { width: `${Math.max(0, Math.min(1, value)) * 100}%`, backgroundColor: color ?? c.primary }]} />
+    <View style={{ height, borderRadius: height, backgroundColor: track ?? c.surfaceMuted, overflow: 'hidden' }}>
+      <View style={{ width: `${Math.max(0, Math.min(1, value)) * 100}%`, height: '100%', borderRadius: height, backgroundColor: color }} />
     </View>
   );
 }
 
-export function Pill({ label, color, background }: { label: string; color: string; background: string }) {
+export function Pill({ label, color, background, icon }: { label: string; color: string; background: string; icon?: ReactNode }) {
   return (
     <View style={[styles.pill, { backgroundColor: background }]}>
+      {icon}
       <Text style={[styles.pillText, { color }]}>{label}</Text>
     </View>
   );
@@ -134,7 +202,7 @@ export function Pill({ label, color, background }: { label: string; color: strin
 
 export function SectionTitle({ children }: { children: ReactNode }) {
   return (
-    <Txt variant="small" muted style={styles.sectionTitle}>
+    <Txt variant="heading" style={{ marginTop: space.md }}>
       {children}
     </Txt>
   );
@@ -145,31 +213,18 @@ export function Row({ children, style }: { children: ReactNode; style?: StylePro
 }
 
 const styles = StyleSheet.create({
-  title: { fontSize: 28, lineHeight: 34, fontWeight: '700' },
-  heading: { fontSize: 19, lineHeight: 25, fontWeight: '700' },
+  display: { fontSize: 44, lineHeight: 50, fontWeight: '800', fontFamily: roundedFont },
+  title: { fontSize: 30, lineHeight: 36, fontWeight: '800', fontFamily: roundedFont },
+  heading: { fontSize: 20, lineHeight: 26, fontWeight: '700', fontFamily: roundedFont },
   body: { fontSize: 17, lineHeight: 25 },
   bodyStrong: { fontSize: 17, lineHeight: 25, fontWeight: '600' },
   small: { fontSize: 15, lineHeight: 21 },
   caption: { fontSize: 12, lineHeight: 16 },
-  card: {
-    borderRadius: radius.lg,
-    borderWidth: StyleSheet.hairlineWidth,
-    padding: space.lg,
-    gap: space.sm,
-  },
-  button: {
-    minHeight: 50,
-    borderRadius: radius.md,
-    borderWidth: 1,
-    paddingHorizontal: space.lg,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  buttonText: { fontSize: 17, fontWeight: '600' },
-  track: { height: 8, borderRadius: radius.pill, overflow: 'hidden' },
-  fill: { height: '100%', borderRadius: radius.pill },
-  pill: { paddingHorizontal: space.sm, paddingVertical: 2, borderRadius: radius.pill, alignSelf: 'flex-start' },
-  pillText: { fontSize: 13, fontWeight: '600' },
-  sectionTitle: { textTransform: 'uppercase', letterSpacing: 0.6, marginTop: space.md, fontWeight: '600' },
+  card: { borderRadius: radius.lg, padding: space.lg, gap: space.sm },
+  buttonInner: { minHeight: 52, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: space.sm, paddingHorizontal: space.lg },
+  buttonText: { fontSize: 17, fontWeight: '700', fontFamily: roundedFont },
+  ghost: { minHeight: 44, alignItems: 'center', justifyContent: 'center' },
+  pill: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: space.md, paddingVertical: 5, borderRadius: radius.pill, alignSelf: 'flex-start' },
+  pillText: { fontSize: 14, fontWeight: '700', fontFamily: roundedFont },
   row: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
 });

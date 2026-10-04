@@ -3,8 +3,17 @@ import { describe, test } from 'node:test';
 
 import { topicsWithContent } from '../content';
 import { createRng } from '../content/math/rng';
-import { DRILL_LENGTH, mathMockTest, textDrill, topicDrill } from './session';
-import { applyAnswers, applyMock, emptyProgress, parseProgress, successRate } from '../storage/progress-model';
+import { DRILL_LENGTH, mathMockTest, mistakesDrill, textDrill, topicDrill } from './session';
+import {
+  answeredToday,
+  applyAnswers,
+  applyMock,
+  dayKey,
+  emptyProgress,
+  parseProgress,
+  streak,
+  successRate,
+} from '../storage/progress-model';
 
 const seeded = (seed: number) => createRng(seed).next;
 
@@ -65,9 +74,9 @@ describe('progress', () => {
   test('counts attempts and correct answers per topic', () => {
     let p = emptyProgress();
     p = applyAnswers(p, [
-      { subject: 'math', topic: 'percenta', correct: true },
-      { subject: 'math', topic: 'percenta', correct: false },
-      { subject: 'sjl', topic: 'explicitne', correct: true },
+      { subject: 'math', topic: 'percenta', taskId: 'a', correct: true },
+      { subject: 'math', topic: 'percenta', taskId: 'b', correct: false },
+      { subject: 'sjl', topic: 'explicitne', taskId: 'c', correct: true },
     ]);
     assert.deepEqual(p.topics['math/percenta'], { attempts: 2, correct: 1 });
     assert.equal(successRate(p.topics['math/percenta']), 50);
@@ -81,9 +90,67 @@ describe('progress', () => {
     assert.equal(p.mocks.length, 50);
     assert.equal(p.mocks[0].finishedAt, '59');
   });
-  test('corrupt or old data starts over', () => {
+  test('corrupt or unknown data starts over', () => {
     assert.deepEqual(parseProgress('{"oops"'), emptyProgress());
-    assert.deepEqual(parseProgress('{"version":0}'), emptyProgress());
+    assert.deepEqual(parseProgress('{"version":0,"topics":{},"mocks":[]}'), emptyProgress());
     assert.deepEqual(parseProgress(null), emptyProgress());
+  });
+  test('version 1 data is upgraded and keeps topics and mocks', () => {
+    const v1 = { version: 1, topics: { 'math/pomer': { attempts: 3, correct: 2 } }, mocks: [] };
+    const p = parseProgress(JSON.stringify(v1));
+    assert.equal(p.version, 2);
+    assert.deepEqual(p.topics, v1.topics);
+    assert.deepEqual(p.mistakes, []);
+    assert.equal(p.profile.dailyGoal, 10);
+  });
+  test('round trip through JSON', () => {
+    const p = applyAnswers(emptyProgress(), [{ subject: 'math', topic: 'pomer', taskId: 'pomer:mc:1', correct: false }]);
+    assert.deepEqual(parseProgress(JSON.stringify(p)), p);
+  });
+});
+
+describe('streak, daily goal and mistakes', () => {
+  const answer = (taskId: string, correct: boolean) => ({ subject: 'math' as const, topic: 'pomer', taskId, correct });
+  const at = (y: number, m: number, d: number) => new Date(y, m - 1, d, 15, 0);
+
+  test('counts answers per local day', () => {
+    let p = applyAnswers(emptyProgress(), [answer('x', true), answer('y', false)], at(2026, 10, 4));
+    p = applyAnswers(p, [answer('z', true)], at(2026, 10, 4));
+    assert.equal(answeredToday(p, at(2026, 10, 4)), 3);
+    assert.equal(answeredToday(p, at(2026, 10, 5)), 0);
+    assert.equal(dayKey(at(2026, 1, 9)), '2026-01-09');
+  });
+
+  test('streak counts consecutive days and survives until the end of the next day', () => {
+    let p = emptyProgress();
+    for (const d of [1, 2, 3]) p = applyAnswers(p, [answer('x', true)], at(2026, 10, d));
+    assert.equal(streak(p, at(2026, 10, 3)), 3);
+    assert.equal(streak(p, at(2026, 10, 4)), 3, 'not practised yet today – yesterday still counts');
+    assert.equal(streak(p, at(2026, 10, 5)), 0, 'a whole day missed');
+    p = applyAnswers(p, [answer('x', true)], at(2026, 10, 5));
+    assert.equal(streak(p, at(2026, 10, 5)), 1);
+  });
+
+  test('streak crosses month boundaries', () => {
+    let p = emptyProgress();
+    for (const date of [at(2026, 9, 30), at(2026, 10, 1)]) p = applyAnswers(p, [answer('x', true)], date);
+    assert.equal(streak(p, at(2026, 10, 1)), 2);
+  });
+
+  test('wrong answers go to the front of Moje chyby, a correct answer removes them', () => {
+    let p = applyAnswers(emptyProgress(), [answer('a', false), answer('b', false)]);
+    assert.deepEqual(p.mistakes, ['b', 'a']);
+    p = applyAnswers(p, [answer('a', false)]);
+    assert.deepEqual(p.mistakes, ['a', 'b'], 'no duplicates, newest first');
+    p = applyAnswers(p, [answer('a', true)]);
+    assert.deepEqual(p.mistakes, ['b']);
+  });
+
+  test('mistakes drill rebuilds generated tasks and skips unknown ids', () => {
+    const items = mistakesDrill(['pomer:mc:404', 'neexistuje', 'm-ukazka-3'], seeded(1));
+    assert.deepEqual(
+      items.map((i) => i.task.id),
+      ['pomer:mc:404', 'm-ukazka-3'],
+    );
   });
 });

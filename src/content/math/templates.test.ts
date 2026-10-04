@@ -106,7 +106,7 @@ describe('answers re-solved from the prompt', () => {
 
   test('rovnica', () => {
     for (const task of allTasks(byId('rovnica'))) {
-      const eq = /(?:rovnic[ue]|platí) (.+?)[.?]$/.exec(task.prompt)?.[1];
+      const eq = /(?:rovnic[ue]|platí) (.+?)[.?]$/.exec(task.prompt.replace(/\u00a0/g, ' '))?.[1];
       assert.ok(eq, task.id);
       const [lhs, rhs] = eq!.split(' = ').map(toJs);
       const x = value(task);

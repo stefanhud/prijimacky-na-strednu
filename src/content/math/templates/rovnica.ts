@@ -1,4 +1,4 @@
-import { fill, fmtNum, MINUS } from '../../format';
+import { fill, fmtNum, MINUS, NBSP } from '../../format';
 import type { Difficulty } from '../../types';
 import { retry, variantsFor, type MathTemplate, type Variant } from '../template';
 
@@ -137,7 +137,8 @@ export const rovnica: MathTemplate = {
     const variant = rng.pick(variantsFor(VARIANTS, type));
     const fallbacks = [eq.x + 1, eq.x - 1, eq.x + 2, eq.x - 2, -eq.x];
     return {
-      prompt: fill(variant.text, { eq: eq.text }),
+      // Non-breaking spaces keep the equation on one line in the app.
+      prompt: fill(variant.text, { eq: eq.text.replace(/ /g, NBSP) }),
       correct: fmtNum(eq.x),
       distractors: [...eq.mistakes.filter(isWhole), ...fallbacks].map((v) => fmtNum(v)),
       explanation: `${eq.steps}${eq.steps.endsWith(`x = ${fmtNum(eq.x)}.`) ? '' : ` Riešenie: x = ${fmtNum(eq.x)}.`}`,

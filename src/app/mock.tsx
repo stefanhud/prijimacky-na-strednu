@@ -1,9 +1,11 @@
 import { router, Stack, useLocalSearchParams, useNavigation } from 'expo-router';
-import { usePreventRemove } from 'expo-router/react-navigation';
+import { useHeaderHeight, usePreventRemove } from 'expo-router/react-navigation';
 import { useEffect, useRef, useState, type RefObject } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { NOUNS, withCount } from '@/content/forms';
+import { resultPraise } from '@/content/praise';
 import { findTopic, SUBJECT_TITLES } from '@/content/topics';
 import type { Subject } from '@/content/types';
 import { checkAnswer, type CheckResult } from '@/engine/check';
@@ -11,8 +13,10 @@ import { mockTest, MOCK_FORMAT, type SessionItem } from '@/engine/session';
 import { recordMock } from '@/storage/progress';
 import { Button, Card, ProgressBar, Row, Screen, SectionTitle, Txt } from '@/ui/components';
 import { confirm, notify } from '@/ui/confirm';
+import { answerFeedback, tap } from '@/ui/haptics';
+import { Icon } from '@/ui/icon';
 import { TaskView } from '@/ui/task-view';
-import { radius, space, subjectColors, useColors } from '@/ui/theme';
+import { radius, roundedFont, space, useColors, useSubjectPalette } from '@/ui/theme';
 
 type Phase = 'intro' | 'running' | 'done';
 
@@ -29,7 +33,9 @@ export default function Mock() {
   const subject: Subject = params.subject === 'sjl' ? 'sjl' : 'math';
   const format = MOCK_FORMAT[subject];
   const c = useColors();
-  const { accent, soft } = subjectColors(c, subject);
+  const p = useSubjectPalette(subject);
+  const insets = useSafeAreaInsets();
+  const headerHeight = useHeaderHeight();
   const navigation = useNavigation();
   const scroll = useRef<ScrollView>(null);
 
@@ -41,6 +47,7 @@ export default function Mock() {
   const [now, setNow] = useState(Date.now());
   const [results, setResults] = useState<CheckResult[]>([]);
   const [finishedAt, setFinishedAt] = useState(0);
+  const [showGrid, setShowGrid] = useState(false);
 
   const endAt = startedAt + format.minutes * 60_000;
   const answeredCount = answers.filter((a) => a?.trim()).length;
@@ -53,27 +60,40 @@ export default function Mock() {
     setStartedAt(Date.now());
     setNow(Date.now());
     setResults([]);
+    setShowGrid(false);
     setPhase('running');
   };
 
   const submit = (timeUp: boolean) => {
     const checked = items.map((item, i) => checkAnswer(item.task, answers[i] ?? ''));
     const end = Math.min(Date.now(), endAt);
+    const score = checked.filter((r) => r.correct).length;
     setResults(checked);
     setFinishedAt(end);
     setPhase('done');
+    answerFeedback(score / items.length >= 0.5);
     scroll.current?.scrollTo({ y: 0, animated: false });
     recordMock(
       {
         subject,
         finishedAt: new Date(end).toISOString(),
-        score: checked.filter((r) => r.correct).length,
+        score,
         total: items.length,
         durationSec: Math.round((end - startedAt) / 1000),
       },
-      items.map((item, i) => ({ subject, topic: item.task.topic, correct: checked[i].correct })),
+      items.map((item, i) => ({ subject, topic: item.task.topic, taskId: item.task.id, correct: checked[i].correct })),
     ).catch(() => undefined);
     if (timeUp) notify('Čas vypršal', 'Test sa automaticky odovzdal. Pozri si svoj výsledok.');
+  };
+
+  const confirmSubmit = () => {
+    const missing = items.length - answeredCount;
+    const message = missing
+      ? `Nezodpovedané úlohy: ${missing}. Po odovzdaní ich už nemôžeš doplniť.`
+      : 'Po odovzdaní už odpovede nemôžeš meniť.';
+    confirm('Odovzdať test?', message, 'Odovzdať').then((ok) => {
+      if (ok) submit(false);
+    });
   };
 
   // The clock is based on timestamps, so it stays right even if the phone was locked.
@@ -94,105 +114,151 @@ export default function Mock() {
     });
   });
 
-  const title = `Cvičný test – ${SUBJECT_TITLES[subject].toLowerCase()}`;
-
   if (phase === 'intro') {
     return (
-      <Screen>
+      <Screen contentContainerStyle={{ gap: space.lg }}>
         <Stack.Screen options={{ title: 'Cvičný test' }} />
-        <Txt variant="title">{title}</Txt>
+        <View style={[styles.hero, { backgroundColor: p.main, borderBottomColor: p.edge }]}>
+          <Icon name="test" color={c.onColor} size={30} />
+          <Txt variant="title" color={c.onColor}>
+            {SUBJECT_TITLES[subject]}
+          </Txt>
+          <Txt color={p.onMainMuted}>Cvičný test v rovnakom formáte ako Testovanie 9.</Txt>
+        </View>
         <Card>
-          <Txt>• {format.summary}</Txt>
-          <Txt>• čas: {withCount(format.minutes, NOUNS.minuta)}</Txt>
-          <Txt>• za každú správnu odpoveď 1 bod</Txt>
-          {subject === 'math' && <Txt>• môžeš použiť kalkulačku (nie takú, ktorá rieši rovnice) a prehľad vzorcov</Txt>}
-          <Txt>• medzi úlohami sa môžeš voľne presúvať</Txt>
-          <Txt>• výsledok a riešenia uvidíš až po odovzdaní testu</Txt>
+          <Rule icon="test" text={format.summary} />
+          <Rule icon="timer" text={`Čas: ${withCount(format.minutes, NOUNS.minuta)}`} />
+          <Rule icon="star" text="Za každú správnu odpoveď 1 bod" />
+          {subject === 'math' && <Rule icon="formulas" text="Môžeš použiť kalkulačku (nie takú, ktorá rieši rovnice) a prehľad vzorcov" />}
+          <Rule icon="sparkles" text="Výsledok a riešenia uvidíš až po odovzdaní" />
         </Card>
-        <Txt variant="small" muted>
+        <Txt variant="caption" muted style={{ textAlign: 'center' }}>
           Úlohy sú pôvodné a len napodobňujú formát Testovania 9. Nejde o testy NIVaM.
         </Txt>
-        <Button title="Začať test" color={accent} onPress={start} />
+        <Button title="Začať test" fill={p.main} edge={p.edge} onPress={start} />
       </Screen>
     );
   }
 
   if (phase === 'done') {
-    return <Results items={items} answers={answers} results={results} durationMs={finishedAt - startedAt} subject={subject} onRestart={start} scroll={scroll} />;
+    return (
+      <Results
+        items={items}
+        answers={answers}
+        results={results}
+        durationMs={finishedAt - startedAt}
+        subject={subject}
+        onRestart={start}
+        scroll={scroll}
+      />
+    );
   }
 
   const item = items[index];
   const remaining = endAt - now;
   const lowTime = remaining < 5 * 60_000;
+  const isLast = index === items.length - 1;
 
   return (
-    <View style={{ flex: 1, backgroundColor: c.background }}>
+    <KeyboardAvoidingView
+      style={{ flex: 1, backgroundColor: c.background }}
+      behavior={Platform.OS === 'ios' ? 'padding' : undefined}
+      keyboardVerticalOffset={headerHeight}>
       <Stack.Screen
         options={{
-          title: `Úloha ${index + 1} / ${items.length}`,
+          title: `Úloha ${index + 1} z ${items.length}`,
           headerRight: () =>
             subject === 'math' ? (
-              <Pressable onPress={() => router.push('/formulas')} accessibilityRole="button" hitSlop={8} style={{ paddingHorizontal: 8 }}>
-                <Text style={{ color: accent, fontSize: 17 }}>Vzorce</Text>
+              <Pressable
+                onPress={() => router.push('/formulas')}
+                accessibilityRole="button"
+                accessibilityLabel="Prehľad vzorcov"
+                hitSlop={8}
+                style={{ paddingHorizontal: 8 }}>
+                <Icon name="formulas" color={p.main} size={22} />
               </Pressable>
             ) : null,
         }}
       />
-      <View style={[styles.timerBar, { backgroundColor: lowTime ? c.warningSoft : c.surfaceMuted }]}>
-        <Txt variant="bodyStrong" color={lowTime ? c.warning : c.text} style={{ fontVariant: ['tabular-nums'] }}>
-          ⏱ {formatTime(remaining)}
-        </Txt>
-        <Txt variant="small" muted>
-          Zodpovedané: {answeredCount} / {items.length}
-        </Txt>
+      <View style={styles.statusBar}>
+        <View style={[styles.pill, { backgroundColor: lowTime ? c.amberSoft : c.surface, borderColor: lowTime ? c.amber : c.border }]}>
+          <Icon name="timer" color={lowTime ? c.amber : c.textMuted} size={16} />
+          <Text style={[styles.pillText, { color: lowTime ? c.amberText : c.text }]}>{formatTime(remaining)}</Text>
+        </View>
+        <Pressable
+          onPress={() => {
+            tap();
+            setShowGrid(!showGrid);
+          }}
+          accessibilityRole="button"
+          accessibilityState={{ expanded: showGrid }}
+          style={[styles.pill, { backgroundColor: c.surface, borderColor: c.border }]}>
+          <Text style={[styles.pillText, { color: c.text }]}>
+            {answeredCount}/{items.length}
+          </Text>
+          <Txt variant="caption" muted>
+            {showGrid ? 'skryť' : 'prehľad'}
+          </Txt>
+        </Pressable>
       </View>
-      <Screen ref={scroll}>
-        <TaskView
-          key={item.task.id}
-          item={item}
-          answer={answers[index] ?? ''}
-          onChange={(a) => setAnswers((prev) => prev.map((x, i) => (i === index ? a : x)))}
-          accent={accent}
-        />
-        <Row style={{ gap: space.md }}>
-          <Button title="‹ Predošlá" kind="secondary" disabled={index === 0} onPress={() => setIndex(index - 1)} style={{ flex: 1 }} />
-          <Button title="Ďalšia ›" kind="secondary" disabled={index === items.length - 1} onPress={() => setIndex(index + 1)} style={{ flex: 1 }} />
-        </Row>
-
-        <SectionTitle>Prehľad úloh</SectionTitle>
-        <View style={styles.grid}>
+      {showGrid && (
+        <View style={[styles.grid, { borderBottomColor: c.border }]}>
           {items.map((it, i) => {
             const answered = !!answers[i]?.trim();
             const current = i === index;
             return (
               <Pressable
                 key={it.task.id}
-                onPress={() => setIndex(i)}
+                onPress={() => {
+                  setIndex(i);
+                  setShowGrid(false);
+                }}
                 accessibilityRole="button"
                 accessibilityLabel={`Úloha ${i + 1}${answered ? ', zodpovedaná' : ''}`}
                 style={[
                   styles.chip,
-                  { backgroundColor: answered ? soft : c.surface, borderColor: current ? accent : c.border, borderWidth: current ? 2 : 1 },
+                  {
+                    backgroundColor: answered ? p.main : c.surface,
+                    borderColor: current || answered ? p.edge : c.border,
+                    borderWidth: current ? 3 : 2,
+                  },
                 ]}>
-                <Text style={{ color: c.text, fontWeight: current ? '700' : '500' }}>{i + 1}</Text>
+                <Text style={{ color: answered ? c.onColor : c.text, fontWeight: '700', fontFamily: roundedFont }}>{i + 1}</Text>
               </Pressable>
             );
           })}
         </View>
-
-        <Button
-          title="Odovzdať test"
-          color={accent}
-          onPress={() => {
-            const missing = items.length - answeredCount;
-            const message = missing ? `Nezodpovedané úlohy: ${missing}. Po odovzdaní ich už nemôžeš doplniť.` : 'Po odovzdaní už odpovede nemôžeš meniť.';
-            confirm('Odovzdať test?', message, 'Odovzdať').then((ok) => {
-              if (ok) submit(false);
-            });
-          }}
+      )}
+      <Screen ref={scroll} automaticallyAdjustKeyboardInsets={false}>
+        <TaskView
+          key={item.task.id}
+          item={item}
+          answer={answers[index] ?? ''}
+          onChange={(a) => setAnswers((prev) => prev.map((x, i) => (i === index ? a : x)))}
         />
       </Screen>
-    </View>
+      <View style={[styles.footer, { borderTopColor: c.border, paddingBottom: space.sm + insets.bottom }]}>
+        <Row style={{ gap: space.sm }}>
+          <Button title="‹" kind="secondary" disabled={index === 0} onPress={() => setIndex(index - 1)} style={{ width: 56 }} />
+          {isLast ? (
+            <Button title="Odovzdať test" fill={c.success} edge={c.successEdge} style={{ flex: 1 }} onPress={confirmSubmit} />
+          ) : (
+            <Button title="Ďalšia úloha" fill={p.main} edge={p.edge} onPress={() => setIndex(index + 1)} style={{ flex: 1 }} />
+          )}
+        </Row>
+        {!isLast && <Button title="Odovzdať test" kind="ghost" fill={c.textMuted} onPress={confirmSubmit} />}
+      </View>
+    </KeyboardAvoidingView>
+  );
+}
+
+function Rule({ icon, text }: { icon: 'test' | 'timer' | 'star' | 'formulas' | 'sparkles'; text: string }) {
+  const c = useColors();
+  return (
+    <Row style={{ alignItems: 'flex-start', gap: space.md }}>
+      <Icon name={icon} color={c.textMuted} size={18} style={{ marginTop: 3 }} />
+      <Txt style={{ flex: 1 }}>{text}</Txt>
+    </Row>
   );
 }
 
@@ -214,9 +280,10 @@ function Results({
   scroll: RefObject<ScrollView | null>;
 }) {
   const c = useColors();
-  const { accent } = subjectColors(c, subject);
+  const p = useSubjectPalette(subject);
   const [open, setOpen] = useState<number | null>(null);
   const score = results.filter((r) => r.correct).length;
+  const praise = resultPraise(score, items.length);
 
   // Score per topic, in the order the topics first appear in the test.
   const byTopic = new Map<string, { correct: number; total: number }>();
@@ -228,42 +295,51 @@ function Results({
   });
 
   return (
-    <Screen ref={scroll}>
+    <Screen ref={scroll} contentContainerStyle={{ gap: space.lg }}>
       <Stack.Screen options={{ title: 'Výsledok testu', headerRight: () => null }} />
-      <Card>
-        <Txt variant="small" muted>
-          Výsledok
+      <View style={[styles.hero, { backgroundColor: p.main, borderBottomColor: p.edge, alignItems: 'center' }]}>
+        <Icon name={score / items.length >= 0.7 ? 'trophy' : 'sparkles'} color={c.onColor} size={40} />
+        <Txt variant="display" color={c.onColor}>
+          {score} / {items.length}
         </Txt>
-        <Txt variant="title">
-          {withCount(score, NOUNS.bod)} z {items.length}
+        <Txt variant="heading" color={c.onColor}>
+          {praise.title}
         </Txt>
-        <ProgressBar value={score / items.length} color={accent} />
-        <Txt variant="small" muted>
-          Úspešnosť {Math.round((score / items.length) * 100)} % · čas {Math.max(1, Math.round(durationMs / 60_000))} min
+        <Txt variant="small" color={p.onMainMuted} style={{ textAlign: 'center' }}>
+          {withCount(score, NOUNS.bod)} · úspešnosť {Math.round((score / items.length) * 100)} % · čas{' '}
+          {Math.max(1, Math.round(durationMs / 60_000))} min
         </Txt>
-      </Card>
+      </View>
 
       <SectionTitle>Podľa tém</SectionTitle>
       <Card>
         {[...byTopic.entries()].map(([topic, { correct, total }]) => (
-          <Row key={topic} style={{ justifyContent: 'space-between' }}>
-            <Txt variant="small" style={{ flex: 1 }}>
-              {findTopic(subject, topic)?.title ?? topic}
-            </Txt>
-            <Txt variant="small" color={correct === total ? c.success : correct === 0 ? c.danger : c.text} style={{ fontVariant: ['tabular-nums'] }}>
-              {correct} / {total}
-            </Txt>
-          </Row>
+          <View key={topic} style={{ gap: 4 }}>
+            <Row style={{ justifyContent: 'space-between' }}>
+              <Txt variant="small" style={{ flex: 1 }}>
+                {findTopic(subject, topic)?.title ?? topic}
+              </Txt>
+              <Txt variant="small" style={{ fontWeight: '700', fontVariant: ['tabular-nums'] }}>
+                {correct} / {total}
+              </Txt>
+            </Row>
+            <ProgressBar value={correct / total} color={correct === total ? c.success : p.main} height={6} />
+          </View>
         ))}
       </Card>
 
-      <SectionTitle>Všetky úlohy – ťukni pre riešenie</SectionTitle>
+      <SectionTitle>Všetky úlohy</SectionTitle>
+      <Txt variant="small" muted style={{ marginTop: -space.sm }}>
+        Ťukni na úlohu a uvidíš riešenie.
+      </Txt>
       {items.map((item, i) => (
         <Card key={item.task.id} onPress={open === i ? undefined : () => setOpen(i)}>
           <Row style={{ alignItems: 'flex-start' }}>
-            <Txt variant="bodyStrong" color={results[i].correct ? c.success : c.danger}>
-              {i + 1}. {results[i].correct ? '✓' : '✗'}
-            </Txt>
+            <View style={[styles.num, { backgroundColor: results[i].correct ? c.successSoft : c.dangerSoft }]}>
+              <Text style={{ color: results[i].correct ? c.successText : c.dangerText, fontWeight: '800', fontFamily: roundedFont }}>
+                {i + 1}
+              </Text>
+            </View>
             {open !== i && (
               <Txt variant="small" numberOfLines={2} style={{ flex: 1 }}>
                 {item.task.prompt}
@@ -272,32 +348,31 @@ function Results({
           </Row>
           {open === i && (
             <>
-              <TaskView item={item} answer={answers[i] ?? ''} onChange={() => undefined} revealed result={results[i]} accent={accent} />
+              <TaskView item={item} answer={answers[i] ?? ''} onChange={() => undefined} revealed result={results[i]} />
               {!answers[i]?.trim() && (
                 <Txt variant="small" muted>
                   Táto úloha zostala bez odpovede.
                 </Txt>
               )}
-              <Button title="Zavrieť" kind="ghost" color={accent} onPress={() => setOpen(null)} />
+              <Button title="Zavrieť" kind="ghost" fill={p.main} onPress={() => setOpen(null)} />
             </>
           )}
         </Card>
       ))}
 
-      <Button title="Nový cvičný test" color={accent} onPress={onRestart} />
-      <Button title="Späť" kind="secondary" onPress={() => router.back()} />
+      <Button title="Nový cvičný test" fill={p.main} edge={p.edge} onPress={onRestart} />
+      <Button title="Hotovo" kind="secondary" onPress={() => router.back()} />
     </Screen>
   );
 }
 
 const styles = StyleSheet.create({
-  timerBar: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    paddingHorizontal: space.lg,
-    paddingVertical: space.sm,
-  },
-  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
+  hero: { borderRadius: radius.xl, padding: space.xl, gap: space.sm, borderBottomWidth: 5 },
+  statusBar: { flexDirection: 'row', justifyContent: 'space-between', paddingHorizontal: space.lg, paddingVertical: space.sm },
+  pill: { flexDirection: 'row', alignItems: 'center', gap: 6, borderWidth: 2, borderRadius: radius.pill, paddingHorizontal: space.md, paddingVertical: 6 },
+  pillText: { fontSize: 17, fontWeight: '800', fontFamily: roundedFont, fontVariant: ['tabular-nums'] },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, paddingHorizontal: space.lg, paddingBottom: space.md, borderBottomWidth: 2 },
   chip: { width: 44, height: 44, borderRadius: radius.sm, alignItems: 'center', justifyContent: 'center' },
+  footer: { paddingHorizontal: space.lg, paddingTop: space.md, borderTopWidth: 2, gap: 2 },
+  num: { width: 30, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center' },
 });

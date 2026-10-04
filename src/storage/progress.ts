@@ -5,16 +5,19 @@ import { useCallback, useState } from 'react';
 import {
   applyAnswers,
   applyMock,
+  applyProfile,
   emptyProgress,
   parseProgress,
   type AnswerRecord,
   type MockResult,
+  type Profile,
   type Progress,
 } from './progress-model';
 
 /**
  * Progress lives only on this device (AsyncStorage ≈ localStorage for React Native).
- * No accounts, no server: the users are minors.
+ * No accounts, no server: the users are minors. The key stays "progress:v1"; the data inside
+ * carries its own version and older data is upgraded in parseProgress().
  */
 const KEY = 'progress:v1';
 
@@ -41,7 +44,10 @@ export const recordAnswers = (answers: AnswerRecord[]) => update((p) => applyAns
 export const recordMock = (result: MockResult, answers: AnswerRecord[]) =>
   update((p) => applyMock(applyAnswers(p, answers), result));
 
-export const resetProgress = () => update(() => emptyProgress());
+export const saveProfile = (profile: Partial<Profile>) => update((p) => applyProfile(p, profile));
+
+/** Clears practice data but keeps the nickname and daily goal. */
+export const resetProgress = () => update((p) => ({ ...emptyProgress(), profile: p.profile }));
 
 /** Progress that reloads whenever the screen comes into focus. */
 export function useProgress(): [Progress, () => void] {

@@ -2,12 +2,14 @@ import { useState } from 'react';
 import { Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 
 import { findText } from '@/content';
+import { answerPraise } from '@/content/praise';
 import type { Task } from '@/content/types';
 import type { CheckResult } from '@/engine/check';
 import type { SessionItem } from '@/engine/session';
 
-import { Card, Txt } from './components';
-import { radius, space, useColors } from './theme';
+import { Chunky, Txt } from './components';
+import { Icon } from './icon';
+import { radius, roundedFont, space, useColors, useSubjectPalette } from './theme';
 
 export const LETTERS = ['A', 'B', 'C', 'D'];
 
@@ -22,25 +24,23 @@ interface TaskViewProps {
   revealed?: boolean;
   result?: CheckResult;
   onSubmitEditing?: () => void;
-  accent: string;
 }
 
-export function TaskView({ item, answer, onChange, revealed, result, onSubmitEditing, accent }: TaskViewProps) {
+export function TaskView({ item, answer, onChange, revealed, result, onSubmitEditing }: TaskViewProps) {
+  const c = useColors();
   const { task } = item;
   return (
-    <View style={{ gap: space.md }}>
+    <View style={{ gap: space.lg }}>
       {task.textId && <ReadingTextCard textId={task.textId} />}
-      <Txt variant="bodyStrong" style={{ fontSize: 18, lineHeight: 26 }}>
-        {task.prompt}
-      </Txt>
+      <Txt style={styles.prompt}>{task.prompt}</Txt>
       {task.type === 'mc' ? (
-        <McOptions options={item.options ?? task.options} task={task} answer={answer} onChange={onChange} revealed={revealed} accent={accent} />
+        <McOptions options={item.options ?? task.options} task={task} answer={answer} onChange={onChange} revealed={revealed} />
       ) : (
-        <OpenInput task={task} answer={answer} onChange={onChange} revealed={revealed} result={result} onSubmitEditing={onSubmitEditing} accent={accent} />
+        <OpenInput task={task} answer={answer} onChange={onChange} revealed={revealed} result={result} onSubmitEditing={onSubmitEditing} />
       )}
       {revealed && result && <Feedback task={task} result={result} />}
       {SHOW_TASK_IDS && (
-        <Txt variant="caption" muted selectable>
+        <Txt variant="caption" color={c.textFaint} selectable>
           Kód úlohy: {task.id}
         </Txt>
       )}
@@ -54,41 +54,46 @@ function McOptions({
   answer,
   onChange,
   revealed,
-  accent,
 }: {
   options: string[];
   task: Task;
   answer: string;
   onChange: (a: string) => void;
   revealed?: boolean;
-  accent: string;
 }) {
   const c = useColors();
+  const p = useSubjectPalette(task.subject);
   return (
-    <View style={{ gap: space.sm }} accessibilityRole="radiogroup">
+    <View style={{ gap: space.sm + 2 }} accessibilityRole="radiogroup">
       {options.map((option, i) => {
         const selected = option === answer;
         const isCorrect = option === task.correct;
-        let border = c.border;
-        let background = c.surface;
-        if (revealed && isCorrect) [border, background] = [c.success, c.successSoft];
-        else if (revealed && selected) [border, background] = [c.danger, c.dangerSoft];
-        else if (selected) [border, background] = [accent, c.surfaceMuted];
+        let look = { fill: c.surface, border: c.border, edge: c.borderStrong, bubble: c.surfaceMuted, bubbleText: c.text };
+        if (revealed && isCorrect) {
+          look = { fill: c.successSoft, border: c.successBorder, edge: c.successBorder, bubble: c.success, bubbleText: c.onColor };
+        } else if (revealed && selected) {
+          look = { fill: c.dangerSoft, border: c.dangerBorder, edge: c.dangerBorder, bubble: c.danger, bubbleText: c.onColor };
+        } else if (selected) {
+          look = { fill: p.soft, border: p.main, edge: p.edge, bubble: p.main, bubbleText: c.onColor };
+        }
         return (
-          <Pressable
+          <Chunky
             key={option}
+            onPress={revealed ? undefined : () => onChange(option)}
+            fill={look.fill}
+            edge={look.edge}
+            border={look.border}
             accessibilityRole="radio"
             accessibilityState={{ checked: selected, disabled: revealed }}
-            disabled={revealed}
-            onPress={() => onChange(option)}
-            style={({ pressed }) => [styles.option, { borderColor: border, backgroundColor: background }, pressed && { opacity: 0.7 }]}>
-            <View style={[styles.letter, { backgroundColor: selected && !revealed ? accent : c.surfaceMuted }]}>
-              <Text style={{ fontWeight: '700', color: selected && !revealed ? c.onPrimary : c.text }}>{LETTERS[i]}</Text>
+            accessibilityLabel={`${LETTERS[i]}: ${option}`}
+            style={styles.option}>
+            <View style={[styles.bubble, { backgroundColor: look.bubble }]}>
+              <Text style={[styles.bubbleText, { color: look.bubbleText }]}>{LETTERS[i]}</Text>
             </View>
             <Txt style={{ flex: 1 }}>{option}</Txt>
-            {revealed && isCorrect && <Txt color={c.success}>✓</Txt>}
-            {revealed && selected && !isCorrect && <Txt color={c.danger}>✗</Txt>}
-          </Pressable>
+            {revealed && isCorrect && <Icon name="check" color={c.success} />}
+            {revealed && selected && !isCorrect && <Icon name="close" color={c.danger} />}
+          </Chunky>
         );
       })}
     </View>
@@ -102,7 +107,6 @@ function OpenInput({
   revealed,
   result,
   onSubmitEditing,
-  accent,
 }: {
   task: Task;
   answer: string;
@@ -110,24 +114,27 @@ function OpenInput({
   revealed?: boolean;
   result?: CheckResult;
   onSubmitEditing?: () => void;
-  accent: string;
 }) {
   const c = useColors();
+  const p = useSubjectPalette(task.subject);
   const [focused, setFocused] = useState(false);
   if (task.type !== 'open') return null;
   const numeric = task.answerKind !== 'text';
-  let border = focused ? accent : c.border;
-  if (revealed && result) border = result.correct ? c.success : c.danger;
-  const placeholder =
-    task.answerKind === 'fraction' ? 'napr. 3/8' : task.answerKind === 'number' ? 'Tvoja odpoveď' : 'Napíš odpoveď';
+  let border = focused ? p.main : c.border;
+  let fill = c.surface;
+  if (revealed && result) {
+    border = result.correct ? c.successBorder : c.dangerBorder;
+    fill = result.correct ? c.successSoft : c.dangerSoft;
+  }
+  const placeholder = task.answerKind === 'fraction' ? 'napr. 3/8' : task.answerKind === 'number' ? 'Tvoja odpoveď' : 'Napíš odpoveď';
   return (
-    <View style={[styles.inputRow, { borderColor: border, backgroundColor: c.surface }]}>
+    <View style={[styles.inputRow, { borderColor: border, backgroundColor: fill }]}>
       <TextInput
         value={answer}
         onChangeText={onChange}
         editable={!revealed}
         placeholder={placeholder}
-        placeholderTextColor={c.textMuted}
+        placeholderTextColor={c.textFaint}
         // iOS: the "numbers and punctuation" keyboard has the minus sign, comma, dot and slash.
         keyboardType={numeric ? 'numbers-and-punctuation' : 'default'}
         autoCapitalize="none"
@@ -140,60 +147,75 @@ function OpenInput({
         accessibilityLabel="Odpoveď"
         style={[styles.input, { color: c.text }]}
       />
-      {task.unit && <Txt muted style={{ paddingRight: space.lg }}>{task.unit}</Txt>}
+      {task.unit && <Txt variant="heading" muted style={{ paddingRight: space.lg }}>{task.unit}</Txt>}
     </View>
   );
 }
 
 export function Feedback({ task, result }: { task: Task; result: CheckResult }) {
   const c = useColors();
+  const ok = result.correct;
+  const text = ok ? c.successText : c.dangerText;
   return (
-    <Card style={{ backgroundColor: result.correct ? c.successSoft : c.dangerSoft, borderColor: result.correct ? c.success : c.danger }}>
-      <Txt variant="heading" color={result.correct ? c.success : c.danger}>
-        {result.correct ? 'Správne!' : 'Nesprávne'}
-      </Txt>
-      {result.note && <Txt variant="small">{result.note}</Txt>}
-      {!result.correct && (
-        <Txt>
-          Správna odpoveď: <Txt variant="bodyStrong">{task.correct}</Txt>
+    <View style={[styles.feedback, { backgroundColor: ok ? c.successSoft : c.dangerSoft }]}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm }}>
+        <View style={[styles.feedbackIcon, { backgroundColor: ok ? c.success : c.danger }]}>
+          <Icon name={ok ? 'check' : 'close'} color={c.onColor} size={18} />
+        </View>
+        <Txt variant="heading" color={text}>
+          {answerPraise(ok, task.id)}
+        </Txt>
+      </View>
+      {result.note && (
+        <Txt variant="small" color={text}>
+          {result.note}
         </Txt>
       )}
-      <Txt variant="small">
-        <Txt variant="small" style={{ fontWeight: '700' }}>
+      {!ok && (
+        <Txt color={text}>
+          Správna odpoveď: <Txt variant="bodyStrong" color={text}>{task.correct}</Txt>
+        </Txt>
+      )}
+      <Txt variant="small" color={text}>
+        <Txt variant="small" color={text} style={{ fontWeight: '700' }}>
           Riešenie:{' '}
         </Txt>
         {task.explanation}
       </Txt>
-      {!result.correct && task.commonMistake && (
-        <Txt variant="small">
-          <Txt variant="small" style={{ fontWeight: '700' }}>
+      {!ok && task.commonMistake && (
+        <Txt variant="small" color={text}>
+          <Txt variant="small" color={text} style={{ fontWeight: '700' }}>
             Pozor:{' '}
           </Txt>
           {task.commonMistake}
         </Txt>
       )}
-    </Card>
+    </View>
   );
 }
 
 /** The reading text above SJL tasks; can be collapsed to save space. */
 export function ReadingTextCard({ textId, initiallyOpen = true }: { textId: string; initiallyOpen?: boolean }) {
   const c = useColors();
+  const p = useSubjectPalette('sjl');
   const text = findText(textId);
   const [open, setOpen] = useState(initiallyOpen);
   if (!text) return null;
   return (
-    <Card style={{ backgroundColor: c.surfaceMuted }}>
+    <View style={[styles.reading, { backgroundColor: c.surface, borderColor: c.border }]}>
       <Pressable
         onPress={() => setOpen(!open)}
         accessibilityRole="button"
         accessibilityState={{ expanded: open }}
         style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
-        <Txt variant="small" muted style={{ fontWeight: '600' }}>
-          Ukážka: {text.title}
-        </Txt>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm }}>
+          <Icon name="book" color={p.main} size={18} />
+          <Txt variant="small" style={{ fontWeight: '700' }} color={p.softText}>
+            {text.title}
+          </Txt>
+        </View>
         <Txt variant="small" muted>
-          {open ? 'Skryť ▲' : 'Zobraziť ▼'}
+          {open ? 'Skryť' : 'Zobraziť text'}
         </Txt>
       </Pressable>
       {open &&
@@ -207,22 +229,19 @@ export function ReadingTextCard({ textId, initiallyOpen = true }: { textId: stri
           {text.source.author}: {text.source.work}
         </Txt>
       )}
-    </Card>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
-  option: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: space.md,
-    borderWidth: 1.5,
-    borderRadius: radius.md,
-    padding: space.md,
-    minHeight: 56,
-  },
-  letter: { width: 30, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center' },
-  inputRow: { flexDirection: 'row', alignItems: 'center', borderWidth: 1.5, borderRadius: radius.md },
-  input: { flex: 1, fontSize: 20, paddingHorizontal: space.lg, paddingVertical: space.md, minHeight: 56 },
+  prompt: { fontSize: 20, lineHeight: 28, fontWeight: '700', fontFamily: roundedFont },
+  option: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.md, minHeight: 60, borderRadius: radius.lg },
+  bubble: { width: 32, height: 32, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },
+  bubbleText: { fontWeight: '800', fontSize: 15, fontFamily: roundedFont },
+  inputRow: { flexDirection: 'row', alignItems: 'center', borderWidth: 2, borderBottomWidth: 4, borderRadius: radius.lg },
+  input: { flex: 1, fontSize: 22, fontWeight: '600', paddingHorizontal: space.lg, paddingVertical: space.md, minHeight: 60, fontFamily: roundedFont },
+  feedback: { borderRadius: radius.lg, padding: space.lg, gap: space.sm },
+  feedbackIcon: { width: 30, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center' },
+  reading: { borderRadius: radius.lg, borderWidth: 2, padding: space.lg, gap: space.md },
   readingText: { fontFamily: Platform.select({ ios: 'Georgia', default: 'serif' }), fontSize: 17, lineHeight: 27 },
 });

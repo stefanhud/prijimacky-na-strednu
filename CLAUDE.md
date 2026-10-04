@@ -63,9 +63,13 @@ Mobile app that prepares Slovak 9th graders for Testovanie 9 (17 March 2027) and
 - `npm run export:review` – writes `review/` sheets for the teacher reviewers
 - `npm run task -- <task-id>` – prints one task (e.g. the id a reviewer reported)
 
+## Design
+
+Direction B, "bright and playful" (chosen 2026-10-04, inspired by the feel of Maturant but our own look): warm paper background, subject colours (math purple `#7F77DD`, SJL coral `#D85A30`), chunky elements with a darker 4 px bottom edge that sinks on press (`Chunky` in `src/ui/components.tsx`), SF Pro Rounded headings, SF Symbols icons (`src/ui/icon.tsx`), light haptics. Every colour has a dark-mode twin in `src/ui/theme.ts`. Motivation features: streak, daily goal, "Moje chyby", stars per topic – all stored on the device only.
+
 ## Code map
 
-- `app/` – Expo Router screens (file = route, like Next.js `app/`)
+- `src/app/` – Expo Router screens (file = route, like Next.js `app/`); `(tabs)/` is the bottom tab bar
 - `src/content/` – topics, word-form tables, math templates and samples, SJL texts and tasks
 - `src/engine/` – answer checking, drill / mock-test assembly, MC shuffling
 - `src/storage/` – AsyncStorage progress

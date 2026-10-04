@@ -1,4 +1,4 @@
-import { MATH_SAMPLES, READING_TEXTS, SJL_TASKS, findText, staticTasks, templatesForTopic, SJL_MOCK_TEXTS_NEEDED } from '../content';
+import { MATH_SAMPLES, READING_TEXTS, SJL_TASKS, findTask, findText, staticTasks, templatesForTopic, SJL_MOCK_TEXTS_NEEDED } from '../content';
 import { generateTask, type MathTemplate } from '../content/math/template';
 import { MATH_TEMPLATES } from '../content/math/templates';
 import type { Subject, Task, TaskType } from '../content/types';
@@ -62,6 +62,15 @@ export function textDrill(textId: string, random: Random = Math.random): Session
   return text.taskIds
     .map((id) => SJL_TASKS.find((t) => t.id === id))
     .filter((t): t is Task => !!t)
+    .map((t) => toItem(t, random));
+}
+
+/** "Moje chyby": the most recent wrong answers again (generated tasks are rebuilt from their id). */
+export function mistakesDrill(ids: string[], random: Random = Math.random): SessionItem[] {
+  return ids
+    .map((id) => findTask(id))
+    .filter((t): t is Task => !!t)
+    .slice(0, DRILL_LENGTH)
     .map((t) => toItem(t, random));
 }
 
