@@ -1,0 +1,113 @@
+/**
+ * Reviewed tables of Slovak word forms.
+ *
+ * Rule: code never builds a Slovak word form from a grammar rule (no "stem + ending").
+ * Every form that appears in a task or in the UI is written out here in full and checked
+ * by the reviewers. Code only picks a row by the number it stands next to:
+ *   one  = 1          (1 deň)
+ *   few  = 2, 3, 4    (3 dni)
+ *   many = 0, 5 and more (5 dní)
+ * Only whole numbers are allowed; decimals would need yet another form (2,5 dňa).
+ */
+
+import { fmtNum, NBSP } from './format';
+
+export interface CountForms {
+  one: string;
+  few: string;
+  many: string;
+}
+
+export type CountClass = keyof CountForms;
+
+export function countClass(n: number): CountClass {
+  if (!Number.isInteger(n) || n < 0) throw new Error(`countClass needs a whole number ≥ 0, got ${n}`);
+  if (n === 1) return 'one';
+  if (n >= 2 && n <= 4) return 'few';
+  return 'many';
+}
+
+/** "5 dní", "2 dni", "1 deň" */
+export function withCount(n: number, forms: CountForms): string {
+  return `${fmtNum(n)}${NBSP}${forms[countClass(n)]}`;
+}
+
+/** Nouns after a number. The comment says which case the forms are in. */
+export const NOUNS = {
+  /** nominatív / akuzatív: trvá 1 deň, 2 dni, 5 dní */
+  den: { one: 'deň', few: 'dni', many: 'dní' },
+  /** akuzatív: trvá 1 hodinu, 2 hodiny, 5 hodín */
+  hodina: { one: 'hodinu', few: 'hodiny', many: 'hodín' },
+  /** akuzatív: za 1 minútu, za 2 minúty, za 5 minút */
+  minuta: { one: 'minútu', few: 'minúty', many: 'minút' },
+  /** akuzatív: raz za 1 sekundu, 2 sekundy, 5 sekúnd */
+  sekunda: { one: 'sekundu', few: 'sekundy', many: 'sekúnd' },
+  /** nominatív: 1 úloha, 2 úlohy, 5 úloh */
+  uloha: { one: 'úloha', few: 'úlohy', many: 'úloh' },
+  /** nominatív / akuzatív: 1 odpoveď, 2 odpovede, 5 odpovedí */
+  odpoved: { one: 'odpoveď', few: 'odpovede', many: 'odpovedí' },
+  /** nominatív / akuzatív: 1 test, 2 testy, 5 testov */
+  test: { one: 'test', few: 'testy', many: 'testov' },
+  /** nominatív / akuzatív: 1 bod, 2 body, 5 bodov */
+  bod: { one: 'bod', few: 'body', many: 'bodov' },
+  /** nominatív: 1 téma, 2 témy, 5 tém */
+  tema: { one: 'téma', few: 'témy', many: 'tém' },
+  /** nominatív: 1 ukážka, 2 ukážky, 5 ukážok */
+  ukazka: { one: 'ukážka', few: 'ukážky', many: 'ukážok' },
+} satisfies Record<string, CountForms>;
+
+/**
+ * Probability template: things in a bag, in the accusative case
+ * ("Mária vložila do vrecka 3 červené guličky, 5 modrých guličiek a 1 zelenú guličku").
+ * `one` is also used for the drawn item ("vytiahne červenú guličku").
+ */
+export interface BagItemSet {
+  kinds: Record<string, CountForms>;
+}
+
+export const BAG_ITEMS = {
+  gulicka: {
+    kinds: {
+      cervena: { one: 'červenú guličku', few: 'červené guličky', many: 'červených guličiek' },
+      modra: { one: 'modrú guličku', few: 'modré guličky', many: 'modrých guličiek' },
+      zelena: { one: 'zelenú guličku', few: 'zelené guličky', many: 'zelených guličiek' },
+      zlta: { one: 'žltú guličku', few: 'žlté guličky', many: 'žltých guličiek' },
+      biela: { one: 'bielu guličku', few: 'biele guličky', many: 'bielych guličiek' },
+    },
+  },
+  cukrik: {
+    kinds: {
+      jahodovy: { one: 'jahodový cukrík', few: 'jahodové cukríky', many: 'jahodových cukríkov' },
+      citronovy: { one: 'citrónový cukrík', few: 'citrónové cukríky', many: 'citrónových cukríkov' },
+      malinovy: { one: 'malinový cukrík', few: 'malinové cukríky', many: 'malinových cukríkov' },
+      matovy: { one: 'mätový cukrík', few: 'mätové cukríky', many: 'mätových cukríkov' },
+      pomarancovy: { one: 'pomarančový cukrík', few: 'pomarančové cukríky', many: 'pomarančových cukríkov' },
+    },
+  },
+  zeton: {
+    kinds: {
+      cerveny: { one: 'červený žetón', few: 'červené žetóny', many: 'červených žetónov' },
+      modry: { one: 'modrý žetón', few: 'modré žetóny', many: 'modrých žetónov' },
+      zeleny: { one: 'zelený žetón', few: 'zelené žetóny', many: 'zelených žetónov' },
+      zlty: { one: 'žltý žetón', few: 'žlté žetóny', many: 'žltých žetónov' },
+      cierny: { one: 'čierny žetón', few: 'čierne žetóny', many: 'čiernych žetónov' },
+    },
+  },
+} satisfies Record<string, BagItemSet>;
+
+/** Product-rule template: "trojciferné čísla" (nominatív pl.), "trojciferných čísel" (genitív pl.). */
+export const DIGIT_COUNT_WORDS: Record<number, { nomPl: string; genPl: string; codeAdj: string }> = {
+  2: { nomPl: 'dvojciferné', genPl: 'dvojciferných', codeAdj: 'dvojmiestny' },
+  3: { nomPl: 'trojciferné', genPl: 'trojciferných', codeAdj: 'trojmiestny' },
+  4: { nomPl: 'štvorciferné', genPl: 'štvorciferných', codeAdj: 'štvormiestny' },
+};
+
+/** "prvé miesto", "druhé miesto", ... */
+export const ORDINAL_NEUTER = ['prvé', 'druhé', 'tretie', 'štvrté', 'piate'];
+
+/** Product-rule conditions, genitive plural after "Koľko … čísel". */
+export const NUMBER_CONDITIONS = {
+  parne: { genPl: 'párnych', lastDigitRule: 'Číslo je párne, ak končí párnou cifrou.' },
+  neparne: { genPl: 'nepárnych', lastDigitRule: 'Číslo je nepárne, ak končí nepárnou cifrou.' },
+  delitelne5: { genPl: 'deliteľných piatimi', lastDigitRule: 'Číslo je deliteľné piatimi, ak končí cifrou 0 alebo 5.' },
+} as const;
