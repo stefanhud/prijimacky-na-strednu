@@ -24,6 +24,8 @@ import type { Task, TaskType } from '../src/content/types';
 import { dataMarkdown, dataText, DIFFICULTY, LETTERS, TYPE, taskMarkdown, topicLabel } from './format-task';
 
 const OUT = join(__dirname, '..', 'review');
+const MOOD_NAMES = { ozn: 'oznamovací', rozk: 'rozkazovací', podm: 'podmieňovací' } as const;
+const TENSE_NAMES = { pritomny: 'prítomný', minuly: 'minulý', buduci: 'budúci' } as const;
 /** Fixed seeds, so the examples stay the same between exports. */
 const EXAMPLE_SEEDS: [TaskType, number][] = [
   ['open', 101],
@@ -118,7 +120,7 @@ function sjlMarkdown(): string {
   out.push(
     '## Generátory zo zoznamov slov',
     '',
-    'Tieto úlohy vznikajú zo zoznamov v súbore zoznamy-slov.md – skontrolujte hlavne tie zoznamy. Kód nevytvára žiadne slovné tvary; mení len i ↔ y na vyznačenom mieste alebo veľké a malé písmeno v názve.',
+    'Tieto úlohy vznikajú zo zoznamov v súbore zoznamy-slov.md – skontrolujte hlavne tie zoznamy. Kód nevytvára žiadne slovné tvary; mení len i ↔ y na vyznačenom mieste, veľké a malé písmeno v názve, alebo vynechá čiarku zo zoznamu či pridá čiarku na miesto označené ako chybné.',
     '',
   );
   for (const g of SJL_GENERATORS) {
@@ -284,6 +286,69 @@ function wordListsMarkdown(): string {
     if (s.prisudok) out.push(`   podmet: **${s.podmet ?? `nevyjadrený (${s.podmetHint})`}**, prísudok: **${s.prisudok}**`);
     out.push('');
   });
+  out.push(
+    '## Čiarky',
+    '',
+    'Pri každej čiarke je pravidlo. Znak ^ označuje miesto, kam žiaci často chybne píšu čiarku – aplikácia ho nezobrazuje, ale na tom mieste vytvára chybnú možnosť. Prosím overte, že každá čiarka je povinná a na miestach s ^ čiarka naozaj nepatrí.',
+    '',
+    ...LISTS.CIARKY.map((s, i) => {
+      const why = [...s.commas.map((r) => `čiarka: ${LISTS.COMMA_RULES[r].label}`), ...(s.traps ?? []).map((r) => `^: ${LISTS.NO_COMMA_RULES[r]}`)];
+      return `${i + 1}. ${s.text.replace(/\^/g, ' **^**')}  \n   _${why.join('; ')}_`;
+    }),
+    '',
+    '## Frazeologizmy a príslovia',
+    '',
+    'V hranatých zátvorkách je slovo, ktoré žiak dopĺňa. Doslovný výklad je nesprávna možnosť (typická chyba). Spojenia v rovnakej skupine majú podobný význam, preto ich aplikácia nikdy nedá ako možnosti k sebe.',
+    '',
+    '| spojenie | druh | význam | doslovný výklad | skupina |',
+    '|---|---|---|---|---|',
+    ...LISTS.FRAZEOLOGIZMY.map((p) => `| ${p.text} | ${p.kind} | ${p.meaning} | ${p.literal ?? '–'} | ${p.group ?? '–'} |`),
+    '',
+    '## Spisovné, citovo zafarbené, cudzie, odborné, nárečové a slangové slová',
+    '',
+    `Nesprávne možnosti pri určovaní skupiny: ${(Object.keys(LISTS.LAYER_CONFUSIONS) as LISTS.WordLayer[])
+      .map((l) => `${LISTS.LAYERS[l].label} → ${LISTS.LAYER_CONFUSIONS[l].map((o) => LISTS.LAYERS[o].label).join(', ')}`)
+      .join('; ')}.`,
+    '',
+    '| slovo | skupina | náhrada (uznávané odpovede) |',
+    '|---|---|---|',
+    ...LISTS.SLOVNA_ZASOBA.map((w) => `| ${w.word} | ${LISTS.LAYERS[w.layer].label} | ${w.neutral?.join(', ') ?? '–'} |`),
+    '',
+    '## Slovesá',
+    '',
+    '| veta | tvar | osoba, číslo | spôsob, čas | neurčitok |',
+    '|---|---|---|---|---|',
+    ...LISTS.SLOVESA.map(
+      (v) =>
+        `| ${v.sentence} | ${v.form} | ${v.person}. ${v.number === 'j' ? 'jedn.' : 'mn.'} č. | ${MOOD_NAMES[v.mood]}${v.tense ? `, ${TENSE_NAMES[v.tense]}` : ''} | ${[v.infinitive, ...(v.alsoInfinitive ?? [])].join(', ')} |`,
+    ),
+    '',
+    '## Zámená',
+    '',
+    `Osobné a privlastňovacie zámená aplikácia nikdy nedáva ako možnosti proti sebe.`,
+    '',
+    '| veta | zámeno | druh |',
+    '|---|---|---|',
+    ...LISTS.ZAMENA.map((z) => `| ${z.sentence} | ${z.word} | ${LISTS.PRONOUN_KINDS[z.kind].label} |`),
+    '',
+    '## Číslovky',
+    '',
+    'Pri neurčitých číslovkách sa neponúka možnosť „základná“ (veľa, málo sú aj základné neurčité).',
+    '',
+    '| veta | číslovka | druh |',
+    '|---|---|---|',
+    ...LISTS.CISLOVKY.map((c) => `| ${c.sentence} | ${c.word} | ${LISTS.NUMERAL_KINDS[c.kind].label} |`),
+    '',
+    '## Druhy viet',
+    '',
+    '| veta | jednoduchá veta: zámer hovoriaceho | súvetie: vety | priraďovacie / podraďovacie |',
+    '|---|---|---|---|',
+    ...LISTS.DRUHY_VIET.map(
+      (s) =>
+        `| ${s.text} | ${s.intent ? `${LISTS.INTENTS[s.intent].label}${s.note ? ` – _${s.note}_` : ''}` : '–'} | ${s.clauses?.join(' / ') ?? '–'} | ${s.link ?? '–'} |`,
+    ),
+    '',
+  );
   return out.join('\n');
 }
 

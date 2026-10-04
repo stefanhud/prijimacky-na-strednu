@@ -1556,7 +1556,7 @@ Aká je podľa zámeru hovoriaceho veta „Zatvor, prosím, okno.“? Napíš n�
 
 ## Generátory zo zoznamov slov
 
-Tieto úlohy vznikajú zo zoznamov v súbore zoznamy-slov.md – skontrolujte hlavne tie zoznamy. Kód nevytvára žiadne slovné tvary; mení len i ↔ y na vyznačenom mieste alebo veľké a malé písmeno v názve.
+Tieto úlohy vznikajú zo zoznamov v súbore zoznamy-slov.md – skontrolujte hlavne tie zoznamy. Kód nevytvára žiadne slovné tvary; mení len i ↔ y na vyznačenom mieste, veľké a malé písmeno v názve, alebo vynechá čiarku zo zoznamu či pridá čiarku na miesto označené ako chybné.
 
 ### Vybrané slová · `sjl-vybrane-slova`
 
@@ -1884,6 +1884,89 @@ A) slovenské národné divadlo · B) Vysoké Tatry · C) Severné more · D) Ve
 **Vysvetlenie:** Správne: Slovenské národné divadlo. V názvoch inštitúcií a organizácií píšeme veľké písmeno len v prvom slove.  
 **Typická chyba:** Veľké písmeno patrí na začiatok názvu a do vlastných mien, nie do všeobecných slov ako more, hrad, ulica.
 
+### Čiarka vo vete a v súvetí · `sjl-interpunkcia`
+
+- **Z čoho:** 40 vlastných viet; pri každej čiarke je pravidlo a vyznačené sú aj miesta, kde čiarka nepatrí
+- **Obmedzenia:** chybná veta vznikne iba vynechaním čiarky zo zoznamu alebo pridaním čiarky na vyznačené miesto, kde nepatrí
+- **Nesprávne možnosti:** chýbajúca čiarka v súvetí, pri oslovení alebo citoslovci; čiarka pred a pri vymenúvaní, pred ako pri porovnávaní, medzi podmetom a prísudkom, za otáznikom v priamej reči
+
+**Znenia zadaní:**
+
+1. Ktorá veta je napísaná bez chyby v interpunkcii? _(len uzavretá)_
+2. V ktorej vete je chyba v písaní čiarok? _(len uzavretá)_
+3. Ktorý zápis vety je správny? _(len uzavretá)_
+4. Prečo je vo vete čiarka? {sentence} _(len uzavretá)_
+5. Koľko čiarok treba doplniť do vety? {sentence} Ak žiadnu, napíš 0. _(len otvorená)_
+6. Za ktorým slovom treba vo vete napísať čiarku? {sentence} Napíš to slovo. _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-interpunkcia:open:101`
+
+otvorená · Pravopis a zvuková rovina – Interpunkcia, priama reč · náročnosť: stredná · stav: draft
+
+Koľko čiarok treba doplniť do vety? Ach aký krásny výhľad! Ak žiadnu, napíš 0.
+
+**Správna odpoveď:** 1  
+**Vysvetlenie:** Správne je: Ach, aký krásny výhľad! Citoslovce na začiatku vety oddeľujeme od ostatných slov čiarkou.  
+**Typická chyba:** Čiarku píšeme medzi vetami v súvetí, pri oslovení a citoslovci, pri vymenúvaní bez spojky a pred ale. Pred a pri vymenúvaní a pred ako pri porovnávaní ju nepíšeme.
+
+#### `sjl-interpunkcia:open:202`
+
+otvorená · Pravopis a zvuková rovina – Interpunkcia, priama reč · náročnosť: ťažká · stav: draft
+
+Koľko čiarok treba doplniť do vety? Najlepší žiak z našej triedy vyhral súťaž. Ak žiadnu, napíš 0.
+
+**Správna odpoveď:** 0  
+**Vysvetlenie:** Čiarka do vety nepatrí: Najlepší žiak z našej triedy vyhral súťaž. Podmet od prísudku čiarkou neoddeľujeme, ani keď je dlhý.  
+**Typická chyba:** Čiarku píšeme medzi vetami v súvetí, pri oslovení a citoslovci, pri vymenúvaní bez spojky a pred ale. Pred a pri vymenúvaní a pred ako pri porovnávaní ju nepíšeme.
+
+#### `sjl-interpunkcia:open:303`
+
+otvorená · Pravopis a zvuková rovina – Interpunkcia, priama reč · náročnosť: ľahká · stav: draft
+
+Za ktorým slovom treba vo vete napísať čiarku? Hurá zajtra začínajú prázdniny! Napíš to slovo.
+
+**Správna odpoveď:** Hurá  
+**Vysvetlenie:** Správne je: Hurá, zajtra začínajú prázdniny! Citoslovce na začiatku vety oddeľujeme od ostatných slov čiarkou.  
+**Typická chyba:** Čiarku píšeme medzi vetami v súvetí, pri oslovení a citoslovci, pri vymenúvaní bez spojky a pred ale. Pred a pri vymenúvaní a pred ako pri porovnávaní ju nepíšeme.
+
+#### `sjl-interpunkcia:mc:404`
+
+uzavretá · Pravopis a zvuková rovina – Interpunkcia, priama reč · náročnosť: stredná · stav: draft
+
+V ktorej vete je chyba v písaní čiarok?
+
+A) Ak bude pekne pôjdeme k jazeru. · B) Ach, aký krásny výhľad! · C) Všetky deti z druhého poschodia išli na výlet. · D) Peter, podaj mi soľ.
+
+**Správna odpoveď:** A) Ak bude pekne pôjdeme k jazeru.  
+**Vysvetlenie:** Správne je: Ak bude pekne, pôjdeme k jazeru. Vety v súvetí oddeľujeme čiarkou, napríklad pred že, keď, lebo, ak, až, ale, preto, kde, ktorý, aj keď spojka chýba. Vedľajšia veta vložená do hlavnej má čiarku z oboch strán.  
+**Typická chyba:** Čiarku píšeme medzi vetami v súvetí, pri oslovení a citoslovci, pri vymenúvaní bez spojky a pred ale. Pred a pri vymenúvaní a pred ako pri porovnávaní ju nepíšeme.
+
+#### `sjl-interpunkcia:mc:505`
+
+uzavretá · Pravopis a zvuková rovina – Interpunkcia, priama reč · náročnosť: stredná · stav: draft
+
+Ktorá veta je napísaná bez chyby v interpunkcii?
+
+A) Au, to bolí! · B) Ďakujem ti, Zuzka za pomoc s úlohou. · C) Starý otec, a stará mama bývajú na dedine. · D) Myslím že zajtra bude pršať.
+
+**Správna odpoveď:** A) Au, to bolí!  
+**Vysvetlenie:** Bez chyby je veta: Au, to bolí! Citoslovce na začiatku vety oddeľujeme od ostatných slov čiarkou.  
+**Typická chyba:** Čiarku píšeme medzi vetami v súvetí, pri oslovení a citoslovci, pri vymenúvaní bez spojky a pred ale. Pred a pri vymenúvaní a pred ako pri porovnávaní ju nepíšeme.
+
+#### `sjl-interpunkcia:mc:606`
+
+uzavretá · Pravopis a zvuková rovina – Interpunkcia, priama reč · náročnosť: stredná · stav: draft
+
+Prečo je vo vete čiarka? Náš pes je malý, ale veľmi odvážny.
+
+A) stojí pred odporovacou spojkou · B) oddeľuje citoslovce · C) oddeľuje oslovenie · D) ukončuje priamu reč pred uvádzacou vetou
+
+**Správna odpoveď:** A) stojí pred odporovacou spojkou  
+**Vysvetlenie:** Pred odporovacími spojkami ale, no, lenže píšeme čiarku vždy, aj keď spájajú len dve slová.  
+**Typická chyba:** Čiarku píšeme medzi vetami v súvetí, pri oslovení a citoslovci, pri vymenúvaní bez spojky a pred ale. Pred a pri vymenúvaní a pred ako pri porovnávaní ju nepíšeme.
+
 ### Synonymá a antonymá · `sjl-synonyma`
 
 - **Z čoho:** 29 slov so synonymami a antonymami, rozdelených podľa slovného druhu
@@ -1964,6 +2047,168 @@ A) nepriateľ · B) kamarát · C) koniec · D) nepravda
 **Správna odpoveď:** A) nepriateľ  
 **Vysvetlenie:** „priateľ“ a „nepriateľ“ sú antonymá – majú opačný význam.  
 **Typická chyba:** Nezameň synonymum (podobný význam) s antonymom (opačný význam).
+
+### Frazeologizmy a príslovia · `sjl-frazeologizmy`
+
+- **Z čoho:** 30 frazeologizmov a 15 prísloví s vlastným vysvetlením významu
+- **Obmedzenia:** nesprávne možnosti sú významy iných spojení toho istého druhu; spojenia s podobným významom (skupina) nikdy nestoja proti sebe
+- **Nesprávne možnosti:** doslovné chápanie frazeologizmu (pri niektorých je ručne napísaný doslovný výklad); zámena príslovia a frazeologizmu
+
+**Znenia zadaní:**
+
+1. Čo znamená {kind} „{phrase}“? _(len uzavretá)_
+2. Ktorý frazeologizmus znamená „{meaning}“? _(len uzavretá)_
+3. Ktoré z týchto spojení je príslovie? _(len uzavretá)_
+4. Doplň chýbajúce slovo {into}: „{gap}“ Význam: {meaning} _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-frazeologizmy:open:101`
+
+otvorená · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
+
+Doplň chýbajúce slovo do príslovia: „Lepší vrabec v hrsti ako holub na ___.“ Význam: Radšej mať istú menšiu vec ako čakať na neistú väčšiu.
+
+**Správna odpoveď:** streche  
+**Vysvetlenie:** Príslovie „Lepší vrabec v hrsti ako holub na streche.“ vyjadruje myšlienku: Radšej mať istú menšiu vec ako čakať na neistú väčšiu.  
+**Typická chyba:** Príslovie je celá veta, ktorá vyjadruje ľudovú múdrosť alebo ponaučenie. Nechápeme ho doslovne.
+
+#### `sjl-frazeologizmy:open:202`
+
+otvorená · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
+
+Doplň chýbajúce slovo do príslovia: „Sýty hladnému ___.“ Význam: Kto nemá starosti, nechápe toho, kto ich má.
+
+**Správna odpoveď:** neverí  
+**Vysvetlenie:** Príslovie „Sýty hladnému neverí.“ vyjadruje myšlienku: Kto nemá starosti, nechápe toho, kto ich má.  
+**Typická chyba:** Príslovie je celá veta, ktorá vyjadruje ľudovú múdrosť alebo ponaučenie. Nechápeme ho doslovne.
+
+#### `sjl-frazeologizmy:open:303`
+
+otvorená · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
+
+Doplň chýbajúce slovo do príslovia: „Trpezlivosť ruže ___.“ Význam: Kto vie trpezlivo čakať, dočká sa dobrého výsledku.
+
+**Správna odpoveď:** prináša  
+**Vysvetlenie:** Príslovie „Trpezlivosť ruže prináša.“ vyjadruje myšlienku: Kto vie trpezlivo čakať, dočká sa dobrého výsledku.  
+**Typická chyba:** Príslovie je celá veta, ktorá vyjadruje ľudovú múdrosť alebo ponaučenie. Nechápeme ho doslovne.
+
+#### `sjl-frazeologizmy:mc:404`
+
+uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: ľahká · stav: draft
+
+Ktorý frazeologizmus znamená „presne vystihnúť podstatu veci“?
+
+A) trafiť klinec po hlavičke · B) vziať nohy na plecia · C) strkať nos do cudzích vecí · D) hrať druhé husle
+
+**Správna odpoveď:** A) trafiť klinec po hlavičke  
+**Vysvetlenie:** Frazeologizmus „trafiť klinec po hlavičke“ znamená presne vystihnúť podstatu veci.  
+**Typická chyba:** Frazeologizmus nechápeme doslovne – jeho význam nevyplýva z významov jednotlivých slov.
+
+#### `sjl-frazeologizmy:mc:505`
+
+uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
+
+Čo znamená príslovie „Darovanému koňovi na zuby nepozeraj.“?
+
+A) Darček neposudzuj a nekritizuj. · B) Kto vie trpezlivo čakať, dočká sa dobrého výsledku. · C) Kto chce ublížiť inému, často ublíži sám sebe. · D) Zo sporu dvoch má často úžitok niekto tretí.
+
+**Správna odpoveď:** A) Darček neposudzuj a nekritizuj.  
+**Vysvetlenie:** Príslovie „Darovanému koňovi na zuby nepozeraj.“ vyjadruje myšlienku: Darček neposudzuj a nekritizuj.  
+**Typická chyba:** Príslovie je celá veta, ktorá vyjadruje ľudovú múdrosť alebo ponaučenie. Nechápeme ho doslovne.
+
+#### `sjl-frazeologizmy:mc:606`
+
+uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
+
+Ktoré z týchto spojení je príslovie?
+
+A) Jablko nepadá ďaleko od stromu. · B) byť ako ryba vo vode · C) byť na koni · D) ísť ako po masle
+
+**Správna odpoveď:** A) Jablko nepadá ďaleko od stromu.  
+**Vysvetlenie:** Príslovie „Jablko nepadá ďaleko od stromu.“ vyjadruje myšlienku: Deti sa často podobajú na svojich rodičov. Ostatné spojenia sú frazeologizmy – ustálené slovné spojenia s preneseným významom, nie celé vety.  
+**Typická chyba:** Príslovie je celá veta, ktorá vyjadruje ľudovú múdrosť alebo ponaučenie. Nechápeme ho doslovne.
+
+### Spisovné, citovo zafarbené, cudzie, odborné, nárečové a slangové slová · `sjl-slovna-zasoba`
+
+- **Z čoho:** 47 slov zaradených do 6 skupín; pri citovo zafarbených, cudzích, nárečových a slangových aj spisovné neutrálne slovo
+- **Obmedzenia:** nesprávne možnosti sú len zo skupín, ktoré pre dané slovo nemôžu platiť (napr. pri cudzom slove sa neponúka „spisovné neutrálne“, lebo aj to by bola pravda)
+- **Nesprávne možnosti:** zámena citovo zafarbeného a neutrálneho slova; zámena nárečového a slangového slova s cudzím
+
+**Znenia zadaní:**
+
+1. Do ktorej skupiny slov patrí slovo „{word}“? _(len uzavretá)_
+2. Ktoré z týchto slov je {adj}? _(len uzavretá)_
+3. Ktoré z týchto slov je nespisovné? _(len uzavretá)_
+4. Nahraď {short} slovo „{word}“ {replaceWith}. _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-slovna-zasoba:open:101`
+
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft
+
+Nahraď nárečové slovo „krumple“ spisovným slovom.
+
+**Správna odpoveď:** zemiaky  
+**Vysvetlenie:** Slovo „krumple“ je nárečové slovo. Nárečové slová sa používajú len v istom kraji, nepatria do spisovného jazyka. Spisovné slovo s rovnakým významom: zemiaky.  
+**Typická chyba:** Pýtaj sa: patrí slovo do spisovného jazyka? Vyjadruje city? Prišlo z iného jazyka? Používa sa len v istom kraji alebo v istej skupine ľudí?
+
+#### `sjl-slovna-zasoba:open:202`
+
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft
+
+Nahraď slangové slovo „lóve“ spisovným slovom.
+
+**Správna odpoveď:** peniaze  
+**Vysvetlenie:** Slovo „lóve“ je slangové slovo. Slangové slová používa istá skupina ľudí, napríklad mládež. Sú nespisovné. Spisovné slovo s rovnakým významom: peniaze.  
+**Typická chyba:** Pýtaj sa: patrí slovo do spisovného jazyka? Vyjadruje city? Prišlo z iného jazyka? Používa sa len v istom kraji alebo v istej skupine ľudí?
+
+#### `sjl-slovna-zasoba:open:303`
+
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft
+
+Nahraď nárečové slovo „bandurky“ spisovným slovom.
+
+**Správna odpoveď:** zemiaky  
+**Vysvetlenie:** Slovo „bandurky“ je nárečové slovo. Nárečové slová sa používajú len v istom kraji, nepatria do spisovného jazyka. Spisovné slovo s rovnakým významom: zemiaky.  
+**Typická chyba:** Pýtaj sa: patrí slovo do spisovného jazyka? Vyjadruje city? Prišlo z iného jazyka? Používa sa len v istom kraji alebo v istej skupine ľudí?
+
+#### `sjl-slovna-zasoba:mc:404`
+
+uzavretá · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft
+
+Ktoré z týchto slov je slangové?
+
+A) kámoš · B) ňaňo · C) uhlopriečka · D) domček
+
+**Správna odpoveď:** A) kámoš  
+**Vysvetlenie:** Slovo „kámoš“ je slangové slovo. Slangové slová používa istá skupina ľudí, napríklad mládež. Sú nespisovné. Spisovné slovo s rovnakým významom: kamarát.  
+**Typická chyba:** Pýtaj sa: patrí slovo do spisovného jazyka? Vyjadruje city? Prišlo z iného jazyka? Používa sa len v istom kraji alebo v istej skupine ľudí?
+
+#### `sjl-slovna-zasoba:mc:505`
+
+uzavretá · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft
+
+Do ktorej skupiny slov patrí slovo „krumple“?
+
+A) nárečové slovo · B) odborné slovo (termín) · C) citovo zafarbené slovo · D) spisovné neutrálne slovo
+
+**Správna odpoveď:** A) nárečové slovo  
+**Vysvetlenie:** Slovo „krumple“ je nárečové slovo. Nárečové slová sa používajú len v istom kraji, nepatria do spisovného jazyka. Spisovné slovo s rovnakým významom: zemiaky.  
+**Typická chyba:** Pýtaj sa: patrí slovo do spisovného jazyka? Vyjadruje city? Prišlo z iného jazyka? Používa sa len v istom kraji alebo v istej skupine ľudí?
+
+#### `sjl-slovna-zasoba:mc:606`
+
+uzavretá · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: ľahká · stav: draft
+
+Ktoré z týchto slov je nespisovné?
+
+A) dzivka · B) eliminovať · C) pozitívny · D) kompletný
+
+**Správna odpoveď:** A) dzivka  
+**Vysvetlenie:** Slovo „dzivka“ je nárečové slovo. Nárečové slová sa používajú len v istom kraji, nepatria do spisovného jazyka. Spisovné slovo s rovnakým významom: dievča. Ostatné slová sú spisovné.  
+**Typická chyba:** Nespisovné sú nárečové a slangové slová. Cudzie a odborné slová môžu byť spisovné.
 
 ### Tvorenie slov · `sjl-tvorenie-slov`
 
@@ -2126,6 +2371,172 @@ A) mňa · B) počkaj · C) na · D) Hej
 **Vysvetlenie:** Slovo „mňa“ je zámeno – zastupuje podstatné alebo prídavné meno, alebo naň ukazuje.  
 **Typická chyba:** Pri určovaní slovného druhu sa pýtaj, čo slovo vo vete vyjadruje.
 
+### Druhy zámen a čísloviek · `sjl-zamena-cislovky`
+
+- **Z čoho:** 28 zámen a 20 čísloviek vo vlastných vetách, pri každom ručne určený druh
+- **Obmedzenia:** osobné a privlastňovacie zámená sa nikdy neponúkajú proti sebe (niektoré učebnice ich spájajú); pri neurčitých číslovkách sa neponúka „základná“; otvorená úloha len pri určitých číslovkách
+- **Nesprávne možnosti:** zámena ukazovacieho a opytovacieho zámena; radová a základná číslovka; násobná a druhová číslovka
+
+**Znenia zadaní:**
+
+1. Aké je zámeno „{word}“ vo vete: {sentence} _(len uzavretá)_
+2. Ktoré z týchto slov je {kind}? _(len uzavretá)_
+3. Aká je číslovka „{word}“ vo vete: {sentence} _(len uzavretá)_
+4. Urči druh číslovky „{word}“ vo vete: {sentence} Napíš jedno slovo: základná, radová, násobná alebo druhová. _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-zamena-cislovky:open:101`
+
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+Urči druh číslovky „dvojaké“ vo vete: Babka upiekla dvojaké koláče: makové a orechové. Napíš jedno slovo: základná, radová, násobná alebo druhová.
+
+**Správna odpoveď:** druhová  
+**Uznať aj:** druhová číslovka  
+**Vysvetlenie:** „dvojaké“ je druhová číslovka. Druhové číslovky vyjadrujú počet druhov (koľkoraký? – dvojaký, trojaký).  
+**Typická chyba:** Pýtaj sa: koľko? (základná), koľký? (radová), koľkokrát? (násobná), koľkoraký? (druhová).
+
+#### `sjl-zamena-cislovky:open:202`
+
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+Urči druh číslovky „päťoraký“ vo vete: Na trhu predávali päťoraký med. Napíš jedno slovo: základná, radová, násobná alebo druhová.
+
+**Správna odpoveď:** druhová  
+**Uznať aj:** druhová číslovka  
+**Vysvetlenie:** „päťoraký“ je druhová číslovka. Druhové číslovky vyjadrujú počet druhov (koľkoraký? – dvojaký, trojaký).  
+**Typická chyba:** Pýtaj sa: koľko? (základná), koľký? (radová), koľkokrát? (násobná), koľkoraký? (druhová).
+
+#### `sjl-zamena-cislovky:open:303`
+
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+Urči druh číslovky „dvojaké“ vo vete: Babka upiekla dvojaké koláče: makové a orechové. Napíš jedno slovo: základná, radová, násobná alebo druhová.
+
+**Správna odpoveď:** druhová  
+**Uznať aj:** druhová číslovka  
+**Vysvetlenie:** „dvojaké“ je druhová číslovka. Druhové číslovky vyjadrujú počet druhov (koľkoraký? – dvojaký, trojaký).  
+**Typická chyba:** Pýtaj sa: koľko? (základná), koľký? (radová), koľkokrát? (násobná), koľkoraký? (druhová).
+
+#### `sjl-zamena-cislovky:mc:404`
+
+uzavretá · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+Ktoré z týchto slov je vymedzovacie zámeno?
+
+A) všetci · B) ktorý · C) taký · D) tvoja
+
+**Správna odpoveď:** A) všetci  
+**Vysvetlenie:** „všetci“ je vymedzovacie zámeno. Vymedzovacie zámená vymedzujú, koho alebo čoho sa niečo týka (každý, všetok, sám).  
+**Typická chyba:** Pýtaj sa, čo zámeno robí: zastupuje osobu, vyjadruje vlastníka, ukazuje, pýta sa, alebo označuje niekoho neurčitého?
+
+#### `sjl-zamena-cislovky:mc:505`
+
+uzavretá · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+Aké je zámeno „Každý“ vo vete: Každý žiak dostal diplom.
+
+A) vymedzovacie zámeno · B) privlastňovacie zámeno · C) opytovacie zámeno · D) neurčité zámeno
+
+**Správna odpoveď:** A) vymedzovacie zámeno  
+**Vysvetlenie:** „Každý“ je vymedzovacie zámeno. Vymedzovacie zámená vymedzujú, koho alebo čoho sa niečo týka (každý, všetok, sám).  
+**Typická chyba:** Pýtaj sa, čo zámeno robí: zastupuje osobu, vyjadruje vlastníka, ukazuje, pýta sa, alebo označuje niekoho neurčitého?
+
+#### `sjl-zamena-cislovky:mc:606`
+
+uzavretá · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+Aká je číslovka „trojnásobný“ vo vete: Je to trojnásobný víťaz pretekov.
+
+A) násobná číslovka · B) radová číslovka · C) druhová číslovka · D) základná číslovka
+
+**Správna odpoveď:** A) násobná číslovka  
+**Vysvetlenie:** „trojnásobný“ je násobná číslovka. Násobné číslovky vyjadrujú, koľkokrát sa niečo opakuje alebo zväčšuje (koľkokrát? koľkonásobný? – trikrát, dvojnásobný).  
+**Typická chyba:** Pýtaj sa: koľko? (základná), koľký? (radová), koľkokrát? (násobná), koľkoraký? (druhová).
+
+### Slovesá: osoba, číslo, čas, spôsob · `sjl-slovesa`
+
+- **Z čoho:** 33 vlastných viet; pri každom slovesnom tvare je ručne určená osoba, číslo, čas, spôsob a neurčitok
+- **Obmedzenia:** slovesný tvar je vždy celý z vety (aj so som, by, budem); v každej vete sú všetky slovesá v tom istom spôsobe
+- **Nesprávne možnosti:** tvar s by považovaný za minulý čas; rozkazovací spôsob zamenený s prítomným časom; zámena osoby v rovnakom čísle
+
+**Znenia zadaní:**
+
+1. Ktoré určenie platí pre sloveso „{form}“ vo vete: {sentence} _(len uzavretá)_
+2. Urči osobu a číslo slovesa „{form}“ vo vete: {sentence} _(len uzavretá)_
+3. V ktorej vete je sloveso v {mood} spôsobe? _(len uzavretá)_
+4. Urči osobu slovesa „{form}“ vo vete: {sentence} Napíš len číslo. _(len otvorená)_
+5. Napíš neurčitok slovesa „{form}“ z vety: {sentence} _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-slovesa:open:101`
+
+otvorená · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: ľahká · stav: draft
+
+Urči osobu slovesa „Čítajte“ vo vete: Čítajte pozorne zadanie. Napíš len číslo.
+
+**Správna odpoveď:** 2  
+**Vysvetlenie:** „Čítajte“ – rozkazovací spôsob, 2. osoba, množné číslo (vy). Rozkazovací spôsob vyjadruje rozkaz, výzvu alebo prosbu.  
+**Typická chyba:** Osobu a číslo zistíš, ak si k slovesu doplníš zámeno (ja, ty, on, my, vy, oni). Tvar s by je vždy podmieňovací spôsob.
+
+#### `sjl-slovesa:open:202`
+
+otvorená · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: ľahká · stav: draft
+
+Urči osobu slovesa „Urobili by ste“ vo vete: Urobili by ste to inak? Napíš len číslo.
+
+**Správna odpoveď:** 2  
+**Vysvetlenie:** „Urobili by ste“ – podmieňovací spôsob, 2. osoba, množné číslo (vy). Podmieňovací spôsob vyjadruje dej, ktorý by sa mohol uskutočniť; poznáš ho podľa slova by.  
+**Typická chyba:** Osobu a číslo zistíš, ak si k slovesu doplníš zámeno (ja, ty, on, my, vy, oni). Tvar s by je vždy podmieňovací spôsob.
+
+#### `sjl-slovesa:open:303`
+
+otvorená · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+Napíš neurčitok slovesa „Počkajme“ z vety: Počkajme na Petra pri bráne.
+
+**Správna odpoveď:** počkať  
+**Vysvetlenie:** Neurčitok je základný tvar slovesa: počkať. „Počkajme“ – rozkazovací spôsob, 1. osoba, množné číslo (my). Rozkazovací spôsob vyjadruje rozkaz, výzvu alebo prosbu.  
+**Typická chyba:** Neurčitok sa končí na -ť alebo -cť (písať, piecť); zvratné slovesá majú aj sa alebo si.
+
+#### `sjl-slovesa:mc:404`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: ľahká · stav: draft
+
+Urči osobu a číslo slovesa „Pomohol by si“ vo vete: Pomohol by si mi s úlohou?
+
+A) 2. osoba, jednotné číslo · B) 2. osoba, množné číslo · C) 3. osoba, jednotné číslo · D) 1. osoba, jednotné číslo
+
+**Správna odpoveď:** A) 2. osoba, jednotné číslo  
+**Vysvetlenie:** „Pomohol by si“ – podmieňovací spôsob, 2. osoba, jednotné číslo (ty). Podmieňovací spôsob vyjadruje dej, ktorý by sa mohol uskutočniť; poznáš ho podľa slova by.  
+**Typická chyba:** Osobu a číslo zistíš, ak si k slovesu doplníš zámeno (ja, ty, on, my, vy, oni). Tvar s by je vždy podmieňovací spôsob.
+
+#### `sjl-slovesa:mc:505`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+Ktoré určenie platí pre sloveso „Kúpili by sme“ vo vete: Kúpili by sme si psa, keby sme mali záhradu.
+
+A) podmieňovací spôsob · B) rozkazovací spôsob · C) oznamovací spôsob, minulý čas · D) oznamovací spôsob, prítomný čas
+
+**Správna odpoveď:** A) podmieňovací spôsob  
+**Vysvetlenie:** „Kúpili by sme“ – podmieňovací spôsob, 1. osoba, množné číslo (my). Podmieňovací spôsob vyjadruje dej, ktorý by sa mohol uskutočniť; poznáš ho podľa slova by.  
+**Typická chyba:** Osobu a číslo zistíš, ak si k slovesu doplníš zámeno (ja, ty, on, my, vy, oni). Tvar s by je vždy podmieňovací spôsob.
+
+#### `sjl-slovesa:mc:606`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+V ktorej vete je sloveso v rozkazovacom spôsobe?
+
+A) Počkajme na Petra pri bráne. · B) Kúpili by sme si psa, keby sme mali záhradu. · C) Videli ste ten film? · D) Tomáš napísal list starej mame.
+
+**Správna odpoveď:** A) Počkajme na Petra pri bráne.  
+**Vysvetlenie:** „Počkajme“ – rozkazovací spôsob, 1. osoba, množné číslo (my). Rozkazovací spôsob vyjadruje rozkaz, výzvu alebo prosbu.  
+**Typická chyba:** Osobu a číslo zistíš, ak si k slovesu doplníš zámeno (ja, ty, on, my, vy, oni). Tvar s by je vždy podmieňovací spôsob.
+
 ### Podmet a prísudok · `sjl-vetne-cleny`
 
 - **Z čoho:** vlastné jednoduché vety s ručne určeným podmetom (aj nevyjadreným) a slovesným prísudkom
@@ -2206,3 +2617,89 @@ A) počkaj · B) na · C) Hej · D) mňa
 **Správna odpoveď:** A) počkaj  
 **Vysvetlenie:** Podmet je nevyjadrený – je ním „ty“, čo poznáme z tvaru slovesa počkaj. Prísudok vyjadruje, čo podmet robí alebo v akom je stave: počkaj.  
 **Typická chyba:** Prísudok vyjadruje dej alebo stav podmetu – najčastejšie je to sloveso v určitom tvare.
+
+### Druhy viet, jednoduchá veta a súvetie · `sjl-druhy-viet`
+
+- **Z čoho:** 21 jednoduchých viet s ručne určeným zámerom hovoriaceho (pri niektorých vysvetlenie, prečo nie sú súvetím) a 15 súvetí rozpísaných na vety
+- **Obmedzenia:** zámer hovoriaceho len pri jednoduchých vetách; priraďovacie a podraďovacie len pri súvetiach z dvoch viet
+- **Nesprávne možnosti:** viacnásobný prísudok alebo podmet považovaný za súvetie; zámena rozkazovacej a zvolacej vety (obe môžu mať výkričník)
+
+**Znenia zadaní:**
+
+1. Aká je veta podľa zámeru hovoriaceho? {sentence} _(len uzavretá)_
+2. Urči druh vety podľa zámeru hovoriaceho: {sentence} Napíš názov druhu vety. _(len otvorená)_
+3. Ktorá z viet je súvetie? _(len uzavretá)_
+4. Ktorá z viet je jednoduchá veta? _(len uzavretá)_
+5. Z koľkých jednoduchých viet sa skladá súvetie? {sentence} Odpoveď napíš číslom. _(len otvorená)_
+6. Urči druh súvetia (priraďovacie – podraďovacie): {sentence} Napíš jedno slovo. _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-druhy-viet:open:101`
+
+otvorená · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: ľahká · stav: draft
+
+Urči druh vety podľa zámeru hovoriaceho: Aké nádherné šaty! Napíš názov druhu vety.
+
+**Správna odpoveď:** zvolacia  
+**Uznať aj:** zvolacia veta  
+**Vysvetlenie:** Je to zvolacia veta. Zvolacia veta vyjadruje silný cit (obdiv, prekvapenie, radosť), končí sa výkričníkom.  
+**Typická chyba:** Výkričník majú zvolacie, rozkazovacie aj želacie vety – rozhoduje, či veta vyjadruje cit, výzvu, alebo želanie.
+
+#### `sjl-druhy-viet:open:202`
+
+otvorená · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: ľahká · stav: draft
+
+Urči druh vety podľa zámeru hovoriaceho: Mama a otec pracujú v nemocnici. Napíš názov druhu vety.
+
+**Správna odpoveď:** oznamovacia  
+**Uznať aj:** oznamovacia veta  
+**Vysvetlenie:** Je to oznamovacia veta. Oznamovacia veta niečo oznamuje, končí sa bodkou.  
+**Typická chyba:** Výkričník majú zvolacie, rozkazovacie aj želacie vety – rozhoduje, či veta vyjadruje cit, výzvu, alebo želanie.
+
+#### `sjl-druhy-viet:open:303`
+
+otvorená · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: ťažká · stav: draft
+
+Urči druh súvetia (priraďovacie – podraďovacie): Kniha, ktorú mi požičala Jana, bola napínavá. Napíš jedno slovo.
+
+**Správna odpoveď:** podraďovacie  
+**Uznať aj:** podraďovacie súvetie  
+**Vysvetlenie:** Súvetie je podraďovacie – vety: „Kniha bola napínavá“, „ktorú mi požičala Jana“. V podraďovacom súvetí je jedna veta hlavná a druhá vedľajšia – vedľajšia veta závisí od hlavnej a uvádza ju spojka alebo vzťažné slovo (že, lebo, keď, ktorý, kde).  
+**Typická chyba:** Ak sa na jednu vetu dá opýtať z druhej (Čo myslím? – že zajtra bude pršať), ide o podraďovacie súvetie.
+
+#### `sjl-druhy-viet:mc:404`
+
+uzavretá · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: ťažká · stav: draft
+
+Ktorá z viet je súvetie?
+
+A) Brat čítal, sestra kreslila a ja som písal úlohu. · B) V košíku boli jablká, hrušky a slivky. · C) Dedko sedel na lavičke a čítal noviny. · D) Pes zaštekal a rozbehol sa k bráne.
+
+**Správna odpoveď:** A) Brat čítal, sestra kreslila a ja som písal úlohu.  
+**Vysvetlenie:** Súvetie sa skladá z viet: „Brat čítal“, „sestra kreslila“, „a ja som písal úlohu“. Ostatné sú jednoduché vety.  
+**Typická chyba:** Spojka a ešte neznamená súvetie. Súvetie má aspoň dva vetné základy – rozhoduje, či sa spájajú celé vety, alebo len viac prísudkov či podmetov jednej vety.
+
+#### `sjl-druhy-viet:mc:505`
+
+uzavretá · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: ľahká · stav: draft
+
+Aká je veta podľa zámeru hovoriaceho? Dedko sedel na lavičke a čítal noviny.
+
+A) oznamovacia · B) zvolacia · C) rozkazovacia · D) opytovacia
+
+**Správna odpoveď:** A) oznamovacia  
+**Vysvetlenie:** Je to oznamovacia veta. Oznamovacia veta niečo oznamuje, končí sa bodkou.  
+**Typická chyba:** Výkričník majú zvolacie, rozkazovacie aj želacie vety – rozhoduje, či veta vyjadruje cit, výzvu, alebo želanie.
+
+#### `sjl-druhy-viet:mc:606`
+
+uzavretá · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: stredná · stav: draft
+
+Ktorá z viet je jednoduchá veta?
+
+A) Nech sa vám darí! · B) Kniha, ktorú mi požičala Jana, bola napínavá. · C) Viem, kto to urobil, ale nikomu to nepoviem. · D) Chcel som ísť von, ale pršalo.
+
+**Správna odpoveď:** A) Nech sa vám darí!  
+**Vysvetlenie:** Má jeden vetný základ, preto je to jednoduchá veta. Ostatné vety sú súvetia – skladajú sa z dvoch alebo viacerých viet.  
+**Typická chyba:** Spojka a ešte neznamená súvetie. Súvetie má aspoň dva vetné základy – rozhoduje, či sa spájajú celé vety, alebo len viac prísudkov či podmetov jednej vety.

@@ -248,3 +248,335 @@ Pri každom slove je slovný druh; pomlčka znamená, že sa naň aplikácia nep
 18. Kvety v záhrade krásne voňali.
    Kvety _(podstatné meno)_, v _(predložka)_, záhrade _(podstatné meno)_, krásne _(príslovka)_, voňali _(sloveso)_
    podmet: **Kvety**, prísudok: **voňali**
+
+## Čiarky
+
+Pri každej čiarke je pravidlo. Znak ^ označuje miesto, kam žiaci často chybne píšu čiarku – aplikácia ho nezobrazuje, ale na tom mieste vytvára chybnú možnosť. Prosím overte, že každá čiarka je povinná a na miestach s ^ čiarka naozaj nepatrí.
+
+1. Keď prídeš domov, zavolaj mi.  
+   _čiarka: oddeľuje vety v súvetí_
+2. Myslím, že zajtra bude pršať.  
+   _čiarka: oddeľuje vety v súvetí_
+3. Neviem, kde som nechal kľúče.  
+   _čiarka: oddeľuje vety v súvetí_
+4. Kniha, ktorú mi požičala Jana, bola napínavá.  
+   _čiarka: oddeľuje vety v súvetí; čiarka: oddeľuje vety v súvetí_
+5. Do školy som prišiel neskoro, lebo mi ušiel autobus.  
+   _čiarka: oddeľuje vety v súvetí_
+6. Chcel som ísť von, ale celý deň pršalo.  
+   _čiarka: oddeľuje vety v súvetí_
+7. Ak bude pekne, pôjdeme k jazeru.  
+   _čiarka: oddeľuje vety v súvetí_
+8. Človek, ktorý veľa číta, má bohatú slovnú zásobu.  
+   _čiarka: oddeľuje vety v súvetí; čiarka: oddeľuje vety v súvetí_
+9. Zavolaj mi, až budeš na stanici.  
+   _čiarka: oddeľuje vety v súvetí_
+10. Vonku bola zima, preto sme ostali doma.  
+   _čiarka: oddeľuje vety v súvetí_
+11. Teším sa, že prídeš.  
+   _čiarka: oddeľuje vety v súvetí_
+12. Dievča, ktoré sedí pri okne, je moja sesternica.  
+   _čiarka: oddeľuje vety v súvetí; čiarka: oddeľuje vety v súvetí_
+13. Nevedel, kam ide **^** a čo bude robiť.  
+   _čiarka: oddeľuje vety v súvetí; ^: Pred spojkou a medzi vetami, ktoré sa k sebe len pridávajú, čiarku nepíšeme._
+14. Zuzka kreslila **^** a brat sa učil na písomku.  
+   _^: Pred spojkou a medzi vetami, ktoré sa k sebe len pridávajú, čiarku nepíšeme._
+15. Mama nakúpila zeleninu **^** a otec uvaril obed.  
+   _^: Pred spojkou a medzi vetami, ktoré sa k sebe len pridávajú, čiarku nepíšeme._
+16. Na výlet si zober chlieb, syr **^** a jablko.  
+   _čiarka: oddeľuje členy pri vymenúvaní; ^: Pred spojkou a medzi členmi viacnásobného vetného člena čiarku nepíšeme._
+17. V záhrade rastú jablone, hrušky, slivky **^** a čerešne.  
+   _čiarka: oddeľuje členy pri vymenúvaní; čiarka: oddeľuje členy pri vymenúvaní; ^: Pred spojkou a medzi členmi viacnásobného vetného člena čiarku nepíšeme._
+18. Lucia, Tamara **^** a Ema išli spolu na tréning.  
+   _čiarka: oddeľuje členy pri vymenúvaní; ^: Pred spojkou a medzi členmi viacnásobného vetného člena čiarku nepíšeme._
+19. Ráno som vstal, umyl sa **^** a išiel do školy.  
+   _čiarka: oddeľuje členy pri vymenúvaní; ^: Pred spojkou a medzi členmi viacnásobného vetného člena čiarku nepíšeme._
+20. Starý otec **^** a stará mama bývajú na dedine.  
+   _^: Pred spojkou a medzi členmi viacnásobného vetného člena čiarku nepíšeme._
+21. Babka upiekla koláč **^** a priniesla ho susedom.  
+   _^: Pred spojkou a medzi členmi viacnásobného vetného člena čiarku nepíšeme._
+22. Kúpil som si nový zošit **^** a pero.  
+   _^: Pred spojkou a medzi členmi viacnásobného vetného člena čiarku nepíšeme._
+23. Náš pes je malý, ale veľmi odvážny.  
+   _čiarka: stojí pred odporovacou spojkou_
+24. Úloha bola krátka, ale ťažká.  
+   _čiarka: stojí pred odporovacou spojkou_
+25. Peter, podaj mi soľ.  
+   _čiarka: oddeľuje oslovenie_
+26. Mami, kde sú moje tenisky?  
+   _čiarka: oddeľuje oslovenie_
+27. Poďte sem, deti.  
+   _čiarka: oddeľuje oslovenie_
+28. Ďakujem ti, Zuzka, za pomoc s úlohou.  
+   _čiarka: oddeľuje oslovenie; čiarka: oddeľuje oslovenie_
+29. Au, to bolí!  
+   _čiarka: oddeľuje citoslovce_
+30. Hurá, zajtra začínajú prázdniny!  
+   _čiarka: oddeľuje citoslovce_
+31. Ach, aký krásny výhľad!  
+   _čiarka: oddeľuje citoslovce_
+32. Hej, počkaj na mňa!  
+   _čiarka: oddeľuje citoslovce_
+33. „Hneď som späť,“ povedala mama.  
+   _čiarka: ukončuje priamu reč pred uvádzacou vetou_
+34. „Zajtra pôjdeme do zoo,“ sľúbil otec.  
+   _čiarka: ukončuje priamu reč pred uvádzacou vetou_
+35. „Kde je môj zošit?“ **^** pýtal sa Marek.  
+   _^: Ak sa priama reč končí otáznikom alebo výkričníkom, čiarku za ňu nepíšeme._
+36. „Poďme sa hrať!“ **^** zavolal Jakub na kamarátov.  
+   _^: Ak sa priama reč končí otáznikom alebo výkričníkom, čiarku za ňu nepíšeme._
+37. Môj brat je vyšší **^** ako ja.  
+   _^: Pred ako a než pri porovnávaní čiarku nepíšeme, ak za nimi nenasleduje celá veta so slovesom._
+38. Vlak bol rýchlejší **^** než autobus.  
+   _^: Pred ako a než pri porovnávaní čiarku nepíšeme, ak za nimi nenasleduje celá veta so slovesom._
+39. Najlepší žiak z našej triedy **^** vyhral súťaž.  
+   _^: Podmet od prísudku čiarkou neoddeľujeme, ani keď je dlhý._
+40. Všetky deti z druhého poschodia **^** išli na výlet.  
+   _^: Podmet od prísudku čiarkou neoddeľujeme, ani keď je dlhý._
+
+## Frazeologizmy a príslovia
+
+V hranatých zátvorkách je slovo, ktoré žiak dopĺňa. Doslovný výklad je nesprávna možnosť (typická chyba). Spojenia v rovnakej skupine majú podobný význam, preto ich aplikácia nikdy nedá ako možnosti k sebe.
+
+| spojenie | druh | význam | doslovný výklad | skupina |
+|---|---|---|---|---|
+| mať maslo na [hlave] | frazeologizmus | mať niečo na svedomí | mať zašpinené vlasy | – |
+| robiť z komára [somára] | frazeologizmus | zveličovať maličkosť | – | – |
+| hádzať hrach na [stenu] | frazeologizmus | zbytočne niekoho napomínať, lebo aj tak nepočúva | – | zbytocne |
+| nosiť drevo do [lesa] | frazeologizmus | dávať niečo tam, kde je toho dosť | – | zbytocne |
+| chodiť ako mačka okolo horúcej [kaše] | frazeologizmus | vyhýbať sa tomu podstatnému, nehovoriť priamo | – | – |
+| mať dlhé [prsty] | frazeologizmus | kradnúť | mať veľké ruky | – |
+| kúpiť mačku vo [vreci] | frazeologizmus | kúpiť niečo bez toho, aby si to vopred poriadne pozrel | – | – |
+| mať hlavu v [oblakoch] | frazeologizmus | byť zasnený a nevnímať, čo sa deje okolo | – | snivat |
+| stavať vzdušné [zámky] | frazeologizmus | snívať o niečom, čo sa nedá splniť | – | snivat |
+| ťahať za kratší [koniec] | frazeologizmus | byť v nevýhode, prehrať | – | – |
+| dostať sa z blata do [kaluže] | frazeologizmus | dostať sa z jednej zlej situácie do ďalšej | – | – |
+| sedieť na dvoch [stoličkách] | frazeologizmus | nevedieť sa rozhodnúť a chcieť mať výhody z oboch strán | – | – |
+| mať srdce na [dlani] | frazeologizmus | byť dobrosrdečný a štedrý | – | – |
+| lámať si [hlavu] | frazeologizmus | usilovne premýšľať nad niečím ťažkým | zraniť sa pri páde | – |
+| vziať nohy na [plecia] | frazeologizmus | rýchlo utiecť | – | utiect |
+| mať zajačie [úmysly] | frazeologizmus | chcieť zo strachu ujsť | – | utiect |
+| ísť ako po [masle] | frazeologizmus | dariť sa hladko, bez problémov | – | darit |
+| byť na [koni] | frazeologizmus | mať úspech, byť vo výhode | vedieť jazdiť na koni | darit |
+| mať zlaté [ruky] | frazeologizmus | byť veľmi zručný | nosiť zlaté prstene | vediet |
+| hrať druhé [husle] | frazeologizmus | mať menej dôležitú úlohu ako niekto iný | hrať v orchestri | – |
+| byť ako ryba vo [vode] | frazeologizmus | cítiť sa niekde výborne a isto | vedieť dobre plávať | – |
+| strkať nos do cudzích [vecí] | frazeologizmus | starať sa do toho, čo sa ho netýka | – | – |
+| hľadať ihlu v kope [sena] | frazeologizmus | hľadať niečo, čo sa takmer nedá nájsť | – | – |
+| žiť ako pes s [mačkou] | frazeologizmus | stále sa hádať | – | – |
+| dať niekomu [košom] | frazeologizmus | odmietnuť niekoho | – | – |
+| prísť ako na [zavolanie] | frazeologizmus | prísť práve vo chvíli, keď je to potrebné | – | – |
+| trafiť klinec po [hlavičke] | frazeologizmus | presne vystihnúť podstatu veci | – | – |
+| sľubovať hory-[doly] | frazeologizmus | sľubovať veľa vecí, ktoré sa nedajú splniť | – | – |
+| zabiť dve muchy jednou [ranou] | frazeologizmus | vybaviť dve veci naraz | – | – |
+| mať niečo v [malíčku] | frazeologizmus | vedieť niečo výborne | – | vediet |
+| Kto druhému jamu kope, sám do nej [padne]. | príslovie | Kto chce ublížiť inému, často ublíži sám sebe. | – | – |
+| Bez práce nie sú [koláče]. | príslovie | Bez námahy nedosiahneš nič dobré. | – | praca |
+| Komu sa nelení, tomu sa [zelení]. | príslovie | Kto je usilovný, tomu sa darí. | – | praca |
+| Aká práca, taká [pláca]. | príslovie | Za dobrú prácu je dobrá odmena, za zlú zlá. | – | praca |
+| Lepší vrabec v hrsti ako holub na [streche]. | príslovie | Radšej mať istú menšiu vec ako čakať na neistú väčšiu. | – | – |
+| Čo môžeš urobiť dnes, neodkladaj na [zajtra]. | príslovie | Povinnosti treba urobiť hneď a neodkladať ich. | – | odkladat |
+| Trpezlivosť ruže [prináša]. | príslovie | Kto vie trpezlivo čakať, dočká sa dobrého výsledku. | – | – |
+| Vrana k vrane [sadá]. | príslovie | Ľudia sa radi priatelia s takými, ako sú oni sami. | – | podobnost |
+| Jablko nepadá ďaleko od [stromu]. | príslovie | Deti sa často podobajú na svojich rodičov. | – | podobnost |
+| Darovanému koňovi na zuby [nepozeraj]. | príslovie | Darček neposudzuj a nekritizuj. | – | – |
+| Kto neskoro chodí, sám sebe [škodí]. | príslovie | Kto mešká, o niečo príde. | – | odkladat |
+| Opakovanie je matka [múdrosti]. | príslovie | Čo si viackrát zopakuješ, to sa naozaj naučíš. | – | – |
+| Kde sa dvaja bijú, tretí [víťazí]. | príslovie | Zo sporu dvoch má často úžitok niekto tretí. | – | – |
+| Sýty hladnému [neverí]. | príslovie | Kto nemá starosti, nechápe toho, kto ich má. | – | – |
+| Kto sa smeje naposledy, ten sa smeje [najlepšie]. | príslovie | Rozhoduje až konečný výsledok, nie to, ako sa veci začali. | – | – |
+
+## Spisovné, citovo zafarbené, cudzie, odborné, nárečové a slangové slová
+
+Nesprávne možnosti pri určovaní skupiny: spisovné neutrálne slovo → citovo zafarbené slovo, nárečové slovo, slangové slovo; citovo zafarbené slovo → spisovné neutrálne slovo, cudzie slovo, odborné slovo (termín), nárečové slovo; cudzie slovo → citovo zafarbené slovo, nárečové slovo, slangové slovo; odborné slovo (termín) → citovo zafarbené slovo, nárečové slovo, slangové slovo; nárečové slovo → spisovné neutrálne slovo, citovo zafarbené slovo, cudzie slovo, odborné slovo (termín); slangové slovo → spisovné neutrálne slovo, citovo zafarbené slovo, odborné slovo (termín), nárečové slovo.
+
+| slovo | skupina | náhrada (uznávané odpovede) |
+|---|---|---|
+| dom | spisovné neutrálne slovo | – |
+| stôl | spisovné neutrálne slovo | – |
+| chlapec | spisovné neutrálne slovo | – |
+| hlava | spisovné neutrálne slovo | – |
+| strom | spisovné neutrálne slovo | – |
+| škola | spisovné neutrálne slovo | – |
+| kniha | spisovné neutrálne slovo | – |
+| okno | spisovné neutrálne slovo | – |
+| jesť | spisovné neutrálne slovo | – |
+| rozprávať | spisovné neutrálne slovo | – |
+| rýchly | spisovné neutrálne slovo | – |
+| zelený | spisovné neutrálne slovo | – |
+| psíček | citovo zafarbené slovo | pes |
+| mamička | citovo zafarbené slovo | mama, matka |
+| domček | citovo zafarbené slovo | dom |
+| slniečko | citovo zafarbené slovo | slnko |
+| vtáčik | citovo zafarbené slovo | vták |
+| nožička | citovo zafarbené slovo | noha |
+| očká | citovo zafarbené slovo | oči |
+| psisko | citovo zafarbené slovo | pes |
+| chlapisko | citovo zafarbené slovo | muž, chlap |
+| unikátny | cudzie slovo | jedinečný |
+| perfektný | cudzie slovo | dokonalý, výborný, vynikajúci |
+| konflikt | cudzie slovo | spor, roztržka |
+| akceptovať | cudzie slovo | prijať, uznať |
+| kompletný | cudzie slovo | úplný, celý |
+| pozitívny | cudzie slovo | kladný |
+| negatívny | cudzie slovo | záporný |
+| definitívny | cudzie slovo | konečný |
+| eliminovať | cudzie slovo | odstrániť, vylúčiť |
+| kooperovať | cudzie slovo | spolupracovať |
+| aktuálny | cudzie slovo | súčasný, terajší |
+| sumarizovať | cudzie slovo | zhrnúť |
+| menovateľ | odborné slovo (termín) | – |
+| odmocnina | odborné slovo (termín) | – |
+| uhlopriečka | odborné slovo (termín) | – |
+| rovnobežník | odborné slovo (termín) | – |
+| prísudok | odborné slovo (termín) | – |
+| spoluhláska | odborné slovo (termín) | – |
+| grule | nárečové slovo | zemiaky |
+| krumple | nárečové slovo | zemiaky |
+| bandurky | nárečové slovo | zemiaky |
+| ňaňo | nárečové slovo | otec |
+| dzivka | nárečové slovo | dievča |
+| kámoš | slangové slovo | kamarát |
+| lóve | slangové slovo | peniaze |
+| fotr | slangové slovo | otec |
+
+## Slovesá
+
+| veta | tvar | osoba, číslo | spôsob, čas | neurčitok |
+|---|---|---|---|---|
+| Každý večer čítam knihu. | čítam | 1. jedn. č. | oznamovací, prítomný | čítať |
+| Sestra pekne spieva. | spieva | 3. jedn. č. | oznamovací, prítomný | spievať |
+| Na ihrisku hráme futbal. | hráme | 1. mn. č. | oznamovací, prítomný | hrať |
+| Prečo sa smejete? | smejete | 2. mn. č. | oznamovací, prítomný | smiať sa, smiať |
+| Vtáky na jeseň odlietajú na juh. | odlietajú | 3. mn. č. | oznamovací, prítomný | odlietať |
+| Ty vždy všetko vieš. | vieš | 2. jedn. č. | oznamovací, prítomný | vedieť |
+| Mačka pije mlieko. | pije | 3. jedn. č. | oznamovací, prítomný | piť |
+| Ty pečieš najlepšie koláče. | pečieš | 2. jedn. č. | oznamovací, prítomný | piecť |
+| Včera sme boli v kine. | sme boli | 1. mn. č. | oznamovací, minulý | byť |
+| Tomáš napísal list starej mame. | napísal | 3. jedn. č. | oznamovací, minulý | napísať |
+| Kde si bol celý deň? | si bol | 2. jedn. č. | oznamovací, minulý | byť |
+| Deti postavili snehuliaka. | postavili | 3. mn. č. | oznamovací, minulý | postaviť |
+| Rozbil som pohár. | Rozbil som | 1. jedn. č. | oznamovací, minulý | rozbiť |
+| Videli ste ten film? | Videli ste | 2. mn. č. | oznamovací, minulý | vidieť |
+| Vlani som bola v Tatrách. | som bola | 1. jedn. č. | oznamovací, minulý | byť |
+| Zajtra budeme písať diktát. | budeme písať | 1. mn. č. | oznamovací, budúci | písať |
+| Cez prázdniny budem bývať u babky. | budem bývať | 1. jedn. č. | oznamovací, budúci | bývať |
+| Budúci týždeň pôjdete na výlet. | pôjdete | 2. mn. č. | oznamovací, budúci | ísť |
+| Lekár bude ordinovať až poobede. | bude ordinovať | 3. jedn. č. | oznamovací, budúci | ordinovať |
+| V máji budú kvitnúť gaštany. | budú kvitnúť | 3. mn. č. | oznamovací, budúci | kvitnúť |
+| Budeš sa učiť aj cez víkend? | Budeš sa učiť | 2. jedn. č. | oznamovací, budúci | učiť sa, učiť |
+| Zatvor dvere. | Zatvor | 2. jedn. č. | rozkazovací | zatvoriť |
+| Napíšme babke pohľadnicu. | Napíšme | 1. mn. č. | rozkazovací | napísať |
+| Deti, umyte si ruky. | umyte | 2. mn. č. | rozkazovací | umyť |
+| Nezabudni si dáždnik. | Nezabudni | 2. jedn. č. | rozkazovací | nezabudnúť, zabudnúť |
+| Čítajte pozorne zadanie. | Čítajte | 2. mn. č. | rozkazovací | čítať |
+| Počkajme na Petra pri bráne. | Počkajme | 1. mn. č. | rozkazovací | počkať |
+| Keby som mal čas, išiel by som s vami. | išiel by som | 1. jedn. č. | podmieňovací | ísť |
+| Kúpili by sme si psa, keby sme mali záhradu. | Kúpili by sme | 1. mn. č. | podmieňovací | kúpiť |
+| Pomohol by si mi s úlohou? | Pomohol by si | 2. jedn. č. | podmieňovací | pomôcť |
+| Tvoja sestra by vyhrala aj tento rok. | by vyhrala | 3. jedn. č. | podmieňovací | vyhrať |
+| Urobili by ste to inak? | Urobili by ste | 2. mn. č. | podmieňovací | urobiť |
+| Susedia by predali dom. | by predali | 3. mn. č. | podmieňovací | predať |
+
+## Zámená
+
+Osobné a privlastňovacie zámená aplikácia nikdy nedáva ako možnosti proti sebe.
+
+| veta | zámeno | druh |
+|---|---|---|
+| Ona chodí do tanečného krúžku. | Ona | osobné zámeno |
+| Zajtra ti zavolám. | ti | osobné zámeno |
+| My sme vyhrali turnaj. | My | osobné zámeno |
+| Babka nám upiekla koláč. | nám | osobné zámeno |
+| Videl som ho na ihrisku. | ho | osobné zámeno |
+| Môj brat hrá na gitare. | Môj | privlastňovacie zámeno |
+| Tvoja taška zostala v triede. | Tvoja | privlastňovacie zámeno |
+| Náš pes rád pláva. | Náš | privlastňovacie zámeno |
+| Zober si svoj zošit. | svoj | privlastňovacie zámeno |
+| Ich dom stojí pri rieke. | Ich | privlastňovacie zámeno |
+| Ten film som už videl. | Ten | ukazovacie zámeno |
+| Taký dlhý deň som ešte nezažil. | Taký | ukazovacie zámeno |
+| Tamto auto patrí susedovi. | Tamto | ukazovacie zámeno |
+| Tieto jablká sú kyslé. | Tieto | ukazovacie zámeno |
+| Kto zjedol posledný koláč? | Kto | opytovacie zámeno |
+| Čo si dnes robil? | Čo | opytovacie zámeno |
+| Aké ovocie máš najradšej? | Aké | opytovacie zámeno |
+| Ktorý autobus ide na stanicu? | Ktorý | opytovacie zámeno |
+| Čí je ten bicykel? | Čí | opytovacie zámeno |
+| Niekto klope na dvere. | Niekto | neurčité zámeno |
+| Niečo mi spadlo pod stôl. | Niečo | neurčité zámeno |
+| Nejaký pán sa pýtal na cestu. | Nejaký | neurčité zámeno |
+| Hocikto to môže skúsiť. | Hocikto | neurčité zámeno |
+| Niektoré úlohy boli ťažké. | Niektoré | neurčité zámeno |
+| Každý žiak dostal diplom. | Každý | vymedzovacie zámeno |
+| Všetci sa tešili na výlet. | Všetci | vymedzovacie zámeno |
+| Úlohu vyriešil sám. | sám | vymedzovacie zámeno |
+| Všetky okná boli otvorené. | Všetky | vymedzovacie zámeno |
+
+## Číslovky
+
+Pri neurčitých číslovkách sa neponúka možnosť „základná“ (veľa, málo sú aj základné neurčité).
+
+| veta | číslovka | druh |
+|---|---|---|
+| V triede je dvadsať žiakov. | dvadsať | základná číslovka |
+| Kúpil som tri rožky. | tri | základná číslovka |
+| Na strome sedeli dva vtáky. | dva | základná číslovka |
+| Dnes máme šesť vyučovacích hodín. | šesť | základná číslovka |
+| Bývame na treťom poschodí. | treťom | radová číslovka |
+| Prvý deň prázdnin sme spali dlho. | Prvý | radová číslovka |
+| Je to jej desiate víťazstvo. | desiate | radová číslovka |
+| Náš tím skončil na druhom mieste. | druhom | radová číslovka |
+| Už som ti to povedal trikrát. | trikrát | násobná číslovka |
+| Za lístok zaplatil dvojnásobnú cenu. | dvojnásobnú | násobná číslovka |
+| Tento týždeň som bol dvakrát plávať. | dvakrát | násobná číslovka |
+| Je to trojnásobný víťaz pretekov. | trojnásobný | násobná číslovka |
+| Babka upiekla dvojaké koláče: makové a orechové. | dvojaké | druhová číslovka |
+| Úlohu môžeš vyriešiť dvojakým spôsobom. | dvojakým | druhová číslovka |
+| V záhrade rastú trojaké ríbezle: červené, biele a čierne. | trojaké | druhová číslovka |
+| Na trhu predávali päťoraký med. | päťoraký | druhová číslovka |
+| Na koncert prišlo veľa ľudí. | veľa | neurčitá číslovka |
+| Mám len málo času. | málo | neurčitá číslovka |
+| Niekoľko detí sa hralo na pieskovisku. | Niekoľko | neurčitá číslovka |
+| Na lúke rástlo mnoho kvetov. | mnoho | neurčitá číslovka |
+
+## Druhy viet
+
+| veta | jednoduchá veta: zámer hovoriaceho | súvetie: vety | priraďovacie / podraďovacie |
+|---|---|---|---|
+| Na lúke sa pásli kravy. | oznamovacia | – | – |
+| Moja sestra chodí do hudobnej školy. | oznamovacia | – | – |
+| Cez prázdniny pôjdeme k moru. | oznamovacia | – | – |
+| Prší. | oznamovacia – _Je to jednočlenná veta – nemá podmet ani prísudok, len jeden vetný základ. Stále je to jedna jednoduchá veta._ | – | – |
+| Kedy sa vrátiš domov? | opytovacia | – | – |
+| Prečo si mi nezavolal? | opytovacia | – | – |
+| Prídeš zajtra na tréning? | opytovacia | – | – |
+| Kto ti to povedal? | opytovacia | – | – |
+| Podaj mi soľ. | rozkazovacia | – | – |
+| Dávaj pozor na cestu! | rozkazovacia | – | – |
+| Nehovor tak nahlas. | rozkazovacia | – | – |
+| Kiežby už boli Vianoce! | želacia | – | – |
+| Nech sa vám darí! | želacia | – | – |
+| Bodaj by sme vyhrali! | želacia | – | – |
+| Aký krásny západ slnka! | zvolacia | – | – |
+| To je ale prekvapenie! | zvolacia | – | – |
+| Aké nádherné šaty! | zvolacia | – | – |
+| Pes zaštekal a rozbehol sa k bráne. | oznamovacia – _Má jeden podmet (pes) a viacnásobný prísudok (zaštekal a rozbehol sa), preto je to jednoduchá veta._ | – | – |
+| Dedko sedel na lavičke a čítal noviny. | oznamovacia – _Má jeden podmet (dedko) a viacnásobný prísudok (sedel a čítal), preto je to jednoduchá veta._ | – | – |
+| V košíku boli jablká, hrušky a slivky. | oznamovacia – _Má viacnásobný podmet (jablká, hrušky a slivky) a jeden prísudok (boli), preto je to jednoduchá veta._ | – | – |
+| Mama a otec pracujú v nemocnici. | oznamovacia – _Má viacnásobný podmet (mama a otec) a jeden prísudok (pracujú), preto je to jednoduchá veta._ | – | – |
+| Otec umýval riad a mama vysávala. | – | Otec umýval riad / a mama vysávala | priraďovacie |
+| Peter hrá na gitare a jeho sestra spieva v zbore. | – | Peter hrá na gitare / a jeho sestra spieva v zbore | priraďovacie |
+| Svietilo slnko a vtáky spievali. | – | Svietilo slnko / a vtáky spievali | priraďovacie |
+| Mama varila obed, otec čítal noviny. | – | Mama varila obed / otec čítal noviny | priraďovacie |
+| Chcel som ísť von, ale pršalo. | – | Chcel som ísť von / ale pršalo | priraďovacie |
+| Vonku bola zima, preto sme ostali doma. | – | Vonku bola zima / preto sme ostali doma | priraďovacie |
+| Myslím, že zajtra bude pršať. | – | Myslím / že zajtra bude pršať | podraďovacie |
+| Neprišiel do školy, lebo bol chorý. | – | Neprišiel do školy / lebo bol chorý | podraďovacie |
+| Kniha, ktorú mi požičala Jana, bola napínavá. | – | Kniha bola napínavá / ktorú mi požičala Jana | podraďovacie |
+| Pôjdem von, keď dopíšem úlohu. | – | Pôjdem von / keď dopíšem úlohu | podraďovacie |
+| Neviem, kde som nechal kľúče. | – | Neviem / kde som nechal kľúče | podraďovacie |
+| Keď sme prišli na stanicu, vlak už odchádzal a museli sme bežať. | – | Keď sme prišli na stanicu / vlak už odchádzal / a museli sme bežať | – |
+| Mama povedala, že ak bude pršať, výlet zrušíme. | – | Mama povedala / že výlet zrušíme / ak bude pršať | – |
+| Brat čítal, sestra kreslila a ja som písal úlohu. | – | Brat čítal / sestra kreslila / a ja som písal úlohu | – |
+| Viem, kto to urobil, ale nikomu to nepoviem. | – | Viem / kto to urobil / ale nikomu to nepoviem | – |

@@ -8,9 +8,24 @@ import { describe, test } from 'node:test';
 import { checkAnswer } from '../../engine/check';
 import { generateTask } from '../math/template';
 import type { Task, TaskType } from '../types';
-import { iy, SJL_GENERATORS } from './generators';
+import { bareSentence, commaMistakes, doubleCommaMistakes, iy, phrase, renderCommas, SJL_GENERATORS, wordBeforeComma } from './generators';
 import {
+  CIARKY,
+  CISLOVKY,
+  COMMA_RULES,
+  DRUHY_VIET,
+  FRAZEOLOGIZMY,
+  INTENTS,
   KONCOVKY,
+  LAYER_CONFUSIONS,
+  LAYERS,
+  NUMERAL_CONFUSIONS,
+  NUMERAL_KINDS,
+  PRONOUN_CONFUSIONS,
+  PRONOUN_KINDS,
+  SLOVESA,
+  SLOVNA_ZASOBA,
+  ZAMENA,
   ODVODENE_SLOVA,
   SKRATKY,
   SPODOBOVANIE,
@@ -20,6 +35,7 @@ import {
   VYZNAM_SLOV,
   WORD_CLASS_NAMES,
   ZLOZENE_SLOVA,
+  type MarkedWord,
 } from './word-lists';
 
 const SEEDS = Array.from({ length: 400 }, (_, i) => i * 7919 + 3);
@@ -175,6 +191,233 @@ describe('generated SJL tasks', () => {
       assert.ok(sentence?.prisudok, task.id);
       if (/podmet/.test(task.prompt)) assert.equal(task.correct, sentence.podmet ?? 'Podmet je nevyjadrený.', task.id);
       else assert.equal(task.correct, sentence.prisudok, task.id);
+    }
+  });
+});
+
+/** Words of a sentence without punctuation and quotes. */
+const tokens = (sentence: string) => sentence.replace(/[.,!?:„“"]/g, '').split(' ').filter(Boolean);
+const optionsOf = (task: Task) => (task.type === 'mc' ? task.options : []);
+
+describe('word lists: interpunkcia, frazeologizmy, slovná zásoba, slovesá, zámená, číslovky, druhy viet', () => {
+  test('comma sentences: one rule per comma and per ^, at least one place to make a mistake, ^ never next to a comma', () => {
+    for (const s of CIARKY) {
+      assert.equal((s.text.match(/,/g) ?? []).length, s.commas.length, s.text);
+      assert.equal((s.text.match(/\^/g) ?? []).length, s.traps?.length ?? 0, s.text);
+      assert.ok(s.commas.length + (s.traps?.length ?? 0) >= 1, s.text);
+      assert.doesNotMatch(s.text, /,\^|\^,|\^\^/, s.text);
+      assert.doesNotMatch(s.text, /\d,\d/, `${s.text}: decimal comma`);
+    }
+    assert.equal(new Set(CIARKY.map((s) => s.text)).size, CIARKY.length, 'duplicates');
+  });
+  test('comma sentences: the word before a single comma occurs only once, so "after which word" has one answer', () => {
+    for (const s of CIARKY.filter((x) => x.commas.length === 1)) {
+      const word = wordBeforeComma(s);
+      assert.equal(tokens(bareSentence(s)).filter((w) => w === word).length, 1, s.text);
+    }
+  });
+  test('phrases: one gap word, meanings follow the kind, groups have at least two members', () => {
+    for (const p of FRAZEOLOGIZMY) {
+      assert.equal((p.text.match(/\[[^\]]+\]/g) ?? []).length, 1, p.text);
+      if (p.kind === 'príslovie') {
+        assert.match(phrase.text(p), /^\p{Lu}.*\.$/u, p.text);
+        assert.match(p.meaning, /\.$/, p.meaning);
+      } else {
+        assert.doesNotMatch(p.meaning, /\.$/, p.meaning);
+        assert.match(phrase.text(p), /^\p{Ll}/u, p.text);
+      }
+    }
+    const groups = FRAZEOLOGIZMY.map((p) => p.group).filter(Boolean);
+    for (const g of groups) assert.ok(groups.filter((x) => x === g).length >= 2, `group ${g} has one member`);
+    for (const key of ['text', 'meaning'] as const) {
+      assert.equal(new Set(FRAZEOLOGIZMY.map((p) => p[key])).size, FRAZEOLOGIZMY.length, `duplicate ${key}`);
+    }
+  });
+  test('word layers: confusions never include the layer itself, replaceable words have a neutral word', () => {
+    for (const [layer, others] of Object.entries(LAYER_CONFUSIONS)) {
+      assert.ok(others.length >= 3 && !others.includes(layer as never), layer);
+    }
+    for (const w of SLOVNA_ZASOBA) {
+      if (LAYERS[w.layer].replaceWith) assert.ok(w.neutral?.length, w.word);
+      else assert.ok(!w.neutral, w.word);
+    }
+    assert.equal(new Set(SLOVNA_ZASOBA.map((w) => w.word)).size, SLOVNA_ZASOBA.length);
+  });
+  test('verb forms: the form is in the sentence, tense only for oznamovací spôsob, rozkazovací only 2. sg., 1. and 2. pl.', () => {
+    for (const v of SLOVESA) {
+      assert.ok(v.sentence.includes(v.form), v.sentence);
+      assert.equal(v.mood === 'ozn', !!v.tense, v.sentence);
+      if (v.mood === 'rozk') assert.ok(`${v.person}${v.number}` !== '1j' && v.person !== 3, v.sentence);
+      if (v.mood === 'podm') assert.match(v.form, /\bby\b/, v.sentence);
+      else assert.doesNotMatch(v.sentence, /\b(by|keby|aby)\b/i, v.sentence);
+    }
+  });
+  test('pronouns and numerals: the word occurs exactly once in its sentence; confusions never include the kind itself', () => {
+    const check = (list: MarkedWord<string>[]) => {
+      for (const m of list) assert.equal(tokens(m.sentence).filter((w) => w === m.word).length, 1, m.sentence);
+    };
+    check(ZAMENA);
+    check(CISLOVKY);
+    for (const [kind, others] of [...Object.entries(PRONOUN_CONFUSIONS), ...Object.entries(NUMERAL_CONFUSIONS)]) {
+      assert.ok(others.length >= 3 && !others.includes(kind as never), kind);
+    }
+    assert.ok(!PRONOUN_CONFUSIONS.osobne.includes('privlastnovacie') && !PRONOUN_CONFUSIONS.privlastnovacie.includes('osobne'));
+    assert.ok(!NUMERAL_CONFUSIONS.neurcita.includes('zakladna'));
+  });
+  test('sentence types: a simple sentence has an intent, a compound one has clauses whose words are in the sentence', () => {
+    for (const s of DRUHY_VIET) {
+      assert.ok(!!s.intent !== !!s.clauses, s.text);
+      if (s.clauses) {
+        assert.ok(s.clauses.length >= 2, s.text);
+        if (s.link) assert.equal(s.clauses.length, 2, s.text);
+        for (const w of s.clauses.flatMap(tokens)) assert.ok(tokens(s.text).includes(w), `${s.text}: ${w}`);
+        // every word of the sentence belongs to a clause
+        for (const w of tokens(s.text)) assert.ok(s.clauses.flatMap(tokens).includes(w), `${s.text}: ${w} in no clause`);
+      }
+    }
+  });
+});
+
+describe('generated SJL tasks: new generators', () => {
+  test('interpunkcia: exactly one option is right; wrong ones come only from leaving out a listed comma or adding one at ^', () => {
+    const correct = new Set(CIARKY.map((s) => renderCommas(s)));
+    const wrong = new Set(CIARKY.flatMap((s) => [...commaMistakes(s).map((m) => m.text), ...doubleCommaMistakes(s)]));
+    for (const t of correct) assert.ok(!wrong.has(t), `${t} is both right and wrong`);
+    for (const task of allTasks('sjl-interpunkcia')) {
+      if (task.type === 'mc' && !task.prompt.startsWith('Prečo')) {
+        for (const o of task.options) assert.ok(correct.has(o) || wrong.has(o), `${task.id}: ${o}`);
+        const right = task.options.filter((o) => correct.has(o));
+        if (/chyba/.test(task.prompt)) {
+          assert.equal(right.length, 3, task.id);
+          assert.ok(wrong.has(task.correct), task.id);
+        } else assert.deepEqual(right, [task.correct], task.id);
+      } else if (task.type === 'mc') {
+        const s = CIARKY.find((x) => task.prompt.endsWith(renderCommas(x)))!;
+        assert.equal(task.correct, COMMA_RULES[s.commas[0]].label, task.id);
+      } else {
+        const s = CIARKY.find((x) => task.prompt.includes(` ${bareSentence(x)} `))!;
+        assert.ok(s, task.id);
+        assert.doesNotMatch(task.prompt, /\^/, task.id);
+        assert.equal(task.correct, /Koľko/.test(task.prompt) ? String(s.commas.length) : wordBeforeComma(s), task.id);
+      }
+    }
+  });
+
+  test('frazeologizmy: the answer comes from the entry, no wrong option has a similar meaning', () => {
+    for (const task of allTasks('sjl-frazeologizmy')) {
+      const byText = (t: string) => FRAZEOLOGIZMY.find((p) => phrase.text(p) === t);
+      if (/príslovie\?$/.test(task.prompt)) {
+        assert.equal(byText(task.correct)?.kind, 'príslovie', task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.equal(byText(o)?.kind, 'frazeologizmus', o);
+      } else if (task.prompt.startsWith('Čo znamená')) {
+        const p = FRAZEOLOGIZMY.find((x) => task.prompt.includes(`„${phrase.text(x)}“`))!;
+        assert.equal(task.correct, p.meaning, task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) {
+          const other = FRAZEOLOGIZMY.find((x) => x.meaning === o);
+          assert.ok(o === p.literal || (other && (!p.group || other.group !== p.group)), `${task.id}: ${o}`);
+        }
+      } else if (task.prompt.startsWith('Ktorý')) {
+        const p = byText(task.correct)!;
+        assert.ok(task.prompt.includes(`„${p.meaning}“`), task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.ok(!p.group || byText(o)!.group !== p.group, o);
+      } else {
+        const p = FRAZEOLOGIZMY.find((x) => task.prompt.includes(`„${phrase.gap(x)}“`))!;
+        assert.equal(task.correct, phrase.word(p), task.id);
+      }
+    }
+  });
+
+  test('slovná zásoba: the answer matches the list, wrong options only from layers that cannot also be right', () => {
+    const layerOf = (word: string) => SLOVNA_ZASOBA.find((w) => w.word === word)!.layer;
+    const labelLayer = (label: string) => (Object.keys(LAYERS) as (keyof typeof LAYERS)[]).find((l) => LAYERS[l].label === label)!;
+    for (const task of allTasks('sjl-slovna-zasoba')) {
+      if (task.prompt.startsWith('Do ktorej')) {
+        const layer = layerOf(/„(.+)“/.exec(task.prompt)![1]);
+        assert.equal(labelLayer(task.correct), layer, task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.ok(LAYER_CONFUSIONS[layer].includes(labelLayer(o)), o);
+      } else if (task.prompt.includes('nespisovné')) {
+        assert.ok(['narecove', 'slangove'].includes(layerOf(task.correct)), task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.ok(['neutralne', 'cudzie', 'odborne'].includes(layerOf(o)), o);
+      } else if (task.type === 'mc') {
+        const layer = layerOf(task.correct);
+        assert.ok(task.prompt.includes(LAYERS[layer].adj), task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.ok(LAYER_CONFUSIONS[layer].includes(layerOf(o)), o);
+      } else {
+        const w = SLOVNA_ZASOBA.find((x) => task.prompt.includes(`„${x.word}“`))!;
+        assert.deepEqual([task.correct, ...(task.acceptedAnswers ?? [])], w.neutral, task.id);
+      }
+    }
+  });
+
+  test('slovesá: the answer matches the annotation', () => {
+    for (const task of allTasks('sjl-slovesa')) {
+      if (task.prompt.startsWith('V ktorej vete')) {
+        const v = SLOVESA.find((x) => x.sentence === task.correct)!;
+        assert.ok(task.prompt.includes({ ozn: 'oznamovacom', rozk: 'rozkazovacom', podm: 'podmieňovacom' }[v.mood]), task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.notEqual(SLOVESA.find((x) => x.sentence === o)!.mood, v.mood, o);
+        continue;
+      }
+      const v = SLOVESA.find((x) => task.prompt.includes(`„${x.form}“`) && task.prompt.includes(x.sentence))!;
+      assert.ok(v, task.id);
+      if (task.prompt.startsWith('Ktoré určenie')) {
+        assert.ok(task.correct.startsWith({ ozn: 'oznamovací', rozk: 'rozkazovací', podm: 'podmieňovací' }[v.mood]), task.id);
+        if (v.tense) assert.ok(task.correct.includes({ pritomny: 'prítomný', minuly: 'minulý', buduci: 'budúci' }[v.tense]), task.id);
+      } else if (task.prompt.startsWith('Urči osobu a číslo')) {
+        assert.equal(task.correct, `${v.person}. osoba, ${v.number === 'j' ? 'jednotné' : 'množné'} číslo`, task.id);
+      } else if (task.prompt.startsWith('Urči osobu')) {
+        assert.equal(task.correct, String(v.person), task.id);
+      } else {
+        assert.equal(task.correct, v.infinitive, task.id);
+      }
+    }
+  });
+
+  test('zámená a číslovky: the answer matches the annotation, wrong options only from allowed kinds', () => {
+    const pronounLabel = (l: string) => (Object.keys(PRONOUN_KINDS) as (keyof typeof PRONOUN_KINDS)[]).find((k) => PRONOUN_KINDS[k].label === l)!;
+    const numeralLabel = (l: string) => (Object.keys(NUMERAL_KINDS) as (keyof typeof NUMERAL_KINDS)[]).find((k) => NUMERAL_KINDS[k].label === l)!;
+    for (const task of allTasks('sjl-zamena-cislovky')) {
+      if (task.prompt.startsWith('Ktoré z týchto slov')) {
+        const kind = pronounLabel(/je (.+)\?$/.exec(task.prompt)![1]);
+        const kindOf = (w: string) => ZAMENA.find((z) => z.word.toLocaleLowerCase('sk') === w)!.kind;
+        assert.equal(kindOf(task.correct), kind, task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.ok(PRONOUN_CONFUSIONS[kind].includes(kindOf(o)), o);
+        continue;
+      }
+      const word = /„(.+?)“/.exec(task.prompt)![1];
+      if (task.prompt.startsWith('Aké je zámeno')) {
+        const z = ZAMENA.find((x) => x.word === word && task.prompt.includes(x.sentence))!;
+        assert.equal(pronounLabel(task.correct), z.kind, task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.ok(PRONOUN_CONFUSIONS[z.kind].includes(pronounLabel(o)), o);
+      } else {
+        const c = CISLOVKY.find((x) => x.word === word && task.prompt.includes(x.sentence))!;
+        if (task.type === 'open') {
+          assert.equal(task.correct, NUMERAL_KINDS[c.kind].short, task.id);
+          assert.notEqual(c.kind, 'neurcita', task.id);
+        } else {
+          assert.equal(numeralLabel(task.correct), c.kind, task.id);
+          for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.ok(NUMERAL_CONFUSIONS[c.kind].includes(numeralLabel(o)), o);
+        }
+      }
+    }
+  });
+
+  test('druhy viet: the answer matches the annotation', () => {
+    const find = (text: string) => DRUHY_VIET.find((s) => s.text === text)!;
+    const inPrompt = (prompt: string) => DRUHY_VIET.find((s) => prompt.includes(` ${s.text}`))!;
+    for (const task of allTasks('sjl-druhy-viet')) {
+      if (task.prompt === 'Ktorá z viet je súvetie?') {
+        assert.ok(find(task.correct).clauses, task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.ok(find(o).intent, o);
+      } else if (task.prompt === 'Ktorá z viet je jednoduchá veta?') {
+        assert.ok(find(task.correct).intent, task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.ok(find(o).clauses, o);
+      } else if (/zámeru/.test(task.prompt)) {
+        assert.equal(task.correct, INTENTS[inPrompt(task.prompt).intent!].label, task.id);
+      } else if (/Z koľkých/.test(task.prompt)) {
+        assert.equal(task.correct, String(inPrompt(task.prompt).clauses!.length), task.id);
+      } else {
+        assert.equal(task.correct, inPrompt(task.prompt).link, task.id);
+      }
     }
   });
 });
