@@ -1,5 +1,5 @@
 import { topicArea } from '../topics';
-import type { AnswerKind, Difficulty, Task, TaskType } from '../types';
+import type { AnswerKind, Difficulty, Subject, Task, TaskType } from '../types';
 import { createRng, type Rng } from './rng';
 
 export interface Variant {
@@ -22,11 +22,19 @@ export interface Generated {
   difficulty: Difficulty;
   answerKind?: AnswerKind;
   unit?: string;
+  /** Open text answers: other accepted spellings; and whether capital letters matter. */
+  acceptedAnswers?: string[];
+  caseSensitive?: boolean;
 }
 
+/** A task generator. Used for math (number templates) and SJL (word-list generators). */
 export interface MathTemplate {
   id: string;
   title: string;
+  /** Default: math. */
+  subject?: Subject;
+  /** Task types the generator can produce. Default: both. */
+  types?: TaskType[];
   topic: string;
   /** For the review sheet: parameter ranges, constraints and the mistakes behind the distractors. */
   params: string;
@@ -70,10 +78,11 @@ export function parseTaskId(id: string): { templateId: string; type: TaskType; s
 
 export function generateTask(template: MathTemplate, type: TaskType, seed: number): Task {
   const g = template.generate(createRng(seed), type);
+  const subject = template.subject ?? 'math';
   const base = {
     id: taskId(template.id, type, seed),
-    subject: 'math' as const,
-    area: topicArea('math', template.topic),
+    subject,
+    area: topicArea(subject, template.topic),
     topic: template.topic,
     difficulty: g.difficulty,
     prompt: g.prompt,
@@ -86,5 +95,12 @@ export function generateTask(template: MathTemplate, type: TaskType, seed: numbe
   if (type === 'mc') {
     return { ...base, type: 'mc', options: [g.correct, ...pickDistractors(g.correct, g.distractors)] };
   }
-  return { ...base, type: 'open', answerKind: g.answerKind ?? 'number', unit: g.unit };
+  return {
+    ...base,
+    type: 'open',
+    answerKind: g.answerKind ?? 'number',
+    unit: g.unit,
+    acceptedAnswers: g.acceptedAnswers,
+    caseSensitive: g.caseSensitive,
+  };
 }

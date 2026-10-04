@@ -3,6 +3,8 @@
  *   review/matematika.md   – sample tasks, every template with its wording variants and example tasks
  *   review/slovencina.md   – reading texts and their tasks
  *   review/tvary-slov.md   – the word-form tables used by the generators
+ *   review/zoznamy-slov.md – the word lists and sentences behind the SJL generators
+ *   review/prehlad.md      – the reference sheets (vzorce, teória literatúry a jazyka)
  *   review/ulohy.csv       – every task in one sheet (opens in Excel / Google Sheets)
  *
  * Run: npm run export:review
@@ -10,7 +12,11 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-import { MATH_SAMPLES, MATH_TEMPLATES, READING_TEXTS, SJL_TASKS } from '../src/content';
+import { MATH_SAMPLES, MATH_TEMPLATES, READING_TEXTS, SJL_GENERATORS, SJL_TASKS } from '../src/content';
+import * as LISTS from '../src/content/sjl/word-lists';
+import { MATH_REFERENCE } from '../src/content/reference/math';
+import { SJL_REFERENCE } from '../src/content/reference/sjl';
+import type { RefSection } from '../src/content/reference/types';
 import { BAG_ITEMS, NOUNS, DIGIT_COUNT_WORDS } from '../src/content/forms';
 import { generateTask } from '../src/content/math/template';
 import { SUBJECT_TITLES } from '../src/content/topics';
@@ -110,6 +116,32 @@ function sjlMarkdown(): string {
   if (standalone.length) {
     out.push('## Voľné úlohy', '', ...standalone.map((t) => taskMarkdown(t, `### \`${t.id}\``)));
   }
+  out.push(
+    '## Generátory zo zoznamov slov',
+    '',
+    'Tieto úlohy vznikajú zo zoznamov v súbore zoznamy-slov.md – skontrolujte hlavne tie zoznamy. Kód nevytvára žiadne slovné tvary; mení len i ↔ y na vyznačenom mieste alebo veľké a malé písmeno v názve.',
+    '',
+  );
+  for (const g of SJL_GENERATORS) {
+    out.push(
+      `### ${g.title} · \`${g.id}\``,
+      '',
+      `- **Z čoho:** ${g.params}`,
+      `- **Obmedzenia:** ${g.constraints}`,
+      `- **Nesprávne možnosti:** ${g.mistakes}`,
+      '',
+      '**Znenia zadaní:**',
+      '',
+      ...g.variants.map((v, i) => `${i + 1}. ${v.text}${v.types ? ` _(len ${v.types.map((t) => TYPE[t]).join(', ')})_` : ''}`),
+      '',
+      '**Príklady úloh:**',
+      '',
+      ...EXAMPLE_SEEDS.map(([type, seed]) => {
+        const task = generateTask(g, type, seed);
+        return taskMarkdown(task, `#### \`${task.id}\``);
+      }),
+    );
+  }
   return out.join('\n');
 }
 
@@ -166,9 +198,93 @@ function csv(tasks: Task[]): string {
 }
 
 mkdirSync(OUT, { recursive: true });
-const generated = MATH_TEMPLATES.flatMap((t) => EXAMPLE_SEEDS.map(([type, seed]) => generateTask(t, type, seed)));
+const generated = [...MATH_TEMPLATES, ...SJL_GENERATORS].flatMap((t) => EXAMPLE_SEEDS.map(([type, seed]) => generateTask(t, type, seed)));
 writeFileSync(join(OUT, 'matematika.md'), mathMarkdown());
 writeFileSync(join(OUT, 'slovencina.md'), sjlMarkdown());
 writeFileSync(join(OUT, 'tvary-slov.md'), formsMarkdown());
+writeFileSync(join(OUT, 'zoznamy-slov.md'), wordListsMarkdown());
+writeFileSync(join(OUT, 'prehlad.md'), referenceMarkdown());
 writeFileSync(join(OUT, 'ulohy.csv'), csv([...MATH_SAMPLES, ...generated, ...SJL_TASKS]));
-console.log(`Hotovo: ${OUT}/ (matematika.md, slovencina.md, tvary-slov.md, ulohy.csv)`);
+console.log(`Hotovo: ${OUT}/ (matematika.md, slovencina.md, tvary-slov.md, zoznamy-slov.md, prehlad.md, ulohy.csv)`);
+
+function wordListsMarkdown(): string {
+  const bold = (text: string) => text.replace(/\[([iíyý])\]/, '**$1**');
+  const out = [
+    '# Zoznamy slov pre generátory slovenčiny',
+    '',
+    'Z týchto zoznamov aplikácia skladá úlohy. Každý riadok, tvar a vysvetlenie prosím skontrolujte – chyba v zozname sa objaví vo všetkých úlohách, ktoré z neho vzniknú.',
+    '',
+    '## Vybrané slová (vyznačené je písmeno, ktoré žiak dopĺňa)',
+    '',
+    ...LISTS.VYBRANE_SLOVA.map((s, i) => `${i + 1}. ${bold(s.text)} – _${s.why}_`),
+    '',
+    '## i/y v koncovkách',
+    '',
+    ...LISTS.KONCOVKY.map((s, i) => `${i + 1}. ${bold(s.text)} – _${s.why}_`),
+    '',
+    '## Spodobovanie a rytmické krátenie',
+    '',
+    '| správne | typická chyba | vysvetlenie |',
+    '|---|---|---|',
+    ...LISTS.SPODOBOVANIE.map((p) => `| ${p.correct} | ${p.wrong} | ${p.why} |`),
+    '',
+    '## Vlastné mená (veľké písmená)',
+    '',
+    '| názov | pravidlo |',
+    '|---|---|',
+    ...LISTS.VLASTNE_MENA.map((n) => `| ${n.name} | ${n.rule} |`),
+    '',
+    '## Synonymá a antonymá',
+    '',
+    '| slovo | slovný druh | synonymá | antonymá | otvorená úloha |',
+    '|---|---|---|---|---|',
+    ...LISTS.VYZNAM_SLOV.map(
+      (e) => `| ${e.word} | ${e.pos} | ${e.synonyms.join(', ') || '–'} | ${e.antonyms.join(', ') || '–'} | ${e.openAntonyms ? 'áno' : 'nie'} |`,
+    ),
+    '',
+    '## Tvorenie slov',
+    '',
+    '**Zložené slová (skladanie):** ' + LISTS.ZLOZENE_SLOVA.map((w) => `${w.word} (${w.parts})`).join('; '),
+    '',
+    '**Odvodené slová (odvodzovanie):** ' + LISTS.ODVODENE_SLOVA.map((w) => `${w.word} (${w.how})`).join('; '),
+    '',
+    '**Skratky:** ' + LISTS.SKRATKY.map((a) => `${a.abbr} = ${a.full}`).join('; '),
+    '',
+    '## Vety so slovnými druhmi a vetnými členmi',
+    '',
+    'Pri každom slove je slovný druh; pomlčka znamená, že sa naň aplikácia nepýta.',
+    '',
+  ];
+  LISTS.VETY.forEach((s, i) => {
+    out.push(`${i + 1}. ${s.text}`);
+    out.push(`   ${s.words.map(([w, c]) => `${w} _(${c ? LISTS.WORD_CLASS_NAMES[c] : '–'})_`).join(', ')}`);
+    if (s.prisudok) out.push(`   podmet: **${s.podmet ?? `nevyjadrený (${s.podmetHint})`}**, prísudok: **${s.prisudok}**`);
+    out.push('');
+  });
+  return out.join('\n');
+}
+
+function referenceMarkdown(): string {
+  const section = (title: string, sections: RefSection[]) => [
+    `# ${title}`,
+    '',
+    ...sections.flatMap((sec) => [
+      `## ${sec.title}`,
+      '',
+      ...sec.items.flatMap((i) => [
+        `### ${i.title}`,
+        '',
+        ...(i.formula ? [`**${i.formula.split('\n').join('**  \n**')}**`, ''] : []),
+        i.text,
+        '',
+        `> Príklad: ${i.example.split('\n').join('  \n> ')}${i.source ? `  \n> — ${i.source}` : ''}`,
+        '',
+      ]),
+    ]),
+  ];
+  return [
+    ...section('Prehľad vzorcov (matematika)', MATH_REFERENCE),
+    '',
+    ...section('Teória literatúry a jazyka (slovenčina)', SJL_REFERENCE),
+  ].join('\n');
+}

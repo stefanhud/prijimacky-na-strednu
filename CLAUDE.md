@@ -49,7 +49,7 @@ Mobile app that prepares Slovak 9th graders for Testovanie 9 (17 March 2027) and
 - Progress: success rate per topic, stored locally.
 - "O aplikácii": unofficial disclaimer and a link to the official past tests on nucem.sk.
 - Content: the 10 math generator templates and 8 sample math tasks; the SJL sample block (1 text + 7 tasks). Details are in the content plans below.
-- Done beyond the MVP (2026-10-04): 20 math templates (one per topic; topics without a template yet: tabuľky a diagramy, súradnice, závislosti z praxe, súmernosť, logické úlohy), 15 SJL texts (5 nesúvislé/vecné incl. a table, timetable and bar chart; poems, fairy tale, fable, drama, prose) + 14 standalone tasks with the SJL mock test. "Nahlásiť chybu" link under each task opens a pre-filled e-mail (`src/ui/report.ts`, address in FEEDBACK_EMAIL).
+- Done beyond the MVP (2026-10-04): 20 math templates (one per topic; topics without a template yet: tabuľky a diagramy, súradnice, závislosti z praxe, súmernosť, logické úlohy), 15 SJL texts (5 nesúvislé/vecné incl. a table, timetable and bar chart; poems, fairy tale, fable, drama, prose) + 14 standalone tasks with the SJL mock test. 8 SJL generators (`src/content/sjl/generators.ts`) compose tasks only from the hand-written lists in `src/content/sjl/word-lists.ts` (vybrané slová, koncovky, spodobovanie, veľké písmená, synonymá/antonymá, tvorenie slov, slovné druhy, podmet/prísudok); reviewers check the lists in `review/zoznamy-slov.md`. Reference sheets (`src/content/reference/`, route `/prehlad/[subject]`): math formulas with explanation and worked example (arithmetic re-checked in tests), SJL "Teória literatúry a jazyka" with own definitions and examples, mostly literal quotes from the app's texts (checked in tests); export `review/prehlad.md`. "Nahlásiť chybu" link under each task opens a pre-filled e-mail (`src/ui/report.ts`, address in FEEDBACK_EMAIL).
 
 ## Content plans
 
@@ -61,7 +61,7 @@ Mobile app that prepares Slovak 9th graders for Testovanie 9 (17 March 2027) and
 - `npm start` – Expo dev server (scan the QR code with the iPhone camera → opens in Expo Go)
 - `npm test` – unit tests (generators, answer checking, content validation)
 - `npm run typecheck` – TypeScript
-- `npm run export:review` – writes `review/` sheets for the teacher reviewers
+- `npm run export:review` – writes `review/` sheets for the teacher reviewers (incl. `zoznamy-slov.md`, the SJL word lists)
 - `npm run task -- <task-id>` – prints one task (e.g. the id a reviewer reported)
 
 ## Design

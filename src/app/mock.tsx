@@ -170,7 +170,7 @@ export default function Mock() {
           headerRight: () =>
             subject === 'math' ? (
               <Pressable
-                onPress={() => router.push('/formulas')}
+                onPress={() => router.push({ pathname: '/prehlad/[subject]', params: { subject: 'math' } })}
                 accessibilityRole="button"
                 accessibilityLabel="Prehľad vzorcov"
                 hitSlop={8}

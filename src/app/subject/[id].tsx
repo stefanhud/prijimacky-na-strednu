@@ -65,14 +65,12 @@ export default function SubjectScreen() {
         </View>
       )}
 
-      {subject === 'math' && (
-        <Button
-          title="Prehľad vzorcov"
-          kind="secondary"
-          icon={<Icon name="formulas" color={p.main} size={18} />}
-          onPress={() => router.push('/formulas')}
-        />
-      )}
+      <Button
+        title={subject === 'math' ? 'Prehľad vzorcov' : 'Teória literatúry a jazyka'}
+        kind="secondary"
+        icon={<Icon name={subject === 'math' ? 'formulas' : 'books'} color={p.main} size={18} />}
+        onPress={() => router.push({ pathname: '/prehlad/[subject]', params: { subject } })}
+      />
 
       {subject === 'sjl' && (
         <>

@@ -41,7 +41,7 @@ export default function RootLayout() {
         <Stack.Screen name="subject/[id]" options={{ title: '' }} />
         <Stack.Screen name="drill" options={{ title: 'Precvičovanie' }} />
         <Stack.Screen name="mock" options={{ title: 'Cvičný test', gestureEnabled: false }} />
-        <Stack.Screen name="formulas" options={{ title: 'Prehľad vzorcov', presentation: 'modal' }} />
+        <Stack.Screen name="prehlad/[subject]" options={{ title: '', presentation: 'modal' }} />
       </Stack>
     </>
   );

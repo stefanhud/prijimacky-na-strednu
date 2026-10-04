@@ -74,11 +74,11 @@ describe('drills', () => {
       assert.ok(items.every((i) => i.task.topic === topic.id), topic.id);
     }
   });
-  test('SJL topic drills contain only hand-written tasks, at most 10', () => {
-    for (const { topic, staticCount } of topicsWithContent('sjl')) {
+  test('SJL topic drills: 10 tasks where a generator exists, otherwise the hand-written ones (at most 10)', () => {
+    for (const { topic, staticCount, generated } of topicsWithContent('sjl')) {
       const items = topicDrill('sjl', topic.id, seeded(7));
-      assert.equal(items.length, Math.min(staticCount, DRILL_LENGTH), topic.id);
-      assert.ok(items.every((i) => i.task.topic === topic.id), topic.id);
+      assert.equal(items.length, generated ? DRILL_LENGTH : Math.min(staticCount, DRILL_LENGTH), topic.id);
+      assert.ok(items.every((i) => i.task.topic === topic.id && i.task.subject === 'sjl'), topic.id);
     }
   });
   test('text drill keeps the order of the tasks', () => {

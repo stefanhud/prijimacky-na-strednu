@@ -25,6 +25,22 @@ const ICONS = {
   bolt: { ios: 'bolt.fill', md: 'bolt' },
   bell: { ios: 'bell.fill', md: 'notifications' },
   flag: { ios: 'flag', md: 'flag' },
+  search: { ios: 'magnifyingglass', md: 'search' },
+  chevronDown: { ios: 'chevron.down', md: 'expand_more' },
+  lightbulb: { ios: 'lightbulb.fill', md: 'lightbulb' },
+  percent: { ios: 'percent', md: 'percent' },
+  calculator: { ios: 'plus.forwardslash.minus', md: 'calculate' },
+  dice: { ios: 'dice', md: 'casino' },
+  shapes: { ios: 'square.on.circle', md: 'shapes' },
+  cube: { ios: 'cube', md: 'view_in_ar' },
+  ruler: { ios: 'ruler', md: 'straighten' },
+  books: { ios: 'books.vertical', md: 'auto_stories' },
+  structure: { ios: 'list.bullet.indent', md: 'account_tree' },
+  music: { ios: 'music.note', md: 'music_note' },
+  quote: { ios: 'quote.opening', md: 'format_quote' },
+  pencil: { ios: 'pencil', md: 'edit' },
+  textformat: { ios: 'textformat', md: 'text_fields' },
+  spellcheck: { ios: 'character.book.closed', md: 'spellcheck' },
 } satisfies Record<string, { ios: SFSymbol; md: AndroidSymbol }>;
 
 export type IconName = keyof typeof ICONS;

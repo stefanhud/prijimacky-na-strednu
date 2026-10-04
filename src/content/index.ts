@@ -1,12 +1,16 @@
 import { MATH_SAMPLES } from './math/samples';
 import { generateTask, parseTaskId, type MathTemplate } from './math/template';
 import { MATH_TEMPLATES } from './math/templates';
+import { SJL_GENERATORS } from './sjl/generators';
 import { READING_TEXTS } from './sjl/texts';
 import { SJL_TASKS } from './sjl/tasks';
 import { topicsOf, type Topic } from './topics';
 import type { ReadingText, Subject, Task } from './types';
 
-export { MATH_SAMPLES, MATH_TEMPLATES, READING_TEXTS, SJL_TASKS };
+export { MATH_SAMPLES, MATH_TEMPLATES, READING_TEXTS, SJL_GENERATORS, SJL_TASKS };
+
+/** All generators; topic ids are unique across subjects. */
+const ALL_GENERATORS: MathTemplate[] = [...MATH_TEMPLATES, ...SJL_GENERATORS];
 
 /** Hand-written tasks (math samples + SJL tasks). */
 export function staticTasks(subject: Subject): Task[] {
@@ -14,11 +18,11 @@ export function staticTasks(subject: Subject): Task[] {
 }
 
 export function templatesForTopic(topicId: string): MathTemplate[] {
-  return MATH_TEMPLATES.filter((t) => t.topic === topicId);
+  return ALL_GENERATORS.filter((t) => t.topic === topicId);
 }
 
 export function findTemplate(id: string): MathTemplate | undefined {
-  return MATH_TEMPLATES.find((t) => t.id === id);
+  return ALL_GENERATORS.find((t) => t.id === id);
 }
 
 export function findText(id: string): ReadingText | undefined {
@@ -47,7 +51,7 @@ export function topicsWithContent(subject: Subject): TopicContent[] {
     .map((topic) => ({
       topic,
       staticCount: fixed.filter((t) => t.topic === topic.id).length,
-      generated: subject === 'math' && templatesForTopic(topic.id).length > 0,
+      generated: templatesForTopic(topic.id).length > 0,
     }))
     .filter((c) => c.staticCount > 0 || c.generated);
 }

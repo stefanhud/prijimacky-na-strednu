@@ -1553,3 +1553,656 @@ Aká je podľa zámeru hovoriaceho veta „Zatvor, prosím, okno.“? Napíš n�
 **Uznať aj:** rozkazovacia veta  
 **Vysvetlenie:** Veta vyjadruje výzvu alebo prosbu, aby niekto niečo urobil. Je to rozkazovacia veta.  
 **Typická chyba:** Slovo „prosím“ vetu nemení na opytovaciu ani oznamovaciu – stále ide o výzvu.
+
+## Generátory zo zoznamov slov
+
+Tieto úlohy vznikajú zo zoznamov v súbore zoznamy-slov.md – skontrolujte hlavne tie zoznamy. Kód nevytvára žiadne slovné tvary; mení len i ↔ y na vyznačenom mieste alebo veľké a malé písmeno v názve.
+
+### Vybrané slová · `sjl-vybrane-slova`
+
+- **Z čoho:** 47 vlastných viet s vyznačeným písmenom i/í/y/ý
+- **Obmedzenia:** správny tvar je len z ručne napísanej vety; chybná veta vznikne iba zámenou i ↔ y (í ↔ ý) na vyznačenom mieste
+- **Nesprávne možnosti:** zámena i a y; zámena dlhého a krátkeho písmena; slová s podobným znením a iným významom (biť – byť, výr – vír)
+
+**Znenia zadaní:**
+
+1. Doplň i, í, y alebo ý: {gap} _(len otvorená)_
+2. Ktoré písmeno patrí na vynechané miesto? {gap} _(len uzavretá)_
+3. V ktorej vete je chyba v písaní i/y? _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `sjl-vybrane-slova:open:101`
+
+otvorená · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · náročnosť: ľahká · stav: draft
+
+Doplň i, í, y alebo ý: Cez okno fúkal studený v_etor.
+
+**Správna odpoveď:** i  
+**Uznať aj:** vietor  
+**Vysvetlenie:** vietor: Vietor nie je vybrané slovo, píšeme i.  
+**Typická chyba:** Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.
+
+#### `sjl-vybrane-slova:open:202`
+
+otvorená · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · náročnosť: ľahká · stav: draft
+
+Doplň i, í, y alebo ý: Starý otec je úplne l_sý.
+
+**Správna odpoveď:** y  
+**Uznať aj:** lysý  
+**Vysvetlenie:** lysý: Lysý je vybrané slovo po l.  
+**Typická chyba:** Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.
+
+#### `sjl-vybrane-slova:open:303`
+
+otvorená · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · náročnosť: ľahká · stav: draft
+
+Doplň i, í, y alebo ý: Ako sa naz_va tvoj pes?
+
+**Správna odpoveď:** ý  
+**Uznať aj:** nazýva  
+**Vysvetlenie:** nazýva: Nazývať sa je vybrané slovo po z.  
+**Typická chyba:** Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.
+
+#### `sjl-vybrane-slova:mc:404`
+
+uzavretá · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · náročnosť: ľahká · stav: draft
+
+Ktoré písmeno patrí na vynechané miesto? Starý ml_n stojí pri potoku.
+
+A) y · B) i · C) í · D) ý
+
+**Správna odpoveď:** A) y  
+**Vysvetlenie:** mlyn: Mlyn je vybrané slovo po l.  
+**Typická chyba:** Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.
+
+#### `sjl-vybrane-slova:mc:505`
+
+uzavretá · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · náročnosť: ľahká · stav: draft
+
+Ktoré písmeno patrí na vynechané miesto? Polievku jem l_žicou.
+
+A) y · B) i · C) í · D) ý
+
+**Správna odpoveď:** A) y  
+**Vysvetlenie:** lyžicou: Lyžica sa píše s y, patrí k vybraným slovám po l.  
+**Typická chyba:** Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.
+
+#### `sjl-vybrane-slova:mc:606`
+
+uzavretá · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · náročnosť: stredná · stav: draft
+
+V ktorej vete je chyba v písaní i/y?
+
+A) Na kŕmidle sedela síkorka. · B) Starý otec je úplne lysý. · C) Výr húkal v lese celú noc. · D) Na horách rastú vysoké smreky.
+
+**Správna odpoveď:** A) Na kŕmidle sedela síkorka.  
+**Vysvetlenie:** Správne je: Na kŕmidle sedela sýkorka. Sýkorka je vybrané slovo po s.  
+**Typická chyba:** Skontroluj každé slovo s i alebo y: je to vybrané slovo, slovo s ním príbuzné, alebo koncovka podľa vzoru?
+
+### i/y v koncovkách · `sjl-koncovky`
+
+- **Z čoho:** 20 vlastných viet s vyznačeným písmenom i/í/y/ý
+- **Obmedzenia:** správny tvar je len z ručne napísanej vety; chybná veta vznikne iba zámenou i ↔ y (í ↔ ý) na vyznačenom mieste
+- **Nesprávne možnosti:** zámena i a y; zámena dlhého a krátkeho písmena; slová s podobným znením a iným významom (biť – byť, výr – vír)
+
+**Znenia zadaní:**
+
+1. Doplň i, í, y alebo ý: {gap} _(len otvorená)_
+2. Ktoré písmeno patrí na vynechané miesto? {gap} _(len uzavretá)_
+3. V ktorej vete je chyba v písaní i/y? _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `sjl-koncovky:open:101`
+
+otvorená · Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov · náročnosť: stredná · stav: draft
+
+Doplň i, í, y alebo ý: Kúpili sme päť nov_ch zošitov.
+
+**Správna odpoveď:** ý  
+**Uznať aj:** nových  
+**Vysvetlenie:** nových: Prídavné meno podľa vzoru pekný má v genitíve množného čísla koncovku -ých: nových.  
+**Typická chyba:** Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.
+
+#### `sjl-koncovky:open:202`
+
+otvorená · Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov · náročnosť: stredná · stav: draft
+
+Doplň i, í, y alebo ý: T_ chlapci sú moji spolužiaci.
+
+**Správna odpoveď:** í  
+**Uznať aj:** Tí  
+**Vysvetlenie:** Tí: Ukazovacie zámeno pri životnom podstatnom mene mužského rodu v nominatíve množného čísla: tí chlapci.  
+**Typická chyba:** Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.
+
+#### `sjl-koncovky:open:303`
+
+otvorená · Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov · náročnosť: stredná · stav: draft
+
+Doplň i, í, y alebo ý: Mám nov_ bicykel.
+
+**Správna odpoveď:** ý  
+**Uznať aj:** nový  
+**Vysvetlenie:** nový: Prídavné meno podľa vzoru pekný má v nominatíve jednotného čísla mužského rodu koncovku -ý.  
+**Typická chyba:** Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.
+
+#### `sjl-koncovky:mc:404`
+
+uzavretá · Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov · náročnosť: stredná · stav: draft
+
+Ktoré písmeno patrí na vynechané miesto? Cudz_ ľudia sa pýtali na cestu.
+
+A) í · B) i · C) y · D) ý
+
+**Správna odpoveď:** A) í  
+**Vysvetlenie:** Cudzí: Prídavné meno podľa vzoru cudzí má koncovku -í.  
+**Typická chyba:** Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.
+
+#### `sjl-koncovky:mc:505`
+
+uzavretá · Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov · náročnosť: stredná · stav: draft
+
+Ktoré písmeno patrí na vynechané miesto? Cudz_ ľudia sa pýtali na cestu.
+
+A) í · B) i · C) y · D) ý
+
+**Správna odpoveď:** A) í  
+**Vysvetlenie:** Cudzí: Prídavné meno podľa vzoru cudzí má koncovku -í.  
+**Typická chyba:** Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.
+
+#### `sjl-koncovky:mc:606`
+
+uzavretá · Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov · náročnosť: stredná · stav: draft
+
+V ktorej vete je chyba v písaní i/y?
+
+A) Do kina sme išli s kamarátmy. · B) Kúpili sme päť nových zošitov. · C) Tí chlapci sú moji spolužiaci. · D) Na vysvedčení mal samé jednotky.
+
+**Správna odpoveď:** A) Do kina sme išli s kamarátmy.  
+**Vysvetlenie:** Správne je: Do kina sme išli s kamarátmi. V inštrumentáli množného čísla majú podstatné mená koncovku -mi alebo -ami, vždy s i.  
+**Typická chyba:** Skontroluj každé slovo s i alebo y: je to vybrané slovo, slovo s ním príbuzné, alebo koncovka podľa vzoru?
+
+### Spodobovanie a rytmické krátenie · `sjl-spodobovanie`
+
+- **Z čoho:** 27 dvojíc: správny a typicky chybný zápis s vysvetlením (aj výnimky z rytmického krátenia)
+- **Obmedzenia:** chybný zápis je ručne zapísaný v zozname, kód ho nevytvára
+- **Nesprávne možnosti:** písanie podľa výslovnosti (chliep, fták); dlhá slabika za dlhou (krásný); skrátenie pri výnimke (vtáči)
+
+**Znenia zadaní:**
+
+1. Ktoré slovo je napísané nesprávne? _(len uzavretá)_
+2. V ktorom slove je pravopisná chyba? _(len uzavretá)_
+3. Slovo „{wrong}“ je napísané nesprávne. Napíš ho správne. _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-spodobovanie:open:101`
+
+otvorená · Pravopis a zvuková rovina – Spodobovanie, rytmické krátenie · náročnosť: stredná · stav: draft
+
+Slovo „mliečný“ je napísané nesprávne. Napíš ho správne.
+
+**Správna odpoveď:** mliečny  
+**Vysvetlenie:** Správne je mliečny. Dvojhláska ie je dlhá, preto nasledujúca slabika je krátka: mliečny.  
+**Typická chyba:** Nepíš podľa toho, ako slovo počuješ. Pomôže príbuzné slovo alebo iný tvar (chlieb – chleba).
+
+#### `sjl-spodobovanie:open:202`
+
+otvorená · Pravopis a zvuková rovina – Spodobovanie, rytmické krátenie · náročnosť: stredná · stav: draft
+
+Slovo „pávi“ je napísané nesprávne. Napíš ho správne.
+
+**Správna odpoveď:** páví  
+**Vysvetlenie:** Správne je páví. Výnimka z rytmického krátenia: prídavné mená podľa vzoru páví majú dlhé -í aj po dlhej slabike.  
+**Typická chyba:** Nepíš podľa toho, ako slovo počuješ. Pomôže príbuzné slovo alebo iný tvar (chlieb – chleba).
+
+#### `sjl-spodobovanie:open:303`
+
+otvorená · Pravopis a zvuková rovina – Spodobovanie, rytmické krátenie · náročnosť: stredná · stav: draft
+
+Slovo „krátký“ je napísané nesprávne. Napíš ho správne.
+
+**Správna odpoveď:** krátky  
+**Vysvetlenie:** Správne je krátky. Rytmické krátenie: po dlhej slabike krát- nasleduje krátka slabika: krátky.  
+**Typická chyba:** Nepíš podľa toho, ako slovo počuješ. Pomôže príbuzné slovo alebo iný tvar (chlieb – chleba).
+
+#### `sjl-spodobovanie:mc:404`
+
+uzavretá · Pravopis a zvuková rovina – Spodobovanie, rytmické krátenie · náročnosť: stredná · stav: draft
+
+Ktoré slovo je napísané nesprávne?
+
+A) riadím · B) prosba · C) mráz · D) podpis
+
+**Správna odpoveď:** A) riadím  
+**Vysvetlenie:** Správne je riadim. Rytmické krátenie: po dvojhláske ia nasleduje krátka slabika: riadim.  
+**Typická chyba:** Nepíš podľa toho, ako slovo počuješ. Pomôže príbuzné slovo alebo iný tvar (chlieb – chleba).
+
+#### `sjl-spodobovanie:mc:505`
+
+uzavretá · Pravopis a zvuková rovina – Spodobovanie, rytmické krátenie · náročnosť: stredná · stav: draft
+
+Ktoré slovo je napísané nesprávne?
+
+A) chválím · B) krásny · C) ľahký · D) zub
+
+**Správna odpoveď:** A) chválím  
+**Vysvetlenie:** Správne je chválim. Rytmické krátenie: po dlhej slabike chvá- nasleduje krátka slabika: chválim.  
+**Typická chyba:** Nepíš podľa toho, ako slovo počuješ. Pomôže príbuzné slovo alebo iný tvar (chlieb – chleba).
+
+#### `sjl-spodobovanie:mc:606`
+
+uzavretá · Pravopis a zvuková rovina – Spodobovanie, rytmické krátenie · náročnosť: stredná · stav: draft
+
+V ktorom slove je pravopisná chyba?
+
+A) krezba · B) ťažký · C) včela · D) chlieb
+
+**Správna odpoveď:** A) krezba  
+**Vysvetlenie:** Správne je kresba. Píšeme kresba, lebo kresliť.  
+**Typická chyba:** Nepíš podľa toho, ako slovo počuješ. Pomôže príbuzné slovo alebo iný tvar (chlieb – chleba).
+
+### Veľké písmená v názvoch · `sjl-velke-pismena`
+
+- **Z čoho:** 25 vlastných mien (pohoria, mestá, more a oceán, štáty, inštitúcie, udalosti, hrady, ulice, sviatky)
+- **Obmedzenia:** správny zápis je zo zoznamu; chybný vznikne zmenou veľkého písmena na malé alebo naopak v jednom slove
+- **Nesprávne možnosti:** veľké písmeno vo všeobecnom slove (Tichý Oceán); malé písmeno vo vlastnom mene (Banská bystrica)
+
+**Znenia zadaní:**
+
+1. Ktorý názov je napísaný správne? _(len uzavretá)_
+2. V ktorom názve je chyba vo veľkých písmenách? _(len uzavretá)_
+3. Napíš názov so správnymi veľkými písmenami: {lower} _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-velke-pismena:open:101`
+
+otvorená · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: stredná · stav: draft
+
+Napíš názov so správnymi veľkými písmenami: hlavné námestie
+
+**Správna odpoveď:** Hlavné námestie  
+**Vysvetlenie:** Správne: Hlavné námestie. V názvoch ulíc a námestí píšeme veľké písmeno v prvom slove.  
+**Typická chyba:** Veľké písmeno patrí na začiatok názvu a do vlastných mien, nie do všeobecných slov ako more, hrad, ulica.
+
+#### `sjl-velke-pismena:open:202`
+
+otvorená · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: stredná · stav: draft
+
+Napíš názov so správnymi veľkými písmenami: deň matiek
+
+**Správna odpoveď:** Deň matiek  
+**Vysvetlenie:** Správne: Deň matiek. Názvy sviatkov píšeme s veľkým písmenom na začiatku.  
+**Typická chyba:** Veľké písmeno patrí na začiatok názvu a do vlastných mien, nie do všeobecných slov ako more, hrad, ulica.
+
+#### `sjl-velke-pismena:open:303`
+
+otvorená · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: stredná · stav: draft
+
+Napíš názov so správnymi veľkými písmenami: mlynská ulica
+
+**Správna odpoveď:** Mlynská ulica  
+**Vysvetlenie:** Správne: Mlynská ulica. V názvoch ulíc a námestí píšeme veľké písmeno v prvom slove.  
+**Typická chyba:** Veľké písmeno patrí na začiatok názvu a do vlastných mien, nie do všeobecných slov ako more, hrad, ulica.
+
+#### `sjl-velke-pismena:mc:404`
+
+uzavretá · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: stredná · stav: draft
+
+Ktorý názov je napísaný správne?
+
+A) Vianoce · B) nízke Tatry · C) Spojené štáty Americké · D) Hlavné Námestie
+
+**Správna odpoveď:** A) Vianoce  
+**Vysvetlenie:** Správne: Vianoce. Názvy sviatkov píšeme s veľkým písmenom na začiatku.  
+**Typická chyba:** Veľké písmeno patrí na začiatok názvu a do vlastných mien, nie do všeobecných slov ako more, hrad, ulica.
+
+#### `sjl-velke-pismena:mc:505`
+
+uzavretá · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: stredná · stav: draft
+
+Ktorý názov je napísaný správne?
+
+A) Slovenský raj · B) Severné More · C) európska únia · D) Nové mesto nad Váhom
+
+**Správna odpoveď:** A) Slovenský raj  
+**Vysvetlenie:** Správne: Slovenský raj. V názvoch národných parkov a chránených území píšeme veľké písmeno v prvom slove.  
+**Typická chyba:** Veľké písmeno patrí na začiatok názvu a do vlastných mien, nie do všeobecných slov ako more, hrad, ulica.
+
+#### `sjl-velke-pismena:mc:606`
+
+uzavretá · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: stredná · stav: draft
+
+V ktorom názve je chyba vo veľkých písmenách?
+
+A) slovenské národné divadlo · B) Vysoké Tatry · C) Severné more · D) Veľká Británia
+
+**Správna odpoveď:** A) slovenské národné divadlo  
+**Vysvetlenie:** Správne: Slovenské národné divadlo. V názvoch inštitúcií a organizácií píšeme veľké písmeno len v prvom slove.  
+**Typická chyba:** Veľké písmeno patrí na začiatok názvu a do vlastných mien, nie do všeobecných slov ako more, hrad, ulica.
+
+### Synonymá a antonymá · `sjl-synonyma`
+
+- **Z čoho:** 29 slov so synonymami a antonymami, rozdelených podľa slovného druhu
+- **Obmedzenia:** nesprávne možnosti sú iné slová toho istého slovného druhu, ktoré nie sú synonymom ani antonymom; otvorená úloha len pri slovách s jednoznačným antonymom
+- **Nesprávne možnosti:** zámena synonyma a antonyma (pri synonyme je medzi možnosťami aj antonymum a naopak)
+
+**Znenia zadaní:**
+
+1. Ktoré slovo má rovnaký alebo podobný význam ako slovo „{word}“? _(len uzavretá)_
+2. Ktoré slovo má opačný význam ako slovo „{word}“? _(len uzavretá)_
+3. Napíš slovo s opačným významom (antonymum) k slovu „{word}“. _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-synonyma:open:101`
+
+otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: ľahká · stav: draft
+
+Napíš slovo s opačným významom (antonymum) k slovu „smiať sa“.
+
+**Správna odpoveď:** plakať  
+**Vysvetlenie:** „smiať sa“ a „plakať“ sú antonymá – majú opačný význam.  
+**Typická chyba:** Antonymum má opačný význam, synonymum podobný význam.
+
+#### `sjl-synonyma:open:202`
+
+otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: ľahká · stav: draft
+
+Napíš slovo s opačným významom (antonymum) k slovu „často“.
+
+**Správna odpoveď:** zriedka  
+**Uznať aj:** zriedkavo, málokedy  
+**Vysvetlenie:** „často“ a „zriedka“ sú antonymá – majú opačný význam.  
+**Typická chyba:** Antonymum má opačný význam, synonymum podobný význam.
+
+#### `sjl-synonyma:open:303`
+
+otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: ľahká · stav: draft
+
+Napíš slovo s opačným významom (antonymum) k slovu „smiať sa“.
+
+**Správna odpoveď:** plakať  
+**Vysvetlenie:** „smiať sa“ a „plakať“ sú antonymá – majú opačný význam.  
+**Typická chyba:** Antonymum má opačný význam, synonymum podobný význam.
+
+#### `sjl-synonyma:mc:404`
+
+uzavretá · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: ľahká · stav: draft
+
+Ktoré slovo má rovnaký alebo podobný význam ako slovo „hneď“?
+
+A) ihneď · B) často · C) rýchlo · D) zriedkavo
+
+**Správna odpoveď:** A) ihneď  
+**Vysvetlenie:** „hneď“ a „ihneď“ sú synonymá – majú rovnaký alebo podobný význam.  
+**Typická chyba:** Nezameň synonymum (podobný význam) s antonymom (opačný význam).
+
+#### `sjl-synonyma:mc:505`
+
+uzavretá · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: ľahká · stav: draft
+
+Ktoré slovo má rovnaký alebo podobný význam ako slovo „hneď“?
+
+A) ihneď · B) zvyčajne · C) zriedkavo · D) málokedy
+
+**Správna odpoveď:** A) ihneď  
+**Vysvetlenie:** „hneď“ a „ihneď“ sú synonymá – majú rovnaký alebo podobný význam.  
+**Typická chyba:** Nezameň synonymum (podobný význam) s antonymom (opačný význam).
+
+#### `sjl-synonyma:mc:606`
+
+uzavretá · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: ľahká · stav: draft
+
+Ktoré slovo má opačný význam ako slovo „priateľ“?
+
+A) nepriateľ · B) kamarát · C) koniec · D) nepravda
+
+**Správna odpoveď:** A) nepriateľ  
+**Vysvetlenie:** „priateľ“ a „nepriateľ“ sú antonymá – majú opačný význam.  
+**Typická chyba:** Nezameň synonymum (podobný význam) s antonymom (opačný význam).
+
+### Tvorenie slov · `sjl-tvorenie-slov`
+
+- **Z čoho:** 11 zložených slov, 11 odvodených slov, 10 skratiek
+- **Obmedzenia:** pri skladaní sú nesprávne možnosti odvodené slová a naopak
+- **Nesprávne možnosti:** zámena skladania a odvodzovania; nesprávny význam skratky
+
+**Znenia zadaní:**
+
+1. Ktoré slovo vzniklo skladaním (spojením dvoch slov)? _(len uzavretá)_
+2. Ktoré slovo vzniklo odvodzovaním (pomocou predpony alebo prípony)? _(len uzavretá)_
+3. Čo znamená skratka „{abbr}“? _(len uzavretá)_
+4. Napíš celé znenie skratky „{abbr}“ _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-tvorenie-slov:open:101`
+
+otvorená · Významová rovina – Tvorenie slov · náročnosť: ľahká · stav: draft
+
+Napíš celé znenie skratky „a pod.“
+
+**Správna odpoveď:** a podobne  
+**Vysvetlenie:** Skratka „a pod.“ znamená a podobne.  
+**Typická chyba:** Skratka vzniká skrátením slova alebo spojením začiatočných písmen viacslovného názvu.
+
+#### `sjl-tvorenie-slov:open:202`
+
+otvorená · Významová rovina – Tvorenie slov · náročnosť: ľahká · stav: draft
+
+Napíš celé znenie skratky „kg“
+
+**Správna odpoveď:** kilogram  
+**Vysvetlenie:** Skratka „kg“ znamená kilogram.  
+**Typická chyba:** Skratka vzniká skrátením slova alebo spojením začiatočných písmen viacslovného názvu.
+
+#### `sjl-tvorenie-slov:open:303`
+
+otvorená · Významová rovina – Tvorenie slov · náročnosť: ľahká · stav: draft
+
+Napíš celé znenie skratky „km“
+
+**Správna odpoveď:** kilometer  
+**Vysvetlenie:** Skratka „km“ znamená kilometer.  
+**Typická chyba:** Skratka vzniká skrátením slova alebo spojením začiatočných písmen viacslovného názvu.
+
+#### `sjl-tvorenie-slov:mc:404`
+
+uzavretá · Významová rovina – Tvorenie slov · náročnosť: stredná · stav: draft
+
+Ktoré slovo vzniklo odvodzovaním (pomocou predpony alebo prípony)?
+
+A) prepísať · B) rýchlovlak · C) vodopád · D) vodovod
+
+**Správna odpoveď:** A) prepísať  
+**Vysvetlenie:** Slovo prepísať vzniklo zo slova písať predponou pre-. To je odvodzovanie. Ostatné slová vznikli skladaním dvoch slov.  
+**Typická chyba:** Pri odvodzovaní sa k slovu pridáva predpona alebo prípona, pri skladaní sa spájajú dve slová.
+
+#### `sjl-tvorenie-slov:mc:505`
+
+uzavretá · Významová rovina – Tvorenie slov · náročnosť: stredná · stav: draft
+
+Ktoré slovo vzniklo skladaním (spojením dvoch slov)?
+
+A) samoobsluha · B) kamarátka · C) prepísať · D) učiteľ
+
+**Správna odpoveď:** A) samoobsluha  
+**Vysvetlenie:** Slovo samoobsluha vzniklo spojením dvoch slov: sám + obsluha. To je skladanie. Ostatné slová vznikli odvodzovaním.  
+**Typická chyba:** Pri odvodzovaní sa k slovu pridáva predpona alebo prípona, pri skladaní sa spájajú dve slová.
+
+#### `sjl-tvorenie-slov:mc:606`
+
+uzavretá · Významová rovina – Tvorenie slov · náročnosť: ľahká · stav: draft
+
+Čo znamená skratka „atď.“?
+
+A) a tak ďalej · B) kilometer · C) základná škola · D) napríklad
+
+**Správna odpoveď:** A) a tak ďalej  
+**Vysvetlenie:** Skratka „atď.“ znamená a tak ďalej.  
+**Typická chyba:** Skratka vzniká skrátením slova alebo spojením začiatočných písmen viacslovného názvu.
+
+### Slovné druhy · `sjl-slovne-druhy`
+
+- **Z čoho:** 18 vlastných viet, každé slovo má ručne určený slovný druh (slová s nejednoznačným druhom sa nepýtame)
+- **Obmedzenia:** pýtame sa len na slová s určeným slovným druhom
+- **Nesprávne možnosti:** zámena príslovky a prídavného mena, zámena a prídavného mena, číslovky a prídavného mena, predložky a príslovky
+
+**Znenia zadaní:**
+
+1. Ktorým slovným druhom je slovo „{word}“ vo vete: {sentence} _(len uzavretá)_
+2. Urči slovný druh slova „{word}“ vo vete: {sentence} Napíš názov slovného druhu. _(len otvorená)_
+3. Ktoré slovo vo vete je {class}? {sentence} _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `sjl-slovne-druhy:open:101`
+
+otvorená · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Urči slovný druh slova „a“ vo vete: Lucia spievala krásne a všetci tlieskali. Napíš názov slovného druhu.
+
+**Správna odpoveď:** spojka  
+**Vysvetlenie:** Slovo „a“ je spojka – spája slová alebo vety.  
+**Typická chyba:** Pri určovaní slovného druhu sa pýtaj, čo slovo vo vete vyjadruje.
+
+#### `sjl-slovne-druhy:open:202`
+
+otvorená · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Urči slovný druh slova „v“ vo vete: Kvety v záhrade krásne voňali. Napíš názov slovného druhu.
+
+**Správna odpoveď:** predložka  
+**Vysvetlenie:** Slovo „v“ je predložka – stojí pred podstatným menom alebo zámenom.  
+**Typická chyba:** Pri určovaní slovného druhu sa pýtaj, čo slovo vo vete vyjadruje.
+
+#### `sjl-slovne-druhy:open:303`
+
+otvorená · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Urči slovný druh slova „často“ vo vete: V zime často chodíme na lyžovačku do hôr. Napíš názov slovného druhu.
+
+**Správna odpoveď:** príslovka  
+**Vysvetlenie:** Slovo „často“ je príslovka – vyjadruje okolnosť deja, napríklad miesto, čas alebo spôsob (kde? kedy? ako?).  
+**Typická chyba:** Pri určovaní slovného druhu sa pýtaj, čo slovo vo vete vyjadruje.
+
+#### `sjl-slovne-druhy:mc:404`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: ľahká · stav: draft
+
+Ktorým slovným druhom je slovo „Haló“ vo vete: Haló, kto je tam?
+
+A) citoslovce · B) častica · C) príslovka · D) spojka
+
+**Správna odpoveď:** A) citoslovce  
+**Vysvetlenie:** Slovo „Haló“ je citoslovce – vyjadruje city alebo napodobňuje zvuky.  
+**Typická chyba:** Pri určovaní slovného druhu sa pýtaj, čo slovo vo vete vyjadruje.
+
+#### `sjl-slovne-druhy:mc:505`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: ľahká · stav: draft
+
+Ktorým slovným druhom je slovo „má“ vo vete: Môj starší brat má dvanásť rokov.
+
+A) sloveso · B) podstatné meno · C) príslovka · D) prídavné meno
+
+**Správna odpoveď:** A) sloveso  
+**Vysvetlenie:** Slovo „má“ je sloveso – vyjadruje dej alebo stav.  
+**Typická chyba:** Pri určovaní slovného druhu sa pýtaj, čo slovo vo vete vyjadruje.
+
+#### `sjl-slovne-druhy:mc:606`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Ktoré slovo vo vete je zámeno? Hej, počkaj na mňa!
+
+A) mňa · B) počkaj · C) na · D) Hej
+
+**Správna odpoveď:** A) mňa  
+**Vysvetlenie:** Slovo „mňa“ je zámeno – zastupuje podstatné alebo prídavné meno, alebo naň ukazuje.  
+**Typická chyba:** Pri určovaní slovného druhu sa pýtaj, čo slovo vo vete vyjadruje.
+
+### Podmet a prísudok · `sjl-vetne-cleny`
+
+- **Z čoho:** vlastné jednoduché vety s ručne určeným podmetom (aj nevyjadreným) a slovesným prísudkom
+- **Obmedzenia:** súvetia a vety s menným prísudkom sa nepoužívajú
+- **Nesprávne možnosti:** za podmet sa považuje prvé podstatné meno vo vete; nevyjadrený podmet; za prísudok sa považuje iné slovo
+
+**Znenia zadaní:**
+
+1. Čo je podmetom vety: {sentence} _(len uzavretá)_
+2. Ktoré slovo je prísudkom vety: {sentence} _(len uzavretá)_
+3. Vypíš z vety podmet: {sentence} _(len otvorená)_
+4. Vypíš z vety prísudok: {sentence} _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-vetne-cleny:open:101`
+
+otvorená · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft
+
+Vypíš z vety podmet: Tomášov bicykel stál pri plote.
+
+**Správna odpoveď:** bicykel  
+**Vysvetlenie:** Podmet odpovedá na otázku kto? čo? – bicykel. Prísudok vyjadruje, čo podmet robí alebo v akom je stave: stál.  
+**Typická chyba:** Podmet nemusí stáť na začiatku vety a niekedy vo vete vôbec nie je – vtedy je nevyjadrený.
+
+#### `sjl-vetne-cleny:open:202`
+
+otvorená · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft
+
+Vypíš z vety podmet: Kvety v záhrade krásne voňali.
+
+**Správna odpoveď:** Kvety  
+**Vysvetlenie:** Podmet odpovedá na otázku kto? čo? – Kvety. Prísudok vyjadruje, čo podmet robí alebo v akom je stave: voňali.  
+**Typická chyba:** Podmet nemusí stáť na začiatku vety a niekedy vo vete vôbec nie je – vtedy je nevyjadrený.
+
+#### `sjl-vetne-cleny:open:303`
+
+otvorená · Skladobná rovina – Vetné členy · náročnosť: ľahká · stav: draft
+
+Vypíš z vety prísudok: V zime často chodíme na lyžovačku do hôr.
+
+**Správna odpoveď:** chodíme  
+**Vysvetlenie:** Podmet je nevyjadrený – je ním „my“, čo poznáme z tvaru slovesa chodíme. Prísudok vyjadruje, čo podmet robí alebo v akom je stave: chodíme.  
+**Typická chyba:** Prísudok vyjadruje dej alebo stav podmetu – najčastejšie je to sloveso v určitom tvare.
+
+#### `sjl-vetne-cleny:mc:404`
+
+uzavretá · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft
+
+Čo je podmetom vety: Môj starší brat má dvanásť rokov.
+
+A) brat · B) Podmet je nevyjadrený. · C) rokov · D) Môj
+
+**Správna odpoveď:** A) brat  
+**Vysvetlenie:** Podmet odpovedá na otázku kto? čo? – brat. Prísudok vyjadruje, čo podmet robí alebo v akom je stave: má.  
+**Typická chyba:** Podmet nemusí stáť na začiatku vety a niekedy vo vete vôbec nie je – vtedy je nevyjadrený.
+
+#### `sjl-vetne-cleny:mc:505`
+
+uzavretá · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft
+
+Čo je podmetom vety: Môj starší brat má dvanásť rokov.
+
+A) brat · B) Podmet je nevyjadrený. · C) Môj · D) rokov
+
+**Správna odpoveď:** A) brat  
+**Vysvetlenie:** Podmet odpovedá na otázku kto? čo? – brat. Prísudok vyjadruje, čo podmet robí alebo v akom je stave: má.  
+**Typická chyba:** Podmet nemusí stáť na začiatku vety a niekedy vo vete vôbec nie je – vtedy je nevyjadrený.
+
+#### `sjl-vetne-cleny:mc:606`
+
+uzavretá · Skladobná rovina – Vetné členy · náročnosť: ľahká · stav: draft
+
+Ktoré slovo je prísudkom vety: Hej, počkaj na mňa!
+
+A) počkaj · B) na · C) Hej · D) mňa
+
+**Správna odpoveď:** A) počkaj  
+**Vysvetlenie:** Podmet je nevyjadrený – je ním „ty“, čo poznáme z tvaru slovesa počkaj. Prísudok vyjadruje, čo podmet robí alebo v akom je stave: počkaj.  
+**Typická chyba:** Prísudok vyjadruje dej alebo stav podmetu – najčastejšie je to sloveso v určitom tvare.

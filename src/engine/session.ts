@@ -1,6 +1,7 @@
 import {
   MATH_SAMPLES,
   READING_TEXTS,
+  SJL_GENERATORS,
   SJL_MOCK_TEXTS_NEEDED,
   SJL_STANDALONE_MIX,
   SJL_TASKS,
@@ -49,7 +50,8 @@ function generated(templates: MathTemplate[], count: number, random: Random, typ
   const firstOpen = random() < 0.5;
   for (let i = 0; i < count; i++) {
     const template = templates[i % templates.length];
-    const type = types?.[i] ?? ((i % 2 === 0) === firstOpen ? 'open' : 'mc');
+    const wanted = types?.[i] ?? ((i % 2 === 0) === firstOpen ? 'open' : 'mc');
+    const type = !template.types || template.types.includes(wanted) ? wanted : template.types[0];
     tasks.push(generateTask(template, type, newSeed(random)));
   }
   return tasks;
@@ -58,7 +60,7 @@ function generated(templates: MathTemplate[], count: number, random: Random, typ
 /** Topic drill: the hand-written tasks of the topic plus generated ones, up to 10 in total. */
 export function topicDrill(subject: Subject, topicId: string, random: Random = Math.random): SessionItem[] {
   const fixed = staticTasks(subject).filter((t) => t.topic === topicId);
-  const templates = subject === 'math' ? templatesForTopic(topicId) : [];
+  const templates = templatesForTopic(topicId);
   const fill = templates.length ? generated(shuffle(templates, random), DRILL_LENGTH - fixed.length, random) : [];
   return shuffle([...fixed, ...fill], random)
     .slice(0, DRILL_LENGTH)
@@ -118,7 +120,11 @@ function pickTexts(random: Random) {
  */
 export function sjlMockTest(random: Random = Math.random): SessionItem[] {
   const texts = pickTexts(random);
-  const standalone = SJL_TASKS.filter((t) => !t.textId);
+  // Free tasks: the hand-written ones plus one fresh task of each type from every SJL generator.
+  const standalone = [
+    ...SJL_TASKS.filter((t) => !t.textId),
+    ...SJL_GENERATORS.flatMap((g) => (g.types ?? (['mc', 'open'] as TaskType[])).map((type) => generateTask(g, type, newSeed(random)))),
+  ];
   const pick = (type: TaskType, count: number) => shuffle(standalone.filter((t) => t.type === type), random).slice(0, count);
   const free = shuffle([...pick('mc', SJL_STANDALONE_MIX.mc), ...pick('open', SJL_STANDALONE_MIX.open)], random);
   return [...texts.flatMap((t) => textDrill(t.id, random)), ...free.map((t) => toItem(t, random))];
