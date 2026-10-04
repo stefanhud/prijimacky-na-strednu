@@ -38,9 +38,12 @@ describe('hand-written tasks', () => {
     });
   }
 
-  test('reading texts reference existing tasks and have 7 tasks each', () => {
+  test('reading texts reference existing tasks and have 7 tasks each (5 MC + 2 open)', () => {
     for (const text of READING_TEXTS) {
       assert.equal(text.taskIds.length, 7, text.id);
+      const tasks = text.taskIds.map((id) => SJL_TASKS.find((t) => t.id === id)!);
+      assert.equal(tasks.filter((t) => t?.type === 'mc').length, 5, `${text.id}: MC count`);
+      assert.equal(tasks.filter((t) => t?.textId === text.id).length, 7, `${text.id}: tasks point back to the text`);
       for (const id of text.taskIds) assert.ok(SJL_TASKS.some((t) => t.id === id), id);
       if (text.source.kind === 'public-domain') assert.ok(text.source.yearOfDeath <= 1955, text.id);
     }
@@ -89,9 +92,9 @@ describe('topics', () => {
     assert.ok(topicsWithContent('math').length >= 10);
     assert.ok(topicsWithContent('sjl').length >= 5);
   });
-  test('SJL mock test stays locked until there are 3 texts', () => {
-    assert.equal(mockTestAvailable('sjl'), READING_TEXTS.length >= 3 && SJL_TASKS.filter((t) => !t.textId).length >= 9);
+  test('both mock tests are available', () => {
     assert.equal(mockTestAvailable('math'), true);
+    assert.equal(mockTestAvailable('sjl'), true);
   });
 });
 

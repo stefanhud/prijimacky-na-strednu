@@ -90,7 +90,8 @@ function sjlMarkdown(): string {
         ? 'vlastný text'
         : `${text.source.author} (zomrel ${text.source.yearOfDeath}), ${text.source.work}, ${text.source.edition}`;
     out.push(`## Ukážka: ${text.title} · \`${text.id}\``, '', `_Zdroj: ${source}_`, '');
-    out.push(...text.body.map((p) => `> ${p}\n>`), '');
+    // Hard line breaks keep the verses of a poem on separate lines.
+    out.push(...text.body.map((p) => `> ${p.split('\n').join('  \n> ')}\n>`), '');
     text.taskIds.forEach((id, i) => {
       const task = SJL_TASKS.find((t) => t.id === id);
       if (task) out.push(taskMarkdown(task, `### Úloha ${i + 1} · \`${task.id}\``));

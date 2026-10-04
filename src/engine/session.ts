@@ -1,4 +1,14 @@
-import { MATH_SAMPLES, READING_TEXTS, SJL_TASKS, findTask, findText, staticTasks, templatesForTopic, SJL_MOCK_TEXTS_NEEDED } from '../content';
+import {
+  MATH_SAMPLES,
+  READING_TEXTS,
+  SJL_MOCK_TEXTS_NEEDED,
+  SJL_STANDALONE_MIX,
+  SJL_TASKS,
+  findTask,
+  findText,
+  staticTasks,
+  templatesForTopic,
+} from '../content';
 import { generateTask, type MathTemplate } from '../content/math/template';
 import { MATH_TEMPLATES } from '../content/math/templates';
 import type { Subject, Task, TaskType } from '../content/types';
@@ -90,11 +100,16 @@ export function mathMockTest(random: Random = Math.random): SessionItem[] {
   return [...pick('open', open), ...pick('mc', mc)].map((t) => toItem(t, random));
 }
 
-/** SJL mock test: 3 reading texts × 7 tasks + 9 standalone tasks. Not reachable until enough content exists. */
+/**
+ * SJL mock test: 3 reading texts × 7 tasks (5 MC + 2 open each) + 9 standalone tasks,
+ * drawn as 5 MC + 4 open so the whole test has the official 20 MC + 10 open.
+ */
 export function sjlMockTest(random: Random = Math.random): SessionItem[] {
   const texts = shuffle(READING_TEXTS, random).slice(0, SJL_MOCK_TEXTS_NEEDED);
-  const standalone = shuffle(SJL_TASKS.filter((t) => !t.textId), random).slice(0, 9);
-  return [...texts.flatMap((t) => textDrill(t.id, random)), ...standalone.map((t) => toItem(t, random))];
+  const standalone = SJL_TASKS.filter((t) => !t.textId);
+  const pick = (type: TaskType, count: number) => shuffle(standalone.filter((t) => t.type === type), random).slice(0, count);
+  const free = shuffle([...pick('mc', SJL_STANDALONE_MIX.mc), ...pick('open', SJL_STANDALONE_MIX.open)], random);
+  return [...texts.flatMap((t) => textDrill(t.id, random)), ...free.map((t) => toItem(t, random))];
 }
 
 export function mockTest(subject: Subject, random: Random = Math.random): SessionItem[] {

@@ -52,14 +52,19 @@ export function topicsWithContent(subject: Subject): TopicContent[] {
     .filter((c) => c.staticCount > 0 || c.generated);
 }
 
-/** The SJL mock test needs 3 reading texts (3 × 7 tasks) and 9 standalone tasks – see the content plan. */
+/**
+ * The SJL mock test needs 3 reading texts (3 × 7 tasks: 15 MC + 6 open) and 9 standalone tasks
+ * (5 MC + 4 open), which adds up to the official 20 MC + 10 open – see the content plan.
+ */
 export const SJL_MOCK_TEXTS_NEEDED = 3;
-export const SJL_MOCK_STANDALONE_NEEDED = 9;
+export const SJL_STANDALONE_MIX = { mc: 5, open: 4 } as const;
 
 export function mockTestAvailable(subject: Subject): boolean {
   if (subject === 'math') return true;
+  const standalone = SJL_TASKS.filter((t) => !t.textId);
   return (
     READING_TEXTS.length >= SJL_MOCK_TEXTS_NEEDED &&
-    SJL_TASKS.filter((t) => !t.textId).length >= SJL_MOCK_STANDALONE_NEEDED
+    standalone.filter((t) => t.type === 'mc').length >= SJL_STANDALONE_MIX.mc &&
+    standalone.filter((t) => t.type === 'open').length >= SJL_STANDALONE_MIX.open
   );
 }

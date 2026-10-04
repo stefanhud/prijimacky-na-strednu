@@ -363,7 +363,7 @@ A) 9 · B) 4 · C) 8 · D) 36
 
 otvorená · Čísla a počtové výkony – Lineárne rovnice · náročnosť: ľahká · stav: draft
 
-Nájdi číslo x, pre ktoré platí 6x + 8 = 4x + 20.
+Nájdi číslo x, pre ktoré platí 6x + 8 = 4x + 20.
 
 **Správna odpoveď:** 6  
 **Vysvetlenie:** Členy s neznámou prenes na ľavú stranu, čísla na pravú: 6x − 4x = 20 − 8, teda 2x = 12. Vydeľ číslom 2: x = 6.  
@@ -373,7 +373,7 @@ Nájdi číslo x, pre ktoré platí 6x + 8 = 4x + 20.
 
 otvorená · Čísla a počtové výkony – Lineárne rovnice · náročnosť: ľahká · stav: draft
 
-Nájdi číslo x, pre ktoré platí 3x − 8 = x + 12.
+Nájdi číslo x, pre ktoré platí 3x − 8 = x + 12.
 
 **Správna odpoveď:** 10  
 **Vysvetlenie:** Členy s neznámou prenes na ľavú stranu, čísla na pravú: 3x − x = 12 + 8, teda 2x = 20. Vydeľ číslom 2: x = 10.  
@@ -383,7 +383,7 @@ Nájdi číslo x, pre ktoré platí 3x − 8 = x + 12.
 
 otvorená · Čísla a počtové výkony – Lineárne rovnice · náročnosť: ťažká · stav: draft
 
-Vyrieš rovnicu 6 · (x − 3) = 3 · (x − 6).
+Vyrieš rovnicu 6 · (x − 3) = 3 · (x − 6).
 
 **Správna odpoveď:** 0  
 **Vysvetlenie:** Roznásob obe zátvorky: 6x − 18 = 3x − 18. Členy s neznámou prenes na ľavú stranu, čísla na pravú: 3x = 0. Vydeľ číslom 3: x = 0.  
@@ -393,7 +393,7 @@ Vyrieš rovnicu 6 · (x − 3) = 3 · (x − 6).
 
 uzavretá · Čísla a počtové výkony – Lineárne rovnice · náročnosť: stredná · stav: draft
 
-Pre ktoré x platí 2 · (x − 5) = 6?
+Pre ktoré x platí 2 · (x − 5) = 6?
 
 A) 8 · B) −2 · C) 16 · D) −8
 
@@ -405,7 +405,7 @@ A) 8 · B) −2 · C) 16 · D) −8
 
 uzavretá · Čísla a počtové výkony – Lineárne rovnice · náročnosť: ľahká · stav: draft
 
-Pre ktoré x platí 6x − 18 = x + 22?
+Pre ktoré x platí 6x − 18 = x + 22?
 
 A) 8 · B) 40 · C) −8 · D) 9
 
@@ -417,7 +417,7 @@ A) 8 · B) 40 · C) −8 · D) 9
 
 uzavretá · Čísla a počtové výkony – Lineárne rovnice · náročnosť: ťažká · stav: draft
 
-Ktoré číslo je riešením rovnice 6 · (x + 9) = 5 · (x + 10)?
+Ktoré číslo je riešením rovnice 6 · (x + 9) = 5 · (x + 10)?
 
 A) −4 · B) 1 · C) 4 · D) −3
 

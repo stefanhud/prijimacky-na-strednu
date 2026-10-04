@@ -64,18 +64,18 @@ D) 132";"22";"";"Ide o nepriamu úmernosť: súčin počtu robotníkov a počtu 
 B) 4
 C) 8
 D) 36";"9";"";"Ide o nepriamu úmernosť: súčin počtu dobrovoľníkov a počtu hodín sa nemení. 6 · 6 = 36, teda 36 : 4 = 9.";"Čím viac dobrovoľníkov, tým menej času – nie viac. Výpočet ako pri priamej úmernosti (6 · 4 : 6) dá nesprávny výsledok 4.";"draft"
-"rovnica:open:101";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"otvorená";"ľahká";"";"Nájdi číslo x, pre ktoré platí 6x + 8 = 4x + 20.";"";"6";"";"Členy s neznámou prenes na ľavú stranu, čísla na pravú: 6x − 4x = 20 − 8, teda 2x = 12. Vydeľ číslom 2: x = 6.";"Pri prenášaní člena na druhú stranu rovnice zmeň jeho znamienko.";"draft"
-"rovnica:open:202";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"otvorená";"ľahká";"";"Nájdi číslo x, pre ktoré platí 3x − 8 = x + 12.";"";"10";"";"Členy s neznámou prenes na ľavú stranu, čísla na pravú: 3x − x = 12 + 8, teda 2x = 20. Vydeľ číslom 2: x = 10.";"Pri prenášaní člena na druhú stranu rovnice zmeň jeho znamienko.";"draft"
-"rovnica:open:303";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"otvorená";"ťažká";"";"Vyrieš rovnicu 6 · (x − 3) = 3 · (x − 6).";"";"0";"";"Roznásob obe zátvorky: 6x − 18 = 3x − 18. Členy s neznámou prenes na ľavú stranu, čísla na pravú: 3x = 0. Vydeľ číslom 3: x = 0.";"Pri roznásobení zátvorky vynásob číslom pred zátvorkou oba členy v zátvorke. Pri prenášaní člena na druhú stranu zmeň jeho znamienko.";"draft"
-"rovnica:mc:404";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"uzavretá";"stredná";"";"Pre ktoré x platí 2 · (x − 5) = 6?";"A) 8
+"rovnica:open:101";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"otvorená";"ľahká";"";"Nájdi číslo x, pre ktoré platí 6x + 8 = 4x + 20.";"";"6";"";"Členy s neznámou prenes na ľavú stranu, čísla na pravú: 6x − 4x = 20 − 8, teda 2x = 12. Vydeľ číslom 2: x = 6.";"Pri prenášaní člena na druhú stranu rovnice zmeň jeho znamienko.";"draft"
+"rovnica:open:202";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"otvorená";"ľahká";"";"Nájdi číslo x, pre ktoré platí 3x − 8 = x + 12.";"";"10";"";"Členy s neznámou prenes na ľavú stranu, čísla na pravú: 3x − x = 12 + 8, teda 2x = 20. Vydeľ číslom 2: x = 10.";"Pri prenášaní člena na druhú stranu rovnice zmeň jeho znamienko.";"draft"
+"rovnica:open:303";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"otvorená";"ťažká";"";"Vyrieš rovnicu 6 · (x − 3) = 3 · (x − 6).";"";"0";"";"Roznásob obe zátvorky: 6x − 18 = 3x − 18. Členy s neznámou prenes na ľavú stranu, čísla na pravú: 3x = 0. Vydeľ číslom 3: x = 0.";"Pri roznásobení zátvorky vynásob číslom pred zátvorkou oba členy v zátvorke. Pri prenášaní člena na druhú stranu zmeň jeho znamienko.";"draft"
+"rovnica:mc:404";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"uzavretá";"stredná";"";"Pre ktoré x platí 2 · (x − 5) = 6?";"A) 8
 B) −2
 C) 16
 D) −8";"8";"";"Roznásob zátvorku: 2x − 10 = 6. Členy s neznámou prenes na ľavú stranu, čísla na pravú: 2x = 16. Vydeľ číslom 2: x = 8.";"Pri roznásobení zátvorky vynásob číslom 2 oba členy: 2 · (x − 5) = 2x − 10. Pri prenášaní člena na druhú stranu zmeň jeho znamienko.";"draft"
-"rovnica:mc:505";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"uzavretá";"ľahká";"";"Pre ktoré x platí 6x − 18 = x + 22?";"A) 8
+"rovnica:mc:505";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"uzavretá";"ľahká";"";"Pre ktoré x platí 6x − 18 = x + 22?";"A) 8
 B) 40
 C) −8
 D) 9";"8";"";"Členy s neznámou prenes na ľavú stranu, čísla na pravú: 6x − x = 22 + 18, teda 5x = 40. Vydeľ číslom 5: x = 8.";"Pri prenášaní člena na druhú stranu rovnice zmeň jeho znamienko.";"draft"
-"rovnica:mc:606";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"uzavretá";"ťažká";"";"Ktoré číslo je riešením rovnice 6 · (x + 9) = 5 · (x + 10)?";"A) −4
+"rovnica:mc:606";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"uzavretá";"ťažká";"";"Ktoré číslo je riešením rovnice 6 · (x + 9) = 5 · (x + 10)?";"A) −4
 B) 1
 C) 4
 D) −3";"−4";"";"Roznásob obe zátvorky: 6x + 54 = 5x + 50. Členy s neznámou prenes na ľavú stranu, čísla na pravú: x = −4.";"Pri roznásobení zátvorky vynásob číslom pred zátvorkou oba členy v zátvorke. Pri prenášaní člena na druhú stranu zmeň jeho znamienko.";"draft"
@@ -191,3 +191,85 @@ B) V horách býva hmla, preto nie je nič vidieť.
 C) Na túru treba vyraziť skoro ráno.
 D) Kto ide pomaly, lepšie si všimne krajinu okolo seba.";"Kto ide pomaly, lepšie si všimne krajinu okolo seba.";"";"Starý otec tým myslí, že kto sa ponáhľa, nevníma prírodu okolo seba. Kto ide pomaly, uvidí viac.";"";"draft"
 "sjl-rano-7";"Slovenský jazyk a literatúra";"Významová rovina – Synonymá, antonymá, homonymá";"otvorená";"ľahká";"rano-pod-tatrami";"Vypíš z ukážky slovo, ktoré má opačný význam ako slovo „otvorená“.";"";"zatvorená";"";"Slovo s opačným významom je antonymum. V ukážke: „Kaviareň oproti stanici však bola zatvorená.“";"";"draft"
+"sjl-strecha-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"strecha";"Z čoho získali žiaci peniaze na záhradu?";"A) Od rodičov a miestnych firiem.
+B) Z grantu mesta a z jarmoku, na ktorom predávali koláče.
+C) Z predaja zeleniny, ktorú vypestovali.
+D) Z rozpočtu školskej jedálne.";"Z grantu mesta a z jarmoku, na ktorom predávali koláče.";"";"V druhom odseku sa píše: „Peniaze napokon získali z grantu mesta a z jarmoku, na ktorom predávali vlastné koláče.“";"";"draft"
+"sjl-strecha-2";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Fakt a názor, porovnanie textov";"uzavretá";"stredná";"strecha";"Ktorá veta z textu vyjadruje názor, a nie fakt?";"A) Dnes na nej stojí dvanásť vyvýšených záhonov, sud na dažďovú vodu a malý skleník.
+B) Nápad vznikol na hodine biológie.
+C) Bazalka z našej strechy je najlepšia v meste.
+D) Statik potvrdil, že strecha unesie aj ťažké vrecia so zeminou.";"Bazalka z našej strechy je najlepšia v meste.";"";"Fakt sa dá overiť – počet záhonov, kde vznikol nápad, čo potvrdil statik. Tvrdenie, že bazalka je „najlepšia v meste“, je hodnotenie, teda osobný názor kuchárky.";"Veta o statikovi hovorí, čo statik overil a potvrdil. Je to fakt, nie názor.";"draft"
+"sjl-strecha-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"strecha";"Čo je hlavnou myšlienkou textu?";"A) Školská jedáleň varí iba zo zeleniny zo školskej záhrady.
+B) Polievanie záhrady počas horúčav je pre žiakov príliš náročné.
+C) Každá škola by mala mať na streche záhradu.
+D) Žiaci z vlastného nápadu vybudovali na streche školy záhradu a veľa sa pri tom naučili.";"Žiaci z vlastného nápadu vybudovali na streche školy záhradu a veľa sa pri tom naučili.";"";"Celý text rozpráva o tom, ako žiaci prišli s nápadom, presadili ho a starajú sa o záhradu. Ostatné možnosti sú len drobnosti z textu alebo v ňom vôbec nie sú.";"Text netvrdí, že každá škola by mala mať záhradu na streche – to by bol názor, ktorý v článku nezaznie.";"draft"
+"sjl-strecha-4";"Slovenský jazyk a literatúra";"Sloh – Jazykové štýly";"uzavretá";"stredná";"strecha";"Do ktorého jazykového štýlu patrí ukážka?";"A) publicistický
+B) umelecký
+C) administratívny
+D) náučný";"publicistický";"";"Text je napísaný ako novinový článok: informuje o udalosti, cituje ľudí a zaujme čitateľa. Patrí do publicistického štýlu.";"Náučný štýl vysvetľuje odborné poznatky. Tento text však prináša správu zo života školy.";"draft"
+"sjl-strecha-5";"Slovenský jazyk a literatúra";"Tvarová rovina – Určovanie slovných druhov";"uzavretá";"stredná";"strecha";"Ktorým slovným druhom je slovo „vlastné“ v spojení „predávali vlastné koláče“?";"A) zámeno
+B) prídavné meno
+C) príslovka
+D) sloveso";"prídavné meno";"";"Slovo „vlastné“ bližšie určuje podstatné meno koláče (aké koláče? – vlastné). Je to prídavné meno.";"Zámeno by bolo napríklad slovo „svoje“. Slovo „vlastný“ je prídavné meno.";"draft"
+"sjl-strecha-6";"Slovenský jazyk a literatúra";"Významová rovina – Synonymá, antonymá, homonymá";"otvorená";"stredná";"strecha";"Vypíš z prvého odseku slovo, ktoré má rovnaký význam ako spojenie „minulý rok“.";"";"vlani";"";"Slovo „vlani“ znamená minulý rok: „Ešte vlani bola strecha… len prázdnou sivou plochou.“";"";"draft"
+"sjl-strecha-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"strecha";"Koľko vyvýšených záhonov je dnes na streche školy? Odpoveď napíš číslom.";"";"12";"";"V prvom odseku sa píše: „Dnes na nej stojí dvanásť vyvýšených záhonov…“";"";"draft"
+"sjl-leto-1";"Slovenský jazyk a literatúra";"Literatúra – Literárne druhy: lyrika, epika, dráma";"uzavretá";"ľahká";"koniec-leta";"Do ktorého literárneho druhu patrí báseň Koniec leta?";"A) lyrika
+B) epika
+C) dráma
+D) náučná literatúra";"lyrika";"";"Báseň nemá dej ani postavy. Vyjadruje pocity a nálady lyrického subjektu na konci leta, preto patrí do lyriky.";"Epika má dej a postavy, dráma je určená na predvádzanie na javisku.";"draft"
+"sjl-leto-2";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"uzavretá";"stredná";"koniec-leta";"Aký rým je v prvej strofe básne?";"A) združený
+B) striedavý
+C) obkročný
+D) prerývaný";"striedavý";"";"Rýmuje sa 1. a 3. verš (spievalo – smialo) a 2. a 4. verš (les – dnes). Schéma ABAB je striedavý rým.";"Združený rým (AABB) by bol, keby sa rýmovali dva susedné verše.";"draft"
+"sjl-leto-3";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"stredná";"koniec-leta";"Ktorý umelecký prostriedok tvorí opakovanie slova „už“ na začiatku prvých troch veršov druhej strofy?";"A) epiteton
+B) prirovnanie
+C) anafora
+D) hyperbola";"anafora";"";"Opakovanie toho istého slova na začiatku po sebe idúcich veršov je anafora.";"";"draft"
+"sjl-leto-4";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"stredná";"koniec-leta";"V ktorom verši je personifikácia?";"A) Už jeseň klope na okná
+B) spievali vtáci, šumel les
+C) už voda v potoku je studená
+D) keď každá noc je hviezdna, jasná";"Už jeseň klope na okná";"";"Jeseň nemôže naozaj klopať – básnik jej pripisuje ľudskú činnosť. To je personifikácia (zosobnenie).";"Vtáci naozaj spievajú a les naozaj šumí. Vo verši „spievali vtáci, šumel les“ preto o personifikáciu nejde.";"draft"
+"sjl-leto-5";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"koniec-leta";"Čo vyjadruje lyrický subjekt posledným veršom prvej strofy?";"A) Pýta sa niekoho na cestu.
+B) Teší sa, že sa začína jeseň.
+C) Nevie si spomenúť, aký je deň.
+D) Smúti, že leto sa skončilo.";"Smúti, že leto sa skončilo.";"";"Otázka „kam sa to všetko stratilo dnes?“ nečaká odpoveď – je to básnická otázka. Vyjadruje ľútosť, že krásne letné dni sú preč.";"";"draft"
+"sjl-leto-6";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"otvorená";"stredná";"koniec-leta";"Vypíš z tretej strofy prídavné meno, ktoré je epitetom k slovu „plameňom“.";"";"zlatým";"zlatým plameňom";"Epiteton je básnický prívlastok. V spojení „zlatým plameňom“ je epitetom slovo „zlatým“.";"";"draft"
+"sjl-leto-7";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"otvorená";"ľahká";"koniec-leta";"Koľko veršov má celá báseň? Odpoveď napíš číslom.";"";"12";"";"Báseň má 3 strofy a každá strofa má 4 verše, spolu 12 veršov.";"Verš je jeden riadok básne, strofa je skupina veršov. Báseň má 3 strofy, ale 12 veršov.";"draft"
+"sjl-v-vybrane-1";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny";"uzavretá";"ľahká";"";"V ktorej vete je chyba v písaní i/y?";"A) Peter je bystrý chlapec a rád sa pýta.
+B) Na stole stála mysa s horúcou polievkou.
+C) Mamka kúpila voňavé mydlo.
+D) Lyžica spadla pod stôl.";"Na stole stála mysa s horúcou polievkou.";"";"Slovo „misa“ nie je vybrané slovo ani odvodené od vybraného slova, píšeme ho s mäkkým i. Slová bystrý, pýtať sa, mydlo a lyžica sú vybrané alebo príbuzné slová, preto majú y.";"";"draft"
+"sjl-v-vybrane-2";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny";"otvorená";"ľahká";"";"Doplň chýbajúce písmeno i alebo y: Mamka um_la všetok riad. Napíš iba chýbajúce písmeno.";"";"y";"umyla";"Sloveso umyť je odvodené od vybraného slova myť, preto píšeme y: umyla.";"";"draft"
+"sjl-v-koncovky-1";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov";"uzavretá";"stredná";"";"V ktorom spojení je chyba v koncovke?";"A) múdri učitelia
+B) nové zošity
+C) dobrý kamaráti
+D) s vysokými stromami";"dobrý kamaráti";"";"Prídavné meno pri životnom podstatnom mene mužského rodu má v množnom čísle koncovku -í: dobrí kamaráti (ako múdri učitelia).";"Tvar „dobrý“ s ý je jednotné číslo: dobrý kamarát.";"draft"
+"sjl-v-velke-1";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch";"uzavretá";"stredná";"";"Ktorý názov je napísaný správne?";"A) Vysoké tatry
+B) Banská bystrica
+C) Slovenské národné divadlo
+D) rieka dunaj";"Slovenské národné divadlo";"";"V názve inštitúcie píšeme veľké písmeno len v prvom slove: Slovenské národné divadlo. Správne je aj: Vysoké Tatry, Banská Bystrica, rieka Dunaj.";"";"draft"
+"sjl-v-ciarka-1";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Interpunkcia, priama reč";"uzavretá";"stredná";"";"Ktorá veta je napísaná bez chyby v interpunkcii?";"A) Keď prídeš domov zavolaj mi.
+B) Kúpil som chlieb, a mlieko.
+C) Myslím, že zajtra bude pršať.
+D) Viem kde bývaš.";"Myslím, že zajtra bude pršať.";"";"Vety v súvetí oddeľujeme čiarkou: Myslím, že zajtra bude pršať. Správne by bolo aj: Keď prídeš domov, zavolaj mi. Viem, kde bývaš. Pred spojkou „a“ pri vymenúvaní čiarku nepíšeme.";"";"draft"
+"sjl-v-frazeologizmy-1";"Slovenský jazyk a literatúra";"Významová rovina – Frazeologizmy, príslovia, porekadlá";"uzavretá";"ľahká";"";"Čo znamená frazeologizmus „mať maslo na hlave“?";"A) byť zmätený
+B) byť veľmi hladný
+C) mať niečo na svedomí
+D) rád niečo sľubovať";"mať niečo na svedomí";"";"Kto má maslo na hlave, urobil niečo zlé a bojí sa, že to vyjde najavo.";"";"draft"
+"sjl-v-slovesa-1";"Slovenský jazyk a literatúra";"Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob";"uzavretá";"stredná";"";"V akom slovesnom spôsobe je sloveso v spojení „by sme prišli“?";"A) oznamovací spôsob, minulý čas
+B) oznamovací spôsob, budúci čas
+C) rozkazovací spôsob
+D) podmieňovací spôsob";"podmieňovací spôsob";"";"Slovo „by“ spolu s tvarom „prišli“ tvorí podmieňovací spôsob. Vyjadruje dej, ktorý by sa mohol uskutočniť za istej podmienky.";"Tvar „prišli“ je síce aj v minulom čase, ale so slovom „by“ ide o podmieňovací spôsob.";"draft"
+"sjl-v-suvetie-1";"Slovenský jazyk a literatúra";"Skladobná rovina – Druhy viet, jednoduchá veta a súvetie";"uzavretá";"ťažká";"";"Ktorá z viet je súvetie?";"A) Po vyučovaní sme išli s kamarátmi na ihrisko.
+B) Babka upiekla koláč a priniesla ho susedom.
+C) Brat sa učil a sestra kreslila.
+D) Na stole ležali knihy, zošity a perá.";"Brat sa učil a sestra kreslila.";"";"Súvetie vzniká spojením dvoch alebo viacerých jednoduchých viet. „Brat sa učil“ a „sestra kreslila“ sú dve vety, každá má svoj podmet a prísudok. Veta o babke má jeden podmet a viacnásobný prísudok (upiekla a priniesla), preto je to jednoduchá veta.";"Spojka „a“ ešte neznamená súvetie. Rozhoduje, či sa spájajú celé vety, alebo len viac prísudkov jedného podmetu.";"draft"
+"sjl-v-sloh-1";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"uzavretá";"ľahká";"";"Ktorý slohový útvar patrí do administratívneho štýlu?";"A) rozprávanie
+B) úvaha
+C) žiadosť
+D) reportáž";"žiadosť";"";"Žiadosť je úradný útvar s pevnou formou, ktorý sa posiela inštitúcii. Patrí do administratívneho štýlu. Rozprávanie, úvaha a reportáž patria do iných štýlov.";"";"draft"
+"sjl-v-podmet-1";"Slovenský jazyk a literatúra";"Skladobná rovina – Vetné členy";"otvorená";"ľahká";"";"Vypíš podmet z vety „Pred školou stál veľký autobus.“";"";"autobus";"veľký autobus";"Podmet odpovedá na otázku kto? čo? – Čo stálo pred školou? Autobus. Slovo „veľký“ je prívlastok.";"";"draft"
+"sjl-v-podstatne-1";"Slovenský jazyk a literatúra";"Tvarová rovina – Určovanie slovných druhov";"otvorená";"stredná";"";"Koľko podstatných mien je vo vete „Starý otec zasadil v záhrade dve mladé jablone.“? Odpoveď napíš číslom.";"";"3";"";"Podstatné mená sú otec, záhrade a jablone – spolu 3. Slová „starý“ a „mladé“ sú prídavné mená, „dve“ je číslovka, „zasadil“ sloveso a „v“ predložka.";"";"draft"
+"sjl-v-vzor-1";"Slovenský jazyk a literatúra";"Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor";"otvorená";"stredná";"";"Podľa ktorého vzoru sa skloňuje podstatné meno „stanica“? Napíš názov vzoru.";"";"ulica";"";"Stanica je podstatné meno ženského rodu, ktoré sa končí na -a po mäkkej spoluhláske c. Skloňuje sa podľa vzoru ulica.";"Vzor žena majú podstatné mená, ktoré sa končia na -a po tvrdej alebo obojakej spoluhláske (napríklad hora, škola).";"draft"
+"sjl-v-zanre-1";"Slovenský jazyk a literatúra";"Literatúra – Literárne žánre";"otvorená";"ľahká";"";"Ako sa nazýva krátky epický útvar, v ktorom vystupujú zvieratá s ľudskými vlastnosťami a ktorý sa končí ponaučením?";"";"bájka";"";"Bájka je krátky epický útvar. Zvieratá v nej predstavujú ľudské vlastnosti a na konci býva ponaučenie.";"";"draft"
+"sjl-v-druhy-viet-1";"Slovenský jazyk a literatúra";"Skladobná rovina – Druhy viet, jednoduchá veta a súvetie";"otvorená";"stredná";"";"Aká je podľa zámeru hovoriaceho veta „Zatvor, prosím, okno.“? Napíš názov druhu vety.";"";"rozkazovacia";"rozkazovacia veta";"Veta vyjadruje výzvu alebo prosbu, aby niekto niečo urobil. Je to rozkazovacia veta.";"Slovo „prosím“ vetu nemení na opytovaciu ani oznamovaciu – stále ide o výzvu.";"draft"

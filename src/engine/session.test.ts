@@ -3,7 +3,7 @@ import { describe, test } from 'node:test';
 
 import { topicsWithContent } from '../content';
 import { createRng } from '../content/math/rng';
-import { DRILL_LENGTH, mathMockTest, mistakesDrill, textDrill, topicDrill } from './session';
+import { DRILL_LENGTH, mathMockTest, mistakesDrill, sjlMockTest, textDrill, topicDrill } from './session';
 import {
   answeredToday,
   applyAnswers,
@@ -45,6 +45,21 @@ describe('math mock test', () => {
     }
     assert.deepEqual([...firsts].sort(), [false, true]);
   });
+});
+
+describe('SJL mock test', () => {
+  for (const seed of [1, 2, 3, 42]) {
+    test(`official format: 30 tasks, 20 MC + 10 open, 3 texts × 7 (seed ${seed})`, () => {
+      const items = sjlMockTest(seeded(seed));
+      assert.equal(items.length, 30);
+      assert.equal(items.filter((i) => i.task.type === 'mc').length, 20);
+      assert.equal(items.filter((i) => i.task.type === 'open').length, 10);
+      assert.equal(new Set(items.map((i) => i.task.id)).size, 30, 'no duplicate tasks');
+      const textIds = new Set(items.map((i) => i.task.textId).filter(Boolean));
+      assert.equal(textIds.size, 3);
+      assert.equal(items.slice(21).filter((i) => i.task.textId).length, 0, 'standalone tasks come after the texts');
+    });
+  }
 });
 
 describe('drills', () => {
