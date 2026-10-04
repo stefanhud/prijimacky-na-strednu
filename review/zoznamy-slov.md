@@ -7,7 +7,7 @@ Z týchto zoznamov aplikácia skladá úlohy. Každý riadok, tvar a vysvetlenie
 1. Na lúke sa pásol veľký b**ý**k. – _Býk je vybrané slovo po b._
 2. Chcel by som b**y**ť lekárom. – _Byť (existovať, jestvovať) je vybrané slovo po b._
 3. Nesmieš b**i**ť mladšieho brata. – _Biť (udierať) nie je vybrané slovo, píšeme i. Vybrané slovo je byť (existovať)._
-4. Náš nový b**y**t je na treťom poschodí. – _Byt je príbuzné slovo s vybraným slovom byť (bývať)._
+4. Náš nový b**y**t je na treťom poschodí. – _Byt patrí medzi vybrané slová po b (príbuzné slová: bývať, obyvateľ)._
 5. Starý otec zbiera liečivé b**y**liny. – _Bylina je vybrané slovo po b._
 6. Peter je b**y**strý chlapec. – _Bystrý je vybrané slovo po b._
 7. V obývačke máme nový náb**y**tok. – _Nábytok je vybrané slovo po b._
@@ -43,7 +43,7 @@ Z týchto zoznamov aplikácia skladá úlohy. Každý riadok, tvar a vysvetlenie
 37. Pes mi oblizol ruku jaz**y**kom. – _Jazyk je vybrané slovo po z._
 38. Ako sa naz**ý**va tvoj pes? – _Nazývať sa je vybrané slovo po z._
 39. Z**i**ma bola tento rok mierna. – _Zima nie je vybrané slovo, píšeme i._
-40. V zime chodíme na l**y**že. – _Lyže je vybrané slovo po l._
+40. V zime chodíme na l**y**že. – _Lyže (lyža) patria medzi vybrané slová po l._
 41. Polievku jem l**y**žicou. – _Lyžica sa píše s y, patrí k vybraným slovám po l._
 42. V lete sme sa kúpali v pl**y**tkej vode. – _Plytký je vybrané slovo po l._
 43. Starý ml**y**n stojí pri potoku. – _Mlyn je vybrané slovo po l._
@@ -111,23 +111,23 @@ Z týchto zoznamov aplikácia skladá úlohy. Každý riadok, tvar a vysvetlenie
 
 | názov | pravidlo |
 |---|---|
-| Vysoké Tatry | Tatry a Karpaty sú vlastné mená, preto ich píšeme s veľkým písmenom; veľké písmeno má aj prvé slovo názvu. |
-| Nízke Tatry | Tatry a Karpaty sú vlastné mená, preto ich píšeme s veľkým písmenom; veľké písmeno má aj prvé slovo názvu. |
-| Malé Karpaty | Tatry a Karpaty sú vlastné mená, preto ich píšeme s veľkým písmenom; veľké písmeno má aj prvé slovo názvu. |
+| Vysoké Tatry | V názvoch pohorí píšeme veľké písmeno na začiatku názvu aj vo vlastnom mene v ňom: Vysoké Tatry, Malé Karpaty. |
+| Nízke Tatry | V názvoch pohorí píšeme veľké písmeno na začiatku názvu aj vo vlastnom mene v ňom: Vysoké Tatry, Malé Karpaty. |
+| Malé Karpaty | V názvoch pohorí píšeme veľké písmeno na začiatku názvu aj vo vlastnom mene v ňom: Vysoké Tatry, Malé Karpaty. |
 | Banská Bystrica | V názvoch miest a obcí píšeme veľké písmeno v každom slove okrem predložiek. |
 | Nové Mesto nad Váhom | V názvoch miest a obcí píšeme veľké písmeno v každom slove okrem predložiek. |
 | Spišská Nová Ves | V názvoch miest a obcí píšeme veľké písmeno v každom slove okrem predložiek. |
 | Dunajská Streda | V názvoch miest a obcí píšeme veľké písmeno v každom slove okrem predložiek. |
 | Tichý oceán | V názvoch oceánov a morí píšeme veľké písmeno len v prvom slove, slovo oceán alebo more píšeme malým. |
 | Severné more | V názvoch oceánov a morí píšeme veľké písmeno len v prvom slove, slovo oceán alebo more píšeme malým. |
-| Slovenská republika | V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; slová republika, štáty, kráľovstvo píšeme malým. |
-| Česká republika | V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; slová republika, štáty, kráľovstvo píšeme malým. |
-| Veľká Británia | V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; slová republika, štáty, kráľovstvo píšeme malým. |
-| Spojené štáty americké | V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; slová republika, štáty, kráľovstvo píšeme malým. |
-| Európska únia | V názvoch inštitúcií a organizácií píšeme veľké písmeno len v prvom slove. |
-| Slovenské národné divadlo | V názvoch inštitúcií a organizácií píšeme veľké písmeno len v prvom slove. |
-| Matica slovenská | V názvoch inštitúcií a organizácií píšeme veľké písmeno len v prvom slove. |
-| Slovenské národné povstanie | V názvoch historických udalostí píšeme veľké písmeno v prvom slove. |
+| Slovenská republika | V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; všeobecné slová ako republika či štáty sú v týchto názvoch s malým písmenom. |
+| Česká republika | V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; všeobecné slová ako republika či štáty sú v týchto názvoch s malým písmenom. |
+| Veľká Británia | V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; všeobecné slová ako republika či štáty sú v týchto názvoch s malým písmenom. |
+| Spojené štáty americké | V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; všeobecné slová ako republika či štáty sú v týchto názvoch s malým písmenom. |
+| Európska únia | V názvoch inštitúcií a organizácií píšeme veľké písmeno spravidla len v prvom slove; vlastné mená vo vnútri názvu si veľké písmeno ponechávajú. |
+| Slovenské národné divadlo | V názvoch inštitúcií a organizácií píšeme veľké písmeno spravidla len v prvom slove; vlastné mená vo vnútri názvu si veľké písmeno ponechávajú. |
+| Matica slovenská | V názvoch inštitúcií a organizácií píšeme veľké písmeno spravidla len v prvom slove; vlastné mená vo vnútri názvu si veľké písmeno ponechávajú. |
+| Slovenské národné povstanie | V názvoch povstaní a revolúcií píšeme veľké písmeno v prvom slove. |
 | Spišský hrad | V názvoch hradov a zámkov píšeme veľké písmeno len v prvom slove; slovo hrad alebo zámok píšeme malým. |
 | Bojnický zámok | V názvoch hradov a zámkov píšeme veľké písmeno len v prvom slove; slovo hrad alebo zámok píšeme malým. |
 | Hlavné námestie | V názvoch ulíc a námestí píšeme veľké písmeno v prvom slove. |
@@ -181,7 +181,7 @@ Z týchto zoznamov aplikácia skladá úlohy. Každý riadok, tvar a vysvetlenie
 
 ## Vety so slovnými druhmi a vetnými členmi
 
-Pri každom slove je slovný druh; pomlčka znamená, že sa naň aplikácia nepýta.
+Pri každom slove je slovný druh. Pomlčka neznamená, že slovo nemá slovný druh – len že sa naň aplikácia nepýta, lebo by sa dal obhájiť aj iný druh (napr. už, naozaj: príslovka alebo častica; zvratné sa).
 
 1. Moja sestra včera upiekla tri čokoládové koláče.
    Moja _(zámeno)_, sestra _(podstatné meno)_, včera _(príslovka)_, upiekla _(sloveso)_, tri _(číslovka)_, čokoládové _(prídavné meno)_, koláče _(podstatné meno)_
@@ -195,7 +195,7 @@ Pri každom slove je slovný druh; pomlčka znamená, že sa naň aplikácia nep
    podmet: **učebnice**, prísudok: **ležali**
 
 4. Babka nám večer rozprávala starú rozprávku.
-   Babka _(podstatné meno)_, nám _(zámeno)_, večer _(–)_, rozprávala _(sloveso)_, starú _(prídavné meno)_, rozprávku _(podstatné meno)_
+   Babka _(podstatné meno)_, nám _(zámeno)_, večer _(príslovka)_, rozprávala _(sloveso)_, starú _(prídavné meno)_, rozprávku _(podstatné meno)_
    podmet: **Babka**, prísudok: **rozprávala**
 
 5. Ach, ten film bol naozaj výborný!
@@ -326,9 +326,9 @@ Pri každej čiarke je pravidlo. Znak ^ označuje miesto, kam žiaci často chyb
 36. „Poďme sa hrať!“ **^** zavolal Jakub na kamarátov.  
    _^: Ak sa priama reč končí otáznikom alebo výkričníkom, čiarku za ňu nepíšeme._
 37. Môj brat je vyšší **^** ako ja.  
-   _^: Pred ako a než pri porovnávaní čiarku nepíšeme, ak za nimi nenasleduje celá veta so slovesom._
+   _^: Pri jednoduchom porovnaní pred ako a než čiarku nepíšeme (vyšší ako ja, rýchlejší než autobus)._
 38. Vlak bol rýchlejší **^** než autobus.  
-   _^: Pred ako a než pri porovnávaní čiarku nepíšeme, ak za nimi nenasleduje celá veta so slovesom._
+   _^: Pri jednoduchom porovnaní pred ako a než čiarku nepíšeme (vyšší ako ja, rýchlejší než autobus)._
 39. Najlepší žiak z našej triedy **^** vyhral súťaž.  
    _^: Podmet od prísudku čiarkou neoddeľujeme, ani keď je dlhý._
 40. Všetky deti z druhého poschodia **^** išli na výlet.  
@@ -447,7 +447,7 @@ Nesprávne možnosti pri určovaní skupiny: spisovné neutrálne slovo → cito
 | Každý večer čítam knihu. | čítam | 1. jedn. č. | oznamovací, prítomný | čítať |
 | Sestra pekne spieva. | spieva | 3. jedn. č. | oznamovací, prítomný | spievať |
 | Na ihrisku hráme futbal. | hráme | 1. mn. č. | oznamovací, prítomný | hrať |
-| Prečo sa smejete? | smejete | 2. mn. č. | oznamovací, prítomný | smiať sa, smiať |
+| Prečo sa smejete? | smejete | 2. mn. č. | oznamovací, prítomný | smiať sa |
 | Vtáky na jeseň odlietajú na juh. | odlietajú | 3. mn. č. | oznamovací, prítomný | odlietať |
 | Ty vždy všetko vieš. | vieš | 2. jedn. č. | oznamovací, prítomný | vedieť |
 | Mačka pije mlieko. | pije | 3. jedn. č. | oznamovací, prítomný | piť |
@@ -464,11 +464,11 @@ Nesprávne možnosti pri určovaní skupiny: spisovné neutrálne slovo → cito
 | Budúci týždeň pôjdete na výlet. | pôjdete | 2. mn. č. | oznamovací, budúci | ísť |
 | Lekár bude ordinovať až poobede. | bude ordinovať | 3. jedn. č. | oznamovací, budúci | ordinovať |
 | V máji budú kvitnúť gaštany. | budú kvitnúť | 3. mn. č. | oznamovací, budúci | kvitnúť |
-| Budeš sa učiť aj cez víkend? | Budeš sa učiť | 2. jedn. č. | oznamovací, budúci | učiť sa, učiť |
+| Budeš sa učiť aj cez víkend? | Budeš sa učiť | 2. jedn. č. | oznamovací, budúci | učiť sa |
 | Zatvor dvere. | Zatvor | 2. jedn. č. | rozkazovací | zatvoriť |
 | Napíšme babke pohľadnicu. | Napíšme | 1. mn. č. | rozkazovací | napísať |
 | Deti, umyte si ruky. | umyte | 2. mn. č. | rozkazovací | umyť |
-| Nezabudni si dáždnik. | Nezabudni | 2. jedn. č. | rozkazovací | nezabudnúť, zabudnúť |
+| Nezabudni si dáždnik. | Nezabudni | 2. jedn. č. | rozkazovací | nezabudnúť |
 | Čítajte pozorne zadanie. | Čítajte | 2. mn. č. | rozkazovací | čítať |
 | Počkajme na Petra pri bráne. | Počkajme | 1. mn. č. | rozkazovací | počkať |
 | Keby som mal čas, išiel by som s vami. | išiel by som | 1. jedn. č. | podmieňovací | ísť |
@@ -580,3 +580,298 @@ Pri neurčitých číslovkách sa neponúka možnosť „základná“ (veľa, m
 | Mama povedala, že ak bude pršať, výlet zrušíme. | – | Mama povedala / že výlet zrušíme / ak bude pršať | – |
 | Brat čítal, sestra kreslila a ja som písal úlohu. | – | Brat čítal / sestra kreslila / a ja som písal úlohu | – |
 | Viem, kto to urobil, ale nikomu to nepoviem. | – | Viem / kto to urobil / ale nikomu to nepoviem | – |
+
+## Podstatné mená
+
+| veta | slovo | základný tvar | rod | číslo | pád | vzor | pádová otázka |
+|---|---|---|---|---|---|---|---|
+| Na stole leží nová kniha. | kniha | kniha | ženský rod | jedn. | nominatív | žena | Kto? Čo leží na stole? – kniha |
+| V parku som videl veľkého psa. | psa | pes | mužský rod, životné | jedn. | akuzatív | chlap | Koho? Čo som videl? – psa |
+| Bez kamaráta by som to nezvládol. | kamaráta | kamarát | mužský rod, životné | jedn. | genitív | chlap | Bez koho? Bez čoho? – bez kamaráta |
+| Daroval som sestre knihu. | sestre | sestra | ženský rod | jedn. | datív | žena | Komu? Čomu som daroval knihu? – sestre |
+| Celý večer sme sa rozprávali o výlete. | výlete | výlet | mužský rod, neživotné | jedn. | lokál | dub | O kom? O čom sme sa rozprávali? – o výlete |
+| Do školy chodím s bratom. | bratom | brat | mužský rod, životné | jedn. | inštrumentál | chlap | S kým? S čím chodím? – s bratom |
+| Pri ceste rastú vysoké stromy. | stromy | strom | mužský rod, neživotné | mn. | nominatív | dub | Kto? Čo rastie pri ceste? – stromy |
+| Učiteľka pochválila všetkých žiakov. | žiakov | žiak | mužský rod, životné | mn. | akuzatív | chlap | Koho? Čo pochválila? – žiakov |
+| Deti sa hrali na ulici. | ulici | ulica | ženský rod | jedn. | lokál | ulica | Na kom? Na čom sa hrali? – na ulici |
+| Otec opravil starý stroj. | stroj | stroj | mužský rod, neživotné | jedn. | akuzatív | stroj | Koho? Čo opravil? – stroj |
+| V meste otvorili nové kino. | meste | mesto | stredný rod | jedn. | lokál | mesto | V kom? V čom otvorili kino? – v meste |
+| Brat mal radosť z vysvedčenia. | vysvedčenia | vysvedčenie | stredný rod | jedn. | genitív | vysvedčenie | Z koho? Z čoho mal radosť? – z vysvedčenia |
+| Dievča sedelo na lavičke. | Dievča | dievča | stredný rod | jedn. | nominatív | dievča | Kto? Čo sedelo na lavičke? – dievča |
+| V zime nosím teplé rukavice. | rukavice | rukavica | ženský rod | mn. | akuzatív | ulica | Koho? Čo nosím? – rukavice |
+| Hrdina zachránil celé mesto. | Hrdina | hrdina | mužský rod, životné | jedn. | nominatív | hrdina | Kto? Čo zachránil mesto? – hrdina |
+| Rozprávka bola o statočnom rytierovi. | rytierovi | rytier | mužský rod, životné | jedn. | lokál | chlap | O kom? O čom bola rozprávka? – o rytierovi |
+| Babka priniesla košík jahôd. | jahôd | jahoda | ženský rod | mn. | genitív | žena | Košík koho? Čoho? – jahôd |
+| Pes zahrabal kosť do zeme. | kosť | kosť | ženský rod | jedn. | akuzatív | kosť | Koho? Čo zahrabal? – kosť |
+| Na dlani mal malú ranu. | dlani | dlaň | ženský rod | jedn. | lokál | dlaň | Na kom? Na čom mal ranu? – na dlani |
+| Súťaž vyhral tím s najlepším hráčom. | hráčom | hráč | mužský rod, životné | jedn. | inštrumentál | chlap | S kým? S čím? – s hráčom |
+| Za domom máme malú záhradu. | domom | dom | mužský rod, neživotné | jedn. | inštrumentál | dub | Za kým? Za čím máme záhradu? – za domom |
+| Na poli pracovali traktory. | poli | pole | stredný rod | jedn. | lokál | srdce | Na kom? Na čom pracovali traktory? – na poli |
+| Na brehu jazera sedeli rybári. | jazera | jazero | stredný rod | jedn. | genitív | mesto | Breh koho? Čoho? – jazera |
+| Po daždi sa na oblohe objavila dúha. | daždi | dážď | mužský rod, neživotné | jedn. | lokál | stroj | Po kom? Po čom sa objavila dúha? – po daždi |
+| Hrdinovia z rozprávky nakoniec zvíťazili. | Hrdinovia | hrdina | mužský rod, životné | mn. | nominatív | hrdina | Kto? Čo zvíťazilo? – hrdinovia |
+| Učiteľ rozdal žiakom testy. | žiakom | žiak | mužský rod, životné | mn. | datív | chlap | Komu? Čomu rozdal testy? – žiakom |
+| Na námestí stojí stará socha. | námestí | námestie | stredný rod | jedn. | lokál | vysvedčenie | Na kom? Na čom stojí socha? – na námestí |
+| Z okna bolo vidieť hory. | okna | okno | stredný rod | jedn. | genitív | mesto | Z koho? Z čoho bolo vidieť hory? – z okna |
+| Mama má dobré srdce. | srdce | srdce | stredný rod | jedn. | akuzatív | srdce | Koho? Čo má mama? – srdce |
+| Mačiatko sa hralo s klbkom vlny. | Mačiatko | mačiatko | stredný rod | jedn. | nominatív | dievča | Kto? Čo sa hralo? – mačiatko |
+| Pomohol som babke s taškami. | taškami | taška | ženský rod | mn. | inštrumentál | žena | S kým? S čím som pomohol? – s taškami |
+| Do vázy dala mama ruže. | ruže | ruža | ženský rod | mn. | akuzatív | ulica | Koho? Čo dala mama do vázy? – ruže |
+| Chlapci kopali na ihrisku loptu. | Chlapci | chlapec | mužský rod, životné | mn. | nominatív | chlap | Kto? Čo kopalo loptu? – chlapci |
+| Kľúč od garáže sa stratil. | garáže | garáž | ženský rod | jedn. | genitív | dlaň | Kľúč od koho? Od čoho? – od garáže |
+| Na vysokých stromoch hniezdia vtáky. | stromoch | strom | mužský rod, neživotné | mn. | lokál | dub | Na kom? Na čom hniezdia vtáky? – na stromoch |
+
+## Prídavné mená
+
+| veta | prídavné meno | druh | vzor | stupeň |
+|---|---|---|---|---|
+| Na dvore stál vysoký strom. | vysoký | akostné | pekný | 1 |
+| Na tabuli bola ťažká úloha. | ťažká | akostné | pekný | 1 |
+| Mám rád teplý čaj. | teplý | akostné | pekný | 1 |
+| Sestra nosí čierne topánky. | čierne | akostné | pekný | 1 |
+| Brat je vyšší ako ja. | vyšší | akostné | cudzí | 2 |
+| Táto úloha je ťažšia. | ťažšia | akostné | cudzí | 2 |
+| V zime sú dni kratšie. | kratšie | akostné | cudzí | 2 |
+| Kúpili sme si rýchlejší počítač. | rýchlejší | akostné | cudzí | 2 |
+| Je to najkrajší deň v roku. | najkrajší | akostné | cudzí | 3 |
+| Lucia je najlepšia žiačka v triede. | najlepšia | akostné | cudzí | 3 |
+| Najstarší strom v parku má dvesto rokov. | Najstarší | akostné | cudzí | 3 |
+| Babka mi uplietla vlnený sveter. | vlnený | vzťahové | pekný | – |
+| V kuchyni máme drevený stôl. | drevený | vzťahové | pekný | – |
+| Cez letné prázdniny pôjdeme k moru. | letné | vzťahové | pekný | – |
+| Z kuchyne voňal jablkový koláč. | jablkový | vzťahové | pekný | – |
+| Kráľ mal na hlave zlatú korunu. | zlatú | vzťahové | pekný | – |
+| Z lesa sa ozýval vtáčí spev. | vtáčí | vzťahové | páví | – |
+| Na plote visel psí obojok. | psí | vzťahové | páví | – |
+| Medvedí brloh bol skrytý v lese. | Medvedí | vzťahové | páví | – |
+| Otcov bicykel stojí v garáži. | Otcov | privlastňovacie | otcov | – |
+| Petrova sestra chodí do škôlky. | Petrova | privlastňovacie | otcov | – |
+| Dedkova záhrada je plná kvetov. | Dedkova | privlastňovacie | otcov | – |
+| Mamina kabelka je na stoličke. | Mamina | privlastňovacie | matkin | – |
+| Na vešiaku visí Zuzkina čiapka. | Zuzkina | privlastňovacie | matkin | – |
+| Sestrin zošit som našiel pod lavicou. | Sestrin | privlastňovacie | matkin | – |
+
+**Stupňovanie** (posledný stĺpec je chybný tvar, ktorý aplikácia ponúka ako nesprávnu možnosť):
+
+| 1. stupeň | 2. stupeň | 3. stupeň | chybný tvar |
+|---|---|---|---|
+| dobrý | lepší | najlepší | dobrejší |
+| zlý | horší | najhorší | zlejší |
+| veľký | väčší | najväčší | veľkejší |
+| malý | menší | najmenší | malejší |
+| vysoký | vyšší | najvyšší | vysokejší |
+| ťažký | ťažší | najťažší | ťažkejší |
+| krátky | kratší | najkratší | krátkejší |
+| rýchly | rýchlejší | najrýchlejší | rýchlší |
+| múdry | múdrejší | najmúdrejší | múdrší |
+| starý | starší | najstarší | starejší |
+| mladý | mladší | najmladší | mladejší |
+| dlhý | dlhší | najdlhší | dlhejší |
+| široký | širší | najširší | širokejší |
+| hlboký | hlbší | najhlbší | hlbokejší |
+| teplý | teplejší | najteplejší | teplší |
+
+## Predmet, príslovkové určenie, prívlastok
+
+| veta | časť vety | vetný člen | otázka |
+|---|---|---|---|
+| Ráno sme v parku stretli nášho suseda. | Ráno | príslovkové určenie času | Kedy sme stretli suseda? – ráno |
+| Ráno sme v parku stretli nášho suseda. | v parku | príslovkové určenie miesta | Kde sme stretli suseda? – v parku |
+| Ráno sme v parku stretli nášho suseda. | suseda | predmet | Koho? Čo sme stretli? – suseda |
+| Ráno sme v parku stretli nášho suseda. | nášho | zhodný prívlastok | Ktorého suseda? – nášho |
+| Starý otec rozprával zaujímavý príbeh. | zaujímavý | zhodný prívlastok | Aký príbeh? – zaujímavý |
+| Starý otec rozprával zaujímavý príbeh. | príbeh | predmet | Koho? Čo rozprával? – príbeh |
+| Starý otec rozprával zaujímavý príbeh. | rozprával | prísudok | Čo robil starý otec? – rozprával |
+| Pre chorobu nemohol ísť do školy. | Pre chorobu | príslovkové určenie príčiny | Prečo nemohol ísť do školy? – pre chorobu |
+| Pre chorobu nemohol ísť do školy. | do školy | príslovkové určenie miesta | Kam nemohol ísť? – do školy |
+| Mama pomaly čítala list. | pomaly | príslovkové určenie spôsobu | Ako čítala? – pomaly |
+| Mama pomaly čítala list. | list | predmet | Koho? Čo čítala? – list |
+| Mama pomaly čítala list. | Mama | podmet | Kto? Čo čítal list? – mama |
+| Kniha o zvieratách sa mi veľmi páčila. | o zvieratách | nezhodný prívlastok | Aká kniha? – kniha o zvieratách |
+| Kniha o zvieratách sa mi veľmi páčila. | Kniha | podmet | Kto? Čo sa mi páčilo? – kniha |
+| Peter dal kamarátovi darček. | kamarátovi | predmet | Komu? Čomu dal darček? – kamarátovi |
+| Peter dal kamarátovi darček. | Peter | podmet | Kto? Čo dal darček? – Peter |
+| Peter dal kamarátovi darček. | dal | prísudok | Čo urobil Peter? – dal |
+| Vo štvrtok pôjdeme do múzea. | Vo štvrtok | príslovkové určenie času | Kedy pôjdeme do múzea? – vo štvrtok |
+| Od radosti vyskočil až do stropu. | Od radosti | príslovkové určenie príčiny | Prečo vyskočil? – od radosti |
+| Pohár mlieka stál na stole. | mlieka | nezhodný prívlastok | Aký pohár? – pohár mlieka |
+| Pohár mlieka stál na stole. | na stole | príslovkové určenie miesta | Kde stál pohár? – na stole |
+| Pohár mlieka stál na stole. | stál | prísudok | Čo robil pohár? – stál |
+| Dievča s červenou čiapkou kráčalo lesom. | s červenou čiapkou | nezhodný prívlastok | Aké dievča? – dievča s červenou čiapkou |
+| Dievča s červenou čiapkou kráčalo lesom. | lesom | príslovkové určenie miesta | Kade kráčalo dievča? – lesom |
+| Dievča s červenou čiapkou kráčalo lesom. | kráčalo | prísudok | Čo robilo dievča? – kráčalo |
+| Brat rýchlo vyriešil ťažkú úlohu. | rýchlo | príslovkové určenie spôsobu | Ako vyriešil úlohu? – rýchlo |
+| Brat rýchlo vyriešil ťažkú úlohu. | ťažkú | zhodný prívlastok | Akú úlohu? – ťažkú |
+| Brat rýchlo vyriešil ťažkú úlohu. | úlohu | predmet | Koho? Čo vyriešil? – úlohu |
+| Brat rýchlo vyriešil ťažkú úlohu. | Brat | podmet | Kto? Čo vyriešil úlohu? – brat |
+| Pre hustú hmlu meškal autobus. | Pre hustú hmlu | príslovkové určenie príčiny | Prečo meškal autobus? – pre hustú hmlu |
+| Pre hustú hmlu meškal autobus. | autobus | podmet | Kto? Čo meškalo? – autobus |
+| Pre hustú hmlu meškal autobus. | meškal | prísudok | Čo robil autobus? – meškal |
+| Zajtra napíšeme test z matematiky. | Zajtra | príslovkové určenie času | Kedy napíšeme test? – zajtra |
+| Zajtra napíšeme test z matematiky. | z matematiky | nezhodný prívlastok | Aký test? – test z matematiky |
+| Zajtra napíšeme test z matematiky. | test | predmet | Koho? Čo napíšeme? – test |
+| Celý deň sme sa hrali na ihrisku. | Celý deň | príslovkové určenie času | Ako dlho sme sa hrali? – celý deň |
+| Celý deň sme sa hrali na ihrisku. | na ihrisku | príslovkové určenie miesta | Kde sme sa hrali? – na ihrisku |
+| Hlasno sa zasmial. | Hlasno | príslovkové určenie spôsobu | Ako sa zasmial? – hlasno |
+| Zo strachu sa schoval pod posteľ. | Zo strachu | príslovkové určenie príčiny | Prečo sa schoval? – zo strachu |
+| Zo strachu sa schoval pod posteľ. | pod posteľ | príslovkové určenie miesta | Kam sa schoval? – pod posteľ |
+| Na stole ležala mamina kabelka. | mamina | zhodný prívlastok | Čia kabelka? – mamina |
+| Na stole ležala mamina kabelka. | kabelka | podmet | Kto? Čo ležalo na stole? – kabelka |
+| Na stole ležala mamina kabelka. | Na stole | príslovkové určenie miesta | Kde ležala kabelka? – na stole |
+| Kamaráti mi pomohli s úlohou. | s úlohou | predmet | S kým? S čím mi pomohli? – s úlohou |
+| Kamaráti mi pomohli s úlohou. | Kamaráti | podmet | Kto? Čo mi pomohlo? – kamaráti |
+| Kamaráti mi pomohli s úlohou. | pomohli | prísudok | Čo urobili kamaráti? – pomohli |
+| Často myslím na starú mamu. | na starú mamu | predmet | Na koho? Na čo myslím? – na starú mamu |
+
+## Umelecké prostriedky
+
+Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo obhájiť). Nie sú to uznávané odpovede – aplikácia ich pri tejto ukážke len nikdy neponúkne ako nesprávnu možnosť.
+
+| ukážka | prostriedok | slová | aj |
+|---|---|---|---|
+| Pod oknom kvitne snehobiela jabloň. | epiteton | snehobiela | – |
+| Na stole voňal zlatistý chlieb. | epiteton | zlatistý | – |
+| Za oknom svietil bledý mesiac. | epiteton | bledý | – |
+| Z neba padali perleťové vločky. | epiteton | perleťové | – |
+| Jej oči svietili ako dve hviezdy. | prirovnanie | ako dve hviezdy | – |
+| Rieka sa kľukatila údolím ako stužka. | prirovnanie | ako stužka | – |
+| Brat je silný ako medveď. | prirovnanie | ako medveď | – |
+| Sneh bol mäkký sťa perina. | prirovnanie | sťa perina | – |
+| V triede bolo ticho ako v kostole. | prirovnanie | ako v kostole | – |
+| Moja sestra je ranné vtáča – vstáva vždy prvá. | metafora | ranné vtáča | epiteton |
+| Na oblohe žiari zlatá minca mesiaca. | metafora | zlatá minca mesiaca | epiteton |
+| Lúka je zelený koberec plný kvetov. | metafora | zelený koberec | epiteton |
+| Babkine ruky sú zlato – všetko vedia ušiť. | metafora | ruky sú zlato | – |
+| Vietor si spieval v korunách stromov. | personifikácia | vietor si spieval | – |
+| Slnko sa usmievalo na deti na ihrisku. | personifikácia | slnko sa usmievalo | – |
+| Potok štebotal medzi kameňmi. | personifikácia | potok štebotal | – |
+| Starý dom smutne hľadel na prázdnu ulicu. | personifikácia | dom smutne hľadel | – |
+| Čakal som na teba sto rokov! | hyperbola | sto rokov | – |
+| Povedal som ti to už tisíckrát. | hyperbola | tisíckrát | – |
+| Som taký hladný, že by som zjedol aj vola. | hyperbola | zjedol aj vola | – |
+| Smiali sme sa tak, až sa triasli steny. | hyperbola | až sa triasli steny | – |
+| Mám more domácich úloh. | hyperbola | more domácich úloh | metafora |
+| Kto by nemal rád jar, keď všetko kvitne? | básnická otázka | Kto by nemal rád jar…? | – |
+| Kde sú tie letá, keď sme behali bosí? | básnická otázka | Kde sú tie letá…? | – |
+| Kto by sa netešil z prvého snehu? | básnická otázka | Kto by sa netešil z prvého snehu? | – |
+| Ticho v lese, / ticho v poli, / ticho všade naokolo. | anafora | ticho | – |
+| Snívaj o mori, / snívaj o horách, / snívaj o všetkom, čo chceš. | anafora | snívaj | – |
+| Spievaj, keď je ti smutno, / spievaj, keď je ti dobre. | anafora | spievaj | – |
+| Ráno som čakal na teba, / večer som čakal na teba. | epifora | na teba | – |
+| Leto už odišlo preč, / vtáky odleteli preč. | epifora | preč | – |
+| V lese je ticho, / na lúke je ticho. | epifora | ticho | – |
+| Šuš-šuš, šuchoce lístie pod nohami. | zvukomaľba | šuš-šuš, šuchoce | – |
+| Bum, bum, búcha bubon na námestí. | zvukomaľba | bum, bum, búcha | – |
+| Cvrlik-cvrlik, ozýva sa z kríka. | zvukomaľba | cvrlik-cvrlik | – |
+| Ráno plakal, večer sa smial. | kontrast | plakal – smial | – |
+| Deň bol horúci, noc studená. | kontrast | horúci – studená | – |
+| Brat je hlučný, sestra tichá. | kontrast | hlučný – tichá | – |
+
+## Strofy (rým)
+
+1. Na lúke kvitne mak, / nad ním letí vták, / potok tečie z hôr, / šumí tichý bor. – **združený (AABB)**
+2. Prišla zima, padá sneh, / z kopca znie veselý smiech, / snehuliak má z mrkvy nos, / na hlave mu sedí kos. – **združený (AABB)**
+3. Nad dedinou padá noc, / zhasína sa celý svet, / mesiac má dnes veľkú moc, / striebrom farbí každý kvet. – **striedavý (ABAB)**
+4. Do kraja prišla jeseň, / sfarbila celý les / a vtáčik smutnú pieseň / spieva si ešte dnes. – **striedavý (ABAB)**
+5. V záhrade stojí starý dom, / v ňom bývajú dve mačky, / chytajú v tráve chrobáčky / a spávajú pod stromom. – **obkročný (ABBA)**
+6. Pri potoku stojí mlyn, / koleso sa v ňom točí, / mlynárovi žiaria oči, / keď mu pomáha jeho syn. – **obkročný (ABBA)**
+7. Po nebi plávajú oblaky / biele ako vata, / slnko ich na večer / farbí do zlata. – **prerývaný (ABCB)**
+8. Pod oknom kvitne jabloň / biela ako mlieko, / včielky k nej letia z lúky, / aj keď je to ďaleko. – **prerývaný (ABCB)**
+
+## Literárne druhy – ukážky
+
+1. Keď večer sadá na polia / a hmla sa dvíha z dolín, / v mojom srdci tíško znie / pieseň, čo nik nepozná. – **lyrika**
+2. Ach, more, more modré, / prečo si tak ďaleko? / Za tebou sa túžba nesie / ako vták ponad rieku. – **lyrika**
+3. Mám rada ranné ticho, / keď svet ešte spí / a len vietor potichu / na okno mi zvoní. – **lyrika**
+4. Keď sa Jakub vrátil zo školy, na stole našiel lístok. Mama písala, že musela odísť k babke. Chlapec si vzal kľúče a rozbehol sa za ňou. – **epika**
+5. Kde bolo, tam bolo, žil raz jeden kováč, ktorý mal troch synov. Najmladší z nich sa jedného dňa vydal do sveta hľadať šťastie. – **epika**
+6. Líška stretla v lese zajaca. „Kam sa tak ponáhľaš?“ spýtala sa ho. Zajac sa zastavil a povedal jej, že uteká pred poľovníkom. – **epika**
+7. MAMA (vojde do izby): Ešte stále nespíš? / LUCIA: Nemôžem zaspať, mami. Zajtra mám test. / MAMA (sadne si k nej na posteľ): Tak mi povedz, čo sa máš naučiť. – **dráma**
+8. DEDKO: Kto mi zase vzal okuliare? / PETER (schováva sa za dvere): Ja nie! / DEDKO (smeje sa): Tak ich asi zjedla mačka. – **dráma**
+9. Knižnica je otvorená od pondelka do piatka od 9.00 do 17.00. Knihy si môžete požičať na štyri týždne. – **vecný text (len nesprávna možnosť)**
+10. Zmes nalejeme do vymastenej formy a pečieme 30 minút pri teplote 180 °C. – **vecný text (len nesprávna možnosť)**
+
+## Literárne žánre
+
+| žáner | druh | opis |
+|---|---|---|
+| rozprávka | epika | epický žáner s čarovnými bytosťami a predmetmi, v ktorom dobro víťazí nad zlom |
+| povesť | epika | epický žáner, ktorý sa viaže na skutočné miesto, osobu alebo udalosť a často vysvetľuje vznik názvu |
+| bájka | epika | krátky epický žáner, v ktorom zvieratá konajú a hovoria ako ľudia a ktorý sa končí ponaučením |
+| poviedka | epika | kratší epický útvar s jednoduchým dejom a malým počtom postáv |
+| román | epika | rozsiahly epický útvar s viacerými dejovými líniami a mnohými postavami |
+| detektívka | epika | epický útvar, v ktorom sa postupne odhaľuje záhada, najčastejšie zločin |
+| balada | – (nepýtame sa) | báseň s pochmúrnym, napínavým dejom, ktorý sa končí tragicky |
+| óda | lyrika | oslavná lyrická báseň |
+| elégia | lyrika | smútočná lyrická báseň, žalospev |
+| ľudová pieseň | lyrika | krátka lyrická báseň určená na spievanie, ktorej autora nepoznáme |
+| komédia | dráma | veselá divadelná hra, ktorá zosmiešňuje ľudské chyby a končí sa dobre |
+| tragédia | dráma | divadelná hra, v ktorej hlavný hrdina prehrá alebo zahynie |
+
+## Slohové postupy
+
+- **informačný**: útvary správa, oznámenie, pozvánka, inzerát
+- **rozprávací**: útvary rozprávanie
+- **opisný**: útvary opis, charakteristika, návod
+- **výkladový**: útvary výklad
+- **úvahový**: útvary úvaha
+
+1. Oznamujeme rodičom, že rodičovské združenie sa uskutoční v utorok 14. novembra o 16.30 v triede 9.A. – **informačný**
+2. V sobotu sa v mestskej športovej hale konal turnaj vo florbale. Zúčastnilo sa na ňom osem škôl, zvíťazili žiaci zo ZŠ Komenského. – **informačný**
+3. Keď sme došli na chatu, začalo pršať. Otec rýchlo zakúril v peci a mama uvarila čaj. Večer sme potom hrali karty až do polnoci. – **rozprávací**
+4. Raz v lete sme sa s bratom stratili v lese. Dlho sme blúdili, až kým sme nezačuli zvon z dediny. – **rozprávací**
+5. Môj pes Bodko je malý hnedý jazvečík. Má dlhé uši, krátke nohy a veselé čierne oči. Keď sa teší, krúti celým telom. – **opisný**
+6. Naša trieda je svetlá a priestranná. Pri okne stojí katedra, na stenách visia mapy a nástenka s prácami žiakov. – **opisný**
+7. Dúha vzniká, keď slnečné svetlo prechádza kvapkami vody. Kvapky svetlo lámu a rozkladajú ho na farby, preto ich vidíme na oblohe vedľa seba. – **výkladový**
+8. Rastliny potrebujú svetlo, pretože pomocou neho vyrábajú živiny. Bez svetla by nemohli rásť. – **výkladový**
+9. Je dôležité mať veľa kamarátov? Myslím si, že nie. Lepšie je mať jedného skutočného priateľa, na ktorého sa môžem spoľahnúť. – **úvahový**
+10. Prečo vlastne čítame knihy? Podľa mňa preto, lebo nám ukážu svety, do ktorých by sme sa inak nikdy nedostali. – **úvahový**
+
+## Jazykové štýly
+
+- **hovorový**: útvary –
+- **náučný**: útvary výklad, referát
+- **publicistický**: útvary reportáž, interview, novinová správa
+- **administratívny**: útvary žiadosť, životopis, úradný list, objednávka
+- **umelecký**: útvary báseň, rozprávka, román
+- **rečnícky**: útvary príhovor, prejav
+
+1. „Hej, Maťo, ideš poobede von?“ „Neviem, asi nie, mám kopu úloh.“ – **hovorový**
+2. „Mami, kde mám tenisky?“ „Pozri sa pod posteľ, tam sú vždy.“ – **hovorový**
+3. Podstatné mená sú ohybný slovný druh. Pomenúvajú osoby, zvieratá, veci, vlastnosti a deje. – **náučný**
+4. Srdce je sval, ktorý pumpuje krv do celého tela. U dospelého človeka udrie v pokoji približne 60- až 80-krát za minútu. – **náučný**
+5. Žiaci zo Žiliny vyhrali celoslovenskú súťaž v robotike. Ich robot dokázal za dve minúty roztriediť sto farebných kociek. – **publicistický**
+6. V sobotu otvorili v meste nové detské ihrisko. Na slávnostnom otvorení prestrihol pásku starosta a deti si hneď vyskúšali lezeckú stenu. – **publicistický**
+7. Žiadam o uvoľnenie môjho syna, žiaka 9.A triedy, z vyučovania dňa 12. marca z rodinných dôvodov. – **administratívny**
+8. Záväzne si objednávam 2 kusy pracovného zošita z matematiky pre 9. ročník. Platbu uhradím na dobierku. – **administratívny**
+9. Nad dolinou sa rozlievala ranná hmla a smreky v nej stáli ako tichí strážcovia. – **umelecký**
+10. Vietor si pohvizdoval v komíne a staré hodiny v kuchyni pomaly odbíjali polnoc. – **umelecký**
+11. Milí spolužiaci, vážení učitelia! Dnes sa lúčime so školou, ktorá nám bola deväť rokov druhým domovom. – **rečnícky**
+12. Vážení rodičia, dovoľte mi, aby som vás privítala na našej vianočnej besiedke. – **rečnícky**
+
+## Fakt a názor
+
+1. Bratislava je hlavné mesto Slovenska. – **fakt**
+2. Gerlachovský štít je najvyšší vrch Slovenska. – **fakt** _(Aj keď je v ňom slovo najvyšší, výšku vrchov možno zmerať a overiť.)_
+3. Rok má dvanásť mesiacov. – **fakt**
+4. Voda zamŕza pri teplote 0 °C. – **fakt**
+5. Dunaj preteká Bratislavou. – **fakt**
+6. Slovensko je členom Európskej únie od roku 2004. – **fakt**
+7. Futbalový zápas trvá dvakrát 45 minút. – **fakt**
+8. Včely zbierajú nektár z kvetov. – **fakt**
+9. Vlak do Košíc odchádza o 7.15 z druhej koľaje. – **fakt** _(Dá sa to overiť v cestovnom poriadku.)_
+10. V našej triede je 24 žiakov. – **fakt** _(Dá sa to overiť – stačí žiakov spočítať.)_
+11. Knižnica je v sobotu zatvorená. – **fakt**
+12. Najdlhšia rieka Slovenska je Váh. – **fakt** _(Aj keď je v ňom slovo najdlhšia, dĺžku riek možno zmerať a overiť.)_
+13. Matematika je najzaujímavejší predmet. – **názor**
+14. Leto je najkrajšie ročné obdobie. – **názor**
+15. Ten film bol strašne nudný. – **názor**
+16. Myslím si, že by sme mali mať viac hodín telesnej výchovy. – **názor**
+17. Podľa mňa sú mačky lepšie domáce zvieratá ako psy. – **názor**
+18. Pizza je najlepšie jedlo na svete. – **názor**
+19. Hokej je zábavnejší ako futbal. – **názor**
+20. Táto kniha sa oplatí prečítať. – **názor**
+21. Domáce úlohy sú úplne zbytočné. – **názor**
+22. Nové ihrisko pri škole je krásne. – **názor**
+23. Bratislava je najkrajšie mesto na Slovensku. – **názor** _(Či je mesto najkrajšie, sa nedá zmerať ani overiť – každý to môže vidieť inak.)_
+24. Cestovať vlakom je lepšie ako cestovať autom. – **názor**

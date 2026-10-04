@@ -491,6 +491,55 @@ D) I. kvadrant";"III. kvadrant";"";"Prvá súradnica (x = −5) je záporná, dr
 B) 7 cm
 C) 25 cm
 D) 1 cm";"5 cm";"";"Rozdiel x-ových súradníc je 4, rozdiel y-ových 3. To sú odvesny pravouhlého trojuholníka a vzdialenosť bodov je jeho prepona: √(4² + 3²) = √25 = 5, teda 5 cm.";"Vzdialenosť nie je súčet rozdielov (4 + 3 = 7). Body nespája lomená čiara, ale úsečka – použi Pytagorovu vetu.";"draft"
+"sumernost:open:101";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"otvorená";"stredná";"";"· · · · · · · ·
+· · · · █ · · ·
+· · · · █ █ · ·
+· · · █ █ █ · ·
+─────────────── o
+· · · ░ █ ░ · ·
+· · · · █ █ · ·
+· · · · █ · · ·
+· · · · · · · ·
+
+Koľko štvorčekov treba ešte vyfarbiť, aby bol útvar osovo súmerný podľa vyznačenej osi o?";"";"2";"";"Obraz každého štvorčeka leží na opačnej strane osi o, v rovnakej vzdialenosti od nej. Treba doplniť 2 štvorčeky – v riešení sú vyznačené svetlejšie.";"Vzdialenosť od osi počítaj po štvorčekoch: štvorček tesne pri osi má obraz tesne pri osi na druhej strane.";"draft"
+"sumernost:open:202";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"otvorená";"stredná";"";"· · · · · · · ·
+· · · · · · · ·
+· · · █ █ · · ·
+· · █ █ █ · · ·
+─────────────── o
+· · ░ ░ ░ · · ·
+· · · ░ ░ · · ·
+· · · · · · · ·
+· · · · · · · ·
+
+Koľko štvorčekov treba ešte vyfarbiť, aby bol útvar osovo súmerný podľa vyznačenej osi o?";"";"5";"";"Obraz každého štvorčeka leží na opačnej strane osi o, v rovnakej vzdialenosti od nej. Treba doplniť 5 štvorčekov – v riešení sú vyznačené svetlejšie.";"Vzdialenosť od osi počítaj po štvorčekoch: štvorček tesne pri osi má obraz tesne pri osi na druhej strane.";"draft"
+"sumernost:open:303";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"otvorená";"stredná";"";"Koľko osí súmernosti má rôznostranný trojuholník?";"";"0";"";"Útvar „rôznostranný trojuholník“ má 0 osí súmernosti.";"Uhlopriečky obdĺžnika a rovnobežníka nie sú osi súmernosti – preložením podľa nich sa útvar neprekryje.";"draft"
+"sumernost:mc:404";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"uzavretá";"stredná";"";"· · · · · ·
+· · · · · ·
+· █ █ · · ·
+· █ █ · · ·
+· · · · · ·
+· · · · · ·
+
+Ktoré tvrdenie o útvare v štvorcovej sieti platí?";"A) Je osovo aj stredovo súmerný.
+B) Nie je osovo ani stredovo súmerný.
+C) Je stredovo súmerný, ale nie je osovo súmerný.
+D) Je osovo súmerný, ale nie je stredovo súmerný.";"Je osovo aj stredovo súmerný.";"";"Útvar má 4 osi súmernosti a je stredovo súmerný (po otočení o 180° sa kryje sám so sebou).";"Útvar je stredovo súmerný, ak sa po otočení o 180° okolo stredu kryje sám so sebou. Osovo súmerný je, ak sa kryje po preložení podľa priamky.";"draft"
+"sumernost:mc:505";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"uzavretá";"stredná";"";"· · · · · ·
+· █ · · █ ·
+· █ █ █ █ ·
+· █ █ █ █ ·
+· █ · · █ ·
+· · · · · ·
+
+Koľko osí súmernosti má útvar vyfarbený v štvorcovej sieti?";"A) 2
+B) 4
+C) 0
+D) 1";"2";"";"Útvar má 2 osi súmernosti a je stredovo súmerný (po otočení o 180° sa kryje sám so sebou). Útvar v štvorcovej sieti môže mať os zvislú, vodorovnú alebo na uhlopriečke.";"Over každú os: ak útvar podľa nej preložíš, musí sa presne prekryť.";"draft"
+"sumernost:mc:606";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"uzavretá";"stredná";"";"Ktorý z týchto útvarov je stredovo súmerný?";"A) kosoštvorec, ktorý nie je štvorcom
+B) rovnostranný trojuholník
+C) rovnoramenný trojuholník, ktorý nie je rovnostranný
+D) pravouhlý lichobežník";"kosoštvorec, ktorý nie je štvorcom";"";"Útvar „kosoštvorec, ktorý nie je štvorcom“ sa po otočení o 180° okolo stredu kryje sám so sebou. Stredovo súmerné sú štvorec, obdĺžnik, kosoštvorec, rovnobežník a pravidelný šesťuholník; trojuholník ani lichobežník nie.";"Rovnobežník nemá os súmernosti, ale stredovo súmerný je – stredom je priesečník uhlopriečok.";"draft"
 "sjl-vybrane-slova:open:101";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny";"otvorená";"ľahká";"";"Doplň i, í, y alebo ý: Cez okno fúkal studený v_etor.";"";"i";"vietor";"vietor: Vietor nie je vybrané slovo, píšeme i.";"Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.";"draft"
 "sjl-vybrane-slova:open:202";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny";"otvorená";"ľahká";"";"Doplň i, í, y alebo ý: Starý otec je úplne l_sý.";"";"y";"lysý";"lysý: Lysý je vybrané slovo po l.";"Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.";"draft"
 "sjl-vybrane-slova:open:303";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny";"otvorená";"ľahká";"";"Doplň i, í, y alebo ý: Ako sa naz_va tvoj pes?";"";"ý";"nazýva";"nazýva: Nazývať sa je vybrané slovo po z.";"Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.";"draft"
@@ -550,7 +599,7 @@ D) Nové mesto nad Váhom";"Slovenský raj";"";"Správne: Slovenský raj. V náz
 "sjl-velke-pismena:mc:606";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch";"uzavretá";"stredná";"";"V ktorom názve je chyba vo veľkých písmenách?";"A) slovenské národné divadlo
 B) Vysoké Tatry
 C) Severné more
-D) Veľká Británia";"slovenské národné divadlo";"";"Správne: Slovenské národné divadlo. V názvoch inštitúcií a organizácií píšeme veľké písmeno len v prvom slove.";"Veľké písmeno patrí na začiatok názvu a do vlastných mien, nie do všeobecných slov ako more, hrad, ulica.";"draft"
+D) Veľká Británia";"slovenské národné divadlo";"";"Správne: Slovenské národné divadlo. V názvoch inštitúcií a organizácií píšeme veľké písmeno spravidla len v prvom slove; vlastné mená vo vnútri názvu si veľké písmeno ponechávajú.";"Veľké písmeno patrí na začiatok názvu a do vlastných mien, nie do všeobecných slov ako more, hrad, ulica.";"draft"
 "sjl-interpunkcia:open:101";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Interpunkcia, priama reč";"otvorená";"stredná";"";"Koľko čiarok treba doplniť do vety? Ach aký krásny výhľad! Ak žiadnu, napíš 0.";"";"1";"";"Správne je: Ach, aký krásny výhľad! Citoslovce na začiatku vety oddeľujeme od ostatných slov čiarkou.";"Čiarku píšeme medzi vetami v súvetí, pri oslovení a citoslovci, pri vymenúvaní bez spojky a pred ale. Pred a pri vymenúvaní a pred ako pri porovnávaní ju nepíšeme.";"draft"
 "sjl-interpunkcia:open:202";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Interpunkcia, priama reč";"otvorená";"ťažká";"";"Koľko čiarok treba doplniť do vety? Najlepší žiak z našej triedy vyhral súťaž. Ak žiadnu, napíš 0.";"";"0";"";"Čiarka do vety nepatrí: Najlepší žiak z našej triedy vyhral súťaž. Podmet od prísudku čiarkou neoddeľujeme, ani keď je dlhý.";"Čiarku píšeme medzi vetami v súvetí, pri oslovení a citoslovci, pri vymenúvaní bez spojky a pred ale. Pred a pri vymenúvaní a pred ako pri porovnávaní ju nepíšeme.";"draft"
 "sjl-interpunkcia:open:303";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Interpunkcia, priama reč";"otvorená";"ľahká";"";"Za ktorým slovom treba vo vete napísať čiarku? Hurá zajtra začínajú prázdniny! Napíš to slovo.";"";"Hurá";"";"Správne je: Hurá, zajtra začínajú prázdniny! Citoslovce na začiatku vety oddeľujeme od ostatných slov čiarkou.";"Čiarku píšeme medzi vetami v súvetí, pri oslovení a citoslovci, pri vymenúvaní bez spojky a pred ale. Pred a pri vymenúvaní a pred ako pri porovnávaní ju nepíšeme.";"draft"
@@ -641,6 +690,36 @@ D) prídavné meno";"sloveso";"";"Slovo „má“ je sloveso – vyjadruje dej a
 B) počkaj
 C) na
 D) Hej";"mňa";"";"Slovo „mňa“ je zámeno – zastupuje podstatné alebo prídavné meno, alebo naň ukazuje.";"Pri určovaní slovného druhu sa pýtaj, čo slovo vo vete vyjadruje.";"draft"
+"sjl-podstatne-mena:open:101";"Slovenský jazyk a literatúra";"Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor";"otvorená";"stredná";"";"Urči pád podstatného mena „námestí“ vo vete: Na námestí stojí stará socha. Napíš názov pádu.";"";"lokál";"5. pád";"Na kom? Na čom stojí socha? – na námestí. Podstatné meno „námestí“ je v 5. páde – lokál ((o) kom? (o) čom?). Základný tvar: námestie, stredný rod, vzor vysvedčenie.";"Pád zistíš pádovou otázkou položenou z vety. Vzor určíš podľa rodu a zakončenia v 1. páde.";"draft"
+"sjl-podstatne-mena:open:202";"Slovenský jazyk a literatúra";"Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor";"otvorená";"stredná";"";"Urči pád podstatného mena „garáže“ vo vete: Kľúč od garáže sa stratil. Napíš názov pádu.";"";"genitív";"2. pád";"Kľúč od koho? Od čoho? – od garáže. Podstatné meno „garáže“ je v 2. páde – genitív ((bez) koho? čoho?). Základný tvar: garáž, ženský rod, vzor dlaň.";"Pád zistíš pádovou otázkou položenou z vety. Vzor určíš podľa rodu a zakončenia v 1. páde.";"draft"
+"sjl-podstatne-mena:open:303";"Slovenský jazyk a literatúra";"Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor";"otvorená";"ťažká";"";"Podľa ktorého vzoru sa skloňuje podstatné meno „srdce“? Napíš názov vzoru.";"";"srdce";"";"srdce: stredný rod, vzor srdce.";"Pád zistíš pádovou otázkou položenou z vety. Vzor určíš podľa rodu a zakončenia v 1. páde.";"draft"
+"sjl-podstatne-mena:mc:404";"Slovenský jazyk a literatúra";"Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor";"uzavretá";"ľahká";"";"Aký rod má podstatné meno „ruža“?";"A) ženský rod
+B) mužský rod, neživotné
+C) stredný rod
+D) mužský rod, životné";"ženský rod";"";"ruža: ženský rod (vzor ulica).";"Pád zistíš pádovou otázkou položenou z vety. Vzor určíš podľa rodu a zakončenia v 1. páde.";"draft"
+"sjl-podstatne-mena:mc:505";"Slovenský jazyk a literatúra";"Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor";"uzavretá";"stredná";"";"V akom páde je podstatné meno „taškami“ vo vete: Pomohol som babke s taškami.";"A) inštrumentál
+B) genitív
+C) akuzatív
+D) lokál";"inštrumentál";"";"S kým? S čím som pomohol? – s taškami. Podstatné meno „taškami“ je v 6. páde – inštrumentál ((s) kým? (s) čím?). Základný tvar: taška, ženský rod, vzor žena.";"Pád zistíš pádovou otázkou položenou z vety. Vzor určíš podľa rodu a zakončenia v 1. páde.";"draft"
+"sjl-podstatne-mena:mc:606";"Slovenský jazyk a literatúra";"Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor";"uzavretá";"stredná";"";"Podľa ktorého vzoru sa skloňuje podstatné meno „dom“?";"A) dub
+B) hrdina
+C) chlap
+D) stroj";"dub";"";"dom: mužský rod, neživotné, vzor dub.";"Pád zistíš pádovou otázkou položenou z vety. Vzor určíš podľa rodu a zakončenia v 1. páde.";"draft"
+"sjl-pridavne-mena:open:101";"Slovenský jazyk a literatúra";"Tvarová rovina – Prídavné mená, zámená, číslovky";"otvorená";"stredná";"";"Urči druh prídavného mena „Otcov“ vo vete: Otcov bicykel stojí v garáži. Napíš jedno slovo: akostné, vzťahové alebo privlastňovacie.";"";"privlastňovacie";"";"„Otcov“ je privlastňovacie prídavné meno, vzor otcov. Privlastňovacie prídavné mená vyjadrujú, komu niečo patrí (čí?): otcov, mamin, Petrova.";"Akostné prídavné meno sa dá stupňovať (vysoký – vyšší), vzťahové nie (drevený). Privlastňovacie odpovedá na otázku čí?";"draft"
+"sjl-pridavne-mena:open:202";"Slovenský jazyk a literatúra";"Tvarová rovina – Prídavné mená, zámená, číslovky";"otvorená";"stredná";"";"Urči druh prídavného mena „Sestrin“ vo vete: Sestrin zošit som našiel pod lavicou. Napíš jedno slovo: akostné, vzťahové alebo privlastňovacie.";"";"privlastňovacie";"";"„Sestrin“ je privlastňovacie prídavné meno, vzor matkin. Privlastňovacie prídavné mená vyjadrujú, komu niečo patrí (čí?): otcov, mamin, Petrova.";"Akostné prídavné meno sa dá stupňovať (vysoký – vyšší), vzťahové nie (drevený). Privlastňovacie odpovedá na otázku čí?";"draft"
+"sjl-pridavne-mena:open:303";"Slovenský jazyk a literatúra";"Tvarová rovina – Prídavné mená, zámená, číslovky";"otvorená";"ľahká";"";"Napíš 2. stupeň prídavného mena „široký“.";"";"širší";"";"široký – širší – najširší.";"Niektoré prídavné mená sa stupňujú nepravidelne: dobrý – lepší, zlý – horší, veľký – väčší, malý – menší.";"draft"
+"sjl-pridavne-mena:mc:404";"Slovenský jazyk a literatúra";"Tvarová rovina – Prídavné mená, zámená, číslovky";"uzavretá";"stredná";"";"Podľa ktorého vzoru sa skloňuje prídavné meno „Mamina“ vo vete: Mamina kabelka je na stoličke.";"A) matkin
+B) cudzí
+C) páví
+D) otcov";"matkin";"";"„Mamina“ – vzor matkin. Podľa vzoru matkin sa skloňujú privlastňovacie prídavné mená od mien žien na -in (mamin, sestrin, Zuzkin).";"Pozor: 2. a 3. stupeň (vyšší, najlepší) sa skloňuje podľa vzoru cudzí, aj keď 1. stupeň (vysoký) má vzor pekný.";"draft"
+"sjl-pridavne-mena:mc:505";"Slovenský jazyk a literatúra";"Tvarová rovina – Prídavné mená, zámená, číslovky";"uzavretá";"stredná";"";"Ktoré z týchto prídavných mien je privlastňovacie?";"A) mamina
+B) vtáčí
+C) vlnený
+D) vyšší";"mamina";"";"„Mamina“ je privlastňovacie prídavné meno, vzor matkin. Privlastňovacie prídavné mená vyjadrujú, komu niečo patrí (čí?): otcov, mamin, Petrova.";"Akostné prídavné meno sa dá stupňovať (vysoký – vyšší), vzťahové nie (drevený). Privlastňovacie odpovedá na otázku čí?";"draft"
+"sjl-pridavne-mena:mc:606";"Slovenský jazyk a literatúra";"Tvarová rovina – Prídavné mená, zámená, číslovky";"uzavretá";"stredná";"";"Ktorý tvar je 2. stupeň prídavného mena „múdry“?";"A) múdrejší
+B) múdrší
+C) najmúdrejší
+D) múdry";"múdrejší";"";"múdry – múdrejší – najmúdrejší. Tvar „múdrší“ neexistuje.";"Niektoré prídavné mená sa stupňujú nepravidelne: dobrý – lepší, zlý – horší, veľký – väčší, malý – menší.";"draft"
 "sjl-zamena-cislovky:open:101";"Slovenský jazyk a literatúra";"Tvarová rovina – Prídavné mená, zámená, číslovky";"otvorená";"stredná";"";"Urči druh číslovky „dvojaké“ vo vete: Babka upiekla dvojaké koláče: makové a orechové. Napíš jedno slovo: základná, radová, násobná alebo druhová.";"";"druhová";"druhová číslovka";"„dvojaké“ je druhová číslovka. Druhové číslovky vyjadrujú počet druhov (koľkoraký? – dvojaký, trojaký).";"Pýtaj sa: koľko? (základná), koľký? (radová), koľkokrát? (násobná), koľkoraký? (druhová).";"draft"
 "sjl-zamena-cislovky:open:202";"Slovenský jazyk a literatúra";"Tvarová rovina – Prídavné mená, zámená, číslovky";"otvorená";"stredná";"";"Urči druh číslovky „päťoraký“ vo vete: Na trhu predávali päťoraký med. Napíš jedno slovo: základná, radová, násobná alebo druhová.";"";"druhová";"druhová číslovka";"„päťoraký“ je druhová číslovka. Druhové číslovky vyjadrujú počet druhov (koľkoraký? – dvojaký, trojaký).";"Pýtaj sa: koľko? (základná), koľký? (radová), koľkokrát? (násobná), koľkoraký? (druhová).";"draft"
 "sjl-zamena-cislovky:open:303";"Slovenský jazyk a literatúra";"Tvarová rovina – Prídavné mená, zámená, číslovky";"otvorená";"stredná";"";"Urči druh číslovky „dvojaké“ vo vete: Babka upiekla dvojaké koláče: makové a orechové. Napíš jedno slovo: základná, radová, násobná alebo druhová.";"";"druhová";"druhová číslovka";"„dvojaké“ je druhová číslovka. Druhové číslovky vyjadrujú počet druhov (koľkoraký? – dvojaký, trojaký).";"Pýtaj sa: koľko? (základná), koľký? (radová), koľkokrát? (násobná), koľkoraký? (druhová).";"draft"
@@ -658,7 +737,7 @@ C) druhová číslovka
 D) základná číslovka";"násobná číslovka";"";"„trojnásobný“ je násobná číslovka. Násobné číslovky vyjadrujú, koľkokrát sa niečo opakuje alebo zväčšuje (koľkokrát? koľkonásobný? – trikrát, dvojnásobný).";"Pýtaj sa: koľko? (základná), koľký? (radová), koľkokrát? (násobná), koľkoraký? (druhová).";"draft"
 "sjl-slovesa:open:101";"Slovenský jazyk a literatúra";"Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob";"otvorená";"ľahká";"";"Urči osobu slovesa „Čítajte“ vo vete: Čítajte pozorne zadanie. Napíš len číslo.";"";"2";"";"„Čítajte“ – rozkazovací spôsob, 2. osoba, množné číslo (vy). Rozkazovací spôsob vyjadruje rozkaz, výzvu alebo prosbu.";"Osobu a číslo zistíš, ak si k slovesu doplníš zámeno (ja, ty, on, my, vy, oni). Tvar s by je vždy podmieňovací spôsob.";"draft"
 "sjl-slovesa:open:202";"Slovenský jazyk a literatúra";"Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob";"otvorená";"ľahká";"";"Urči osobu slovesa „Urobili by ste“ vo vete: Urobili by ste to inak? Napíš len číslo.";"";"2";"";"„Urobili by ste“ – podmieňovací spôsob, 2. osoba, množné číslo (vy). Podmieňovací spôsob vyjadruje dej, ktorý by sa mohol uskutočniť; poznáš ho podľa slova by.";"Osobu a číslo zistíš, ak si k slovesu doplníš zámeno (ja, ty, on, my, vy, oni). Tvar s by je vždy podmieňovací spôsob.";"draft"
-"sjl-slovesa:open:303";"Slovenský jazyk a literatúra";"Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob";"otvorená";"stredná";"";"Napíš neurčitok slovesa „Počkajme“ z vety: Počkajme na Petra pri bráne.";"";"počkať";"";"Neurčitok je základný tvar slovesa: počkať. „Počkajme“ – rozkazovací spôsob, 1. osoba, množné číslo (my). Rozkazovací spôsob vyjadruje rozkaz, výzvu alebo prosbu.";"Neurčitok sa končí na -ť alebo -cť (písať, piecť); zvratné slovesá majú aj sa alebo si.";"draft"
+"sjl-slovesa:open:303";"Slovenský jazyk a literatúra";"Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob";"otvorená";"stredná";"";"Napíš neurčitok slovesa „Počkajme“ z vety: Počkajme na Petra pri bráne.";"";"počkať";"";"Neurčitok je základný tvar slovesa: počkať. „Počkajme“ – rozkazovací spôsob, 1. osoba, množné číslo (my). Rozkazovací spôsob vyjadruje rozkaz, výzvu alebo prosbu.";"Neurčitok sa končí na -ť alebo -cť (písať, piecť). Zvratné sloveso má v neurčitku aj sa alebo si (smiať sa), zápor ostáva (nezabudnúť).";"draft"
 "sjl-slovesa:mc:404";"Slovenský jazyk a literatúra";"Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob";"uzavretá";"ľahká";"";"Urči osobu a číslo slovesa „Pomohol by si“ vo vete: Pomohol by si mi s úlohou?";"A) 2. osoba, jednotné číslo
 B) 2. osoba, množné číslo
 C) 3. osoba, jednotné číslo
@@ -686,6 +765,21 @@ D) rokov";"brat";"";"Podmet odpovedá na otázku kto? čo? – brat. Prísudok v
 B) na
 C) Hej
 D) mňa";"počkaj";"";"Podmet je nevyjadrený – je ním „ty“, čo poznáme z tvaru slovesa počkaj. Prísudok vyjadruje, čo podmet robí alebo v akom je stave: počkaj.";"Prísudok vyjadruje dej alebo stav podmetu – najčastejšie je to sloveso v určitom tvare.";"draft"
+"sjl-vetne-cleny-rozvite:open:101";"Slovenský jazyk a literatúra";"Skladobná rovina – Vetné členy";"otvorená";"stredná";"";"Urči druh príslovkového určenia „na ihrisku“ vo vete: Celý deň sme sa hrali na ihrisku. Napíš jedno slovo (miesta, času, spôsobu alebo príčiny).";"";"miesta";"príslovkové určenie miesta";"Kde sme sa hrali? – na ihrisku. „na ihrisku“ je príslovkové určenie miesta (kde? kam? odkiaľ? kade?).";"Pýtaj sa z vety: predmet odpovedá na pádové otázky (koho? čo? komu? s kým?), príslovkové určenie na okolnosti (kde? kedy? ako? prečo?), prívlastok na otázky aký? ktorý? čí?";"draft"
+"sjl-vetne-cleny-rozvite:open:202";"Slovenský jazyk a literatúra";"Skladobná rovina – Vetné členy";"otvorená";"stredná";"";"Urči druh príslovkového určenia „Na stole“ vo vete: Na stole ležala mamina kabelka. Napíš jedno slovo (miesta, času, spôsobu alebo príčiny).";"";"miesta";"príslovkové určenie miesta";"Kde ležala kabelka? – na stole. „Na stole“ je príslovkové určenie miesta (kde? kam? odkiaľ? kade?).";"Pýtaj sa z vety: predmet odpovedá na pádové otázky (koho? čo? komu? s kým?), príslovkové určenie na okolnosti (kde? kedy? ako? prečo?), prívlastok na otázky aký? ktorý? čí?";"draft"
+"sjl-vetne-cleny-rozvite:open:303";"Slovenský jazyk a literatúra";"Skladobná rovina – Vetné členy";"otvorená";"ťažká";"";"Urči druh prívlastku „z matematiky“ vo vete: Zajtra napíšeme test z matematiky. Napíš jedno slovo (zhodný alebo nezhodný).";"";"nezhodný";"nezhodný prívlastok";"Aký test? – test z matematiky. „z matematiky“ je nezhodný prívlastok. Nezhodný prívlastok sa s podstatným menom nezhoduje – je to iné podstatné meno, často s predložkou (pohár mlieka, kniha o zvieratách).";"Pýtaj sa z vety: predmet odpovedá na pádové otázky (koho? čo? komu? s kým?), príslovkové určenie na okolnosti (kde? kedy? ako? prečo?), prívlastok na otázky aký? ktorý? čí?";"draft"
+"sjl-vetne-cleny-rozvite:mc:404";"Slovenský jazyk a literatúra";"Skladobná rovina – Vetné členy";"uzavretá";"stredná";"";"Ktorá časť vety je prívlastok? Brat rýchlo vyriešil ťažkú úlohu.";"A) ťažkú
+B) úlohu
+C) Brat
+D) rýchlo";"ťažkú";"";"Akú úlohu? – ťažkú. „ťažkú“ je zhodný prívlastok. Zhodný prívlastok sa s podstatným menom zhoduje v rode, čísle a páde (ťažkú úlohu, nášho suseda).";"Pýtaj sa z vety: predmet odpovedá na pádové otázky (koho? čo? komu? s kým?), príslovkové určenie na okolnosti (kde? kedy? ako? prečo?), prívlastok na otázky aký? ktorý? čí?";"draft"
+"sjl-vetne-cleny-rozvite:mc:505";"Slovenský jazyk a literatúra";"Skladobná rovina – Vetné členy";"uzavretá";"stredná";"";"Ktorým vetným členom je „mamina“ vo vete: Na stole ležala mamina kabelka.";"A) prívlastok
+B) príslovkové určenie
+C) prísudok
+D) podmet";"prívlastok";"";"Čia kabelka? – mamina. „mamina“ je zhodný prívlastok. Zhodný prívlastok sa s podstatným menom zhoduje v rode, čísle a páde (ťažkú úlohu, nášho suseda).";"Pýtaj sa z vety: predmet odpovedá na pádové otázky (koho? čo? komu? s kým?), príslovkové určenie na okolnosti (kde? kedy? ako? prečo?), prívlastok na otázky aký? ktorý? čí?";"draft"
+"sjl-vetne-cleny-rozvite:mc:606";"Slovenský jazyk a literatúra";"Skladobná rovina – Vetné členy";"uzavretá";"stredná";"";"Aké príslovkové určenie je „Pre hustú hmlu“ vo vete: Pre hustú hmlu meškal autobus.";"A) príslovkové určenie príčiny
+B) príslovkové určenie času
+C) príslovkové určenie miesta
+D) príslovkové určenie spôsobu";"príslovkové určenie príčiny";"";"Prečo meškal autobus? – pre hustú hmlu. „Pre hustú hmlu“ je príslovkové určenie príčiny (prečo? z akej príčiny?).";"Pýtaj sa z vety: predmet odpovedá na pádové otázky (koho? čo? komu? s kým?), príslovkové určenie na okolnosti (kde? kedy? ako? prečo?), prívlastok na otázky aký? ktorý? čí?";"draft"
 "sjl-druhy-viet:open:101";"Slovenský jazyk a literatúra";"Skladobná rovina – Druhy viet, jednoduchá veta a súvetie";"otvorená";"ľahká";"";"Urči druh vety podľa zámeru hovoriaceho: Aké nádherné šaty! Napíš názov druhu vety.";"";"zvolacia";"zvolacia veta";"Je to zvolacia veta. Zvolacia veta vyjadruje silný cit (obdiv, prekvapenie, radosť), končí sa výkričníkom.";"Výkričník majú zvolacie, rozkazovacie aj želacie vety – rozhoduje, či veta vyjadruje cit, výzvu, alebo želanie.";"draft"
 "sjl-druhy-viet:open:202";"Slovenský jazyk a literatúra";"Skladobná rovina – Druhy viet, jednoduchá veta a súvetie";"otvorená";"ľahká";"";"Urči druh vety podľa zámeru hovoriaceho: Mama a otec pracujú v nemocnici. Napíš názov druhu vety.";"";"oznamovacia";"oznamovacia veta";"Je to oznamovacia veta. Oznamovacia veta niečo oznamuje, končí sa bodkou.";"Výkričník majú zvolacie, rozkazovacie aj želacie vety – rozhoduje, či veta vyjadruje cit, výzvu, alebo želanie.";"draft"
 "sjl-druhy-viet:open:303";"Slovenský jazyk a literatúra";"Skladobná rovina – Druhy viet, jednoduchá veta a súvetie";"otvorená";"ťažká";"";"Urči druh súvetia (priraďovacie – podraďovacie): Kniha, ktorú mi požičala Jana, bola napínavá. Napíš jedno slovo.";"";"podraďovacie";"podraďovacie súvetie";"Súvetie je podraďovacie – vety: „Kniha bola napínavá“, „ktorú mi požičala Jana“. V podraďovacom súvetí je jedna veta hlavná a druhá vedľajšia – vedľajšia veta závisí od hlavnej a uvádza ju spojka alebo vzťažné slovo (že, lebo, keď, ktorý, kde).";"Ak sa na jednu vetu dá opýtať z druhej (Čo myslím? – že zajtra bude pršať), ide o podraďovacie súvetie.";"draft"
@@ -701,6 +795,111 @@ D) opytovacia";"oznamovacia";"";"Je to oznamovacia veta. Oznamovacia veta niečo
 B) Kniha, ktorú mi požičala Jana, bola napínavá.
 C) Viem, kto to urobil, ale nikomu to nepoviem.
 D) Chcel som ísť von, ale pršalo.";"Nech sa vám darí!";"";"Má jeden vetný základ, preto je to jednoduchá veta. Ostatné vety sú súvetia – skladajú sa z dvoch alebo viacerých viet.";"Spojka a ešte neznamená súvetie. Súvetie má aspoň dva vetné základy – rozhoduje, či sa spájajú celé vety, alebo len viac prísudkov či podmetov jednej vety.";"draft"
+"sjl-slohove-postupy:open:101";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"otvorená";"stredná";"";"Ktorý slohový postup prevláda v ukážke? Rastliny potrebujú svetlo, pretože pomocou neho vyrábajú živiny. Bez svetla by nemohli rásť. Napíš jedno slovo.";"";"výkladový";"výkladový slohový postup, výkladový postup";"V ukážke prevláda výkladový slohový postup. Výkladový slohový postup vysvetľuje príčiny, súvislosti a dôvody javov.";"Informačný postup podáva fakty (čo, kde, kedy), rozprávací rozpráva dej, opisný opisuje vlastnosti, výkladový vysvetľuje príčiny, úvahový premýšľa a hodnotí.";"draft"
+"sjl-slohove-postupy:open:202";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"otvorená";"stredná";"";"Ktorý slohový postup prevláda v ukážke? Prečo vlastne čítame knihy? Podľa mňa preto, lebo nám ukážu svety, do ktorých by sme sa inak nikdy nedostali. Napíš jedno slovo.";"";"úvahový";"úvahový slohový postup, úvahový postup";"V ukážke prevláda úvahový slohový postup. Úvahový slohový postup premýšľa o probléme, kladie otázky a zdôvodňuje názor autora.";"Informačný postup podáva fakty (čo, kde, kedy), rozprávací rozpráva dej, opisný opisuje vlastnosti, výkladový vysvetľuje príčiny, úvahový premýšľa a hodnotí.";"draft"
+"sjl-slohove-postupy:open:303";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"otvorená";"stredná";"";"Ktorý slohový postup prevláda v ukážke? Je dôležité mať veľa kamarátov? Myslím si, že nie. Lepšie je mať jedného skutočného priateľa, na ktorého sa môžem spoľahnúť. Napíš jedno slovo.";"";"úvahový";"úvahový slohový postup, úvahový postup";"V ukážke prevláda úvahový slohový postup. Úvahový slohový postup premýšľa o probléme, kladie otázky a zdôvodňuje názor autora.";"Informačný postup podáva fakty (čo, kde, kedy), rozprávací rozpráva dej, opisný opisuje vlastnosti, výkladový vysvetľuje príčiny, úvahový premýšľa a hodnotí.";"draft"
+"sjl-slohove-postupy:mc:404";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"uzavretá";"stredná";"";"Ktorý slohový postup prevláda v ukážke? Je dôležité mať veľa kamarátov? Myslím si, že nie. Lepšie je mať jedného skutočného priateľa, na ktorého sa môžem spoľahnúť.";"A) úvahový
+B) rozprávací
+C) opisný
+D) výkladový";"úvahový";"";"V ukážke prevláda úvahový slohový postup. Úvahový slohový postup premýšľa o probléme, kladie otázky a zdôvodňuje názor autora.";"Informačný postup podáva fakty (čo, kde, kedy), rozprávací rozpráva dej, opisný opisuje vlastnosti, výkladový vysvetľuje príčiny, úvahový premýšľa a hodnotí.";"draft"
+"sjl-slohove-postupy:mc:505";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"uzavretá";"stredná";"";"Ktorý slohový postup prevláda v ukážke? Je dôležité mať veľa kamarátov? Myslím si, že nie. Lepšie je mať jedného skutočného priateľa, na ktorého sa môžem spoľahnúť.";"A) úvahový
+B) výkladový
+C) rozprávací
+D) informačný";"úvahový";"";"V ukážke prevláda úvahový slohový postup. Úvahový slohový postup premýšľa o probléme, kladie otázky a zdôvodňuje názor autora.";"Informačný postup podáva fakty (čo, kde, kedy), rozprávací rozpráva dej, opisný opisuje vlastnosti, výkladový vysvetľuje príčiny, úvahový premýšľa a hodnotí.";"draft"
+"sjl-slohove-postupy:mc:606";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"uzavretá";"ľahká";"";"Ktorý slohový útvar patrí k opisnému slohovému postupu?";"A) návod
+B) inzerát
+C) úvaha
+D) výklad";"návod";"";"Útvar „návod“ patrí k opisnému slohovému postupu. Opisný slohový postup opisuje vlastnosti osoby, veci, miesta alebo postupu.";"Informačný postup podáva fakty (čo, kde, kedy), rozprávací rozpráva dej, opisný opisuje vlastnosti, výkladový vysvetľuje príčiny, úvahový premýšľa a hodnotí.";"draft"
+"sjl-jazykove-styly:open:101";"Slovenský jazyk a literatúra";"Sloh – Jazykové štýly";"otvorená";"stredná";"";"Do ktorého jazykového štýlu patrí ukážka? Vietor si pohvizdoval v komíne a staré hodiny v kuchyni pomaly odbíjali polnoc. Napíš jedno slovo.";"";"umelecký";"umelecký štýl";"Ukážka patrí do umeleckého štýlu. Umelecký štýl je jazyk literatúry – používa umelecké prostriedky a vytvára obrazy.";"Pýtaj sa, kde by si text našiel: v rozhovore (hovorový), v učebnici (náučný), v novinách (publicistický), na úrade (administratívny), v knihe príbehov či básní (umelecký), v prejave pred ľuďmi (rečnícky).";"draft"
+"sjl-jazykove-styly:open:202";"Slovenský jazyk a literatúra";"Sloh – Jazykové štýly";"otvorená";"stredná";"";"Do ktorého jazykového štýlu patrí ukážka? Vážení rodičia, dovoľte mi, aby som vás privítala na našej vianočnej besiedke. Napíš jedno slovo.";"";"rečnícky";"rečnícky štýl";"Ukážka patrí do rečníckeho štýlu. Rečnícky štýl je určený na prednes pred publikom – oslovuje poslucháčov.";"Pýtaj sa, kde by si text našiel: v rozhovore (hovorový), v učebnici (náučný), v novinách (publicistický), na úrade (administratívny), v knihe príbehov či básní (umelecký), v prejave pred ľuďmi (rečnícky).";"draft"
+"sjl-jazykove-styly:open:303";"Slovenský jazyk a literatúra";"Sloh – Jazykové štýly";"otvorená";"stredná";"";"Do ktorého jazykového štýlu patrí ukážka? Vietor si pohvizdoval v komíne a staré hodiny v kuchyni pomaly odbíjali polnoc. Napíš jedno slovo.";"";"umelecký";"umelecký štýl";"Ukážka patrí do umeleckého štýlu. Umelecký štýl je jazyk literatúry – používa umelecké prostriedky a vytvára obrazy.";"Pýtaj sa, kde by si text našiel: v rozhovore (hovorový), v učebnici (náučný), v novinách (publicistický), na úrade (administratívny), v knihe príbehov či básní (umelecký), v prejave pred ľuďmi (rečnícky).";"draft"
+"sjl-jazykove-styly:mc:404";"Slovenský jazyk a literatúra";"Sloh – Jazykové štýly";"uzavretá";"stredná";"";"Do ktorého jazykového štýlu patrí ukážka? Milí spolužiaci, vážení učitelia! Dnes sa lúčime so školou, ktorá nám bola deväť rokov druhým domovom.";"A) rečnícky
+B) administratívny
+C) publicistický
+D) náučný";"rečnícky";"";"Ukážka patrí do rečníckeho štýlu. Rečnícky štýl je určený na prednes pred publikom – oslovuje poslucháčov.";"Pýtaj sa, kde by si text našiel: v rozhovore (hovorový), v učebnici (náučný), v novinách (publicistický), na úrade (administratívny), v knihe príbehov či básní (umelecký), v prejave pred ľuďmi (rečnícky).";"draft"
+"sjl-jazykove-styly:mc:505";"Slovenský jazyk a literatúra";"Sloh – Jazykové štýly";"uzavretá";"stredná";"";"Do ktorého jazykového štýlu patrí ukážka? Milí spolužiaci, vážení učitelia! Dnes sa lúčime so školou, ktorá nám bola deväť rokov druhým domovom.";"A) rečnícky
+B) náučný
+C) administratívny
+D) umelecký";"rečnícky";"";"Ukážka patrí do rečníckeho štýlu. Rečnícky štýl je určený na prednes pred publikom – oslovuje poslucháčov.";"Pýtaj sa, kde by si text našiel: v rozhovore (hovorový), v učebnici (náučný), v novinách (publicistický), na úrade (administratívny), v knihe príbehov či básní (umelecký), v prejave pred ľuďmi (rečnícky).";"draft"
+"sjl-jazykove-styly:mc:606";"Slovenský jazyk a literatúra";"Sloh – Jazykové štýly";"uzavretá";"ľahká";"";"Ktorý slohový útvar patrí do administratívneho štýlu?";"A) objednávka
+B) reportáž
+C) báseň
+D) prejav";"objednávka";"";"Útvar „objednávka“ patrí do administratívneho štýlu. Administratívny (úradný) štýl má pevnú formu a vecný jazyk – žiadosti, tlačivá, úradné listy.";"Pýtaj sa, kde by si text našiel: v rozhovore (hovorový), v učebnici (náučný), v novinách (publicistický), na úrade (administratívny), v knihe príbehov či básní (umelecký), v prejave pred ľuďmi (rečnícky).";"draft"
+"sjl-literarne-druhy:open:101";"Slovenský jazyk a literatúra";"Literatúra – Literárne druhy: lyrika, epika, dráma";"otvorená";"stredná";"";"Do ktorého literárneho druhu patrí ukážka? MAMA (vojde do izby): Ešte stále nespíš? / LUCIA: Nemôžem zaspať, mami. Zajtra mám test. / MAMA (sadne si k nej na posteľ): Tak mi povedz, čo sa máš naučiť. Napíš jedno slovo.";"";"dráma";"";"Patrí do drámy: je určená na predvádzanie na javisku; tvoria ju repliky postáv a scénické poznámky.";"Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.";"draft"
+"sjl-literarne-druhy:open:202";"Slovenský jazyk a literatúra";"Literatúra – Literárne druhy: lyrika, epika, dráma";"otvorená";"stredná";"";"Do ktorého literárneho druhu patrí ukážka? DEDKO: Kto mi zase vzal okuliare? / PETER (schováva sa za dvere): Ja nie! / DEDKO (smeje sa): Tak ich asi zjedla mačka. Napíš jedno slovo.";"";"dráma";"";"Patrí do drámy: je určená na predvádzanie na javisku; tvoria ju repliky postáv a scénické poznámky.";"Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.";"draft"
+"sjl-literarne-druhy:open:303";"Slovenský jazyk a literatúra";"Literatúra – Literárne druhy: lyrika, epika, dráma";"otvorená";"stredná";"";"Do ktorého literárneho druhu patrí ukážka? MAMA (vojde do izby): Ešte stále nespíš? / LUCIA: Nemôžem zaspať, mami. Zajtra mám test. / MAMA (sadne si k nej na posteľ): Tak mi povedz, čo sa máš naučiť. Napíš jedno slovo.";"";"dráma";"";"Patrí do drámy: je určená na predvádzanie na javisku; tvoria ju repliky postáv a scénické poznámky.";"Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.";"draft"
+"sjl-literarne-druhy:mc:404";"Slovenský jazyk a literatúra";"Literatúra – Literárne druhy: lyrika, epika, dráma";"uzavretá";"stredná";"";"Ktorá ukážka patrí do drámy?";"A) DEDKO: Kto mi zase vzal okuliare? / PETER (schováva sa za dvere): Ja nie! / DEDKO (smeje sa): Tak ich asi zjedla mačka.
+B) Kde bolo, tam bolo, žil raz jeden kováč, ktorý mal troch synov. Najmladší z nich sa jedného dňa vydal do sveta hľadať šťastie.
+C) Keď večer sadá na polia / a hmla sa dvíha z dolín, / v mojom srdci tíško znie / pieseň, čo nik nepozná.
+D) Knižnica je otvorená od pondelka do piatka od 9.00 do 17.00. Knihy si môžete požičať na štyri týždne.";"DEDKO: Kto mi zase vzal okuliare? / PETER (schováva sa za dvere): Ja nie! / DEDKO (smeje sa): Tak ich asi zjedla mačka.";"";"Patrí do drámy: je určená na predvádzanie na javisku; tvoria ju repliky postáv a scénické poznámky.";"Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.";"draft"
+"sjl-literarne-druhy:mc:505";"Slovenský jazyk a literatúra";"Literatúra – Literárne druhy: lyrika, epika, dráma";"uzavretá";"stredná";"";"Ktorá ukážka patrí do drámy?";"A) MAMA (vojde do izby): Ešte stále nespíš? / LUCIA: Nemôžem zaspať, mami. Zajtra mám test. / MAMA (sadne si k nej na posteľ): Tak mi povedz, čo sa máš naučiť.
+B) Keď sa Jakub vrátil zo školy, na stole našiel lístok. Mama písala, že musela odísť k babke. Chlapec si vzal kľúče a rozbehol sa za ňou.
+C) Knižnica je otvorená od pondelka do piatka od 9.00 do 17.00. Knihy si môžete požičať na štyri týždne.
+D) Zmes nalejeme do vymastenej formy a pečieme 30 minút pri teplote 180 °C.";"MAMA (vojde do izby): Ešte stále nespíš? / LUCIA: Nemôžem zaspať, mami. Zajtra mám test. / MAMA (sadne si k nej na posteľ): Tak mi povedz, čo sa máš naučiť.";"";"Patrí do drámy: je určená na predvádzanie na javisku; tvoria ju repliky postáv a scénické poznámky.";"Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.";"draft"
+"sjl-literarne-druhy:mc:606";"Slovenský jazyk a literatúra";"Literatúra – Literárne druhy: lyrika, epika, dráma";"uzavretá";"ľahká";"";"Ktorý znak patrí k epike?";"A) príbeh podáva rozprávač
+B) je určená na predvádzanie na javisku
+C) tvoria ju repliky postáv a scénické poznámky
+D) hovorí v nej lyrický subjekt";"príbeh podáva rozprávač";"";"Patrí do epiky: rozpráva príbeh, ktorý má dej a postavy; príbeh podáva rozprávač.";"Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.";"draft"
+"sjl-literarne-zanre:open:101";"Slovenský jazyk a literatúra";"Literatúra – Literárne žánre";"otvorená";"stredná";"";"Ako sa nazýva krátka lyrická báseň určená na spievanie, ktorej autora nepoznáme? Napíš názov žánru.";"";"ľudová pieseň";"";"Je to ľudová pieseň – krátka lyrická báseň určená na spievanie, ktorej autora nepoznáme.";"Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.";"draft"
+"sjl-literarne-zanre:open:202";"Slovenský jazyk a literatúra";"Literatúra – Literárne žánre";"otvorená";"stredná";"";"Ako sa nazýva divadelná hra, v ktorej hlavný hrdina prehrá alebo zahynie? Napíš názov žánru.";"";"tragédia";"";"Je to tragédia – divadelná hra, v ktorej hlavný hrdina prehrá alebo zahynie.";"Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.";"draft"
+"sjl-literarne-zanre:open:303";"Slovenský jazyk a literatúra";"Literatúra – Literárne žánre";"otvorená";"stredná";"";"Ako sa nazýva krátka lyrická báseň určená na spievanie, ktorej autora nepoznáme? Napíš názov žánru.";"";"ľudová pieseň";"";"Je to ľudová pieseň – krátka lyrická báseň určená na spievanie, ktorej autora nepoznáme.";"Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.";"draft"
+"sjl-literarne-zanre:mc:404";"Slovenský jazyk a literatúra";"Literatúra – Literárne žánre";"uzavretá";"ľahká";"";"Ako sa nazýva veselá divadelná hra, ktorá zosmiešňuje ľudské chyby a končí sa dobre?";"A) komédia
+B) tragédia
+C) bájka
+D) óda";"komédia";"";"Je to komédia – veselá divadelná hra, ktorá zosmiešňuje ľudské chyby a končí sa dobre.";"Rozprávka je vymyslená a čarovná, povesť sa viaže na skutočné miesto alebo osobu, bájka má zvieratá a ponaučenie.";"draft"
+"sjl-literarne-zanre:mc:505";"Slovenský jazyk a literatúra";"Literatúra – Literárne žánre";"uzavretá";"ľahká";"";"Ako sa nazýva veselá divadelná hra, ktorá zosmiešňuje ľudské chyby a končí sa dobre?";"A) komédia
+B) tragédia
+C) ľudová pieseň
+D) elégia";"komédia";"";"Je to komédia – veselá divadelná hra, ktorá zosmiešňuje ľudské chyby a končí sa dobre.";"Rozprávka je vymyslená a čarovná, povesť sa viaže na skutočné miesto alebo osobu, bájka má zvieratá a ponaučenie.";"draft"
+"sjl-literarne-zanre:mc:606";"Slovenský jazyk a literatúra";"Literatúra – Literárne žánre";"uzavretá";"ľahká";"";"Ktorý žáner patrí do lyriky?";"A) óda
+B) poviedka
+C) komédia
+D) detektívka";"óda";"";"Je to óda – oslavná lyrická báseň. Patrí do lyriky: vyjadruje pocity, nálady a myšlienky a nemá dej; hovorí v nej lyrický subjekt.";"Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.";"draft"
+"sjl-metrika:open:101";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"otvorená";"stredná";"";"Aký rým je v strofe? Po nebi plávajú oblaky / biele ako vata, / slnko ich na večer / farbí do zlata. Napíš jedno slovo.";"";"prerývaný";"prerývaný rým, ABCB";"Rýmujú sa: vata – zlata. Je to prerývaný rým (ABCB). Pri prerývanom rýme (ABCB) sa rýmuje len druhý a štvrtý verš.";"Označ si verše písmenami podľa toho, čím sa končia: rovnaké zakončenie = rovnaké písmeno (AABB, ABAB, ABBA, ABCB).";"draft"
+"sjl-metrika:open:202";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"otvorená";"stredná";"";"Aký rým je v strofe? Pod oknom kvitne jabloň / biela ako mlieko, / včielky k nej letia z lúky, / aj keď je to ďaleko. Napíš jedno slovo.";"";"prerývaný";"prerývaný rým, ABCB";"Rýmujú sa: mlieko – ďaleko. Je to prerývaný rým (ABCB). Pri prerývanom rýme (ABCB) sa rýmuje len druhý a štvrtý verš.";"Označ si verše písmenami podľa toho, čím sa končia: rovnaké zakončenie = rovnaké písmeno (AABB, ABAB, ABBA, ABCB).";"draft"
+"sjl-metrika:open:303";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"otvorená";"stredná";"";"Aký rým je v strofe? Po nebi plávajú oblaky / biele ako vata, / slnko ich na večer / farbí do zlata. Napíš jedno slovo.";"";"prerývaný";"prerývaný rým, ABCB";"Rýmujú sa: vata – zlata. Je to prerývaný rým (ABCB). Pri prerývanom rýme (ABCB) sa rýmuje len druhý a štvrtý verš.";"Označ si verše písmenami podľa toho, čím sa končia: rovnaké zakončenie = rovnaké písmeno (AABB, ABAB, ABBA, ABCB).";"draft"
+"sjl-metrika:mc:404";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"uzavretá";"stredná";"";"Aký rým je v strofe? Pod oknom kvitne jabloň / biela ako mlieko, / včielky k nej letia z lúky, / aj keď je to ďaleko.";"A) prerývaný (ABCB)
+B) striedavý (ABAB)
+C) obkročný (ABBA)
+D) združený (AABB)";"prerývaný (ABCB)";"";"Rýmujú sa: mlieko – ďaleko. Je to prerývaný rým (ABCB). Pri prerývanom rýme (ABCB) sa rýmuje len druhý a štvrtý verš.";"Označ si verše písmenami podľa toho, čím sa končia: rovnaké zakončenie = rovnaké písmeno (AABB, ABAB, ABBA, ABCB).";"draft"
+"sjl-metrika:mc:505";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"uzavretá";"stredná";"";"Aký rým je v strofe? Po nebi plávajú oblaky / biele ako vata, / slnko ich na večer / farbí do zlata.";"A) prerývaný (ABCB)
+B) obkročný (ABBA)
+C) združený (AABB)
+D) striedavý (ABAB)";"prerývaný (ABCB)";"";"Rýmujú sa: vata – zlata. Je to prerývaný rým (ABCB). Pri prerývanom rýme (ABCB) sa rýmuje len druhý a štvrtý verš.";"Označ si verše písmenami podľa toho, čím sa končia: rovnaké zakončenie = rovnaké písmeno (AABB, ABAB, ABBA, ABCB).";"draft"
+"sjl-metrika:mc:606";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"uzavretá";"stredná";"";"V ktorej strofe je obkročný rým?";"A) Pri potoku stojí mlyn, / koleso sa v ňom točí, / mlynárovi žiaria oči, / keď mu pomáha jeho syn.
+B) Po nebi plávajú oblaky / biele ako vata, / slnko ich na večer / farbí do zlata.
+C) Nad dedinou padá noc, / zhasína sa celý svet, / mesiac má dnes veľkú moc, / striebrom farbí každý kvet.
+D) Na lúke kvitne mak, / nad ním letí vták, / potok tečie z hôr, / šumí tichý bor.";"Pri potoku stojí mlyn, / koleso sa v ňom točí, / mlynárovi žiaria oči, / keď mu pomáha jeho syn.";"";"Rýmujú sa: mlyn – syn, točí – oči. Je to obkročný rým (ABBA). Pri obkročnom rýme (ABBA) sa rýmuje prvý verš so štvrtým a druhý s tretím.";"Označ si verše písmenami podľa toho, čím sa končia: rovnaké zakončenie = rovnaké písmeno (AABB, ABAB, ABBA, ABCB).";"draft"
+"sjl-umelecke-prostriedky:open:101";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"otvorená";"stredná";"";"Napíš názov umeleckého prostriedku, ktorý je v ukážke: Leto už odišlo preč, / vtáky odleteli preč.";"";"epifora";"";"Epifora je opakovanie toho istého slova na konci po sebe idúcich veršov alebo viet. V ukážke: „preč“.";"Prirovnanie má slovo ako (sťa, akoby), metafora nie. Personifikácia dáva veciam a zvieratám ľudské vlastnosti alebo činnosti.";"draft"
+"sjl-umelecke-prostriedky:open:202";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"otvorená";"stredná";"";"Napíš názov umeleckého prostriedku, ktorý je v ukážke: Deň bol horúci, noc studená.";"";"kontrast";"";"Kontrast stavia vedľa seba protiklady, aby vynikli. V ukážke: „horúci – studená“.";"Prirovnanie má slovo ako (sťa, akoby), metafora nie. Personifikácia dáva veciam a zvieratám ľudské vlastnosti alebo činnosti.";"draft"
+"sjl-umelecke-prostriedky:open:303";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"otvorená";"stredná";"";"Napíš názov umeleckého prostriedku, ktorý je v ukážke: V lese je ticho, / na lúke je ticho.";"";"epifora";"";"Epifora je opakovanie toho istého slova na konci po sebe idúcich veršov alebo viet. V ukážke: „ticho“.";"Prirovnanie má slovo ako (sťa, akoby), metafora nie. Personifikácia dáva veciam a zvieratám ľudské vlastnosti alebo činnosti.";"draft"
+"sjl-umelecke-prostriedky:mc:404";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"stredná";"";"Ktorý umelecký prostriedok je v ukážke? Cvrlik-cvrlik, ozýva sa z kríka.";"A) zvukomaľba
+B) hyperbola
+C) metafora
+D) epiteton";"zvukomaľba";"";"Zvukomaľba napodobňuje zvuky pomocou slov a hlások. V ukážke: „cvrlik-cvrlik“.";"Prirovnanie má slovo ako (sťa, akoby), metafora nie. Personifikácia dáva veciam a zvieratám ľudské vlastnosti alebo činnosti.";"draft"
+"sjl-umelecke-prostriedky:mc:505";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"stredná";"";"Ktorý umelecký prostriedok je v ukážke? Bum, bum, búcha bubon na námestí.";"A) zvukomaľba
+B) epifora
+C) kontrast
+D) personifikácia";"zvukomaľba";"";"Zvukomaľba napodobňuje zvuky pomocou slov a hlások. V ukážke: „bum, bum, búcha“.";"Prirovnanie má slovo ako (sťa, akoby), metafora nie. Personifikácia dáva veciam a zvieratám ľudské vlastnosti alebo činnosti.";"draft"
+"sjl-umelecke-prostriedky:mc:606";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"stredná";"";"V ktorej ukážke je hyperbola?";"A) Mám more domácich úloh.
+B) Šuš-šuš, šuchoce lístie pod nohami.
+C) Kto by nemal rád jar, keď všetko kvitne?
+D) Vietor si spieval v korunách stromov.";"Mám more domácich úloh.";"";"Hyperbola (zveličenie) zámerne zveličuje, aby zdôraznila pocit alebo vlastnosť. V ukážke: „more domácich úloh“.";"Prirovnanie má slovo ako (sťa, akoby), metafora nie. Personifikácia dáva veciam a zvieratám ľudské vlastnosti alebo činnosti.";"draft"
+"sjl-fakt-nazor:open:101";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Fakt a názor, porovnanie textov";"otvorená";"ľahká";"";"Napíš jedným slovom (fakt / názor), čo vyjadruje tvrdenie: Hokej je zábavnejší ako futbal.";"";"názor";"";"Je to názor – osobné hodnotenie, s ktorým iný človek nemusí súhlasiť. Prezradia ho slová ako myslím si, podľa mňa, najlepší, krásny, nudný.";"Fakt sa dá overiť, názor nie. Slovo najvyšší ešte neznamená názor – výšku možno zmerať.";"draft"
+"sjl-fakt-nazor:open:202";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Fakt a názor, porovnanie textov";"otvorená";"ľahká";"";"Napíš jedným slovom (fakt / názor), čo vyjadruje tvrdenie: Cestovať vlakom je lepšie ako cestovať autom.";"";"názor";"";"Je to názor – osobné hodnotenie, s ktorým iný človek nemusí súhlasiť. Prezradia ho slová ako myslím si, podľa mňa, najlepší, krásny, nudný.";"Fakt sa dá overiť, názor nie. Slovo najvyšší ešte neznamená názor – výšku možno zmerať.";"draft"
+"sjl-fakt-nazor:open:303";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Fakt a názor, porovnanie textov";"otvorená";"ľahká";"";"Napíš jedným slovom (fakt / názor), čo vyjadruje tvrdenie: Táto kniha sa oplatí prečítať.";"";"názor";"";"Je to názor – osobné hodnotenie, s ktorým iný človek nemusí súhlasiť. Prezradia ho slová ako myslím si, podľa mňa, najlepší, krásny, nudný.";"Fakt sa dá overiť, názor nie. Slovo najvyšší ešte neznamená názor – výšku možno zmerať.";"draft"
+"sjl-fakt-nazor:mc:404";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Fakt a názor, porovnanie textov";"uzavretá";"stredná";"";"Ktoré tvrdenie je názor?";"A) Bratislava je najkrajšie mesto na Slovensku.
+B) Futbalový zápas trvá dvakrát 45 minút.
+C) V našej triede je 24 žiakov.
+D) Bratislava je hlavné mesto Slovenska.";"Bratislava je najkrajšie mesto na Slovensku.";"";"Je to názor – osobné hodnotenie, s ktorým iný človek nemusí súhlasiť. Prezradia ho slová ako myslím si, podľa mňa, najlepší, krásny, nudný. Či je mesto najkrajšie, sa nedá zmerať ani overiť – každý to môže vidieť inak.";"Fakt sa dá overiť, názor nie. Slovo najvyšší ešte neznamená názor – výšku možno zmerať.";"draft"
+"sjl-fakt-nazor:mc:505";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Fakt a názor, porovnanie textov";"uzavretá";"stredná";"";"Ktoré tvrdenie je názor?";"A) Bratislava je najkrajšie mesto na Slovensku.
+B) Včely zbierajú nektár z kvetov.
+C) Slovensko je členom Európskej únie od roku 2004.
+D) Knižnica je v sobotu zatvorená.";"Bratislava je najkrajšie mesto na Slovensku.";"";"Je to názor – osobné hodnotenie, s ktorým iný človek nemusí súhlasiť. Prezradia ho slová ako myslím si, podľa mňa, najlepší, krásny, nudný. Či je mesto najkrajšie, sa nedá zmerať ani overiť – každý to môže vidieť inak.";"Fakt sa dá overiť, názor nie. Slovo najvyšší ešte neznamená názor – výšku možno zmerať.";"draft"
+"sjl-fakt-nazor:mc:606";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Fakt a názor, porovnanie textov";"uzavretá";"stredná";"";"Ktoré tvrdenie je fakt?";"A) Futbalový zápas trvá dvakrát 45 minút.
+B) Domáce úlohy sú úplne zbytočné.
+C) Myslím si, že by sme mali mať viac hodín telesnej výchovy.
+D) Hokej je zábavnejší ako futbal.";"Futbalový zápas trvá dvakrát 45 minút.";"";"Je to fakt – dá sa overiť (v encyklopédii, na mape, meraním, v cestovnom poriadku).";"Fakt sa dá overiť, názor nie. Slovo najvyšší ešte neznamená názor – výšku možno zmerať.";"draft"
 "sjl-rano-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"rano-pod-tatrami";"Prečo si Ema pred cestou nedala kávu?";"A) Nemala pri sebe peniaze.
 B) Kaviareň ešte nebola otvorená.
 C) Bála sa, že zmešká autobus.

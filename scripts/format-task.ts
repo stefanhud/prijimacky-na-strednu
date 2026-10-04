@@ -1,6 +1,6 @@
 import { findText } from '../src/content';
 import { findTopic, areasOf } from '../src/content/topics';
-import type { Task, TextChart, TextTable } from '../src/content/types';
+import type { GridFigure, Task, TextChart, TextTable } from '../src/content/types';
 
 export const LETTERS = ['A', 'B', 'C', 'D'];
 export const DIFFICULTY = { 1: 'ľahká', 2: 'stredná', 3: 'ťažká' } as const;
@@ -12,19 +12,43 @@ export function topicLabel(task: Task): string {
   return `${area} – ${topic}`;
 }
 
+/**
+ * A grid figure as text: █ drawn cell, ░ cell added in the solution, · empty; │ / ─ the axis o,
+ * S the centre (shown in the cell whose top-left corner it is).
+ */
+export function gridLines(grid: GridFigure): string[] {
+  const at = (cells: [number, number][] | undefined, x: number, y: number) => cells?.some(([a, b]) => a === x && b === y);
+  const lines: string[] = [];
+  for (let y = 0; y < grid.rows; y++) {
+    if (grid.axis?.dir === 'h' && grid.axis.at === y) lines.push('─'.repeat(grid.cols * 2 - 1) + ' o');
+    let line = '';
+    for (let x = 0; x < grid.cols; x++) {
+      if (grid.axis?.dir === 'v' && grid.axis.at === x) line += '│ ';
+      const centre = grid.center && grid.center[0] === x && grid.center[1] === y;
+      line += (at(grid.cells, x, y) ? '█' : at(grid.solution, x, y) ? '░' : centre ? 'S' : '·') + ' ';
+    }
+    lines.push(line.trimEnd());
+  }
+  return lines;
+}
+
 /** A table or chart shown with a task or a reading text, as Markdown. */
-export function dataMarkdown(data: { table?: TextTable; chart?: TextChart }): string[] {
+export function dataMarkdown(data: { table?: TextTable; chart?: TextChart; grid?: GridFigure }): string[] {
   const row = (cells: string[]) => `| ${cells.join(' | ')} |`;
   const out: string[] = [];
   if (data.table) out.push(row(data.table.header), row(data.table.header.map(() => '---')), ...data.table.rows.map(row), '');
   if (data.chart) {
     out.push(`**Graf: ${data.chart.title}**`, '', '| | počet |', '| --- | --- |', ...data.chart.bars.map((b) => `| ${b.label} | ${b.value} |`), '');
   }
+  if (data.grid) {
+    out.push('**Obrázok** (█ vyfarbené, ░ doplnené v riešení, │ ─ os o, S stred súmernosti – je v ľavom hornom rohu svojho políčka):', '', '```', ...gridLines(data.grid), '```', '');
+  }
   return out;
 }
 
 /** The same data as plain text (for the CSV). */
-export function dataText(data: { table?: TextTable; chart?: TextChart }): string {
+export function dataText(data: { table?: TextTable; chart?: TextChart; grid?: GridFigure }): string {
+  if (data.grid) return gridLines(data.grid).join('\n');
   if (data.table) return [data.table.header, ...data.table.rows].map((r) => r.join(' | ')).join('\n');
   if (data.chart) return [data.chart.title, ...data.chart.bars.map((b) => `${b.label}: ${b.value}`)].join('\n');
   return '';

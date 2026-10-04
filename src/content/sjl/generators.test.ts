@@ -23,8 +23,19 @@ import {
   NUMERAL_KINDS,
   PRONOUN_CONFUSIONS,
   PRONOUN_KINDS,
+  ADJ_KINDS,
+  ADVERBIALS,
+  ATTRIBUTES,
+  CASES,
+  GENDERS,
+  PATTERNS_BY_GENDER,
+  PODSTATNE_MENA,
+  PRIDAVNE_MENA,
+  SENTENCE_PARTS,
   SLOVESA,
   SLOVNA_ZASOBA,
+  STUPNOVANIE,
+  VETNE_CLENY,
   ZAMENA,
   ODVODENE_SLOVA,
   SKRATKY,
@@ -37,6 +48,21 @@ import {
   ZLOZENE_SLOVA,
   type MarkedWord,
 } from './word-lists';
+import { lastWord } from './literature-generators';
+import {
+  DEVICES,
+  FAKTY_NAZORY,
+  LITERARY_KINDS,
+  METHODS,
+  PROSTRIEDKY,
+  RHYMES,
+  STROFY,
+  STYLES,
+  UKAZKY_DRUHOV,
+  UKAZKY_POSTUPOV,
+  UKAZKY_STYLOV,
+  ZANRE,
+} from './literature-lists';
 
 const SEEDS = Array.from({ length: 400 }, (_, i) => i * 7919 + 3);
 const TYPES: TaskType[] = ['open', 'mc'];
@@ -417,6 +443,223 @@ describe('generated SJL tasks: new generators', () => {
         assert.equal(task.correct, String(inPrompt(task.prompt).clauses!.length), task.id);
       } else {
         assert.equal(task.correct, inPrompt(task.prompt).link, task.id);
+      }
+    }
+  });
+});
+
+const lc = (x: string) => x.toLocaleLowerCase('sk');
+const once = (haystack: string, needle: string) => haystack.split(needle).length - 1 === 1;
+const stripDiacritics = (x: string) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+describe('word lists: podstatné a prídavné mená, vetné členy', () => {
+  test('nouns: the word occurs once, the pattern belongs to the gender, the case question ends with the word', () => {
+    for (const n of PODSTATNE_MENA) {
+      assert.equal(tokens(n.sentence).filter((w) => w === n.word).length, 1, n.sentence);
+      const group = n.gender === 'z' || n.gender === 's' ? n.gender : 'm';
+      assert.ok(PATTERNS_BY_GENDER[group].includes(n.pattern), n.sentence);
+      assert.ok(lc(n.ask).endsWith(lc(n.word)), n.ask);
+    }
+  });
+  test('adjectives: degree only for akostné, 2nd and 3rd degree follow cudzí, possessives follow otcov or matkin', () => {
+    for (const a of PRIDAVNE_MENA) {
+      assert.equal(tokens(a.sentence).filter((w) => w === a.word).length, 1, a.sentence);
+      assert.equal(a.kind === 'akostne', !!a.degree, a.sentence);
+      if (a.degree && a.degree > 1) assert.equal(a.pattern, 'cudzí', a.sentence);
+      if (a.degree === 3) assert.ok(lc(a.word).startsWith('naj'), a.sentence);
+      assert.equal(a.kind === 'privlastnovacie', a.pattern === 'otcov' || a.pattern === 'matkin', a.sentence);
+    }
+    for (const c of STUPNOVANIE) {
+      assert.equal(c.superlative, `naj${c.comparative}`, c.base);
+      assert.ok(![c.base, c.comparative, c.superlative].includes(c.wrong), c.base);
+    }
+  });
+  test('sentence parts: the part occurs once, kinds only where they belong, the question ends with the part', () => {
+    for (const p of VETNE_CLENY) {
+      assert.ok(once(p.sentence, p.part), `${p.sentence}: ${p.part}`);
+      assert.equal(p.member === 'pu', !!p.adverbial, p.part);
+      assert.equal(p.member === 'privlastok', !!p.attribute, p.part);
+      assert.ok(lc(p.ask).endsWith(lc(p.part)), p.ask);
+    }
+  });
+});
+
+describe('literature lists', () => {
+  test('devices: the marked words are in the example, anafora/epifora repeat at the start/end of every verse', () => {
+    for (const e of PROSTRIEDKY) {
+      assert.ok(!(e.also ?? []).includes(e.device), e.text);
+      const verses = e.text.split(' / ').map((v) => lc(v).replace(/[.,!?]+$/, ''));
+      if (e.device === 'anafora') for (const v of verses) assert.ok(v.startsWith(lc(e.part)), e.text);
+      else if (e.device === 'epifora') for (const v of verses) assert.ok(v.endsWith(lc(e.part)), e.text);
+      else if (e.device !== 'basnicka-otazka') for (const piece of e.part.split(' – ')) assert.ok(lc(e.text).includes(lc(piece)), `${e.text}: ${piece}`);
+      else assert.match(e.text, /\?$/, e.text);
+    }
+    for (const d of Object.keys(DEVICES)) assert.ok(PROSTRIEDKY.filter((e) => e.device === d).length >= 3, d);
+  });
+  test('stanzas: four verses; verses with the same letter end in the same vowel, ABCB verses 1 and 3 do not', () => {
+    const lastVowel = (verse: string) => stripDiacritics(lc(lastWord(verse))).replace(/[^aeiouy]/g, '').slice(-1);
+    for (const s of STROFY) {
+      assert.equal(s.verses.length, 4);
+      for (let i = 0; i < 4; i++) {
+        for (let j = i + 1; j < 4; j++) {
+          if (s.scheme[i] === s.scheme[j]) assert.equal(lastVowel(s.verses[i]), lastVowel(s.verses[j]), `${s.verses[i]} / ${s.verses[j]}`);
+        }
+      }
+      if (s.scheme === 'ABCB') assert.notEqual(lastVowel(s.verses[0]), lastVowel(s.verses[2]), s.verses[0]);
+    }
+    for (const k of Object.keys(RHYMES)) assert.ok(STROFY.filter((s) => s.scheme === k).length >= 2, k);
+  });
+  test('druhy, žánre, postupy, štýly, fakty: enough examples, no duplicates', () => {
+    for (const k of Object.keys(LITERARY_KINDS)) assert.ok(UKAZKY_DRUHOV.filter((u) => u.kind === k).length >= 2, k);
+    assert.equal(new Set(ZANRE.map((z) => z.name)).size, ZANRE.length);
+    for (const k of Object.keys(LITERARY_KINDS)) assert.ok(ZANRE.filter((z) => z.kind === k).length >= 2, k);
+    for (const m of Object.keys(METHODS)) assert.ok(UKAZKY_POSTUPOV.filter((u) => u.method === m).length >= 2, m);
+    for (const st of Object.keys(STYLES)) assert.ok(UKAZKY_STYLOV.filter((u) => u.style === st).length >= 2, st);
+    const methodForms = Object.values(METHODS).flatMap((m) => m.forms);
+    const styleForms = Object.values(STYLES).flatMap((m) => m.forms);
+    assert.equal(new Set(methodForms).size, methodForms.length);
+    assert.equal(new Set(styleForms).size, styleForms.length);
+    assert.equal(new Set(FAKTY_NAZORY.map((f) => f.text)).size, FAKTY_NAZORY.length);
+    for (const k of ['fakt', 'nazor']) assert.ok(FAKTY_NAZORY.filter((f) => f.kind === k).length >= 4, k);
+  });
+});
+
+describe('generated SJL tasks: grammar and literature generators', () => {
+  const labelOf = <K extends string>(record: Record<K, { label: string }>, label: string) =>
+    (Object.keys(record) as K[]).find((k) => record[k].label === label);
+
+  test('podstatné mená: the answer matches the annotation', () => {
+    for (const task of allTasks('sjl-podstatne-mena')) {
+      const n = PODSTATNE_MENA.find((x) => task.prompt.includes(`„${x.word}“ vo vete: ${x.sentence}`)) ?? PODSTATNE_MENA.find((x) => task.prompt.includes(`„${x.lemma}“`))!;
+      if (/páde|pád /.test(task.prompt)) assert.equal(task.correct, CASES[n.case].name, task.id);
+      else if (/rod/.test(task.prompt)) assert.equal(task.correct, GENDERS[n.gender], task.id);
+      else {
+        assert.equal(task.correct, n.pattern, task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) {
+          assert.ok(PODSTATNE_MENA.every((x) => x.lemma !== n.lemma || x.pattern !== o), `${task.id}: ${o}`);
+        }
+      }
+    }
+  });
+
+  test('prídavné mená: the answer matches the annotation or the comparison table', () => {
+    for (const task of allTasks('sjl-pridavne-mena')) {
+      const c = /^(Ktorý tvar|Napíš)/.test(task.prompt) ? STUPNOVANIE.find((x) => task.prompt.includes(`„${x.base}“`)) : undefined;
+      if (c) {
+        assert.equal(task.correct, /3\. stupeň/.test(task.prompt) ? c.superlative : c.comparative, task.id);
+        continue;
+      }
+      if (task.prompt.startsWith('V ktorej vete')) {
+        const a = PRIDAVNE_MENA.find((x) => x.sentence === task.correct)!;
+        assert.ok(task.prompt.includes(`${a.degree}. stupni`), task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.notEqual(PRIDAVNE_MENA.find((x) => x.sentence === o)!.degree, a.degree, o);
+        continue;
+      }
+      if (task.prompt.startsWith('Ktoré z týchto')) {
+        const kind = labelOf(ADJ_KINDS, /je (.+)\?$/.exec(task.prompt)![1])!;
+        const kindOf = (w: string) => PRIDAVNE_MENA.find((x) => lc(x.word) === lc(w))!.kind;
+        assert.equal(kindOf(task.correct), kind, task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.notEqual(kindOf(o), kind, o);
+        continue;
+      }
+      const a = PRIDAVNE_MENA.find((x) => task.prompt.includes(`„${x.word}“ vo vete: ${x.sentence}`))!;
+      assert.equal(task.correct, /druh/.test(task.prompt) ? ADJ_KINDS[a.kind].label : a.pattern, task.id);
+    }
+  });
+
+  test('vetné členy: the answer matches the annotation', () => {
+    for (const task of allTasks('sjl-vetne-cleny-rozvite')) {
+      if (task.prompt.startsWith('Ktorá časť vety')) {
+        const member = labelOf(SENTENCE_PARTS, /je (.+)\? /.exec(task.prompt)![1])!;
+        const sentence = VETNE_CLENY.find((p) => task.prompt.endsWith(p.sentence))!.sentence;
+        const parts = VETNE_CLENY.filter((p) => p.sentence === sentence);
+        assert.deepEqual(parts.filter((p) => p.member === member).map((p) => p.part), [task.correct], task.id);
+        for (const o of optionsOf(task)) assert.ok(parts.some((p) => p.part === o), o);
+        continue;
+      }
+      const p = VETNE_CLENY.find((x) => task.prompt.includes(`„${x.part}“ vo vete: ${x.sentence}`))!;
+      if (task.prompt.startsWith('Ktorým vetným')) assert.equal(task.correct, SENTENCE_PARTS[p.member].label, task.id);
+      else if (/príslovkové|príslovkového/.test(task.prompt)) assert.ok([ADVERBIALS[p.adverbial!].label, ADVERBIALS[p.adverbial!].short].includes(task.correct), task.id);
+      else assert.equal(task.correct, ATTRIBUTES[p.attribute!].short, task.id);
+    }
+  });
+
+  test('umelecké prostriedky: the answer is the annotated device, no wrong option is also in the example', () => {
+    for (const task of allTasks('sjl-umelecke-prostriedky')) {
+      if (task.prompt.startsWith('V ktorej ukážke')) {
+        const device = labelOf(DEVICES, /je (.+)\?$/.exec(task.prompt)![1])!;
+        const byText = (t: string) => PROSTRIEDKY.find((e) => e.text === t)!;
+        assert.equal(byText(task.correct).device, device, task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) {
+          const e = byText(o);
+          assert.ok(e.device !== device && !(e.also ?? []).includes(device), `${task.id}: ${o}`);
+        }
+        continue;
+      }
+      const e = PROSTRIEDKY.find((x) => task.prompt.includes(x.text))!;
+      assert.equal(task.correct, DEVICES[e.device].label, task.id);
+      for (const o of optionsOf(task).filter((o) => o !== task.correct)) {
+        const d = labelOf(DEVICES, o)!;
+        assert.ok(!(e.also ?? []).includes(d) && !(e.device === 'metafora' && d === 'personifikacia') && !(e.device === 'personifikacia' && d === 'metafora'), `${task.id}: ${o}`);
+      }
+    }
+  });
+
+  test('metrika, druhy, žánre, postupy, štýly, fakt a názor: the answer matches the list', () => {
+    const stanza = (t: string) => STROFY.find((s) => t.includes(s.verses.join(' / ')))!;
+    for (const task of allTasks('sjl-metrika')) {
+      if (task.prompt.startsWith('V ktorej strofe')) {
+        assert.ok(task.prompt.includes(RHYMES[stanza(task.correct).scheme].label), task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.notEqual(stanza(o).scheme, stanza(task.correct).scheme, o);
+      } else assert.ok(task.correct.startsWith(RHYMES[stanza(task.prompt).scheme].label), task.id);
+    }
+    for (const task of allTasks('sjl-literarne-druhy')) {
+      if (task.prompt.startsWith('Ktorá ukážka')) {
+        const u = UKAZKY_DRUHOV.find((x) => x.text === task.correct)!;
+        assert.ok(u.kind !== 'vecny' && task.prompt.includes(LITERARY_KINDS[u.kind].into), task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.notEqual(UKAZKY_DRUHOV.find((x) => x.text === o)!.kind, u.kind, o);
+      } else if (task.prompt.startsWith('Ktorý znak')) {
+        const kind = (Object.keys(LITERARY_KINDS) as (keyof typeof LITERARY_KINDS)[]).find((k) => task.prompt.includes(LITERARY_KINDS[k].to))!;
+        assert.ok(LITERARY_KINDS[kind].features.includes(task.correct), task.id);
+      } else {
+        const u = UKAZKY_DRUHOV.find((x) => task.prompt.includes(x.text))!;
+        assert.equal(task.correct, LITERARY_KINDS[u.kind as keyof typeof LITERARY_KINDS].label, task.id);
+      }
+    }
+    for (const task of allTasks('sjl-literarne-zanre')) {
+      const g = ZANRE.find((x) => x.name === task.correct)!;
+      if (task.prompt.startsWith('Ktorý žáner')) {
+        assert.ok(g.kind && task.prompt.includes(LITERARY_KINDS[g.kind].into), task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.notEqual(ZANRE.find((x) => x.name === o)!.kind, g.kind, o);
+      } else assert.ok(task.prompt.includes(g.description), task.id);
+    }
+    for (const task of allTasks('sjl-slohove-postupy')) {
+      const u = UKAZKY_POSTUPOV.find((x) => task.prompt.includes(x.text));
+      if (u) assert.equal(task.correct, METHODS[u.method].label, task.id);
+      else {
+        const m = Object.values(METHODS).find((x) => task.prompt.includes(` ${x.to} `))!;
+        assert.ok(m.forms.includes(task.correct), task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.ok(!m.forms.includes(o), o);
+      }
+    }
+    for (const task of allTasks('sjl-jazykove-styly')) {
+      const u = UKAZKY_STYLOV.find((x) => task.prompt.includes(x.text));
+      if (u) assert.equal(task.correct, STYLES[u.style].label, task.id);
+      else {
+        const st = Object.values(STYLES).find((x) => task.prompt.includes(` ${x.of} `))!;
+        assert.ok(st.forms.includes(task.correct), task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.ok(!st.forms.includes(o), o);
+      }
+    }
+    for (const task of allTasks('sjl-fakt-nazor')) {
+      const kindOf = (t: string) => FAKTY_NAZORY.find((f) => f.text === t)!.kind;
+      if (task.type === 'open') {
+        const f = FAKTY_NAZORY.find((x) => task.prompt.endsWith(x.text))!;
+        assert.equal(task.correct, f.kind === 'fakt' ? 'fakt' : 'názor', task.id);
+      } else {
+        const wanted = /názor/.test(task.prompt) ? 'nazor' : 'fakt';
+        assert.equal(kindOf(task.correct), wanted, task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.notEqual(kindOf(o), wanted, o);
       }
     }
   });

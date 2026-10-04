@@ -7,12 +7,19 @@
 import type { Difficulty } from '../types';
 import type { Rng } from '../math/rng';
 import { retry, variantsFor, type MathTemplate, type Variant } from '../math/template';
+import { LITERATURE_GENERATORS } from './literature-generators';
 import {
+  ADJ_KINDS,
+  ADJ_PATTERNS,
+  ADVERBIALS,
+  ATTRIBUTES,
+  CASES,
   CIARKY,
   CISLOVKY,
   COMMA_RULES,
   DRUHY_VIET,
   FRAZEOLOGIZMY,
+  GENDERS,
   INTENTS,
   KONCOVKY,
   LAYER_CONFUSIONS,
@@ -21,12 +28,18 @@ import {
   NUMERAL_CONFUSIONS,
   NUMERAL_KINDS,
   ODVODENE_SLOVA,
+  PATTERNS_BY_GENDER,
+  PODSTATNE_MENA,
+  PRIDAVNE_MENA,
   PRONOUN_CONFUSIONS,
   PRONOUN_KINDS,
+  SENTENCE_PARTS,
   SKRATKY,
   SLOVESA,
   SLOVNA_ZASOBA,
   SPODOBOVANIE,
+  STUPNOVANIE,
+  VETNE_CLENY,
   VETY,
   VLASTNE_MENA,
   VYBRANE_SLOVA,
@@ -34,12 +47,21 @@ import {
   WORD_CLASS_NAMES,
   ZAMENA,
   ZLOZENE_SLOVA,
+  type AdjInSentence,
+  type AdjKind,
+  type AdjPattern,
+  type AdverbialKind,
+  type Case,
   type CommaRule,
   type CommaSentence,
+  type Gender,
   type IySentence,
   type Mood,
+  type NounInSentence,
+  type PartInSentence,
   type Phrase,
   type SentenceIntent,
+  type SentencePart,
   type Tense,
   type VerbForm,
   type WordClass,
@@ -930,10 +952,9 @@ export const slovesa: MathTemplate = {
       correct: v.infinitive,
       distractors: [],
       explanation: `Neurčitok je základný tvar slovesa: ${v.infinitive}. ${explainVerb(v)}`,
-      commonMistake: 'Neurčitok sa končí na -ť alebo -cť (písať, piecť); zvratné slovesá majú aj sa alebo si.',
+      commonMistake: 'Neurčitok sa končí na -ť alebo -cť (písať, piecť). Zvratné sloveso má v neurčitku aj sa alebo si (smiať sa), zápor ostáva (nezabudnúť).',
       difficulty: 2,
       answerKind: 'text',
-      acceptedAnswers: v.alsoInfinitive,
     };
   },
 };
@@ -1109,6 +1130,255 @@ export const druhyViet: MathTemplate = {
   },
 };
 
+// ── podstatné mená ──────────────────────────────────────────────────────────
+
+const ALL_CASES = Object.keys(CASES) as Case[];
+const ALL_GENDERS = Object.keys(GENDERS) as Gender[];
+const genderGroup = (g: Gender) => (g === 'z' || g === 's' ? g : 'm');
+
+const explainNoun = (n: NounInSentence) =>
+  `${n.ask}. Podstatné meno „${n.word}“ je v ${CASES[n.case].number}. páde – ${CASES[n.case].name} (${CASES[n.case].question}). ` +
+  `Základný tvar: ${n.lemma}, ${GENDERS[n.gender]}, vzor ${n.pattern}.`;
+
+const NOUN_VARIANTS: Variant[] = [
+  { id: 'pad', text: 'V akom páde je podstatné meno „{word}“ vo vete: {sentence}', types: ['mc'] },
+  { id: 'pad-napis', text: 'Urči pád podstatného mena „{word}“ vo vete: {sentence} Napíš názov pádu.', types: ['open'] },
+  { id: 'rod', text: 'Aký rod má podstatné meno „{lemma}“?', types: ['mc'] },
+  { id: 'vzor', text: 'Podľa ktorého vzoru sa skloňuje podstatné meno „{lemma}“?', types: ['mc'] },
+  { id: 'vzor-napis', text: 'Podľa ktorého vzoru sa skloňuje podstatné meno „{lemma}“? Napíš názov vzoru.', types: ['open'] },
+];
+
+const NOUN_TIP = 'Pád zistíš pádovou otázkou položenou z vety. Vzor určíš podľa rodu a zakončenia v 1. páde.';
+
+export const podstatneMena: MathTemplate = {
+  id: 'sjl-podstatne-mena',
+  title: 'Podstatné mená: rod, pád, vzor',
+  subject: 'sjl',
+  topic: 'podstatne-mena',
+  params: `${PODSTATNE_MENA.length} podstatných mien vo vlastných vetách; pri každom ručne určený rod, číslo, pád, vzor a pádová otázka`,
+  constraints: 'pri vzore sú nesprávne možnosti najprv vzory toho istého rodu',
+  mistakes: 'zámena nominatívu a akuzatívu; zámena vzorov toho istého rodu (dub – stroj, žena – ulica, mesto – srdce); životné a neživotné',
+  variants: NOUN_VARIANTS,
+  generate(rng, type) {
+    const variant = rng.pick(variantsFor(NOUN_VARIANTS, type));
+    const n = rng.pick(PODSTATNE_MENA);
+    const prompt = variant.text.replace('{word}', n.word).replace('{sentence}', n.sentence).replace('{lemma}', n.lemma);
+    const base = { prompt, explanation: explainNoun(n), commonMistake: NOUN_TIP };
+    if (variant.id === 'pad') {
+      return { ...base, correct: CASES[n.case].name, distractors: rng.shuffle(ALL_CASES.filter((c) => c !== n.case)).map((c) => CASES[c].name), difficulty: 2 };
+    }
+    if (variant.id === 'pad-napis') {
+      const c = CASES[n.case];
+      return { ...base, correct: c.name, distractors: [], difficulty: 2, answerKind: 'text', acceptedAnswers: [`${c.number}. pád`] };
+    }
+    if (variant.id === 'rod') {
+      return {
+        ...base,
+        correct: GENDERS[n.gender],
+        distractors: rng.shuffle(ALL_GENDERS.filter((g) => g !== n.gender)).map((g) => GENDERS[g]),
+        explanation: `${n.lemma}: ${GENDERS[n.gender]} (vzor ${n.pattern}).`,
+        difficulty: 1,
+      };
+    }
+    const sameGender = PATTERNS_BY_GENDER[genderGroup(n.gender)].filter((p) => p !== n.pattern);
+    const explanation = `${n.lemma}: ${GENDERS[n.gender]}, vzor ${n.pattern}.`;
+    if (variant.id === 'vzor') {
+      return { ...base, correct: n.pattern, distractors: rng.shuffle(sameGender), explanation, difficulty: 2 };
+    }
+    return { ...base, correct: n.pattern, distractors: [], explanation, difficulty: 3, answerKind: 'text' };
+  },
+};
+
+// ── prídavné mená ───────────────────────────────────────────────────────────
+
+const ALL_ADJ_KINDS = Object.keys(ADJ_KINDS) as AdjKind[];
+const ALL_ADJ_PATTERNS = Object.keys(ADJ_PATTERNS) as AdjPattern[];
+const graded = PRIDAVNE_MENA.filter((a) => a.degree);
+/** The adjective out of its sentence: lower case, unless it comes from a name (Petrova). */
+const adjWord = (a: AdjInSentence) => (a.fromName ? a.word : lower(a.word));
+
+const explainAdj = (a: AdjInSentence) =>
+  `„${a.word}“ je ${ADJ_KINDS[a.kind].label} prídavné meno${a.degree ? ` v ${a.degree}. stupni` : ''}, vzor ${a.pattern}. ${ADJ_KINDS[a.kind].why}`;
+
+const ADJ_VARIANTS: Variant[] = [
+  { id: 'druh', text: 'Ktoré z týchto prídavných mien je {kind}?', types: ['mc'] },
+  { id: 'druh-napis', text: 'Urči druh prídavného mena „{word}“ vo vete: {sentence} Napíš jedno slovo: akostné, vzťahové alebo privlastňovacie.', types: ['open'] },
+  { id: 'vzor', text: 'Podľa ktorého vzoru sa skloňuje prídavné meno „{word}“ vo vete: {sentence}', types: ['mc'] },
+  { id: 'stupen-veta', text: 'V ktorej vete je prídavné meno v {degree}. stupni?', types: ['mc'] },
+  { id: 'stupen-tvar', text: 'Ktorý tvar je 2. stupeň prídavného mena „{base}“?', types: ['mc'] },
+  { id: 'stupen-napis', text: 'Napíš {degree}. stupeň prídavného mena „{base}“.', types: ['open'] },
+];
+
+export const pridavneMena: MathTemplate = {
+  id: 'sjl-pridavne-mena',
+  title: 'Prídavné mená: druh, vzor, stupňovanie',
+  subject: 'sjl',
+  topic: 'pridavne-mena',
+  params: `${PRIDAVNE_MENA.length} prídavných mien vo vlastných vetách (druh, vzor, stupeň) a ${STUPNOVANIE.length} prídavných mien so všetkými stupňami a typickým chybným tvarom`,
+  constraints: 'všetky stupne aj chybné tvary sú ručne vypísané v tabuľke; vo vetách s akostným prídavným menom nie je iné prídavné meno',
+  mistakes: '2. a 3. stupeň sa skloňuje podľa vzoru cudzí, nie pekný; nepravidelné stupňovanie (dobrý – lepší); zámena akostného a vzťahového prídavného mena',
+  variants: ADJ_VARIANTS,
+  generate(rng, type) {
+    const variant = rng.pick(variantsFor(ADJ_VARIANTS, type));
+    if (variant.id === 'druh') {
+      const kind = rng.pick(ALL_ADJ_KINDS);
+      const a = rng.pick(PRIDAVNE_MENA.filter((x) => x.kind === kind));
+      return {
+        prompt: variant.text.replace('{kind}', ADJ_KINDS[kind].label),
+        correct: adjWord(a),
+        distractors: rng.shuffle(PRIDAVNE_MENA.filter((x) => x.kind !== kind)).map(adjWord),
+        explanation: explainAdj(a),
+        commonMistake: 'Akostné prídavné meno sa dá stupňovať (vysoký – vyšší), vzťahové nie (drevený). Privlastňovacie odpovedá na otázku čí?',
+        difficulty: 2,
+      };
+    }
+    if (variant.id === 'stupen-veta') {
+      const a = rng.pick(graded);
+      return {
+        prompt: variant.text.replace('{degree}', String(a.degree)),
+        correct: a.sentence,
+        distractors: rng.shuffle(graded.filter((x) => x.degree !== a.degree)).map((x) => x.sentence),
+        explanation: explainAdj(a),
+        commonMistake: '1. stupeň je základný tvar (vysoký), 2. stupeň vyjadruje viac (vyšší), 3. stupeň najviac (najvyšší).',
+        difficulty: 1,
+      };
+    }
+    if (variant.id === 'stupen-tvar' || variant.id === 'stupen-napis') {
+      const c = rng.pick(STUPNOVANIE);
+      const degree = variant.id === 'stupen-tvar' ? 2 : rng.pick([2, 3]);
+      const correct = degree === 2 ? c.comparative : c.superlative;
+      const explanation = `${c.base} – ${c.comparative} – ${c.superlative}.`;
+      const commonMistake = 'Niektoré prídavné mená sa stupňujú nepravidelne: dobrý – lepší, zlý – horší, veľký – väčší, malý – menší.';
+      if (variant.id === 'stupen-napis') {
+        return {
+          prompt: variant.text.replace('{degree}', String(degree)).replace('{base}', c.base),
+          correct,
+          distractors: [],
+          explanation,
+          commonMistake,
+          difficulty: 1,
+          answerKind: 'text',
+        };
+      }
+      return {
+        prompt: variant.text.replace('{base}', c.base),
+        correct,
+        distractors: [c.wrong, c.superlative, c.base],
+        explanation: `${explanation} Tvar „${c.wrong}“ neexistuje.`,
+        commonMistake,
+        difficulty: 2,
+      };
+    }
+    const a = rng.pick(PRIDAVNE_MENA);
+    const prompt = variant.text.replace('{word}', a.word).replace('{sentence}', a.sentence);
+    if (variant.id === 'druh-napis') {
+      return {
+        prompt,
+        correct: ADJ_KINDS[a.kind].label,
+        distractors: [],
+        explanation: explainAdj(a),
+        commonMistake: 'Akostné prídavné meno sa dá stupňovať (vysoký – vyšší), vzťahové nie (drevený). Privlastňovacie odpovedá na otázku čí?',
+        difficulty: 2,
+        answerKind: 'text',
+      };
+    }
+    return {
+      prompt,
+      correct: a.pattern,
+      distractors: rng.shuffle(ALL_ADJ_PATTERNS.filter((p) => p !== a.pattern)),
+      explanation: `„${a.word}“ – vzor ${a.pattern}. ${ADJ_PATTERNS[a.pattern]}`,
+      commonMistake: 'Pozor: 2. a 3. stupeň (vyšší, najlepší) sa skloňuje podľa vzoru cudzí, aj keď 1. stupeň (vysoký) má vzor pekný.',
+      difficulty: a.degree && a.degree > 1 ? 3 : 2,
+    };
+  },
+};
+
+// ── vetné členy: predmet, príslovkové určenie, prívlastok ───────────────────
+
+const ALL_PARTS = Object.keys(SENTENCE_PARTS) as SentencePart[];
+const ALL_ADVERBIALS = Object.keys(ADVERBIALS) as AdverbialKind[];
+
+const explainPart = (p: PartInSentence) => {
+  const what = p.adverbial
+    ? `${ADVERBIALS[p.adverbial].label} (${ADVERBIALS[p.adverbial].questions}).`
+    : p.attribute
+      ? `${ATTRIBUTES[p.attribute].label}. ${ATTRIBUTES[p.attribute].why}`
+      : `${SENTENCE_PARTS[p.member].label}. ${SENTENCE_PARTS[p.member].why}`;
+  return `${p.ask}. „${p.part}“ je ${what}`;
+};
+
+/** Members that occur exactly once among the marked parts of a sentence. */
+const uniqueParts = (sentence: string) => {
+  const parts = VETNE_CLENY.filter((p) => p.sentence === sentence);
+  return parts.filter((p) => parts.filter((q) => q.member === p.member).length === 1);
+};
+
+const PART_TIP = 'Pýtaj sa z vety: predmet odpovedá na pádové otázky (koho? čo? komu? s kým?), príslovkové určenie na okolnosti (kde? kedy? ako? prečo?), prívlastok na otázky aký? ktorý? čí?';
+
+const MEMBER_VARIANTS: Variant[] = [
+  { id: 'clen', text: 'Ktorým vetným členom je „{part}“ vo vete: {sentence}', types: ['mc'] },
+  { id: 'ktora-cast', text: 'Ktorá časť vety je {member}? {sentence}', types: ['mc'] },
+  { id: 'pu', text: 'Aké príslovkové určenie je „{part}“ vo vete: {sentence}', types: ['mc'] },
+  { id: 'pu-napis', text: 'Urči druh príslovkového určenia „{part}“ vo vete: {sentence} Napíš jedno slovo (miesta, času, spôsobu alebo príčiny).', types: ['open'] },
+  { id: 'privlastok', text: 'Urči druh prívlastku „{part}“ vo vete: {sentence} Napíš jedno slovo (zhodný alebo nezhodný).', types: ['open'] },
+];
+
+export const vetneClenyRozvite: MathTemplate = {
+  id: 'sjl-vetne-cleny-rozvite',
+  title: 'Predmet, príslovkové určenie, prívlastok',
+  subject: 'sjl',
+  topic: 'vetne-cleny',
+  params: `${VETNE_CLENY.length} vyznačených častí vlastných viet; pri každej ručne určený vetný člen, druh príslovkového určenia alebo prívlastku a otázka`,
+  constraints: '„Ktorá časť vety je …“ len pri vetných členoch, ktoré sú medzi vyznačenými časťami vety jediné',
+  mistakes: 'predmet s predložkou považovaný za príslovkové určenie (pomohli s úlohou); nezhodný prívlastok považovaný za predmet; podmet za slovesom',
+  variants: MEMBER_VARIANTS,
+  generate(rng, type) {
+    const variant = rng.pick(variantsFor(MEMBER_VARIANTS, type));
+    if (variant.id === 'ktora-cast') {
+      const { p, others } = retry(() => {
+        const unique = uniqueParts(rng.pick(VETNE_CLENY).sentence);
+        const p = unique.length ? rng.pick(unique) : null;
+        const others = p ? VETNE_CLENY.filter((q) => q.sentence === p.sentence && q.member !== p.member) : [];
+        return p && others.length >= 3 ? { p, others } : null;
+      });
+      return {
+        prompt: variant.text.replace('{member}', SENTENCE_PARTS[p.member].label).replace('{sentence}', p.sentence),
+        correct: p.part,
+        distractors: rng.shuffle(others).map((q) => q.part),
+        explanation: explainPart(p),
+        commonMistake: PART_TIP,
+        difficulty: 2,
+      };
+    }
+    const pool =
+      variant.id === 'pu' || variant.id === 'pu-napis'
+        ? VETNE_CLENY.filter((p) => p.adverbial)
+        : variant.id === 'privlastok'
+          ? VETNE_CLENY.filter((p) => p.attribute)
+          : VETNE_CLENY;
+    const p = rng.pick(pool);
+    const prompt = variant.text.replace('{part}', p.part).replace('{sentence}', p.sentence);
+    const base = { prompt, explanation: explainPart(p), commonMistake: PART_TIP };
+    if (variant.id === 'clen') {
+      return { ...base, correct: SENTENCE_PARTS[p.member].label, distractors: rng.shuffle(ALL_PARTS.filter((m) => m !== p.member)).map((m) => SENTENCE_PARTS[m].label), difficulty: 2 };
+    }
+    if (variant.id === 'pu') {
+      return {
+        ...base,
+        correct: ADVERBIALS[p.adverbial!].label,
+        distractors: rng.shuffle(ALL_ADVERBIALS.filter((k) => k !== p.adverbial)).map((k) => ADVERBIALS[k].label),
+        difficulty: 2,
+      };
+    }
+    if (variant.id === 'pu-napis') {
+      const a = ADVERBIALS[p.adverbial!];
+      return { ...base, correct: a.short, distractors: [], difficulty: 2, answerKind: 'text', acceptedAnswers: [a.label] };
+    }
+    const at = ATTRIBUTES[p.attribute!];
+    return { ...base, correct: at.short, distractors: [], difficulty: 3, answerKind: 'text', acceptedAnswers: [at.label] };
+  },
+};
+
 export const SJL_GENERATORS: MathTemplate[] = [
   vybraneSlova,
   koncovky,
@@ -1120,9 +1390,13 @@ export const SJL_GENERATORS: MathTemplate[] = [
   slovnaZasoba,
   tvorenieSlov,
   slovneDruhy,
+  podstatneMena,
+  pridavneMena,
   zamenaCislovky,
   slovesa,
   vetneCleny,
+  vetneClenyRozvite,
   druhyViet,
+  ...LITERATURE_GENERATORS,
 ];
 

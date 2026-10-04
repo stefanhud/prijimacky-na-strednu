@@ -14,6 +14,7 @@ import { rovnica } from './rovnica';
 import { slovneUlohy } from './slovne-ulohy';
 import { spolocnyOdchod } from './spolocny-odchod';
 import { suradnice } from './suradnice';
+import { sumernost } from './sumernost';
 import { sucinovePravidlo } from './sucinove-pravidlo';
 import { tabulkyDiagramy } from './tabulky-diagramy';
 import { uhly } from './uhly';
@@ -51,4 +52,5 @@ export const MATH_TEMPLATES: MathTemplate[] = [
   tabulkyDiagramy,
   zavislosti,
   suradnice,
+  sumernost,
 ];

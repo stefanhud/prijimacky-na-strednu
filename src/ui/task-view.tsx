@@ -4,7 +4,7 @@ import { Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-na
 import { findText } from '@/content';
 import { answerPraise } from '@/content/praise';
 import { fmtNum } from '@/content/format';
-import type { Subject, Task, TextChart, TextTable } from '@/content/types';
+import type { GridFigure, Subject, Task, TextChart, TextTable } from '@/content/types';
 import type { CheckResult } from '@/engine/check';
 import type { SessionItem } from '@/engine/session';
 
@@ -39,6 +39,7 @@ export function TaskView({ item, answer, onChange, revealed, result, onSubmitEdi
       <Txt style={styles.prompt}>{task.prompt}</Txt>
       {task.table && <DataTable table={task.table} />}
       {task.chart && <BarChart chart={task.chart} subject={task.subject} />}
+      {task.grid && <GridDrawing grid={task.grid} subject={task.subject} revealed={revealed} />}
       {task.type === 'mc' ? (
         <McOptions options={item.options ?? task.options} task={task} answer={answer} onChange={onChange} revealed={revealed} />
       ) : (
@@ -310,6 +311,74 @@ function BarChart({ chart, subject }: { chart: TextChart; subject: Subject }) {
   );
 }
 
+/**
+ * A figure on a square grid, drawn with plain views positioned in percent of the grid, so it
+ * scales with the screen. After the answer is revealed, the cells the student had to add are
+ * shown in a pale colour with a dashed edge.
+ */
+function GridDrawing({ grid, subject, revealed }: { grid: GridFigure; subject: Subject; revealed?: boolean }) {
+  const c = useColors();
+  const p = useSubjectPalette(subject);
+  const pct = (v: number, of: number) => `${(v / of) * 100}%` as const;
+  const cell = ([x, y]: [number, number]) => ({ left: pct(x, grid.cols), top: pct(y, grid.rows), width: pct(1, grid.cols), height: pct(1, grid.rows) });
+  const label =
+    `Štvorcová sieť ${grid.cols} × ${grid.rows}, vyfarbených štvorčekov: ${grid.cells.length}` +
+    (grid.axis ? `, ${grid.axis.dir === 'v' ? 'zvislá' : 'vodorovná'} os o` : '') +
+    (grid.center ? ', stred súmernosti S' : '');
+  return (
+    <View
+      style={[styles.grid, { aspectRatio: grid.cols / grid.rows, borderColor: c.borderStrong, backgroundColor: c.surface }]}
+      accessibilityRole="image"
+      accessibilityLabel={label}>
+      {grid.cells.map((xy) => (
+        <View key={`c${xy}`} style={[styles.abs, cell(xy), { backgroundColor: p.main }]} />
+      ))}
+      {revealed &&
+        grid.solution?.map((xy) => (
+          <View key={`s${xy}`} style={[styles.abs, cell(xy), { backgroundColor: p.soft, borderColor: p.main, borderWidth: 2, borderStyle: 'dashed' }]} />
+        ))}
+      {Array.from({ length: grid.cols - 1 }, (_, i) => (
+        <View key={`v${i}`} style={[styles.abs, { left: pct(i + 1, grid.cols), top: 0, bottom: 0, width: StyleSheet.hairlineWidth, backgroundColor: c.borderStrong }]} />
+      ))}
+      {Array.from({ length: grid.rows - 1 }, (_, i) => (
+        <View key={`h${i}`} style={[styles.abs, { top: pct(i + 1, grid.rows), left: 0, right: 0, height: StyleSheet.hairlineWidth, backgroundColor: c.borderStrong }]} />
+      ))}
+      {grid.axis?.dir === 'v' && (
+        <>
+          <View style={[styles.abs, { left: pct(grid.axis.at, grid.cols), top: 0, bottom: 0, width: 3, marginLeft: -1.5, backgroundColor: c.danger }]} />
+          <Txt variant="small" style={[styles.abs, styles.gridLabel, { left: pct(grid.axis.at, grid.cols), top: 2, marginLeft: 4, color: c.danger }]}>
+            o
+          </Txt>
+        </>
+      )}
+      {grid.axis?.dir === 'h' && (
+        <>
+          <View style={[styles.abs, { top: pct(grid.axis.at, grid.rows), left: 0, right: 0, height: 3, marginTop: -1.5, backgroundColor: c.danger }]} />
+          <Txt variant="small" style={[styles.abs, styles.gridLabel, { top: pct(grid.axis.at, grid.rows), left: 4, marginTop: -22, color: c.danger }]}>
+            o
+          </Txt>
+        </>
+      )}
+      {grid.center && (
+        <>
+          <View
+            style={[
+              styles.abs,
+              styles.gridPoint,
+              { left: pct(grid.center[0], grid.cols), top: pct(grid.center[1], grid.rows), backgroundColor: c.danger, borderColor: c.surface },
+            ]}
+          />
+          <Txt
+            variant="small"
+            style={[styles.abs, styles.gridLabel, { left: pct(grid.center[0], grid.cols), top: pct(grid.center[1], grid.rows), marginLeft: 6, marginTop: 2, color: c.danger }]}>
+            S
+          </Txt>
+        </>
+      )}
+    </View>
+  );
+}
+
 /** Drama lines start with the speaker in capitals ("BABKA (vchádza): …"); stage directions are in parentheses. */
 const SPEAKER = /^([A-ZÁÄČĎÉÍĹĽŇÓÔŔŠŤÚÝŽ]{2,})(?=[ :(])/;
 
@@ -351,5 +420,9 @@ const styles = StyleSheet.create({
   barLabel: { width: 96, fontSize: 13 },
   barTrack: { flex: 1, height: 18 },
   bar: { height: '100%', borderRadius: 4 },
+  grid: { width: '100%', maxWidth: 360, alignSelf: 'center', borderWidth: 1, overflow: 'hidden' },
+  abs: { position: 'absolute' },
+  gridPoint: { width: 12, height: 12, borderRadius: 6, marginLeft: -6, marginTop: -6, borderWidth: 2 },
+  gridLabel: { fontWeight: '800', fontStyle: 'italic', fontSize: 16 },
   barValue: { minWidth: 30, textAlign: 'right', fontWeight: '700', fontVariant: ['tabular-nums'] },
 });

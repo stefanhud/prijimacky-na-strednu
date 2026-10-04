@@ -2237,3 +2237,136 @@ A) 5 cm · B) 7 cm · C) 25 cm · D) 1 cm
 **Správna odpoveď:** A) 5 cm  
 **Vysvetlenie:** Rozdiel x-ových súradníc je 4, rozdiel y-ových 3. To sú odvesny pravouhlého trojuholníka a vzdialenosť bodov je jeho prepona: √(4² + 3²) = √25 = 5, teda 5 cm.  
 **Typická chyba:** Vzdialenosť nie je súčet rozdielov (4 + 3 = 7). Body nespája lomená čiara, ale úsečka – použi Pytagorovu vetu.
+
+### Osová a stredová súmernosť · `sumernost`
+
+- **Parametre:** útvary v štvorcovej sieti: zvislá alebo vodorovná os na čiare siete, stred súmernosti v uzle siete; útvary 4 – 23 štvorčekov v štvorci 3 × 3 až 5 × 5; mnohouholníky zadané vrcholmi (štvorec, obdĺžnik, kosoštvorec, rovnobežník, lichobežníky, trojuholníky, pravidelný šesťuholník)
+- **Obmedzenia:** chýbajúce štvorčeky aj osi súmernosti počíta kód z nakresleného útvaru (zrkadlenie, otočenie o 180°); doplniť treba 2 – 9 štvorčekov a doplnený útvar je súvislý
+- **Nesprávne možnosti z typických chýb:** obraz v rovnakej vzdialenosti od osi zrátaný o jeden štvorček vedľa; stredová súmernosť zamenená s osovou; obdĺžnik so 4 osami (aj uhlopriečky); rovnobežník považovaný za osovo súmerný
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Koľko štvorčekov treba ešte vyfarbiť, aby bol útvar osovo súmerný podľa vyznačenej osi o? _(len otvorená)_
+2. Koľko štvorčekov treba ešte vyfarbiť, aby bol útvar stredovo súmerný podľa bodu S? _(len otvorená)_
+3. Koľko osí súmernosti má útvar vyfarbený v štvorcovej sieti? _(len uzavretá)_
+4. Ktoré tvrdenie o útvare v štvorcovej sieti platí? _(len uzavretá)_
+5. Koľko osí súmernosti má {shape}?
+6. Ktorý z týchto útvarov je stredovo súmerný? _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `sumernost:open:101`
+
+otvorená · Geometria a meranie – Osová a stredová súmernosť · náročnosť: stredná · stav: draft
+
+**Obrázok** (█ vyfarbené, ░ doplnené v riešení, │ ─ os o, S stred súmernosti – je v ľavom hornom rohu svojho políčka):
+
+```
+· · · · · · · ·
+· · · · █ · · ·
+· · · · █ █ · ·
+· · · █ █ █ · ·
+─────────────── o
+· · · ░ █ ░ · ·
+· · · · █ █ · ·
+· · · · █ · · ·
+· · · · · · · ·
+```
+
+Koľko štvorčekov treba ešte vyfarbiť, aby bol útvar osovo súmerný podľa vyznačenej osi o?
+
+**Správna odpoveď:** 2  
+**Vysvetlenie:** Obraz každého štvorčeka leží na opačnej strane osi o, v rovnakej vzdialenosti od nej. Treba doplniť 2 štvorčeky – v riešení sú vyznačené svetlejšie.  
+**Typická chyba:** Vzdialenosť od osi počítaj po štvorčekoch: štvorček tesne pri osi má obraz tesne pri osi na druhej strane.
+
+#### `sumernost:open:202`
+
+otvorená · Geometria a meranie – Osová a stredová súmernosť · náročnosť: stredná · stav: draft
+
+**Obrázok** (█ vyfarbené, ░ doplnené v riešení, │ ─ os o, S stred súmernosti – je v ľavom hornom rohu svojho políčka):
+
+```
+· · · · · · · ·
+· · · · · · · ·
+· · · █ █ · · ·
+· · █ █ █ · · ·
+─────────────── o
+· · ░ ░ ░ · · ·
+· · · ░ ░ · · ·
+· · · · · · · ·
+· · · · · · · ·
+```
+
+Koľko štvorčekov treba ešte vyfarbiť, aby bol útvar osovo súmerný podľa vyznačenej osi o?
+
+**Správna odpoveď:** 5  
+**Vysvetlenie:** Obraz každého štvorčeka leží na opačnej strane osi o, v rovnakej vzdialenosti od nej. Treba doplniť 5 štvorčekov – v riešení sú vyznačené svetlejšie.  
+**Typická chyba:** Vzdialenosť od osi počítaj po štvorčekoch: štvorček tesne pri osi má obraz tesne pri osi na druhej strane.
+
+#### `sumernost:open:303`
+
+otvorená · Geometria a meranie – Osová a stredová súmernosť · náročnosť: stredná · stav: draft
+
+Koľko osí súmernosti má rôznostranný trojuholník?
+
+**Správna odpoveď:** 0  
+**Vysvetlenie:** Útvar „rôznostranný trojuholník“ má 0 osí súmernosti.  
+**Typická chyba:** Uhlopriečky obdĺžnika a rovnobežníka nie sú osi súmernosti – preložením podľa nich sa útvar neprekryje.
+
+#### `sumernost:mc:404`
+
+uzavretá · Geometria a meranie – Osová a stredová súmernosť · náročnosť: stredná · stav: draft
+
+**Obrázok** (█ vyfarbené, ░ doplnené v riešení, │ ─ os o, S stred súmernosti – je v ľavom hornom rohu svojho políčka):
+
+```
+· · · · · ·
+· · · · · ·
+· █ █ · · ·
+· █ █ · · ·
+· · · · · ·
+· · · · · ·
+```
+
+Ktoré tvrdenie o útvare v štvorcovej sieti platí?
+
+A) Je osovo aj stredovo súmerný. · B) Nie je osovo ani stredovo súmerný. · C) Je stredovo súmerný, ale nie je osovo súmerný. · D) Je osovo súmerný, ale nie je stredovo súmerný.
+
+**Správna odpoveď:** A) Je osovo aj stredovo súmerný.  
+**Vysvetlenie:** Útvar má 4 osi súmernosti a je stredovo súmerný (po otočení o 180° sa kryje sám so sebou).  
+**Typická chyba:** Útvar je stredovo súmerný, ak sa po otočení o 180° okolo stredu kryje sám so sebou. Osovo súmerný je, ak sa kryje po preložení podľa priamky.
+
+#### `sumernost:mc:505`
+
+uzavretá · Geometria a meranie – Osová a stredová súmernosť · náročnosť: stredná · stav: draft
+
+**Obrázok** (█ vyfarbené, ░ doplnené v riešení, │ ─ os o, S stred súmernosti – je v ľavom hornom rohu svojho políčka):
+
+```
+· · · · · ·
+· █ · · █ ·
+· █ █ █ █ ·
+· █ █ █ █ ·
+· █ · · █ ·
+· · · · · ·
+```
+
+Koľko osí súmernosti má útvar vyfarbený v štvorcovej sieti?
+
+A) 2 · B) 4 · C) 0 · D) 1
+
+**Správna odpoveď:** A) 2  
+**Vysvetlenie:** Útvar má 2 osi súmernosti a je stredovo súmerný (po otočení o 180° sa kryje sám so sebou). Útvar v štvorcovej sieti môže mať os zvislú, vodorovnú alebo na uhlopriečke.  
+**Typická chyba:** Over každú os: ak útvar podľa nej preložíš, musí sa presne prekryť.
+
+#### `sumernost:mc:606`
+
+uzavretá · Geometria a meranie – Osová a stredová súmernosť · náročnosť: stredná · stav: draft
+
+Ktorý z týchto útvarov je stredovo súmerný?
+
+A) kosoštvorec, ktorý nie je štvorcom · B) rovnostranný trojuholník · C) rovnoramenný trojuholník, ktorý nie je rovnostranný · D) pravouhlý lichobežník
+
+**Správna odpoveď:** A) kosoštvorec, ktorý nie je štvorcom  
+**Vysvetlenie:** Útvar „kosoštvorec, ktorý nie je štvorcom“ sa po otočení o 180° okolo stredu kryje sám so sebou. Stredovo súmerné sú štvorec, obdĺžnik, kosoštvorec, rovnobežník a pravidelný šesťuholník; trojuholník ani lichobežník nie.  
+**Typická chyba:** Rovnobežník nemá os súmernosti, ale stredovo súmerný je – stredom je priesečník uhlopriečok.

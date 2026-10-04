@@ -20,7 +20,7 @@ export const VYBRANE_SLOVA: IySentence[] = [
   { text: 'Na lúke sa pásol veľký b[ý]k.', why: 'Býk je vybrané slovo po b.' },
   { text: 'Chcel by som b[y]ť lekárom.', why: 'Byť (existovať, jestvovať) je vybrané slovo po b.' },
   { text: 'Nesmieš b[i]ť mladšieho brata.', why: 'Biť (udierať) nie je vybrané slovo, píšeme i. Vybrané slovo je byť (existovať).' },
-  { text: 'Náš nový b[y]t je na treťom poschodí.', why: 'Byt je príbuzné slovo s vybraným slovom byť (bývať).' },
+  { text: 'Náš nový b[y]t je na treťom poschodí.', why: 'Byt patrí medzi vybrané slová po b (príbuzné slová: bývať, obyvateľ).' },
   { text: 'Starý otec zbiera liečivé b[y]liny.', why: 'Bylina je vybrané slovo po b.' },
   { text: 'Peter je b[y]strý chlapec.', why: 'Bystrý je vybrané slovo po b.' },
   { text: 'V obývačke máme nový náb[y]tok.', why: 'Nábytok je vybrané slovo po b.' },
@@ -63,7 +63,7 @@ export const VYBRANE_SLOVA: IySentence[] = [
   { text: 'Ako sa naz[ý]va tvoj pes?', why: 'Nazývať sa je vybrané slovo po z.' },
   { text: 'Z[i]ma bola tento rok mierna.', why: 'Zima nie je vybrané slovo, píšeme i.' },
   // po l
-  { text: 'V zime chodíme na l[y]že.', why: 'Lyže je vybrané slovo po l.' },
+  { text: 'V zime chodíme na l[y]že.', why: 'Lyže (lyža) patria medzi vybrané slová po l.' },
   { text: 'Polievku jem l[y]žicou.', why: 'Lyžica sa píše s y, patrí k vybraným slovám po l.' },
   { text: 'V lete sme sa kúpali v pl[y]tkej vode.', why: 'Plytký je vybrané slovo po l.' },
   { text: 'Starý ml[y]n stojí pri potoku.', why: 'Mlyn je vybrané slovo po l.' },
@@ -140,11 +140,11 @@ export interface ProperName {
 }
 
 const RULE_MESTO = 'V názvoch miest a obcí píšeme veľké písmeno v každom slove okrem predložiek.';
-const RULE_POHORIE = 'Tatry a Karpaty sú vlastné mená, preto ich píšeme s veľkým písmenom; veľké písmeno má aj prvé slovo názvu.';
+const RULE_POHORIE = 'V názvoch pohorí píšeme veľké písmeno na začiatku názvu aj vo vlastnom mene v ňom: Vysoké Tatry, Malé Karpaty.';
 const RULE_VODA = 'V názvoch oceánov a morí píšeme veľké písmeno len v prvom slove, slovo oceán alebo more píšeme malým.';
-const RULE_STAT = 'V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; slová republika, štáty, kráľovstvo píšeme malým.';
-const RULE_INSTITUCIA = 'V názvoch inštitúcií a organizácií píšeme veľké písmeno len v prvom slove.';
-const RULE_UDALOST = 'V názvoch historických udalostí píšeme veľké písmeno v prvom slove.';
+const RULE_STAT = 'V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; všeobecné slová ako republika či štáty sú v týchto názvoch s malým písmenom.';
+const RULE_INSTITUCIA = 'V názvoch inštitúcií a organizácií píšeme veľké písmeno spravidla len v prvom slove; vlastné mená vo vnútri názvu si veľké písmeno ponechávajú.';
+const RULE_UDALOST = 'V názvoch povstaní a revolúcií píšeme veľké písmeno v prvom slove.';
 const RULE_STAVBA = 'V názvoch hradov a zámkov píšeme veľké písmeno len v prvom slove; slovo hrad alebo zámok píšeme malým.';
 const RULE_ULICA = 'V názvoch ulíc a námestí píšeme veľké písmeno v prvom slove.';
 const RULE_SVIATOK = 'Názvy sviatkov píšeme s veľkým písmenom na začiatku.';
@@ -314,7 +314,7 @@ export const VETY: AnnotatedSentence[] = [
   },
   {
     text: 'Babka nám večer rozprávala starú rozprávku.',
-    words: [['Babka', 'pm'], ['nám', 'zam'], ['večer', null], ['rozprávala', 'slov'], ['starú', 'prid'], ['rozprávku', 'pm']],
+    words: [['Babka', 'pm'], ['nám', 'zam'], ['večer', 'prisl'], ['rozprávala', 'slov'], ['starú', 'prid'], ['rozprávku', 'pm']],
     podmet: 'Babka',
     prisudok: 'rozprávala',
   },
@@ -435,7 +435,7 @@ export type NoCommaRule = 'a-clen' | 'a-vety' | 'porovnanie' | 'podmet' | 'priam
 export const NO_COMMA_RULES: Record<NoCommaRule, string> = {
   'a-clen': 'Pred spojkou a medzi členmi viacnásobného vetného člena čiarku nepíšeme.',
   'a-vety': 'Pred spojkou a medzi vetami, ktoré sa k sebe len pridávajú, čiarku nepíšeme.',
-  porovnanie: 'Pred ako a než pri porovnávaní čiarku nepíšeme, ak za nimi nenasleduje celá veta so slovesom.',
+  porovnanie: 'Pri jednoduchom porovnaní pred ako a než čiarku nepíšeme (vyšší ako ja, rýchlejší než autobus).',
   podmet: 'Podmet od prísudku čiarkou neoddeľujeme, ani keď je dlhý.',
   'priama-rec-znak': 'Ak sa priama reč končí otáznikom alebo výkričníkom, čiarku za ňu nepíšeme.',
 };
@@ -699,8 +699,8 @@ export type Tense = 'pritomny' | 'minuly' | 'buduci';
 
 /**
  * A verb form in a sentence. `form` is written exactly as in the sentence (with the auxiliary
- * som/sme/by/budem). `tense` only for the oznamovací spôsob. `infinitive`: the neurčitok;
- * `alsoInfinitive`: other answers that count (e.g. without „sa“).
+ * som/sme/by/budem). `tense` only for the oznamovací spôsob. `infinitive`: the neurčitok, the only accepted answer
+ * (with „sa“ for reflexive verbs, with „ne-“ for a negated form).
  * Every verb in the sentence has the same spôsob (the "which sentence" task relies on it).
  */
 export interface VerbForm {
@@ -711,14 +711,13 @@ export interface VerbForm {
   mood: Mood;
   tense?: Tense;
   infinitive: string;
-  alsoInfinitive?: string[];
 }
 
 export const SLOVESA: VerbForm[] = [
   { sentence: 'Každý večer čítam knihu.', form: 'čítam', person: 1, number: 'j', mood: 'ozn', tense: 'pritomny', infinitive: 'čítať' },
   { sentence: 'Sestra pekne spieva.', form: 'spieva', person: 3, number: 'j', mood: 'ozn', tense: 'pritomny', infinitive: 'spievať' },
   { sentence: 'Na ihrisku hráme futbal.', form: 'hráme', person: 1, number: 'm', mood: 'ozn', tense: 'pritomny', infinitive: 'hrať' },
-  { sentence: 'Prečo sa smejete?', form: 'smejete', person: 2, number: 'm', mood: 'ozn', tense: 'pritomny', infinitive: 'smiať sa', alsoInfinitive: ['smiať'] },
+  { sentence: 'Prečo sa smejete?', form: 'smejete', person: 2, number: 'm', mood: 'ozn', tense: 'pritomny', infinitive: 'smiať sa' },
   { sentence: 'Vtáky na jeseň odlietajú na juh.', form: 'odlietajú', person: 3, number: 'm', mood: 'ozn', tense: 'pritomny', infinitive: 'odlietať' },
   { sentence: 'Ty vždy všetko vieš.', form: 'vieš', person: 2, number: 'j', mood: 'ozn', tense: 'pritomny', infinitive: 'vedieť' },
   { sentence: 'Mačka pije mlieko.', form: 'pije', person: 3, number: 'j', mood: 'ozn', tense: 'pritomny', infinitive: 'piť' },
@@ -735,11 +734,11 @@ export const SLOVESA: VerbForm[] = [
   { sentence: 'Budúci týždeň pôjdete na výlet.', form: 'pôjdete', person: 2, number: 'm', mood: 'ozn', tense: 'buduci', infinitive: 'ísť' },
   { sentence: 'Lekár bude ordinovať až poobede.', form: 'bude ordinovať', person: 3, number: 'j', mood: 'ozn', tense: 'buduci', infinitive: 'ordinovať' },
   { sentence: 'V máji budú kvitnúť gaštany.', form: 'budú kvitnúť', person: 3, number: 'm', mood: 'ozn', tense: 'buduci', infinitive: 'kvitnúť' },
-  { sentence: 'Budeš sa učiť aj cez víkend?', form: 'Budeš sa učiť', person: 2, number: 'j', mood: 'ozn', tense: 'buduci', infinitive: 'učiť sa', alsoInfinitive: ['učiť'] },
+  { sentence: 'Budeš sa učiť aj cez víkend?', form: 'Budeš sa učiť', person: 2, number: 'j', mood: 'ozn', tense: 'buduci', infinitive: 'učiť sa' },
   { sentence: 'Zatvor dvere.', form: 'Zatvor', person: 2, number: 'j', mood: 'rozk', infinitive: 'zatvoriť' },
   { sentence: 'Napíšme babke pohľadnicu.', form: 'Napíšme', person: 1, number: 'm', mood: 'rozk', infinitive: 'napísať' },
   { sentence: 'Deti, umyte si ruky.', form: 'umyte', person: 2, number: 'm', mood: 'rozk', infinitive: 'umyť' },
-  { sentence: 'Nezabudni si dáždnik.', form: 'Nezabudni', person: 2, number: 'j', mood: 'rozk', infinitive: 'nezabudnúť', alsoInfinitive: ['zabudnúť'] },
+  { sentence: 'Nezabudni si dáždnik.', form: 'Nezabudni', person: 2, number: 'j', mood: 'rozk', infinitive: 'nezabudnúť' },
   { sentence: 'Čítajte pozorne zadanie.', form: 'Čítajte', person: 2, number: 'm', mood: 'rozk', infinitive: 'čítať' },
   { sentence: 'Počkajme na Petra pri bráne.', form: 'Počkajme', person: 1, number: 'm', mood: 'rozk', infinitive: 'počkať' },
   { sentence: 'Keby som mal čas, išiel by som s vami.', form: 'išiel by som', person: 1, number: 'j', mood: 'podm', infinitive: 'ísť' },
@@ -929,4 +928,262 @@ export const DRUHY_VIET: SentenceType[] = [
   { text: 'Mama povedala, že ak bude pršať, výlet zrušíme.', clauses: ['Mama povedala', 'že výlet zrušíme', 'ak bude pršať'] },
   { text: 'Brat čítal, sestra kreslila a ja som písal úlohu.', clauses: ['Brat čítal', 'sestra kreslila', 'a ja som písal úlohu'] },
   { text: 'Viem, kto to urobil, ale nikomu to nepoviem.', clauses: ['Viem', 'kto to urobil', 'ale nikomu to nepoviem'] },
+];
+
+// ── podstatné mená: rod, číslo, pád, vzor ───────────────────────────────────
+
+export type Gender = 'm-ziv' | 'm-neziv' | 'z' | 's';
+export type Case = 'N' | 'G' | 'D' | 'A' | 'L' | 'I';
+export type NounPattern =
+  | 'chlap' | 'hrdina' | 'dub' | 'stroj'
+  | 'žena' | 'ulica' | 'dlaň' | 'kosť'
+  | 'mesto' | 'srdce' | 'vysvedčenie' | 'dievča';
+
+export const GENDERS: Record<Gender, string> = {
+  'm-ziv': 'mužský rod, životné',
+  'm-neziv': 'mužský rod, neživotné',
+  z: 'ženský rod',
+  s: 'stredný rod',
+};
+
+export const CASES: Record<Case, { name: string; number: number; question: string }> = {
+  N: { name: 'nominatív', number: 1, question: 'kto? čo?' },
+  G: { name: 'genitív', number: 2, question: '(bez) koho? čoho?' },
+  D: { name: 'datív', number: 3, question: '(ku) komu? čomu?' },
+  A: { name: 'akuzatív', number: 4, question: '(vidím) koho? čo?' },
+  L: { name: 'lokál', number: 5, question: '(o) kom? (o) čom?' },
+  I: { name: 'inštrumentál', number: 6, question: '(s) kým? (s) čím?' },
+};
+
+/** The patterns of each gender (wrong options come from the same gender first). */
+export const PATTERNS_BY_GENDER: Record<'m' | 'z' | 's', NounPattern[]> = {
+  m: ['chlap', 'hrdina', 'dub', 'stroj'],
+  z: ['žena', 'ulica', 'dlaň', 'kosť'],
+  s: ['mesto', 'srdce', 'vysvedčenie', 'dievča'],
+};
+
+/**
+ * A noun in a sentence (it occurs there exactly once). `lemma`: nominatív jednotného čísla;
+ * `ask`: the case question asked from the sentence, written out by hand.
+ */
+export interface NounInSentence {
+  sentence: string;
+  word: string;
+  lemma: string;
+  gender: Gender;
+  number: 'j' | 'm';
+  case: Case;
+  pattern: NounPattern;
+  ask: string;
+}
+
+export const PODSTATNE_MENA: NounInSentence[] = [
+  { sentence: 'Na stole leží nová kniha.', word: 'kniha', lemma: 'kniha', gender: 'z', number: 'j', case: 'N', pattern: 'žena', ask: 'Kto? Čo leží na stole? – kniha' },
+  { sentence: 'V parku som videl veľkého psa.', word: 'psa', lemma: 'pes', gender: 'm-ziv', number: 'j', case: 'A', pattern: 'chlap', ask: 'Koho? Čo som videl? – psa' },
+  { sentence: 'Bez kamaráta by som to nezvládol.', word: 'kamaráta', lemma: 'kamarát', gender: 'm-ziv', number: 'j', case: 'G', pattern: 'chlap', ask: 'Bez koho? Bez čoho? – bez kamaráta' },
+  { sentence: 'Daroval som sestre knihu.', word: 'sestre', lemma: 'sestra', gender: 'z', number: 'j', case: 'D', pattern: 'žena', ask: 'Komu? Čomu som daroval knihu? – sestre' },
+  { sentence: 'Celý večer sme sa rozprávali o výlete.', word: 'výlete', lemma: 'výlet', gender: 'm-neziv', number: 'j', case: 'L', pattern: 'dub', ask: 'O kom? O čom sme sa rozprávali? – o výlete' },
+  { sentence: 'Do školy chodím s bratom.', word: 'bratom', lemma: 'brat', gender: 'm-ziv', number: 'j', case: 'I', pattern: 'chlap', ask: 'S kým? S čím chodím? – s bratom' },
+  { sentence: 'Pri ceste rastú vysoké stromy.', word: 'stromy', lemma: 'strom', gender: 'm-neziv', number: 'm', case: 'N', pattern: 'dub', ask: 'Kto? Čo rastie pri ceste? – stromy' },
+  { sentence: 'Učiteľka pochválila všetkých žiakov.', word: 'žiakov', lemma: 'žiak', gender: 'm-ziv', number: 'm', case: 'A', pattern: 'chlap', ask: 'Koho? Čo pochválila? – žiakov' },
+  { sentence: 'Deti sa hrali na ulici.', word: 'ulici', lemma: 'ulica', gender: 'z', number: 'j', case: 'L', pattern: 'ulica', ask: 'Na kom? Na čom sa hrali? – na ulici' },
+  { sentence: 'Otec opravil starý stroj.', word: 'stroj', lemma: 'stroj', gender: 'm-neziv', number: 'j', case: 'A', pattern: 'stroj', ask: 'Koho? Čo opravil? – stroj' },
+  { sentence: 'V meste otvorili nové kino.', word: 'meste', lemma: 'mesto', gender: 's', number: 'j', case: 'L', pattern: 'mesto', ask: 'V kom? V čom otvorili kino? – v meste' },
+  { sentence: 'Brat mal radosť z vysvedčenia.', word: 'vysvedčenia', lemma: 'vysvedčenie', gender: 's', number: 'j', case: 'G', pattern: 'vysvedčenie', ask: 'Z koho? Z čoho mal radosť? – z vysvedčenia' },
+  { sentence: 'Dievča sedelo na lavičke.', word: 'Dievča', lemma: 'dievča', gender: 's', number: 'j', case: 'N', pattern: 'dievča', ask: 'Kto? Čo sedelo na lavičke? – dievča' },
+  { sentence: 'V zime nosím teplé rukavice.', word: 'rukavice', lemma: 'rukavica', gender: 'z', number: 'm', case: 'A', pattern: 'ulica', ask: 'Koho? Čo nosím? – rukavice' },
+  { sentence: 'Hrdina zachránil celé mesto.', word: 'Hrdina', lemma: 'hrdina', gender: 'm-ziv', number: 'j', case: 'N', pattern: 'hrdina', ask: 'Kto? Čo zachránil mesto? – hrdina' },
+  { sentence: 'Rozprávka bola o statočnom rytierovi.', word: 'rytierovi', lemma: 'rytier', gender: 'm-ziv', number: 'j', case: 'L', pattern: 'chlap', ask: 'O kom? O čom bola rozprávka? – o rytierovi' },
+  { sentence: 'Babka priniesla košík jahôd.', word: 'jahôd', lemma: 'jahoda', gender: 'z', number: 'm', case: 'G', pattern: 'žena', ask: 'Košík koho? Čoho? – jahôd' },
+  { sentence: 'Pes zahrabal kosť do zeme.', word: 'kosť', lemma: 'kosť', gender: 'z', number: 'j', case: 'A', pattern: 'kosť', ask: 'Koho? Čo zahrabal? – kosť' },
+  { sentence: 'Na dlani mal malú ranu.', word: 'dlani', lemma: 'dlaň', gender: 'z', number: 'j', case: 'L', pattern: 'dlaň', ask: 'Na kom? Na čom mal ranu? – na dlani' },
+  { sentence: 'Súťaž vyhral tím s najlepším hráčom.', word: 'hráčom', lemma: 'hráč', gender: 'm-ziv', number: 'j', case: 'I', pattern: 'chlap', ask: 'S kým? S čím? – s hráčom' },
+  { sentence: 'Za domom máme malú záhradu.', word: 'domom', lemma: 'dom', gender: 'm-neziv', number: 'j', case: 'I', pattern: 'dub', ask: 'Za kým? Za čím máme záhradu? – za domom' },
+  { sentence: 'Na poli pracovali traktory.', word: 'poli', lemma: 'pole', gender: 's', number: 'j', case: 'L', pattern: 'srdce', ask: 'Na kom? Na čom pracovali traktory? – na poli' },
+  { sentence: 'Na brehu jazera sedeli rybári.', word: 'jazera', lemma: 'jazero', gender: 's', number: 'j', case: 'G', pattern: 'mesto', ask: 'Breh koho? Čoho? – jazera' },
+  { sentence: 'Po daždi sa na oblohe objavila dúha.', word: 'daždi', lemma: 'dážď', gender: 'm-neziv', number: 'j', case: 'L', pattern: 'stroj', ask: 'Po kom? Po čom sa objavila dúha? – po daždi' },
+  { sentence: 'Hrdinovia z rozprávky nakoniec zvíťazili.', word: 'Hrdinovia', lemma: 'hrdina', gender: 'm-ziv', number: 'm', case: 'N', pattern: 'hrdina', ask: 'Kto? Čo zvíťazilo? – hrdinovia' },
+  { sentence: 'Učiteľ rozdal žiakom testy.', word: 'žiakom', lemma: 'žiak', gender: 'm-ziv', number: 'm', case: 'D', pattern: 'chlap', ask: 'Komu? Čomu rozdal testy? – žiakom' },
+  { sentence: 'Na námestí stojí stará socha.', word: 'námestí', lemma: 'námestie', gender: 's', number: 'j', case: 'L', pattern: 'vysvedčenie', ask: 'Na kom? Na čom stojí socha? – na námestí' },
+  { sentence: 'Z okna bolo vidieť hory.', word: 'okna', lemma: 'okno', gender: 's', number: 'j', case: 'G', pattern: 'mesto', ask: 'Z koho? Z čoho bolo vidieť hory? – z okna' },
+  { sentence: 'Mama má dobré srdce.', word: 'srdce', lemma: 'srdce', gender: 's', number: 'j', case: 'A', pattern: 'srdce', ask: 'Koho? Čo má mama? – srdce' },
+  { sentence: 'Mačiatko sa hralo s klbkom vlny.', word: 'Mačiatko', lemma: 'mačiatko', gender: 's', number: 'j', case: 'N', pattern: 'dievča', ask: 'Kto? Čo sa hralo? – mačiatko' },
+  { sentence: 'Pomohol som babke s taškami.', word: 'taškami', lemma: 'taška', gender: 'z', number: 'm', case: 'I', pattern: 'žena', ask: 'S kým? S čím som pomohol? – s taškami' },
+  { sentence: 'Do vázy dala mama ruže.', word: 'ruže', lemma: 'ruža', gender: 'z', number: 'm', case: 'A', pattern: 'ulica', ask: 'Koho? Čo dala mama do vázy? – ruže' },
+  { sentence: 'Chlapci kopali na ihrisku loptu.', word: 'Chlapci', lemma: 'chlapec', gender: 'm-ziv', number: 'm', case: 'N', pattern: 'chlap', ask: 'Kto? Čo kopalo loptu? – chlapci' },
+  { sentence: 'Kľúč od garáže sa stratil.', word: 'garáže', lemma: 'garáž', gender: 'z', number: 'j', case: 'G', pattern: 'dlaň', ask: 'Kľúč od koho? Od čoho? – od garáže' },
+  { sentence: 'Na vysokých stromoch hniezdia vtáky.', word: 'stromoch', lemma: 'strom', gender: 'm-neziv', number: 'm', case: 'L', pattern: 'dub', ask: 'Na kom? Na čom hniezdia vtáky? – na stromoch' },
+];
+
+// ── prídavné mená: druh, vzor, stupeň ───────────────────────────────────────
+
+export type AdjKind = 'akostne' | 'vztahove' | 'privlastnovacie';
+export type AdjPattern = 'pekný' | 'cudzí' | 'páví' | 'otcov' | 'matkin';
+
+export const ADJ_KINDS: Record<AdjKind, { label: string; why: string }> = {
+  akostne: { label: 'akostné', why: 'Akostné prídavné mená vyjadrujú vlastnosť (aký?) a dajú sa stupňovať: vysoký – vyšší – najvyšší.' },
+  vztahove: { label: 'vzťahové', why: 'Vzťahové prídavné mená vyjadrujú vzťah k niečomu – z čoho vec je, kedy alebo kde je, k čomu patrí (drevený, letný, vtáčí). Nestupňujú sa.' },
+  privlastnovacie: { label: 'privlastňovacie', why: 'Privlastňovacie prídavné mená vyjadrujú, komu niečo patrí (čí?): otcov, mamin, Petrova.' },
+};
+
+export const ADJ_PATTERNS: Record<AdjPattern, string> = {
+  pekný: 'Podľa vzoru pekný sa skloňujú prídavné mená s tvrdým zakončením -ý (vysoký, drevený).',
+  cudzí: 'Podľa vzoru cudzí sa skloňujú prídavné mená s mäkkým zakončením -í – aj 2. a 3. stupeň (vyšší, najlepší).',
+  páví: 'Podľa vzoru páví sa skloňujú prídavné mená utvorené od názvov zvierat (vtáčí, psí, medvedí).',
+  otcov: 'Podľa vzoru otcov sa skloňujú privlastňovacie prídavné mená od mien mužov na -ov (otcov, Petrov, dedkov).',
+  matkin: 'Podľa vzoru matkin sa skloňujú privlastňovacie prídavné mená od mien žien na -in (mamin, sestrin, Zuzkin).',
+};
+
+/**
+ * An adjective in a sentence (it occurs there exactly once). `degree` only for akostné.
+ * The sentences of akostné adjectives contain no other adjective (the "which sentence" task relies on it).
+ */
+export interface AdjInSentence {
+  sentence: string;
+  word: string;
+  kind: AdjKind;
+  pattern: AdjPattern;
+  degree?: 1 | 2 | 3;
+  /** Made from a proper name, so it keeps its capital letter (Petrova, Zuzkina). */
+  fromName?: boolean;
+}
+
+export const PRIDAVNE_MENA: AdjInSentence[] = [
+  { sentence: 'Na dvore stál vysoký strom.', word: 'vysoký', kind: 'akostne', pattern: 'pekný', degree: 1 },
+  { sentence: 'Na tabuli bola ťažká úloha.', word: 'ťažká', kind: 'akostne', pattern: 'pekný', degree: 1 },
+  { sentence: 'Mám rád teplý čaj.', word: 'teplý', kind: 'akostne', pattern: 'pekný', degree: 1 },
+  { sentence: 'Sestra nosí čierne topánky.', word: 'čierne', kind: 'akostne', pattern: 'pekný', degree: 1 },
+  { sentence: 'Brat je vyšší ako ja.', word: 'vyšší', kind: 'akostne', pattern: 'cudzí', degree: 2 },
+  { sentence: 'Táto úloha je ťažšia.', word: 'ťažšia', kind: 'akostne', pattern: 'cudzí', degree: 2 },
+  { sentence: 'V zime sú dni kratšie.', word: 'kratšie', kind: 'akostne', pattern: 'cudzí', degree: 2 },
+  { sentence: 'Kúpili sme si rýchlejší počítač.', word: 'rýchlejší', kind: 'akostne', pattern: 'cudzí', degree: 2 },
+  { sentence: 'Je to najkrajší deň v roku.', word: 'najkrajší', kind: 'akostne', pattern: 'cudzí', degree: 3 },
+  { sentence: 'Lucia je najlepšia žiačka v triede.', word: 'najlepšia', kind: 'akostne', pattern: 'cudzí', degree: 3 },
+  { sentence: 'Najstarší strom v parku má dvesto rokov.', word: 'Najstarší', kind: 'akostne', pattern: 'cudzí', degree: 3 },
+  { sentence: 'Babka mi uplietla vlnený sveter.', word: 'vlnený', kind: 'vztahove', pattern: 'pekný' },
+  { sentence: 'V kuchyni máme drevený stôl.', word: 'drevený', kind: 'vztahove', pattern: 'pekný' },
+  { sentence: 'Cez letné prázdniny pôjdeme k moru.', word: 'letné', kind: 'vztahove', pattern: 'pekný' },
+  { sentence: 'Z kuchyne voňal jablkový koláč.', word: 'jablkový', kind: 'vztahove', pattern: 'pekný' },
+  { sentence: 'Kráľ mal na hlave zlatú korunu.', word: 'zlatú', kind: 'vztahove', pattern: 'pekný' },
+  { sentence: 'Z lesa sa ozýval vtáčí spev.', word: 'vtáčí', kind: 'vztahove', pattern: 'páví' },
+  { sentence: 'Na plote visel psí obojok.', word: 'psí', kind: 'vztahove', pattern: 'páví' },
+  { sentence: 'Medvedí brloh bol skrytý v lese.', word: 'Medvedí', kind: 'vztahove', pattern: 'páví' },
+  { sentence: 'Otcov bicykel stojí v garáži.', word: 'Otcov', kind: 'privlastnovacie', pattern: 'otcov' },
+  { sentence: 'Petrova sestra chodí do škôlky.', word: 'Petrova', kind: 'privlastnovacie', pattern: 'otcov', fromName: true },
+  { sentence: 'Dedkova záhrada je plná kvetov.', word: 'Dedkova', kind: 'privlastnovacie', pattern: 'otcov' },
+  { sentence: 'Mamina kabelka je na stoličke.', word: 'Mamina', kind: 'privlastnovacie', pattern: 'matkin' },
+  { sentence: 'Na vešiaku visí Zuzkina čiapka.', word: 'Zuzkina', kind: 'privlastnovacie', pattern: 'matkin', fromName: true },
+  { sentence: 'Sestrin zošit som našiel pod lavicou.', word: 'Sestrin', kind: 'privlastnovacie', pattern: 'matkin' },
+];
+
+/** Comparison, all forms written out. `wrong`: a typical wrong 2nd degree (never a real word). */
+export interface Comparison {
+  base: string;
+  comparative: string;
+  superlative: string;
+  wrong: string;
+}
+
+export const STUPNOVANIE: Comparison[] = [
+  { base: 'dobrý', comparative: 'lepší', superlative: 'najlepší', wrong: 'dobrejší' },
+  { base: 'zlý', comparative: 'horší', superlative: 'najhorší', wrong: 'zlejší' },
+  { base: 'veľký', comparative: 'väčší', superlative: 'najväčší', wrong: 'veľkejší' },
+  { base: 'malý', comparative: 'menší', superlative: 'najmenší', wrong: 'malejší' },
+  { base: 'vysoký', comparative: 'vyšší', superlative: 'najvyšší', wrong: 'vysokejší' },
+  { base: 'ťažký', comparative: 'ťažší', superlative: 'najťažší', wrong: 'ťažkejší' },
+  { base: 'krátky', comparative: 'kratší', superlative: 'najkratší', wrong: 'krátkejší' },
+  { base: 'rýchly', comparative: 'rýchlejší', superlative: 'najrýchlejší', wrong: 'rýchlší' },
+  { base: 'múdry', comparative: 'múdrejší', superlative: 'najmúdrejší', wrong: 'múdrší' },
+  { base: 'starý', comparative: 'starší', superlative: 'najstarší', wrong: 'starejší' },
+  { base: 'mladý', comparative: 'mladší', superlative: 'najmladší', wrong: 'mladejší' },
+  { base: 'dlhý', comparative: 'dlhší', superlative: 'najdlhší', wrong: 'dlhejší' },
+  { base: 'široký', comparative: 'širší', superlative: 'najširší', wrong: 'širokejší' },
+  { base: 'hlboký', comparative: 'hlbší', superlative: 'najhlbší', wrong: 'hlbokejší' },
+  { base: 'teplý', comparative: 'teplejší', superlative: 'najteplejší', wrong: 'teplší' },
+];
+
+// ── vetné členy: predmet, príslovkové určenie, prívlastok ───────────────────
+
+export type SentencePart = 'podmet' | 'prisudok' | 'predmet' | 'pu' | 'privlastok';
+export type AdverbialKind = 'miesta' | 'casu' | 'sposobu' | 'priciny';
+export type AttributeKind = 'zhodny' | 'nezhodny';
+
+export const SENTENCE_PARTS: Record<SentencePart, { label: string; why: string }> = {
+  podmet: { label: 'podmet', why: 'Podmet odpovedá na otázku kto? čo? a s prísudkom tvorí základ vety.' },
+  prisudok: { label: 'prísudok', why: 'Prísudok vyjadruje, čo podmet robí alebo aký je.' },
+  predmet: { label: 'predmet', why: 'Predmet dopĺňa sloveso a odpovedá na pádové otázky (koho? čo? komu? s kým? na čo?…).' },
+  pu: { label: 'príslovkové určenie', why: 'Príslovkové určenie vyjadruje okolnosti deja: miesto, čas, spôsob alebo príčinu (kde? kedy? ako? prečo?).' },
+  privlastok: { label: 'prívlastok', why: 'Prívlastok bližšie určuje podstatné meno (aký? ktorý? čí?).' },
+};
+
+export const ADVERBIALS: Record<AdverbialKind, { label: string; short: string; questions: string }> = {
+  miesta: { label: 'príslovkové určenie miesta', short: 'miesta', questions: 'kde? kam? odkiaľ? kade?' },
+  casu: { label: 'príslovkové určenie času', short: 'času', questions: 'kedy? odkedy? dokedy? ako dlho?' },
+  sposobu: { label: 'príslovkové určenie spôsobu', short: 'spôsobu', questions: 'ako? akým spôsobom?' },
+  priciny: { label: 'príslovkové určenie príčiny', short: 'príčiny', questions: 'prečo? z akej príčiny?' },
+};
+
+export const ATTRIBUTES: Record<AttributeKind, { label: string; short: string; why: string }> = {
+  zhodny: { label: 'zhodný prívlastok', short: 'zhodný', why: 'Zhodný prívlastok sa s podstatným menom zhoduje v rode, čísle a páde (ťažkú úlohu, nášho suseda).' },
+  nezhodny: { label: 'nezhodný prívlastok', short: 'nezhodný', why: 'Nezhodný prívlastok sa s podstatným menom nezhoduje – je to iné podstatné meno, často s predložkou (pohár mlieka, kniha o zvieratách).' },
+};
+
+/** A marked part of a sentence (it occurs there exactly once) with its vetný člen; `ask`: the question, written out. */
+export interface PartInSentence {
+  sentence: string;
+  part: string;
+  member: SentencePart;
+  adverbial?: AdverbialKind;
+  attribute?: AttributeKind;
+  ask: string;
+}
+
+export const VETNE_CLENY: PartInSentence[] = [
+  { sentence: 'Ráno sme v parku stretli nášho suseda.', part: 'Ráno', member: 'pu', adverbial: 'casu', ask: 'Kedy sme stretli suseda? – ráno' },
+  { sentence: 'Ráno sme v parku stretli nášho suseda.', part: 'v parku', member: 'pu', adverbial: 'miesta', ask: 'Kde sme stretli suseda? – v parku' },
+  { sentence: 'Ráno sme v parku stretli nášho suseda.', part: 'suseda', member: 'predmet', ask: 'Koho? Čo sme stretli? – suseda' },
+  { sentence: 'Ráno sme v parku stretli nášho suseda.', part: 'nášho', member: 'privlastok', attribute: 'zhodny', ask: 'Ktorého suseda? – nášho' },
+  { sentence: 'Starý otec rozprával zaujímavý príbeh.', part: 'zaujímavý', member: 'privlastok', attribute: 'zhodny', ask: 'Aký príbeh? – zaujímavý' },
+  { sentence: 'Starý otec rozprával zaujímavý príbeh.', part: 'príbeh', member: 'predmet', ask: 'Koho? Čo rozprával? – príbeh' },
+  { sentence: 'Starý otec rozprával zaujímavý príbeh.', part: 'rozprával', member: 'prisudok', ask: 'Čo robil starý otec? – rozprával' },
+  { sentence: 'Pre chorobu nemohol ísť do školy.', part: 'Pre chorobu', member: 'pu', adverbial: 'priciny', ask: 'Prečo nemohol ísť do školy? – pre chorobu' },
+  { sentence: 'Pre chorobu nemohol ísť do školy.', part: 'do školy', member: 'pu', adverbial: 'miesta', ask: 'Kam nemohol ísť? – do školy' },
+  { sentence: 'Mama pomaly čítala list.', part: 'pomaly', member: 'pu', adverbial: 'sposobu', ask: 'Ako čítala? – pomaly' },
+  { sentence: 'Mama pomaly čítala list.', part: 'list', member: 'predmet', ask: 'Koho? Čo čítala? – list' },
+  { sentence: 'Mama pomaly čítala list.', part: 'Mama', member: 'podmet', ask: 'Kto? Čo čítal list? – mama' },
+  { sentence: 'Kniha o zvieratách sa mi veľmi páčila.', part: 'o zvieratách', member: 'privlastok', attribute: 'nezhodny', ask: 'Aká kniha? – kniha o zvieratách' },
+  { sentence: 'Kniha o zvieratách sa mi veľmi páčila.', part: 'Kniha', member: 'podmet', ask: 'Kto? Čo sa mi páčilo? – kniha' },
+  { sentence: 'Peter dal kamarátovi darček.', part: 'kamarátovi', member: 'predmet', ask: 'Komu? Čomu dal darček? – kamarátovi' },
+  { sentence: 'Peter dal kamarátovi darček.', part: 'Peter', member: 'podmet', ask: 'Kto? Čo dal darček? – Peter' },
+  { sentence: 'Peter dal kamarátovi darček.', part: 'dal', member: 'prisudok', ask: 'Čo urobil Peter? – dal' },
+  { sentence: 'Vo štvrtok pôjdeme do múzea.', part: 'Vo štvrtok', member: 'pu', adverbial: 'casu', ask: 'Kedy pôjdeme do múzea? – vo štvrtok' },
+  { sentence: 'Od radosti vyskočil až do stropu.', part: 'Od radosti', member: 'pu', adverbial: 'priciny', ask: 'Prečo vyskočil? – od radosti' },
+  { sentence: 'Pohár mlieka stál na stole.', part: 'mlieka', member: 'privlastok', attribute: 'nezhodny', ask: 'Aký pohár? – pohár mlieka' },
+  { sentence: 'Pohár mlieka stál na stole.', part: 'na stole', member: 'pu', adverbial: 'miesta', ask: 'Kde stál pohár? – na stole' },
+  { sentence: 'Pohár mlieka stál na stole.', part: 'stál', member: 'prisudok', ask: 'Čo robil pohár? – stál' },
+  { sentence: 'Dievča s červenou čiapkou kráčalo lesom.', part: 's červenou čiapkou', member: 'privlastok', attribute: 'nezhodny', ask: 'Aké dievča? – dievča s červenou čiapkou' },
+  { sentence: 'Dievča s červenou čiapkou kráčalo lesom.', part: 'lesom', member: 'pu', adverbial: 'miesta', ask: 'Kade kráčalo dievča? – lesom' },
+  { sentence: 'Dievča s červenou čiapkou kráčalo lesom.', part: 'kráčalo', member: 'prisudok', ask: 'Čo robilo dievča? – kráčalo' },
+  { sentence: 'Brat rýchlo vyriešil ťažkú úlohu.', part: 'rýchlo', member: 'pu', adverbial: 'sposobu', ask: 'Ako vyriešil úlohu? – rýchlo' },
+  { sentence: 'Brat rýchlo vyriešil ťažkú úlohu.', part: 'ťažkú', member: 'privlastok', attribute: 'zhodny', ask: 'Akú úlohu? – ťažkú' },
+  { sentence: 'Brat rýchlo vyriešil ťažkú úlohu.', part: 'úlohu', member: 'predmet', ask: 'Koho? Čo vyriešil? – úlohu' },
+  { sentence: 'Brat rýchlo vyriešil ťažkú úlohu.', part: 'Brat', member: 'podmet', ask: 'Kto? Čo vyriešil úlohu? – brat' },
+  { sentence: 'Pre hustú hmlu meškal autobus.', part: 'Pre hustú hmlu', member: 'pu', adverbial: 'priciny', ask: 'Prečo meškal autobus? – pre hustú hmlu' },
+  { sentence: 'Pre hustú hmlu meškal autobus.', part: 'autobus', member: 'podmet', ask: 'Kto? Čo meškalo? – autobus' },
+  { sentence: 'Pre hustú hmlu meškal autobus.', part: 'meškal', member: 'prisudok', ask: 'Čo robil autobus? – meškal' },
+  { sentence: 'Zajtra napíšeme test z matematiky.', part: 'Zajtra', member: 'pu', adverbial: 'casu', ask: 'Kedy napíšeme test? – zajtra' },
+  { sentence: 'Zajtra napíšeme test z matematiky.', part: 'z matematiky', member: 'privlastok', attribute: 'nezhodny', ask: 'Aký test? – test z matematiky' },
+  { sentence: 'Zajtra napíšeme test z matematiky.', part: 'test', member: 'predmet', ask: 'Koho? Čo napíšeme? – test' },
+  { sentence: 'Celý deň sme sa hrali na ihrisku.', part: 'Celý deň', member: 'pu', adverbial: 'casu', ask: 'Ako dlho sme sa hrali? – celý deň' },
+  { sentence: 'Celý deň sme sa hrali na ihrisku.', part: 'na ihrisku', member: 'pu', adverbial: 'miesta', ask: 'Kde sme sa hrali? – na ihrisku' },
+  { sentence: 'Hlasno sa zasmial.', part: 'Hlasno', member: 'pu', adverbial: 'sposobu', ask: 'Ako sa zasmial? – hlasno' },
+  { sentence: 'Zo strachu sa schoval pod posteľ.', part: 'Zo strachu', member: 'pu', adverbial: 'priciny', ask: 'Prečo sa schoval? – zo strachu' },
+  { sentence: 'Zo strachu sa schoval pod posteľ.', part: 'pod posteľ', member: 'pu', adverbial: 'miesta', ask: 'Kam sa schoval? – pod posteľ' },
+  { sentence: 'Na stole ležala mamina kabelka.', part: 'mamina', member: 'privlastok', attribute: 'zhodny', ask: 'Čia kabelka? – mamina' },
+  { sentence: 'Na stole ležala mamina kabelka.', part: 'kabelka', member: 'podmet', ask: 'Kto? Čo ležalo na stole? – kabelka' },
+  { sentence: 'Na stole ležala mamina kabelka.', part: 'Na stole', member: 'pu', adverbial: 'miesta', ask: 'Kde ležala kabelka? – na stole' },
+  { sentence: 'Kamaráti mi pomohli s úlohou.', part: 's úlohou', member: 'predmet', ask: 'S kým? S čím mi pomohli? – s úlohou' },
+  { sentence: 'Kamaráti mi pomohli s úlohou.', part: 'Kamaráti', member: 'podmet', ask: 'Kto? Čo mi pomohlo? – kamaráti' },
+  { sentence: 'Kamaráti mi pomohli s úlohou.', part: 'pomohli', member: 'prisudok', ask: 'Čo urobili kamaráti? – pomohli' },
+  { sentence: 'Často myslím na starú mamu.', part: 'na starú mamu', member: 'predmet', ask: 'Na koho? Na čo myslím? – na starú mamu' },
 ];
