@@ -657,6 +657,18 @@ Nemenia svoj tvar. Príslovky (kde? kedy? ako?), predložky (v, na, s), spojky (
 
 > Príklad: **Hej** (citoslovce), pes **rýchlo** (príslovka) pribehol **k** (predložka) bráne **a** (spojka) zaštekal.
 
+### Pády a vzory podstatných mien
+
+Pád zistíš pádovou otázkou: N kto? čo?, G (bez) koho? čoho?, D (ku) komu? čomu?, A (vidím) koho? čo?, L (o) kom? (o) čom?, I (s) kým? (s) čím? Vzory: mužský rod chlap, hrdina, dub, stroj; ženský žena, ulica, dlaň, kosť; stredný mesto, srdce, vysvedčenie, dievča.
+
+> Príklad: Do školy chodím **s bratom**. (S kým? – inštrumentál; brat, vzor chlap)
+
+### Prídavné mená: druhy a stupňovanie
+
+Akostné vyjadrujú vlastnosť a stupňujú sa (vysoký – vyšší – najvyšší), vzťahové vyjadrujú vzťah k niečomu (drevený, letný), privlastňovacie vlastníka (otcov, mamin). 2. a 3. stupeň sa skloňuje podľa vzoru cudzí.
+
+> Príklad: **dobrý – lepší – najlepší**, zlý – horší – najhorší, veľký – väčší – najväčší
+
 ### Druhy zámen
 
 Osobné (ja, ty, on, my), privlastňovacie (môj, náš, ich, svoj), ukazovacie (ten, taký, tamten), opytovacie (kto, čo, aký, čí), neurčité (niekto, nejaký, hocikto), vymedzovacie (každý, všetok, sám).
@@ -683,7 +695,7 @@ Základné vetné členy. Podmet odpovedá na otázku kto? čo?, prísudok hovor
 
 ### Predmet, príslovkové určenie, prívlastok
 
-Predmet dopĺňa sloveso (koho? čo? komu?…). Príslovkové určenie vyjadruje miesto, čas, spôsob alebo príčinu. Prívlastok bližšie určuje podstatné meno (aký? ktorý? čí?).
+Predmet dopĺňa sloveso (koho? čo? komu? s kým?…), aj s predložkou. Príslovkové určenie vyjadruje miesto (kde? kam?), čas (kedy?), spôsob (ako?) alebo príčinu (prečo?). Prívlastok bližšie určuje podstatné meno (aký? ktorý? čí?): zhodný sa s ním zhoduje v rode, čísle a páde (ťažkú úlohu), nezhodný nie (pohár mlieka).
 
 > Príklad: Babka nám **večer** (PU času) rozprávala **starú** (prívlastok) **rozprávku** (predmet).
 

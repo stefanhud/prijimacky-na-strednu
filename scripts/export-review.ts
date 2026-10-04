@@ -14,6 +14,7 @@ import { join } from 'node:path';
 
 import { MATH_LOGIC, MATH_SAMPLES, MATH_TEMPLATES, READING_TEXTS, SJL_GENERATORS, SJL_TASKS } from '../src/content';
 import * as LISTS from '../src/content/sjl/word-lists';
+import * as LIT from '../src/content/sjl/literature-lists';
 import { MATH_REFERENCE } from '../src/content/reference/math';
 import { SJL_REFERENCE } from '../src/content/reference/sjl';
 import type { RefSection } from '../src/content/reference/types';
@@ -347,6 +348,74 @@ function wordListsMarkdown(): string {
       (s) =>
         `| ${s.text} | ${s.intent ? `${LISTS.INTENTS[s.intent].label}${s.note ? ` – _${s.note}_` : ''}` : '–'} | ${s.clauses?.join(' / ') ?? '–'} | ${s.link ?? '–'} |`,
     ),
+    '',
+    '## Podstatné mená',
+    '',
+    '| veta | slovo | základný tvar | rod | číslo | pád | vzor | pádová otázka |',
+    '|---|---|---|---|---|---|---|---|',
+    ...LISTS.PODSTATNE_MENA.map(
+      (n) =>
+        `| ${n.sentence} | ${n.word} | ${n.lemma} | ${LISTS.GENDERS[n.gender]} | ${n.number === 'j' ? 'jedn.' : 'mn.'} | ${LISTS.CASES[n.case].name} | ${n.pattern} | ${n.ask} |`,
+    ),
+    '',
+    '## Prídavné mená',
+    '',
+    '| veta | prídavné meno | druh | vzor | stupeň |',
+    '|---|---|---|---|---|',
+    ...LISTS.PRIDAVNE_MENA.map((a) => `| ${a.sentence} | ${a.word} | ${LISTS.ADJ_KINDS[a.kind].label} | ${a.pattern} | ${a.degree ?? '–'} |`),
+    '',
+    '**Stupňovanie** (posledný stĺpec je chybný tvar, ktorý aplikácia ponúka ako nesprávnu možnosť):',
+    '',
+    '| 1. stupeň | 2. stupeň | 3. stupeň | chybný tvar |',
+    '|---|---|---|---|',
+    ...LISTS.STUPNOVANIE.map((c) => `| ${c.base} | ${c.comparative} | ${c.superlative} | ${c.wrong} |`),
+    '',
+    '## Predmet, príslovkové určenie, prívlastok',
+    '',
+    '| veta | časť vety | vetný člen | otázka |',
+    '|---|---|---|---|',
+    ...LISTS.VETNE_CLENY.map(
+      (p) =>
+        `| ${p.sentence} | ${p.part} | ${p.adverbial ? LISTS.ADVERBIALS[p.adverbial].label : p.attribute ? LISTS.ATTRIBUTES[p.attribute].label : LISTS.SENTENCE_PARTS[p.member].label} | ${p.ask} |`,
+    ),
+    '',
+    '## Umelecké prostriedky',
+    '',
+    'Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo obhájiť) – aplikácia ich pri tejto ukážke nikdy neponúkne ako nesprávnu možnosť.',
+    '',
+    '| ukážka | prostriedok | slová | aj |',
+    '|---|---|---|---|',
+    ...LIT.PROSTRIEDKY.map((e) => `| ${e.text} | ${LIT.DEVICES[e.device].label} | ${e.part} | ${(e.also ?? []).map((d) => LIT.DEVICES[d].label).join(', ') || '–'} |`),
+    '',
+    '## Strofy (rým)',
+    '',
+    ...LIT.STROFY.map((st, i) => `${i + 1}. ${st.verses.join(' / ')} – **${LIT.RHYMES[st.scheme].label} (${st.scheme})**`),
+    '',
+    '## Literárne druhy – ukážky',
+    '',
+    ...LIT.UKAZKY_DRUHOV.map((u, i) => `${i + 1}. ${u.text} – **${u.kind === 'vecny' ? 'vecný text (len nesprávna možnosť)' : LIT.LITERARY_KINDS[u.kind].label}**`),
+    '',
+    '## Literárne žánre',
+    '',
+    '| žáner | druh | opis |',
+    '|---|---|---|',
+    ...LIT.ZANRE.map((z) => `| ${z.name} | ${z.kind ? LIT.LITERARY_KINDS[z.kind].label : '– (nepýtame sa)'} | ${z.description} |`),
+    '',
+    '## Slohové postupy',
+    '',
+    ...Object.values(LIT.METHODS).map((m) => `- **${m.label}**: útvary ${m.forms.join(', ')}`),
+    '',
+    ...LIT.UKAZKY_POSTUPOV.map((u, i) => `${i + 1}. ${u.text} – **${LIT.METHODS[u.method].label}**`),
+    '',
+    '## Jazykové štýly',
+    '',
+    ...Object.values(LIT.STYLES).map((st) => `- **${st.label}**: útvary ${st.forms.join(', ') || '–'}`),
+    '',
+    ...LIT.UKAZKY_STYLOV.map((u, i) => `${i + 1}. ${u.text} – **${LIT.STYLES[u.style].label}**`),
+    '',
+    '## Fakt a názor',
+    '',
+    ...LIT.FAKTY_NAZORY.map((f, i) => `${i + 1}. ${f.text} – **${f.kind === 'fakt' ? 'fakt' : 'názor'}**${f.note ? ` _(${f.note})_` : ''}`),
     '',
   );
   return out.join('\n');
