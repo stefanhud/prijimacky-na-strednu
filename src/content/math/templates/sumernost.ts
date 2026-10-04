@@ -87,7 +87,21 @@ function growPiece(rng: Rng, size: number, inRegion: (c: GridCell) => boolean, s
 
 // ── figures for "what symmetry does it have" ────────────────────────────────
 
-/** Symmetry groups of the square, as generators acting on an n × n box. */
+/** A figure that a quarter turn maps onto itself but that has no axis (a pinwheel). Never shown. */
+export function pinwheel(cells: GridCell[]): boolean {
+  const xs = cells.map(([x]) => x);
+  const ys = cells.map(([, y]) => y);
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  if (x1 - x0 !== y1 - y0) return false;
+  const have = asSet(cells);
+  const quarterTurn = cells.every(([x, y]) => have.has(key([x0 + (y1 - y), y0 + (x - x0)])));
+  return quarterTurn && gridSymmetries(cells).axes === 0;
+}
+
+/**
+ * Symmetry groups of the square, as generators acting on an n × n box. The quarter turn without
+ * an axis is left out on purpose: it makes pinwheel figures that can look like a swastika.
+ */
 const GROUPS: Record<string, ((c: GridCell, n: number) => GridCell)[]> = {
   ziadna: [],
   zvisla: [([x, y], n) => [n - 1 - x, y]],
@@ -95,7 +109,6 @@ const GROUPS: Record<string, ((c: GridCell, n: number) => GridCell)[]> = {
   polotocenie: [([x, y], n) => [n - 1 - x, n - 1 - y]],
   dveOsi: [([x, y], n) => [n - 1 - x, y], ([x, y], n) => [x, n - 1 - y]],
   uhlopriecka: [([x, y]) => [y, x]],
-  stvrtotocenie: [([x, y], n) => [n - 1 - y, x]],
   styriOsi: [([x, y], n) => [n - 1 - x, y], ([x, y]) => [y, x]],
 };
 
@@ -123,7 +136,7 @@ function symmetricFigure(rng: Rng): GridFigure {
     const n = rng.int(3, 5);
     const seed = growPiece(rng, rng.int(2, 4), ([x, y]) => x >= 0 && y >= 0 && x < n && y < n, [rng.int(0, n - 1), rng.int(0, n - 1)]);
     const cells = closeUnder(seed, GROUPS[rng.pick(Object.keys(GROUPS))], n);
-    if (cells.length < 4 || cells.length > n * n - 2 || !connected(cells)) return null;
+    if (cells.length < 4 || cells.length > n * n - 2 || !connected(cells) || pinwheel(cells)) return null;
     return { cols: n + 2, rows: n + 2, cells: cells.map(([x, y]) => [x + 1, y + 1] as GridCell) };
   });
 }

@@ -514,29 +514,28 @@ Koľko štvorčekov treba ešte vyfarbiť, aby bol útvar osovo súmerný podľa
 
 Koľko štvorčekov treba ešte vyfarbiť, aby bol útvar osovo súmerný podľa vyznačenej osi o?";"";"5";"";"Obraz každého štvorčeka leží na opačnej strane osi o, v rovnakej vzdialenosti od nej. Treba doplniť 5 štvorčekov – v riešení sú vyznačené svetlejšie.";"Vzdialenosť od osi počítaj po štvorčekoch: štvorček tesne pri osi má obraz tesne pri osi na druhej strane.";"draft"
 "sumernost:open:303";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"otvorená";"stredná";"";"Koľko osí súmernosti má rôznostranný trojuholník?";"";"0";"";"Útvar „rôznostranný trojuholník“ má 0 osí súmernosti.";"Uhlopriečky obdĺžnika a rovnobežníka nie sú osi súmernosti – preložením podľa nich sa útvar neprekryje.";"draft"
-"sumernost:mc:404";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"uzavretá";"stredná";"";"· · · · · · ·
-· · · █ · · ·
-· · █ █ █ · ·
-· █ █ · █ █ ·
-· · █ █ █ · ·
-· · · █ · · ·
-· · · · · · ·
-
-Ktoré tvrdenie o útvare v štvorcovej sieti platí?";"A) Je osovo aj stredovo súmerný.
-B) Je osovo súmerný, ale nie je stredovo súmerný.
-C) Nie je osovo ani stredovo súmerný.
-D) Je stredovo súmerný, ale nie je osovo súmerný.";"Je osovo aj stredovo súmerný.";"";"Útvar má 4 osi súmernosti a je stredovo súmerný (po otočení o 180° sa kryje sám so sebou).";"Útvar je stredovo súmerný, ak sa po otočení o 180° okolo stredu kryje sám so sebou. Osovo súmerný je, ak sa kryje po preložení podľa priamky.";"draft"
-"sumernost:mc:505";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"uzavretá";"stredná";"";"· · · · · ·
-· · · █ █ ·
-· · · █ · ·
-· █ █ █ · ·
-· █ · · · ·
+"sumernost:mc:404";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"uzavretá";"stredná";"";"· · · · · ·
+· · · · · ·
+· █ █ · · ·
+· █ █ · · ·
+· · · · · ·
 · · · · · ·
 
-Koľko osí súmernosti má útvar vyfarbený v štvorcovej sieti?";"A) 1
+Ktoré tvrdenie o útvare v štvorcovej sieti platí?";"A) Je osovo aj stredovo súmerný.
+B) Nie je osovo ani stredovo súmerný.
+C) Je stredovo súmerný, ale nie je osovo súmerný.
+D) Je osovo súmerný, ale nie je stredovo súmerný.";"Je osovo aj stredovo súmerný.";"";"Útvar má 4 osi súmernosti a je stredovo súmerný (po otočení o 180° sa kryje sám so sebou).";"Útvar je stredovo súmerný, ak sa po otočení o 180° okolo stredu kryje sám so sebou. Osovo súmerný je, ak sa kryje po preložení podľa priamky.";"draft"
+"sumernost:mc:505";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"uzavretá";"stredná";"";"· · · · · ·
+· █ · · █ ·
+· █ █ █ █ ·
+· █ █ █ █ ·
+· █ · · █ ·
+· · · · · ·
+
+Koľko osí súmernosti má útvar vyfarbený v štvorcovej sieti?";"A) 2
 B) 4
-C) 2
-D) 0";"1";"";"Útvar má 1 os súmernosti a nie je stredovo súmerný (po otočení o 180° sa sám so sebou nekryje). Útvar v štvorcovej sieti môže mať os zvislú, vodorovnú alebo na uhlopriečke.";"Over každú os: ak útvar podľa nej preložíš, musí sa presne prekryť.";"draft"
+C) 0
+D) 1";"2";"";"Útvar má 2 osi súmernosti a je stredovo súmerný (po otočení o 180° sa kryje sám so sebou). Útvar v štvorcovej sieti môže mať os zvislú, vodorovnú alebo na uhlopriečke.";"Over každú os: ak útvar podľa nej preložíš, musí sa presne prekryť.";"draft"
 "sumernost:mc:606";"Matematika";"Geometria a meranie – Osová a stredová súmernosť";"uzavretá";"stredná";"";"Ktorý z týchto útvarov je stredovo súmerný?";"A) kosoštvorec, ktorý nie je štvorcom
 B) rovnostranný trojuholník
 C) rovnoramenný trojuholník, ktorý nie je rovnostranný

@@ -2320,18 +2320,17 @@ uzavretá · Geometria a meranie – Osová a stredová súmernosť · náročno
 **Obrázok** (█ vyfarbené, ░ doplnené v riešení, │ ─ os o, S stred súmernosti – je v ľavom hornom rohu svojho políčka):
 
 ```
-· · · · · · ·
-· · · █ · · ·
-· · █ █ █ · ·
-· █ █ · █ █ ·
-· · █ █ █ · ·
-· · · █ · · ·
-· · · · · · ·
+· · · · · ·
+· · · · · ·
+· █ █ · · ·
+· █ █ · · ·
+· · · · · ·
+· · · · · ·
 ```
 
 Ktoré tvrdenie o útvare v štvorcovej sieti platí?
 
-A) Je osovo aj stredovo súmerný. · B) Je osovo súmerný, ale nie je stredovo súmerný. · C) Nie je osovo ani stredovo súmerný. · D) Je stredovo súmerný, ale nie je osovo súmerný.
+A) Je osovo aj stredovo súmerný. · B) Nie je osovo ani stredovo súmerný. · C) Je stredovo súmerný, ale nie je osovo súmerný. · D) Je osovo súmerný, ale nie je stredovo súmerný.
 
 **Správna odpoveď:** A) Je osovo aj stredovo súmerný.  
 **Vysvetlenie:** Útvar má 4 osi súmernosti a je stredovo súmerný (po otočení o 180° sa kryje sám so sebou).  
@@ -2345,19 +2344,19 @@ uzavretá · Geometria a meranie – Osová a stredová súmernosť · náročno
 
 ```
 · · · · · ·
-· · · █ █ ·
-· · · █ · ·
-· █ █ █ · ·
-· █ · · · ·
+· █ · · █ ·
+· █ █ █ █ ·
+· █ █ █ █ ·
+· █ · · █ ·
 · · · · · ·
 ```
 
 Koľko osí súmernosti má útvar vyfarbený v štvorcovej sieti?
 
-A) 1 · B) 4 · C) 2 · D) 0
+A) 2 · B) 4 · C) 0 · D) 1
 
-**Správna odpoveď:** A) 1  
-**Vysvetlenie:** Útvar má 1 os súmernosti a nie je stredovo súmerný (po otočení o 180° sa sám so sebou nekryje). Útvar v štvorcovej sieti môže mať os zvislú, vodorovnú alebo na uhlopriečke.  
+**Správna odpoveď:** A) 2  
+**Vysvetlenie:** Útvar má 2 osi súmernosti a je stredovo súmerný (po otočení o 180° sa kryje sám so sebou). Útvar v štvorcovej sieti môže mať os zvislú, vodorovnú alebo na uhlopriečke.  
 **Typická chyba:** Over každú os: ak útvar podľa nej preložíš, musí sa presne prekryť.
 
 #### `sumernost:mc:606`

@@ -525,6 +525,9 @@ describe('súmernosť: answers re-computed from the drawn grid', () => {
         for (const [x, y] of all) assert.ok(x >= 0 && y >= 0 && x < g.cols && y < g.rows, `${task.id}: outside the grid`);
       } else if (g) {
         const axes = ['v', 'h', 'd1', 'd2'].filter((t) => has(g.cells, t)).length;
+        // No pinwheel figures (quarter-turn symmetric without an axis): they can look like a swastika.
+        const r90 = (c: [number, number]): [number, number] => [-c[1], c[0]];
+        assert.ok(axes > 0 || norm(g.cells) !== norm(g.cells.map(r90)), `${task.id}: pinwheel figure`);
         const central = has(g.cells, 'r180');
         if (/Koľko osí/.test(task.prompt)) assert.equal(value(task), axes, task.id);
         else {
