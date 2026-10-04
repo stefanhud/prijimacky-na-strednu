@@ -1,24 +1,49 @@
 /**
  * SJL generators. They only combine the hand-written lists in word-lists.ts – no Slovak word
  * form is ever built by a rule. The only changes the code makes are deliberate mistakes:
- * swapping i↔y (í↔ý) at the marked letter, and switching a capital letter in a name.
+ * swapping i↔y (í↔ý) at the marked letter, switching a capital letter in a name, and leaving
+ * out a listed comma or adding one at a marked place.
  */
 import type { Difficulty } from '../types';
 import type { Rng } from '../math/rng';
 import { retry, variantsFor, type MathTemplate, type Variant } from '../math/template';
 import {
+  CIARKY,
+  CISLOVKY,
+  COMMA_RULES,
+  DRUHY_VIET,
+  FRAZEOLOGIZMY,
+  INTENTS,
   KONCOVKY,
+  LAYER_CONFUSIONS,
+  LAYERS,
+  NO_COMMA_RULES,
+  NUMERAL_CONFUSIONS,
+  NUMERAL_KINDS,
   ODVODENE_SLOVA,
+  PRONOUN_CONFUSIONS,
+  PRONOUN_KINDS,
   SKRATKY,
+  SLOVESA,
+  SLOVNA_ZASOBA,
   SPODOBOVANIE,
   VETY,
   VLASTNE_MENA,
   VYBRANE_SLOVA,
   VYZNAM_SLOV,
   WORD_CLASS_NAMES,
+  ZAMENA,
   ZLOZENE_SLOVA,
+  type CommaRule,
+  type CommaSentence,
   type IySentence,
+  type Mood,
+  type Phrase,
+  type SentenceIntent,
+  type Tense,
+  type VerbForm,
   type WordClass,
+  type WordLayer,
 } from './word-lists';
 
 const pickOthers = <T>(rng: Rng, items: T[], except: T, count: number): T[] =>
@@ -464,14 +489,640 @@ export const vetneCleny: MathTemplate = {
   },
 };
 
+// ── interpunkcia ────────────────────────────────────────────────────────────
+
+const TRAP = '^';
+const uniq = <T>(xs: T[]) => [...new Set(xs)];
+const trapsOf = (s: CommaSentence) => s.traps ?? [];
+
+/**
+ * A comma sentence as printed. `drop`: listed commas (by index) left out; `add`: `^` places
+ * (by index) where a comma is put. Both are mistakes; without them the sentence is correct.
+ */
+export function renderCommas(s: CommaSentence, drop: number[] = [], add: number[] = []): string {
+  let comma = 0;
+  let trap = 0;
+  let out = '';
+  for (const ch of s.text) {
+    if (ch === ',') {
+      if (!drop.includes(comma)) out += ch;
+      comma++;
+    } else if (ch === TRAP) {
+      if (add.includes(trap)) out += ',';
+      trap++;
+    } else out += ch;
+  }
+  return out;
+}
+
+/** The sentence with no commas at all. */
+export const bareSentence = (s: CommaSentence) => renderCommas(s, s.commas.map((_, i) => i));
+
+/** Every wrong version with one mistake: a listed comma left out, or a comma put at a `^`. */
+export function commaMistakes(s: CommaSentence): { text: string; why: string }[] {
+  return [
+    ...s.commas.map((rule, i) => ({ text: renderCommas(s, [i]), why: COMMA_RULES[rule].why })),
+    ...trapsOf(s).map((rule, j) => ({ text: renderCommas(s, [], [j]), why: NO_COMMA_RULES[rule] })),
+  ];
+}
+
+/** Wrong versions with two mistakes, for "which version is right" when one mistake gives too few. */
+export function doubleCommaMistakes(s: CommaSentence): string[] {
+  const drops = s.commas.map((_, i) => i);
+  const adds = trapsOf(s).map((_, j) => j);
+  const out: string[] = [];
+  for (const i of drops) for (const j of adds) out.push(renderCommas(s, [i], [j]));
+  for (const i of drops) for (const k of drops) if (i < k) out.push(renderCommas(s, [i, k]));
+  for (const j of adds) for (const k of adds) if (j < k) out.push(renderCommas(s, [], [j, k]));
+  return out;
+}
+
+/** Why each comma is there and why there is none at the marked places. */
+const commaReasons = (s: CommaSentence) =>
+  uniq([...s.commas.map((r) => COMMA_RULES[r].why), ...trapsOf(s).map((r) => NO_COMMA_RULES[r])]).join(' ');
+
+/** The word right before the first comma: „Hneď som späť,“ → späť. */
+export const wordBeforeComma = (s: CommaSentence) =>
+  renderCommas(s).split(',')[0].split(' ').pop()!.replace(/^[„"]/, '');
+
+/** Rules that can both describe the same comma (a súvetie with „ale“), so never wrong options for each other. */
+const COMMA_RULE_OVERLAP: Partial<Record<CommaRule, CommaRule[]>> = {
+  veta: ['ale'],
+  vymenovanie: ['ale'],
+  ale: ['veta', 'vymenovanie'],
+};
+
+const COMMA_VARIANTS: Variant[] = [
+  { id: 'spravne', text: 'Ktorá veta je napísaná bez chyby v interpunkcii?', types: ['mc'] },
+  { id: 'chyba', text: 'V ktorej vete je chyba v písaní čiarok?', types: ['mc'] },
+  { id: 'zapis', text: 'Ktorý zápis vety je správny?', types: ['mc'] },
+  { id: 'preco', text: 'Prečo je vo vete čiarka? {sentence}', types: ['mc'] },
+  { id: 'kolko', text: 'Koľko čiarok treba doplniť do vety? {sentence} Ak žiadnu, napíš 0.', types: ['open'] },
+  { id: 'za-ktorym', text: 'Za ktorým slovom treba vo vete napísať čiarku? {sentence} Napíš to slovo.', types: ['open'] },
+];
+
+const COMMA_TIP =
+  'Čiarku píšeme medzi vetami v súvetí, pri oslovení a citoslovci, pri vymenúvaní bez spojky a pred ale. Pred a pri vymenúvaní a pred ako pri porovnávaní ju nepíšeme.';
+
+const oneComma = CIARKY.filter((s) => s.commas.length === 1);
+
+export const interpunkcia: MathTemplate = {
+  id: 'sjl-interpunkcia',
+  title: 'Čiarka vo vete a v súvetí',
+  subject: 'sjl',
+  topic: 'interpunkcia',
+  params: `${CIARKY.length} vlastných viet; pri každej čiarke je pravidlo a vyznačené sú aj miesta, kde čiarka nepatrí`,
+  constraints: 'chybná veta vznikne iba vynechaním čiarky zo zoznamu alebo pridaním čiarky na vyznačené miesto, kde nepatrí',
+  mistakes:
+    'chýbajúca čiarka v súvetí, pri oslovení alebo citoslovci; čiarka pred a pri vymenúvaní, pred ako pri porovnávaní, medzi podmetom a prísudkom, za otáznikom v priamej reči',
+  variants: COMMA_VARIANTS,
+  generate(rng, type) {
+    const variant = rng.pick(variantsFor(COMMA_VARIANTS, type));
+    if (variant.id === 'spravne' || variant.id === 'chyba') {
+      const [s, ...others] = rng.shuffle(CIARKY).slice(0, 4);
+      if (variant.id === 'spravne') {
+        return {
+          prompt: variant.text,
+          correct: renderCommas(s),
+          distractors: others.map((o) => rng.pick(commaMistakes(o)).text),
+          explanation: `Bez chyby je veta: ${renderCommas(s)} ${commaReasons(s)}`,
+          commonMistake: COMMA_TIP,
+          difficulty: 2,
+        };
+      }
+      const mistake = rng.pick(commaMistakes(s));
+      return {
+        prompt: variant.text,
+        correct: mistake.text,
+        distractors: others.map((o) => renderCommas(o)),
+        explanation: `Správne je: ${renderCommas(s)} ${mistake.why}`,
+        commonMistake: COMMA_TIP,
+        difficulty: 2,
+      };
+    }
+    if (variant.id === 'zapis') {
+      const s = rng.pick(CIARKY.filter((x) => commaMistakes(x).length + doubleCommaMistakes(x).length >= 3));
+      return {
+        prompt: variant.text,
+        correct: renderCommas(s),
+        distractors: [...rng.shuffle(commaMistakes(s).map((m) => m.text)), ...rng.shuffle(doubleCommaMistakes(s))],
+        explanation: `Správne je: ${renderCommas(s)} ${commaReasons(s)}`,
+        commonMistake: COMMA_TIP,
+        difficulty: 2,
+      };
+    }
+    if (variant.id === 'preco') {
+      const s = rng.pick(oneComma);
+      const rule = s.commas[0];
+      const excluded = [rule, ...(COMMA_RULE_OVERLAP[rule] ?? [])];
+      const others = (Object.keys(COMMA_RULES) as CommaRule[]).filter((r) => !excluded.includes(r));
+      return {
+        prompt: variant.text.replace('{sentence}', renderCommas(s)),
+        correct: COMMA_RULES[rule].label,
+        distractors: rng.shuffle(others).map((r) => COMMA_RULES[r].label),
+        explanation: COMMA_RULES[rule].why,
+        commonMistake: COMMA_TIP,
+        difficulty: 2,
+      };
+    }
+    if (variant.id === 'za-ktorym') {
+      const s = rng.pick(oneComma);
+      return {
+        prompt: variant.text.replace('{sentence}', bareSentence(s)),
+        correct: wordBeforeComma(s),
+        distractors: [],
+        explanation: `Správne je: ${renderCommas(s)} ${COMMA_RULES[s.commas[0]].why}`,
+        commonMistake: COMMA_TIP,
+        difficulty: 1,
+        answerKind: 'text',
+      };
+    }
+    const s = rng.pick(CIARKY);
+    return {
+      prompt: variant.text.replace('{sentence}', bareSentence(s)),
+      correct: String(s.commas.length),
+      distractors: [],
+      explanation: `${s.commas.length ? 'Správne je' : 'Čiarka do vety nepatrí'}: ${renderCommas(s)} ${commaReasons(s)}`,
+      commonMistake: COMMA_TIP,
+      difficulty: s.commas.length ? 2 : 3,
+      answerKind: 'number',
+    };
+  },
+};
+
+// ── frazeologizmy a príslovia ───────────────────────────────────────────────
+
+const GAP_WORD = /\[([^\]]+)\]/;
+
+export const phrase = {
+  text: (p: Phrase) => p.text.replace(GAP_WORD, '$1'),
+  word: (p: Phrase) => GAP_WORD.exec(p.text)![1],
+  gap: (p: Phrase) => p.text.replace(GAP_WORD, '___'),
+};
+
+/** Other phrases of the same kind whose meaning cannot be confused with this one. */
+const unlike = (p: Phrase) =>
+  FRAZEOLOGIZMY.filter((o) => o !== p && o.kind === p.kind && (!p.group || o.group !== p.group));
+
+const explainPhrase = (p: Phrase) =>
+  p.kind === 'frazeologizmus'
+    ? `Frazeologizmus „${phrase.text(p)}“ znamená ${p.meaning}.`
+    : `Príslovie „${phrase.text(p)}“ vyjadruje myšlienku: ${p.meaning}`;
+
+const PHRASE_TIP: Record<Phrase['kind'], string> = {
+  frazeologizmus: 'Frazeologizmus nechápeme doslovne – jeho význam nevyplýva z významov jednotlivých slov.',
+  príslovie: 'Príslovie je celá veta, ktorá vyjadruje ľudovú múdrosť alebo ponaučenie. Nechápeme ho doslovne.',
+};
+
+const PHRASE_INTO: Record<Phrase['kind'], string> = { frazeologizmus: 'do frazeologizmu', príslovie: 'do príslovia' };
+
+const PHRASE_VARIANTS: Variant[] = [
+  { id: 'vyznam', text: 'Čo znamená {kind} „{phrase}“?', types: ['mc'] },
+  { id: 'ktory', text: 'Ktorý frazeologizmus znamená „{meaning}“?', types: ['mc'] },
+  { id: 'prislovie', text: 'Ktoré z týchto spojení je príslovie?', types: ['mc'] },
+  { id: 'dopln', text: 'Doplň chýbajúce slovo {into}: „{gap}“ Význam: {meaning}', types: ['open'] },
+];
+
+const frazy = FRAZEOLOGIZMY.filter((p) => p.kind === 'frazeologizmus');
+const prislovia = FRAZEOLOGIZMY.filter((p) => p.kind === 'príslovie');
+
+export const frazeologizmy: MathTemplate = {
+  id: 'sjl-frazeologizmy',
+  title: 'Frazeologizmy a príslovia',
+  subject: 'sjl',
+  topic: 'frazeologizmy',
+  params: `${frazy.length} frazeologizmov a ${prislovia.length} prísloví s vlastným vysvetlením významu`,
+  constraints: 'nesprávne možnosti sú významy iných spojení toho istého druhu; spojenia s podobným významom (skupina) nikdy nestoja proti sebe',
+  mistakes: 'doslovné chápanie frazeologizmu (pri niektorých je ručne napísaný doslovný výklad); zámena príslovia a frazeologizmu',
+  variants: PHRASE_VARIANTS,
+  generate(rng, type) {
+    const variant = rng.pick(variantsFor(PHRASE_VARIANTS, type));
+    if (variant.id === 'vyznam') {
+      const p = rng.pick(FRAZEOLOGIZMY);
+      return {
+        prompt: variant.text.replace('{kind}', p.kind).replace('{phrase}', phrase.text(p)),
+        correct: p.meaning,
+        distractors: [...(p.literal ? [p.literal] : []), ...rng.shuffle(unlike(p)).map((o) => o.meaning)],
+        explanation: explainPhrase(p),
+        commonMistake: PHRASE_TIP[p.kind],
+        difficulty: p.kind === 'frazeologizmus' ? 1 : 2,
+      };
+    }
+    if (variant.id === 'ktory') {
+      const p = rng.pick(frazy);
+      return {
+        prompt: variant.text.replace('{meaning}', p.meaning),
+        correct: phrase.text(p),
+        distractors: rng.shuffle(unlike(p)).map(phrase.text),
+        explanation: explainPhrase(p),
+        commonMistake: PHRASE_TIP.frazeologizmus,
+        difficulty: 1,
+      };
+    }
+    if (variant.id === 'prislovie') {
+      const p = rng.pick(prislovia);
+      return {
+        prompt: variant.text,
+        correct: phrase.text(p),
+        distractors: rng.shuffle(frazy).map(phrase.text),
+        explanation: `${explainPhrase(p)} Ostatné spojenia sú frazeologizmy – ustálené slovné spojenia s preneseným významom, nie celé vety.`,
+        commonMistake: PHRASE_TIP.príslovie,
+        difficulty: 2,
+      };
+    }
+    const p = rng.pick(FRAZEOLOGIZMY);
+    return {
+      prompt: variant.text
+        .replace('{into}', PHRASE_INTO[p.kind])
+        .replace('{gap}', phrase.gap(p))
+        .replace('{meaning}', p.meaning.endsWith('.') ? p.meaning : `${p.meaning}.`),
+      correct: phrase.word(p),
+      distractors: [],
+      explanation: explainPhrase(p),
+      commonMistake: PHRASE_TIP[p.kind],
+      difficulty: 2,
+      answerKind: 'text',
+    };
+  },
+};
+
+// ── vrstvy slovnej zásoby ───────────────────────────────────────────────────
+
+const ALL_LAYERS = Object.keys(LAYERS) as WordLayer[];
+const wordsOf = (layer: WordLayer) => SLOVNA_ZASOBA.filter((w) => w.layer === layer);
+
+const explainLayer = (w: (typeof SLOVNA_ZASOBA)[number]) =>
+  `Slovo „${w.word}“ je ${LAYERS[w.layer].label}. ${LAYERS[w.layer].why}` +
+  (w.neutral ? ` ${LAYERS[w.layer].equivalent} s rovnakým významom: ${w.neutral.join(', ')}.` : '');
+
+const LAYER_VARIANTS: Variant[] = [
+  { id: 'skupina', text: 'Do ktorej skupiny slov patrí slovo „{word}“?', types: ['mc'] },
+  { id: 'ktore', text: 'Ktoré z týchto slov je {adj}?', types: ['mc'] },
+  { id: 'nespisovne', text: 'Ktoré z týchto slov je nespisovné?', types: ['mc'] },
+  { id: 'nahrad', text: 'Nahraď {short} slovo „{word}“ {replaceWith}.', types: ['open'] },
+];
+
+const LAYER_TIP = 'Pýtaj sa: patrí slovo do spisovného jazyka? Vyjadruje city? Prišlo z iného jazyka? Používa sa len v istom kraji alebo v istej skupine ľudí?';
+
+export const slovnaZasoba: MathTemplate = {
+  id: 'sjl-slovna-zasoba',
+  title: 'Spisovné, citovo zafarbené, cudzie, odborné, nárečové a slangové slová',
+  subject: 'sjl',
+  topic: 'slovna-zasoba',
+  params: `${SLOVNA_ZASOBA.length} slov zaradených do 6 skupín; pri citovo zafarbených, cudzích, nárečových a slangových aj spisovné neutrálne slovo`,
+  constraints: 'nesprávne možnosti sú len zo skupín, ktoré pre dané slovo nemôžu platiť (napr. pri cudzom slove sa neponúka „spisovné neutrálne“, lebo aj to by bola pravda)',
+  mistakes: 'zámena citovo zafarbeného a neutrálneho slova; zámena nárečového a slangového slova s cudzím',
+  variants: LAYER_VARIANTS,
+  generate(rng, type) {
+    const variant = rng.pick(variantsFor(LAYER_VARIANTS, type));
+    if (variant.id === 'skupina') {
+      const w = rng.pick(SLOVNA_ZASOBA);
+      return {
+        prompt: variant.text.replace('{word}', w.word),
+        correct: LAYERS[w.layer].label,
+        distractors: rng.shuffle(LAYER_CONFUSIONS[w.layer]).map((l) => LAYERS[l].label),
+        explanation: explainLayer(w),
+        commonMistake: LAYER_TIP,
+        difficulty: 2,
+      };
+    }
+    if (variant.id === 'ktore') {
+      const layer = rng.pick(ALL_LAYERS);
+      const w = rng.pick(wordsOf(layer));
+      return {
+        prompt: variant.text.replace('{adj}', LAYERS[layer].adj),
+        correct: w.word,
+        distractors: rng.shuffle(LAYER_CONFUSIONS[layer]).map((l) => rng.pick(wordsOf(l)).word),
+        explanation: explainLayer(w),
+        commonMistake: LAYER_TIP,
+        difficulty: 2,
+      };
+    }
+    if (variant.id === 'nespisovne') {
+      const w = rng.pick(SLOVNA_ZASOBA.filter((x) => x.layer === 'narecove' || x.layer === 'slangove'));
+      const spisovne = SLOVNA_ZASOBA.filter((x) => x.layer === 'neutralne' || x.layer === 'cudzie' || x.layer === 'odborne');
+      return {
+        prompt: variant.text,
+        correct: w.word,
+        distractors: rng.shuffle(spisovne).map((x) => x.word),
+        explanation: `${explainLayer(w)} Ostatné slová sú spisovné.`,
+        commonMistake: 'Nespisovné sú nárečové a slangové slová. Cudzie a odborné slová môžu byť spisovné.',
+        difficulty: 1,
+      };
+    }
+    const w = rng.pick(SLOVNA_ZASOBA.filter((x) => x.neutral));
+    const layer = LAYERS[w.layer];
+    return {
+      prompt: variant.text.replace('{short}', layer.short).replace('{word}', w.word).replace('{replaceWith}', layer.replaceWith!),
+      correct: w.neutral![0],
+      distractors: [],
+      explanation: explainLayer(w),
+      commonMistake: LAYER_TIP,
+      difficulty: 2,
+      answerKind: 'text',
+      acceptedAnswers: w.neutral!.slice(1),
+    };
+  },
+};
+
+// ── slovesá ─────────────────────────────────────────────────────────────────
+
+type MoodTense = `ozn-${Tense}` | 'rozk' | 'podm';
+
+const MOOD_TENSE: Record<MoodTense, string> = {
+  'ozn-pritomny': 'oznamovací spôsob, prítomný čas',
+  'ozn-minuly': 'oznamovací spôsob, minulý čas',
+  'ozn-buduci': 'oznamovací spôsob, budúci čas',
+  rozk: 'rozkazovací spôsob',
+  podm: 'podmieňovací spôsob',
+};
+
+const moodTense = (v: VerbForm): MoodTense => (v.mood === 'ozn' ? `ozn-${v.tense!}` : v.mood);
+
+const MOOD_IN: Record<Mood, string> = { ozn: 'oznamovacom', rozk: 'rozkazovacom', podm: 'podmieňovacom' };
+
+const MOOD_WHY: Record<Mood, string> = {
+  ozn: 'Oznamovací spôsob oznamuje skutočný dej v prítomnosti, minulosti alebo budúcnosti.',
+  rozk: 'Rozkazovací spôsob vyjadruje rozkaz, výzvu alebo prosbu.',
+  podm: 'Podmieňovací spôsob vyjadruje dej, ktorý by sa mohol uskutočniť; poznáš ho podľa slova by.',
+};
+
+const PERSONS = [1, 2, 3] as const;
+const NUMBERS = ['j', 'm'] as const;
+const personLabel = (person: number, number: 'j' | 'm') => `${person}. osoba, ${number === 'j' ? 'jednotné' : 'množné'} číslo`;
+const PERSON_PRONOUNS: Record<'j' | 'm', string[]> = { j: ['ja', 'ty', 'on, ona, ono'], m: ['my', 'vy', 'oni, ony'] };
+
+const explainVerb = (v: VerbForm) =>
+  `„${v.form}“ – ${MOOD_TENSE[moodTense(v)]}, ${personLabel(v.person, v.number)} (${PERSON_PRONOUNS[v.number][v.person - 1]}). ${MOOD_WHY[v.mood]}`;
+
+const VERB_VARIANTS: Variant[] = [
+  { id: 'tvar', text: 'Ktoré určenie platí pre sloveso „{form}“ vo vete: {sentence}', types: ['mc'] },
+  { id: 'osoba-cislo', text: 'Urči osobu a číslo slovesa „{form}“ vo vete: {sentence}', types: ['mc'] },
+  { id: 'veta', text: 'V ktorej vete je sloveso v {mood} spôsobe?', types: ['mc'] },
+  { id: 'osoba', text: 'Urči osobu slovesa „{form}“ vo vete: {sentence} Napíš len číslo.', types: ['open'] },
+  { id: 'neurcitok', text: 'Napíš neurčitok slovesa „{form}“ z vety: {sentence}', types: ['open'] },
+];
+
+const VERB_TIP = 'Osobu a číslo zistíš, ak si k slovesu doplníš zámeno (ja, ty, on, my, vy, oni). Tvar s by je vždy podmieňovací spôsob.';
+
+export const slovesa: MathTemplate = {
+  id: 'sjl-slovesa',
+  title: 'Slovesá: osoba, číslo, čas, spôsob',
+  subject: 'sjl',
+  topic: 'slovesa',
+  params: `${SLOVESA.length} vlastných viet; pri každom slovesnom tvare je ručne určená osoba, číslo, čas, spôsob a neurčitok`,
+  constraints: 'slovesný tvar je vždy celý z vety (aj so som, by, budem); v každej vete sú všetky slovesá v tom istom spôsobe',
+  mistakes: 'tvar s by považovaný za minulý čas; rozkazovací spôsob zamenený s prítomným časom; zámena osoby v rovnakom čísle',
+  variants: VERB_VARIANTS,
+  generate(rng, type) {
+    const variant = rng.pick(variantsFor(VERB_VARIANTS, type));
+    if (variant.id === 'veta') {
+      const mood = rng.pick(['ozn', 'rozk', 'podm'] as Mood[]);
+      const v = rng.pick(SLOVESA.filter((x) => x.mood === mood));
+      return {
+        prompt: variant.text.replace('{mood}', MOOD_IN[mood]),
+        correct: v.sentence,
+        distractors: rng.shuffle(SLOVESA.filter((x) => x.mood !== mood)).map((x) => x.sentence),
+        explanation: explainVerb(v),
+        commonMistake: VERB_TIP,
+        difficulty: 2,
+      };
+    }
+    const v = rng.pick(SLOVESA);
+    const fill = (text: string) => text.replace('{form}', v.form).replace('{sentence}', v.sentence);
+    if (variant.id === 'tvar') {
+      const key = moodTense(v);
+      return {
+        prompt: fill(variant.text),
+        correct: MOOD_TENSE[key],
+        distractors: rng.shuffle((Object.keys(MOOD_TENSE) as MoodTense[]).filter((k) => k !== key)).map((k) => MOOD_TENSE[k]),
+        explanation: explainVerb(v),
+        commonMistake: VERB_TIP,
+        difficulty: 2,
+      };
+    }
+    if (variant.id === 'osoba-cislo') {
+      const all = PERSONS.flatMap((p) => NUMBERS.map((n) => ({ p, n })));
+      const close = all.filter(({ p, n }) => (p === v.person) !== (n === v.number));
+      const far = all.filter(({ p, n }) => p !== v.person && n !== v.number);
+      return {
+        prompt: fill(variant.text),
+        correct: personLabel(v.person, v.number),
+        distractors: [...rng.shuffle(close), ...rng.shuffle(far)].map(({ p, n }) => personLabel(p, n)),
+        explanation: explainVerb(v),
+        commonMistake: VERB_TIP,
+        difficulty: 1,
+      };
+    }
+    if (variant.id === 'osoba') {
+      return {
+        prompt: fill(variant.text),
+        correct: String(v.person),
+        distractors: [],
+        explanation: explainVerb(v),
+        commonMistake: VERB_TIP,
+        difficulty: 1,
+        answerKind: 'number',
+      };
+    }
+    return {
+      prompt: fill(variant.text),
+      correct: v.infinitive,
+      distractors: [],
+      explanation: `Neurčitok je základný tvar slovesa: ${v.infinitive}. ${explainVerb(v)}`,
+      commonMistake: 'Neurčitok sa končí na -ť alebo -cť (písať, piecť); zvratné slovesá majú aj sa alebo si.',
+      difficulty: 2,
+      answerKind: 'text',
+      acceptedAnswers: v.alsoInfinitive,
+    };
+  },
+};
+
+// ── zámená a číslovky ───────────────────────────────────────────────────────
+
+const lower = (w: string) => w.toLocaleLowerCase('sk');
+
+const PRONOUN_VARIANTS: Variant[] = [
+  { id: 'druh-zamena', text: 'Aké je zámeno „{word}“ vo vete: {sentence}', types: ['mc'] },
+  { id: 'ktore-zameno', text: 'Ktoré z týchto slov je {kind}?', types: ['mc'] },
+  { id: 'druh-cislovky', text: 'Aká je číslovka „{word}“ vo vete: {sentence}', types: ['mc'] },
+  { id: 'napis-cislovku', text: 'Urči druh číslovky „{word}“ vo vete: {sentence} Napíš jedno slovo: základná, radová, násobná alebo druhová.', types: ['open'] },
+];
+
+export const zamenaCislovky: MathTemplate = {
+  id: 'sjl-zamena-cislovky',
+  title: 'Druhy zámen a čísloviek',
+  subject: 'sjl',
+  topic: 'pridavne-mena',
+  params: `${ZAMENA.length} zámen a ${CISLOVKY.length} čísloviek vo vlastných vetách, pri každom ručne určený druh`,
+  constraints:
+    'osobné a privlastňovacie zámená sa nikdy neponúkajú proti sebe (niektoré učebnice ich spájajú); pri neurčitých číslovkách sa neponúka „základná“; otvorená úloha len pri určitých číslovkách',
+  mistakes: 'zámena ukazovacieho a opytovacieho zámena; radová a základná číslovka; násobná a druhová číslovka',
+  variants: PRONOUN_VARIANTS,
+  generate(rng, type) {
+    const variant = rng.pick(variantsFor(PRONOUN_VARIANTS, type));
+    if (variant.id === 'druh-zamena') {
+      const z = rng.pick(ZAMENA);
+      return {
+        prompt: variant.text.replace('{word}', z.word).replace('{sentence}', z.sentence),
+        correct: PRONOUN_KINDS[z.kind].label,
+        distractors: rng.shuffle(PRONOUN_CONFUSIONS[z.kind]).map((k) => PRONOUN_KINDS[k].label),
+        explanation: `„${z.word}“ je ${PRONOUN_KINDS[z.kind].label}. ${PRONOUN_KINDS[z.kind].why}`,
+        commonMistake: 'Pýtaj sa, čo zámeno robí: zastupuje osobu, vyjadruje vlastníka, ukazuje, pýta sa, alebo označuje niekoho neurčitého?',
+        difficulty: 2,
+      };
+    }
+    if (variant.id === 'ktore-zameno') {
+      const z = rng.pick(ZAMENA);
+      return {
+        prompt: variant.text.replace('{kind}', PRONOUN_KINDS[z.kind].label),
+        correct: lower(z.word),
+        distractors: rng.shuffle(PRONOUN_CONFUSIONS[z.kind]).map((k) => lower(rng.pick(ZAMENA.filter((x) => x.kind === k)).word)),
+        explanation: `„${lower(z.word)}“ je ${PRONOUN_KINDS[z.kind].label}. ${PRONOUN_KINDS[z.kind].why}`,
+        commonMistake: 'Pýtaj sa, čo zámeno robí: zastupuje osobu, vyjadruje vlastníka, ukazuje, pýta sa, alebo označuje niekoho neurčitého?',
+        difficulty: 2,
+      };
+    }
+    const c = rng.pick(variant.id === 'napis-cislovku' ? CISLOVKY.filter((x) => x.kind !== 'neurcita') : CISLOVKY);
+    const prompt = variant.text.replace('{word}', c.word).replace('{sentence}', c.sentence);
+    const explanation = `„${c.word}“ je ${NUMERAL_KINDS[c.kind].label}. ${NUMERAL_KINDS[c.kind].why}`;
+    const commonMistake = 'Pýtaj sa: koľko? (základná), koľký? (radová), koľkokrát? (násobná), koľkoraký? (druhová).';
+    if (variant.id === 'napis-cislovku') {
+      return {
+        prompt,
+        correct: NUMERAL_KINDS[c.kind].short,
+        distractors: [],
+        explanation,
+        commonMistake,
+        difficulty: 2,
+        answerKind: 'text',
+        acceptedAnswers: [NUMERAL_KINDS[c.kind].label],
+      };
+    }
+    return {
+      prompt,
+      correct: NUMERAL_KINDS[c.kind].label,
+      distractors: rng.shuffle(NUMERAL_CONFUSIONS[c.kind]).map((k) => NUMERAL_KINDS[k].label),
+      explanation,
+      commonMistake,
+      difficulty: c.kind === 'zakladna' || c.kind === 'radova' ? 1 : 2,
+    };
+  },
+};
+
+// ── druhy viet ──────────────────────────────────────────────────────────────
+
+const simple = DRUHY_VIET.filter((s) => s.intent);
+const compound = DRUHY_VIET.filter((s) => s.clauses);
+const ALL_INTENTS = Object.keys(INTENTS) as SentenceIntent[];
+
+const LINK_WHY: Record<'priraďovacie' | 'podraďovacie', string> = {
+  priraďovacie: 'V priraďovacom súvetí sú vety rovnocenné – ani jedna nezávisí od druhej (spája ich a, ale, preto, alebo aj len čiarka).',
+  podraďovacie: 'V podraďovacom súvetí je jedna veta hlavná a druhá vedľajšia – vedľajšia veta závisí od hlavnej a uvádza ju spojka alebo vzťažné slovo (že, lebo, keď, ktorý, kde).',
+};
+
+const clauseList = (s: (typeof DRUHY_VIET)[number]) => s.clauses!.map((c) => `„${c}“`).join(', ');
+
+const SENTENCE_VARIANTS: Variant[] = [
+  { id: 'zamer', text: 'Aká je veta podľa zámeru hovoriaceho? {sentence}', types: ['mc'] },
+  { id: 'zamer-napis', text: 'Urči druh vety podľa zámeru hovoriaceho: {sentence} Napíš názov druhu vety.', types: ['open'] },
+  { id: 'suvetie', text: 'Ktorá z viet je súvetie?', types: ['mc'] },
+  { id: 'jednoducha', text: 'Ktorá z viet je jednoduchá veta?', types: ['mc'] },
+  { id: 'pocet', text: 'Z koľkých jednoduchých viet sa skladá súvetie? {sentence} Odpoveď napíš číslom.', types: ['open'] },
+  { id: 'typ', text: 'Urči druh súvetia (priraďovacie – podraďovacie): {sentence} Napíš jedno slovo.', types: ['open'] },
+];
+
+const SENTENCE_TIP = 'Spojka a ešte neznamená súvetie. Súvetie má aspoň dva vetné základy – rozhoduje, či sa spájajú celé vety, alebo len viac prísudkov či podmetov jednej vety.';
+
+export const druhyViet: MathTemplate = {
+  id: 'sjl-druhy-viet',
+  title: 'Druhy viet, jednoduchá veta a súvetie',
+  subject: 'sjl',
+  topic: 'druhy-viet',
+  params: `${simple.length} jednoduchých viet s ručne určeným zámerom hovoriaceho (pri niektorých vysvetlenie, prečo nie sú súvetím) a ${compound.length} súvetí rozpísaných na vety`,
+  constraints: 'zámer hovoriaceho len pri jednoduchých vetách; priraďovacie a podraďovacie len pri súvetiach z dvoch viet',
+  mistakes: 'viacnásobný prísudok alebo podmet považovaný za súvetie; zámena rozkazovacej a zvolacej vety (obe môžu mať výkričník)',
+  variants: SENTENCE_VARIANTS,
+  generate(rng, type) {
+    const variant = rng.pick(variantsFor(SENTENCE_VARIANTS, type));
+    if (variant.id === 'zamer' || variant.id === 'zamer-napis') {
+      const s = rng.pick(simple);
+      const intent = INTENTS[s.intent!];
+      const base = {
+        prompt: variant.text.replace('{sentence}', s.text),
+        correct: intent.label,
+        explanation: `Je to ${intent.label} veta. ${intent.why}`,
+        commonMistake: 'Výkričník majú zvolacie, rozkazovacie aj želacie vety – rozhoduje, či veta vyjadruje cit, výzvu, alebo želanie.',
+        difficulty: 1 as const,
+      };
+      if (variant.id === 'zamer-napis') {
+        return { ...base, distractors: [], answerKind: 'text', acceptedAnswers: [`${intent.label} veta`] };
+      }
+      return { ...base, distractors: rng.shuffle(ALL_INTENTS.filter((i) => i !== s.intent)).map((i) => INTENTS[i].label) };
+    }
+    if (variant.id === 'suvetie') {
+      const s = rng.pick(compound);
+      const tricky = simple.filter((x) => x.note);
+      return {
+        prompt: variant.text,
+        correct: s.text,
+        distractors: [...rng.shuffle(tricky), ...rng.shuffle(simple.filter((x) => !x.note))].map((x) => x.text),
+        explanation: `Súvetie sa skladá z viet: ${clauseList(s)}. Ostatné sú jednoduché vety.`,
+        commonMistake: SENTENCE_TIP,
+        difficulty: 3,
+      };
+    }
+    if (variant.id === 'jednoducha') {
+      const s = rng.pick(simple);
+      return {
+        prompt: variant.text,
+        correct: s.text,
+        distractors: rng.shuffle(compound).map((x) => x.text),
+        explanation: `${s.note ?? 'Má jeden vetný základ, preto je to jednoduchá veta.'} Ostatné vety sú súvetia – skladajú sa z dvoch alebo viacerých viet.`,
+        commonMistake: SENTENCE_TIP,
+        difficulty: s.note ? 3 : 2,
+      };
+    }
+    if (variant.id === 'pocet') {
+      const s = rng.pick(compound);
+      return {
+        prompt: variant.text.replace('{sentence}', s.text),
+        correct: String(s.clauses!.length),
+        distractors: [],
+        explanation: `Počet jednoduchých viet: ${s.clauses!.length} – ${clauseList(s)}.`,
+        commonMistake: 'Súvetie má toľko viet, koľko má vetných základov. Viac prísudkov toho istého podmetu je stále jedna veta.',
+        difficulty: 2,
+        answerKind: 'number',
+      };
+    }
+    const s = rng.pick(compound.filter((x) => x.link));
+    return {
+      prompt: variant.text.replace('{sentence}', s.text),
+      correct: s.link!,
+      distractors: [],
+      explanation: `Súvetie je ${s.link} – vety: ${clauseList(s)}. ${LINK_WHY[s.link!]}`,
+      commonMistake: 'Ak sa na jednu vetu dá opýtať z druhej (Čo myslím? – že zajtra bude pršať), ide o podraďovacie súvetie.',
+      difficulty: 3,
+      answerKind: 'text',
+      acceptedAnswers: [`${s.link} súvetie`],
+    };
+  },
+};
+
 export const SJL_GENERATORS: MathTemplate[] = [
   vybraneSlova,
   koncovky,
   spodobovanie,
   velkePismena,
+  interpunkcia,
   synonyma,
+  frazeologizmy,
+  slovnaZasoba,
   tvorenieSlov,
   slovneDruhy,
+  zamenaCislovky,
+  slovesa,
   vetneCleny,
+  druhyViet,
 ];
 

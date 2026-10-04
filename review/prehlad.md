@@ -657,6 +657,24 @@ Nemenia svoj tvar. Príslovky (kde? kedy? ako?), predložky (v, na, s), spojky (
 
 > Príklad: **Hej** (citoslovce), pes **rýchlo** (príslovka) pribehol **k** (predložka) bráne **a** (spojka) zaštekal.
 
+### Druhy zámen
+
+Osobné (ja, ty, on, my), privlastňovacie (môj, náš, ich, svoj), ukazovacie (ten, taký, tamten), opytovacie (kto, čo, aký, čí), neurčité (niekto, nejaký, hocikto), vymedzovacie (každý, všetok, sám).
+
+> Príklad: **Môj** (privlastňovacie) brat **ti** (osobné) požičia **ten** (ukazovacie) bicykel. **Kto** (opytovacie) to bol? **Niekto** (neurčité) klope.
+
+### Druhy čísloviek
+
+Základné vyjadrujú počet (koľko?), radové poradie (koľký?), násobné opakovanie (koľkokrát? koľkonásobný?), druhové počet druhov (koľkoraký?). Neurčité číslovky (veľa, málo, niekoľko) počet presne neurčujú.
+
+> Príklad: **tri** rožky (základná), na **treťom** poschodí (radová), povedal **trikrát** (násobná), **trojaké** ríbezle (druhová), **veľa** ľudí (neurčitá)
+
+### Slovesá: osoba, číslo, čas, spôsob
+
+Osoba: 1. (ja, my), 2. (ty, vy), 3. (on, oni). Číslo: jednotné, množné. Oznamovací spôsob má čas prítomný, minulý a budúci. Rozkazovací spôsob vyjadruje výzvu, podmieňovací spôsob poznáš podľa slova by.
+
+> Príklad: čítam (prítomný čas) – **sme boli** (minulý čas) – **budeme písať** (budúci čas) – **Zatvor** dvere. (rozkazovací) – **Pomohol by si** mi? (podmieňovací)
+
 ### Podmet a prísudok
 
 Základné vetné členy. Podmet odpovedá na otázku kto? čo?, prísudok hovorí, čo podmet robí alebo aký je. Podmet môže byť nevyjadrený.
@@ -681,6 +699,19 @@ Jednoduchá veta má jeden podmet a prísudok (aj viacnásobný). Súvetie vznik
 
 > Príklad: Jednoduchá veta: Babka upiekla koláč a priniesla ho susedom.  
 > Súvetie: Brat sa učil a sestra kreslila.
+
+### Priraďovacie a podraďovacie súvetie
+
+V priraďovacom súvetí sú vety rovnocenné (a, ale, preto, alebo len čiarka). V podraďovacom súvetí vedľajšia veta závisí od hlavnej a uvádza ju spojka alebo vzťažné slovo (že, lebo, keď, ktorý, kde).
+
+> Príklad: Priraďovacie: Svietilo slnko **a** vtáky spievali.  
+> Podraďovacie: Myslím, **že** zajtra bude pršať.
+
+### Čiarka vo vete
+
+Čiarku píšeme medzi vetami v súvetí, pri oslovení a citoslovci, pri vymenúvaní bez spojky a pred ale. Nepíšeme ju pred a pri vymenúvaní, pred ako pri porovnávaní ani medzi podmetom a prísudkom.
+
+> Príklad: Keď prídeš domov**,** zavolaj mi. Peter**,** podaj mi soľ. Zober chlieb**,** syr a jablko. Môj brat je vyšší ako ja.
 
 ### Priama reč
 
@@ -715,11 +746,17 @@ Ustálené slovné spojenie s preneseným významom. Jeho význam nevyplýva z v
 
 > Príklad: **mať maslo na hlave** = mať niečo na svedomí
 
-### Spisovné, nárečové, citovo zafarbené a cudzie slová
+### Príslovie
 
-Spisovné slová patria do spisovného jazyka. Nárečové slová sa používajú len v istom kraji. Citovo zafarbené slová vyjadrujú vzťah (zdrobneniny, zhoršeniny). Cudzie slová sme prevzali z iných jazykov.
+Ustálená celá veta, ktorá vyjadruje ľudovú múdrosť alebo ponaučenie. Frazeologizmus je len slovné spojenie, príslovie je celá veta.
 
-> Príklad: Spisovné: **zemiaky**. Nárečové: **grule**. Citovo zafarbené: **ježko, kľúčik**. Cudzie: **notifikácia, futbal**.
+> Príklad: **Bez práce nie sú koláče.** = Bez námahy nedosiahneš nič dobré.
+
+### Spisovné, nárečové, slangové, citovo zafarbené, cudzie a odborné slová
+
+Spisovné slová patria do spisovného jazyka. Nárečové slová sa používajú len v istom kraji, slangové v istej skupine ľudí – oboje sú nespisovné. Citovo zafarbené slová vyjadrujú vzťah (zdrobneniny, zhoršeniny). Cudzie slová sme prevzali z iných jazykov. Odborné slová (termíny) pomenúvajú pojmy z istého odboru.
+
+> Príklad: Spisovné: **zemiaky**. Nárečové: **grule**. Slangové: **kámoš**. Citovo zafarbené: **psíček, psisko**. Cudzie: **unikátny** (jedinečný). Odborné: **menovateľ, prísudok**.
 
 ### Tvorenie slov
 

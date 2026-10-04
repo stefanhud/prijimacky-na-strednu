@@ -396,3 +396,537 @@ export const VETY: AnnotatedSentence[] = [
     prisudok: 'voňali',
   },
 ];
+
+// ── interpunkcia ────────────────────────────────────────────────────────────
+
+/** Why a comma is there. `label` is the answer option, `why` the explanation. */
+export type CommaRule = 'veta' | 'vymenovanie' | 'ale' | 'oslovenie' | 'citoslovce' | 'priama-rec';
+
+export const COMMA_RULES: Record<CommaRule, { label: string; why: string }> = {
+  veta: {
+    label: 'oddeľuje vety v súvetí',
+    why: 'Vety v súvetí oddeľujeme čiarkou, napríklad pred že, keď, lebo, ak, až, ale, preto, kde, ktorý, aj keď spojka chýba. Vedľajšia veta vložená do hlavnej má čiarku z oboch strán.',
+  },
+  vymenovanie: {
+    label: 'oddeľuje členy pri vymenúvaní',
+    why: 'Pri vymenúvaní (viacnásobný vetný člen) oddeľujeme čiarkou členy, ktoré nespája spojka a, i, aj, ani.',
+  },
+  ale: {
+    label: 'stojí pred odporovacou spojkou',
+    why: 'Pred odporovacími spojkami ale, no, lenže píšeme čiarku vždy, aj keď spájajú len dve slová.',
+  },
+  oslovenie: {
+    label: 'oddeľuje oslovenie',
+    why: 'Oslovenie oddeľujeme od ostatných slov čiarkou. Ak stojí uprostred vety, píšeme čiarku pred ním aj za ním.',
+  },
+  citoslovce: {
+    label: 'oddeľuje citoslovce',
+    why: 'Citoslovce na začiatku vety oddeľujeme od ostatných slov čiarkou.',
+  },
+  'priama-rec': {
+    label: 'ukončuje priamu reč pred uvádzacou vetou',
+    why: 'Ak za oznamovacou priamou rečou nasleduje uvádzacia veta, priama reč sa končí čiarkou pred koncovými úvodzovkami.',
+  },
+};
+
+/** Why a comma does NOT belong at a marked place. */
+export type NoCommaRule = 'a-clen' | 'a-vety' | 'porovnanie' | 'podmet' | 'priama-rec-znak';
+
+export const NO_COMMA_RULES: Record<NoCommaRule, string> = {
+  'a-clen': 'Pred spojkou a medzi členmi viacnásobného vetného člena čiarku nepíšeme.',
+  'a-vety': 'Pred spojkou a medzi vetami, ktoré sa k sebe len pridávajú, čiarku nepíšeme.',
+  porovnanie: 'Pred ako a než pri porovnávaní čiarku nepíšeme, ak za nimi nenasleduje celá veta so slovesom.',
+  podmet: 'Podmet od prísudku čiarkou neoddeľujeme, ani keď je dlhý.',
+  'priama-rec-znak': 'Ak sa priama reč končí otáznikom alebo výkričníkom, čiarku za ňu nepíšeme.',
+};
+
+/**
+ * Sentences written correctly. Every comma in `text` is obligatory; `commas` gives the rule for
+ * each comma, in order. `^` marks a place where students often put a comma that does not belong
+ * there; `traps` gives the rule for each `^`, in order. The `^` is never shown.
+ * The generator only leaves out a listed comma or puts one at a `^`.
+ */
+export interface CommaSentence {
+  text: string;
+  commas: CommaRule[];
+  traps?: NoCommaRule[];
+}
+
+export const CIARKY: CommaSentence[] = [
+  // súvetia
+  { text: 'Keď prídeš domov, zavolaj mi.', commas: ['veta'] },
+  { text: 'Myslím, že zajtra bude pršať.', commas: ['veta'] },
+  { text: 'Neviem, kde som nechal kľúče.', commas: ['veta'] },
+  { text: 'Kniha, ktorú mi požičala Jana, bola napínavá.', commas: ['veta', 'veta'] },
+  { text: 'Do školy som prišiel neskoro, lebo mi ušiel autobus.', commas: ['veta'] },
+  { text: 'Chcel som ísť von, ale celý deň pršalo.', commas: ['veta'] },
+  { text: 'Ak bude pekne, pôjdeme k jazeru.', commas: ['veta'] },
+  { text: 'Človek, ktorý veľa číta, má bohatú slovnú zásobu.', commas: ['veta', 'veta'] },
+  { text: 'Zavolaj mi, až budeš na stanici.', commas: ['veta'] },
+  { text: 'Vonku bola zima, preto sme ostali doma.', commas: ['veta'] },
+  { text: 'Teším sa, že prídeš.', commas: ['veta'] },
+  { text: 'Dievča, ktoré sedí pri okne, je moja sesternica.', commas: ['veta', 'veta'] },
+  { text: 'Nevedel, kam ide^ a čo bude robiť.', commas: ['veta'], traps: ['a-vety'] },
+  { text: 'Zuzka kreslila^ a brat sa učil na písomku.', commas: [], traps: ['a-vety'] },
+  { text: 'Mama nakúpila zeleninu^ a otec uvaril obed.', commas: [], traps: ['a-vety'] },
+  // vymenúvanie, viacnásobný vetný člen
+  { text: 'Na výlet si zober chlieb, syr^ a jablko.', commas: ['vymenovanie'], traps: ['a-clen'] },
+  { text: 'V záhrade rastú jablone, hrušky, slivky^ a čerešne.', commas: ['vymenovanie', 'vymenovanie'], traps: ['a-clen'] },
+  { text: 'Lucia, Tamara^ a Ema išli spolu na tréning.', commas: ['vymenovanie'], traps: ['a-clen'] },
+  { text: 'Ráno som vstal, umyl sa^ a išiel do školy.', commas: ['vymenovanie'], traps: ['a-clen'] },
+  { text: 'Starý otec^ a stará mama bývajú na dedine.', commas: [], traps: ['a-clen'] },
+  { text: 'Babka upiekla koláč^ a priniesla ho susedom.', commas: [], traps: ['a-clen'] },
+  { text: 'Kúpil som si nový zošit^ a pero.', commas: [], traps: ['a-clen'] },
+  { text: 'Náš pes je malý, ale veľmi odvážny.', commas: ['ale'] },
+  { text: 'Úloha bola krátka, ale ťažká.', commas: ['ale'] },
+  // oslovenie, citoslovce
+  { text: 'Peter, podaj mi soľ.', commas: ['oslovenie'] },
+  { text: 'Mami, kde sú moje tenisky?', commas: ['oslovenie'] },
+  { text: 'Poďte sem, deti.', commas: ['oslovenie'] },
+  { text: 'Ďakujem ti, Zuzka, za pomoc s úlohou.', commas: ['oslovenie', 'oslovenie'] },
+  { text: 'Au, to bolí!', commas: ['citoslovce'] },
+  { text: 'Hurá, zajtra začínajú prázdniny!', commas: ['citoslovce'] },
+  { text: 'Ach, aký krásny výhľad!', commas: ['citoslovce'] },
+  { text: 'Hej, počkaj na mňa!', commas: ['citoslovce'] },
+  // priama reč
+  { text: '„Hneď som späť,“ povedala mama.', commas: ['priama-rec'] },
+  { text: '„Zajtra pôjdeme do zoo,“ sľúbil otec.', commas: ['priama-rec'] },
+  { text: '„Kde je môj zošit?“^ pýtal sa Marek.', commas: [], traps: ['priama-rec-znak'] },
+  { text: '„Poďme sa hrať!“^ zavolal Jakub na kamarátov.', commas: [], traps: ['priama-rec-znak'] },
+  // kde čiarka nepatrí
+  { text: 'Môj brat je vyšší^ ako ja.', commas: [], traps: ['porovnanie'] },
+  { text: 'Vlak bol rýchlejší^ než autobus.', commas: [], traps: ['porovnanie'] },
+  { text: 'Najlepší žiak z našej triedy^ vyhral súťaž.', commas: [], traps: ['podmet'] },
+  { text: 'Všetky deti z druhého poschodia^ išli na výlet.', commas: [], traps: ['podmet'] },
+];
+
+// ── frazeologizmy a príslovia ───────────────────────────────────────────────
+
+/**
+ * `text`: the phrase with the word for the gap task in [brackets].
+ * `meaning`: frazeologizmus – an infinitive phrase without a full stop; príslovie – a sentence.
+ * `literal`: a wrong, word-for-word reading (the typical mistake), used as a wrong option.
+ * `group`: phrases with a similar meaning are never wrong options for each other.
+ */
+export interface Phrase {
+  text: string;
+  kind: 'frazeologizmus' | 'príslovie';
+  meaning: string;
+  literal?: string;
+  group?: string;
+}
+
+export const FRAZEOLOGIZMY: Phrase[] = [
+  { text: 'mať maslo na [hlave]', kind: 'frazeologizmus', meaning: 'mať niečo na svedomí', literal: 'mať zašpinené vlasy' },
+  { text: 'robiť z komára [somára]', kind: 'frazeologizmus', meaning: 'zveličovať maličkosť' },
+  { text: 'hádzať hrach na [stenu]', kind: 'frazeologizmus', meaning: 'zbytočne niekoho napomínať, lebo aj tak nepočúva', group: 'zbytocne' },
+  { text: 'nosiť drevo do [lesa]', kind: 'frazeologizmus', meaning: 'dávať niečo tam, kde je toho dosť', group: 'zbytocne' },
+  { text: 'chodiť ako mačka okolo horúcej [kaše]', kind: 'frazeologizmus', meaning: 'vyhýbať sa tomu podstatnému, nehovoriť priamo' },
+  { text: 'mať dlhé [prsty]', kind: 'frazeologizmus', meaning: 'kradnúť', literal: 'mať veľké ruky' },
+  { text: 'kúpiť mačku vo [vreci]', kind: 'frazeologizmus', meaning: 'kúpiť niečo bez toho, aby si to vopred poriadne pozrel' },
+  { text: 'mať hlavu v [oblakoch]', kind: 'frazeologizmus', meaning: 'byť zasnený a nevnímať, čo sa deje okolo', group: 'snivat' },
+  { text: 'stavať vzdušné [zámky]', kind: 'frazeologizmus', meaning: 'snívať o niečom, čo sa nedá splniť', group: 'snivat' },
+  { text: 'ťahať za kratší [koniec]', kind: 'frazeologizmus', meaning: 'byť v nevýhode, prehrať' },
+  { text: 'dostať sa z blata do [kaluže]', kind: 'frazeologizmus', meaning: 'dostať sa z jednej zlej situácie do ďalšej' },
+  { text: 'sedieť na dvoch [stoličkách]', kind: 'frazeologizmus', meaning: 'nevedieť sa rozhodnúť a chcieť mať výhody z oboch strán' },
+  { text: 'mať srdce na [dlani]', kind: 'frazeologizmus', meaning: 'byť dobrosrdečný a štedrý' },
+  { text: 'lámať si [hlavu]', kind: 'frazeologizmus', meaning: 'usilovne premýšľať nad niečím ťažkým', literal: 'zraniť sa pri páde' },
+  { text: 'vziať nohy na [plecia]', kind: 'frazeologizmus', meaning: 'rýchlo utiecť', group: 'utiect' },
+  { text: 'mať zajačie [úmysly]', kind: 'frazeologizmus', meaning: 'chcieť zo strachu ujsť', group: 'utiect' },
+  { text: 'ísť ako po [masle]', kind: 'frazeologizmus', meaning: 'dariť sa hladko, bez problémov', group: 'darit' },
+  { text: 'byť na [koni]', kind: 'frazeologizmus', meaning: 'mať úspech, byť vo výhode', group: 'darit', literal: 'vedieť jazdiť na koni' },
+  { text: 'mať zlaté [ruky]', kind: 'frazeologizmus', meaning: 'byť veľmi zručný', literal: 'nosiť zlaté prstene', group: 'vediet' },
+  { text: 'hrať druhé [husle]', kind: 'frazeologizmus', meaning: 'mať menej dôležitú úlohu ako niekto iný', literal: 'hrať v orchestri' },
+  { text: 'byť ako ryba vo [vode]', kind: 'frazeologizmus', meaning: 'cítiť sa niekde výborne a isto', literal: 'vedieť dobre plávať' },
+  { text: 'strkať nos do cudzích [vecí]', kind: 'frazeologizmus', meaning: 'starať sa do toho, čo sa ho netýka' },
+  { text: 'hľadať ihlu v kope [sena]', kind: 'frazeologizmus', meaning: 'hľadať niečo, čo sa takmer nedá nájsť' },
+  { text: 'žiť ako pes s [mačkou]', kind: 'frazeologizmus', meaning: 'stále sa hádať' },
+  { text: 'dať niekomu [košom]', kind: 'frazeologizmus', meaning: 'odmietnuť niekoho' },
+  { text: 'prísť ako na [zavolanie]', kind: 'frazeologizmus', meaning: 'prísť práve vo chvíli, keď je to potrebné' },
+  { text: 'trafiť klinec po [hlavičke]', kind: 'frazeologizmus', meaning: 'presne vystihnúť podstatu veci' },
+  { text: 'sľubovať hory-[doly]', kind: 'frazeologizmus', meaning: 'sľubovať veľa vecí, ktoré sa nedajú splniť' },
+  { text: 'zabiť dve muchy jednou [ranou]', kind: 'frazeologizmus', meaning: 'vybaviť dve veci naraz' },
+  { text: 'mať niečo v [malíčku]', kind: 'frazeologizmus', meaning: 'vedieť niečo výborne', group: 'vediet' },
+  { text: 'Kto druhému jamu kope, sám do nej [padne].', kind: 'príslovie', meaning: 'Kto chce ublížiť inému, často ublíži sám sebe.' },
+  { text: 'Bez práce nie sú [koláče].', kind: 'príslovie', meaning: 'Bez námahy nedosiahneš nič dobré.', group: 'praca' },
+  { text: 'Komu sa nelení, tomu sa [zelení].', kind: 'príslovie', meaning: 'Kto je usilovný, tomu sa darí.', group: 'praca' },
+  { text: 'Aká práca, taká [pláca].', kind: 'príslovie', meaning: 'Za dobrú prácu je dobrá odmena, za zlú zlá.', group: 'praca' },
+  { text: 'Lepší vrabec v hrsti ako holub na [streche].', kind: 'príslovie', meaning: 'Radšej mať istú menšiu vec ako čakať na neistú väčšiu.' },
+  { text: 'Čo môžeš urobiť dnes, neodkladaj na [zajtra].', kind: 'príslovie', meaning: 'Povinnosti treba urobiť hneď a neodkladať ich.', group: 'odkladat' },
+  { text: 'Trpezlivosť ruže [prináša].', kind: 'príslovie', meaning: 'Kto vie trpezlivo čakať, dočká sa dobrého výsledku.' },
+  { text: 'Vrana k vrane [sadá].', kind: 'príslovie', meaning: 'Ľudia sa radi priatelia s takými, ako sú oni sami.', group: 'podobnost' },
+  { text: 'Jablko nepadá ďaleko od [stromu].', kind: 'príslovie', meaning: 'Deti sa často podobajú na svojich rodičov.', group: 'podobnost' },
+  { text: 'Darovanému koňovi na zuby [nepozeraj].', kind: 'príslovie', meaning: 'Darček neposudzuj a nekritizuj.' },
+  { text: 'Kto neskoro chodí, sám sebe [škodí].', kind: 'príslovie', meaning: 'Kto mešká, o niečo príde.', group: 'odkladat' },
+  { text: 'Opakovanie je matka [múdrosti].', kind: 'príslovie', meaning: 'Čo si viackrát zopakuješ, to sa naozaj naučíš.' },
+  { text: 'Kde sa dvaja bijú, tretí [víťazí].', kind: 'príslovie', meaning: 'Zo sporu dvoch má často úžitok niekto tretí.' },
+  { text: 'Sýty hladnému [neverí].', kind: 'príslovie', meaning: 'Kto nemá starosti, nechápe toho, kto ich má.' },
+  { text: 'Kto sa smeje naposledy, ten sa smeje [najlepšie].', kind: 'príslovie', meaning: 'Rozhoduje až konečný výsledok, nie to, ako sa veci začali.' },
+];
+
+// ── vrstvy slovnej zásoby ───────────────────────────────────────────────────
+
+export type WordLayer = 'neutralne' | 'citove' | 'cudzie' | 'odborne' | 'narecove' | 'slangove';
+
+/**
+ * label: answer option; adj: "Ktoré z týchto slov je {adj}?"; short: "Nahraď {short} slovo";
+ * replaceWith: "… slovo „X“ {replaceWith}."; equivalent: "{equivalent} s rovnakým významom: …"; why: explanation.
+ */
+export const LAYERS: Record<
+  WordLayer,
+  { label: string; adj: string; short: string; replaceWith?: string; equivalent?: string; why: string }
+> = {
+  neutralne: {
+    label: 'spisovné neutrálne slovo',
+    adj: 'spisovné a citovo neutrálne',
+    short: 'neutrálne',
+    why: 'Spisovné neutrálne slová patria do spisovného jazyka a nevyjadrujú city ani postoj hovoriaceho.',
+  },
+  citove: {
+    label: 'citovo zafarbené slovo',
+    adj: 'citovo zafarbené',
+    short: 'citovo zafarbené',
+    replaceWith: 'citovo neutrálnym slovom',
+    equivalent: 'Neutrálne slovo',
+    why: 'Citovo zafarbené slová vyjadrujú vzťah hovoriaceho – zdrobneniny (psíček, slniečko) alebo zveličené a hanlivé slová (psisko, chlapisko).',
+  },
+  cudzie: {
+    label: 'cudzie slovo',
+    adj: 'cudzie (prevzaté z iného jazyka)',
+    short: 'cudzie',
+    replaceWith: 'domácim slovom s rovnakým významom',
+    equivalent: 'Domáce slovo',
+    why: 'Cudzie slová sme prevzali z iných jazykov. Často ich vieme nahradiť domácim slovom.',
+  },
+  odborne: {
+    label: 'odborné slovo (termín)',
+    adj: 'odborné slovo (termín)',
+    short: 'odborné',
+    why: 'Odborné slová (termíny) presne pomenúvajú pojmy z istého odboru, napríklad z matematiky alebo z gramatiky.',
+  },
+  narecove: {
+    label: 'nárečové slovo',
+    adj: 'nárečové',
+    short: 'nárečové',
+    replaceWith: 'spisovným slovom',
+    equivalent: 'Spisovné slovo',
+    why: 'Nárečové slová sa používajú len v istom kraji, nepatria do spisovného jazyka.',
+  },
+  slangove: {
+    label: 'slangové slovo',
+    adj: 'slangové',
+    short: 'slangové',
+    replaceWith: 'spisovným slovom',
+    equivalent: 'Spisovné slovo',
+    why: 'Slangové slová používa istá skupina ľudí, napríklad mládež. Sú nespisovné.',
+  },
+};
+
+/**
+ * Wrong options for each layer: only layers that can never also be right. A cudzie or odborné
+ * word is also spisovné and neutral, a slangové word may come from another language, and so on.
+ */
+export const LAYER_CONFUSIONS: Record<WordLayer, WordLayer[]> = {
+  neutralne: ['citove', 'narecove', 'slangove'],
+  citove: ['neutralne', 'cudzie', 'odborne', 'narecove'],
+  cudzie: ['citove', 'narecove', 'slangove'],
+  odborne: ['citove', 'narecove', 'slangove'],
+  narecove: ['neutralne', 'citove', 'cudzie', 'odborne'],
+  slangove: ['neutralne', 'citove', 'odborne', 'narecove'],
+};
+
+/** `neutral`: spisovné neutrálne words with the same meaning (the first one is shown). */
+export interface LayerWord {
+  word: string;
+  layer: WordLayer;
+  neutral?: string[];
+}
+
+export const SLOVNA_ZASOBA: LayerWord[] = [
+  { word: 'dom', layer: 'neutralne' },
+  { word: 'stôl', layer: 'neutralne' },
+  { word: 'chlapec', layer: 'neutralne' },
+  { word: 'hlava', layer: 'neutralne' },
+  { word: 'strom', layer: 'neutralne' },
+  { word: 'škola', layer: 'neutralne' },
+  { word: 'kniha', layer: 'neutralne' },
+  { word: 'okno', layer: 'neutralne' },
+  { word: 'jesť', layer: 'neutralne' },
+  { word: 'rozprávať', layer: 'neutralne' },
+  { word: 'rýchly', layer: 'neutralne' },
+  { word: 'zelený', layer: 'neutralne' },
+  { word: 'psíček', layer: 'citove', neutral: ['pes'] },
+  { word: 'mamička', layer: 'citove', neutral: ['mama', 'matka'] },
+  { word: 'domček', layer: 'citove', neutral: ['dom'] },
+  { word: 'slniečko', layer: 'citove', neutral: ['slnko'] },
+  { word: 'vtáčik', layer: 'citove', neutral: ['vták'] },
+  { word: 'nožička', layer: 'citove', neutral: ['noha'] },
+  { word: 'očká', layer: 'citove', neutral: ['oči'] },
+  { word: 'psisko', layer: 'citove', neutral: ['pes'] },
+  { word: 'chlapisko', layer: 'citove', neutral: ['muž', 'chlap'] },
+  { word: 'unikátny', layer: 'cudzie', neutral: ['jedinečný'] },
+  { word: 'perfektný', layer: 'cudzie', neutral: ['dokonalý', 'výborný', 'vynikajúci'] },
+  { word: 'konflikt', layer: 'cudzie', neutral: ['spor', 'roztržka'] },
+  { word: 'akceptovať', layer: 'cudzie', neutral: ['prijať', 'uznať'] },
+  { word: 'kompletný', layer: 'cudzie', neutral: ['úplný', 'celý'] },
+  { word: 'pozitívny', layer: 'cudzie', neutral: ['kladný'] },
+  { word: 'negatívny', layer: 'cudzie', neutral: ['záporný'] },
+  { word: 'definitívny', layer: 'cudzie', neutral: ['konečný'] },
+  { word: 'eliminovať', layer: 'cudzie', neutral: ['odstrániť', 'vylúčiť'] },
+  { word: 'kooperovať', layer: 'cudzie', neutral: ['spolupracovať'] },
+  { word: 'aktuálny', layer: 'cudzie', neutral: ['súčasný', 'terajší'] },
+  { word: 'sumarizovať', layer: 'cudzie', neutral: ['zhrnúť'] },
+  { word: 'menovateľ', layer: 'odborne' },
+  { word: 'odmocnina', layer: 'odborne' },
+  { word: 'uhlopriečka', layer: 'odborne' },
+  { word: 'rovnobežník', layer: 'odborne' },
+  { word: 'prísudok', layer: 'odborne' },
+  { word: 'spoluhláska', layer: 'odborne' },
+  { word: 'grule', layer: 'narecove', neutral: ['zemiaky'] },
+  { word: 'krumple', layer: 'narecove', neutral: ['zemiaky'] },
+  { word: 'bandurky', layer: 'narecove', neutral: ['zemiaky'] },
+  { word: 'ňaňo', layer: 'narecove', neutral: ['otec'] },
+  { word: 'dzivka', layer: 'narecove', neutral: ['dievča'] },
+  { word: 'kámoš', layer: 'slangove', neutral: ['kamarát'] },
+  { word: 'lóve', layer: 'slangove', neutral: ['peniaze'] },
+  { word: 'fotr', layer: 'slangove', neutral: ['otec'] },
+];
+
+// ── slovesá ─────────────────────────────────────────────────────────────────
+
+export type Mood = 'ozn' | 'rozk' | 'podm';
+export type Tense = 'pritomny' | 'minuly' | 'buduci';
+
+/**
+ * A verb form in a sentence. `form` is written exactly as in the sentence (with the auxiliary
+ * som/sme/by/budem). `tense` only for the oznamovací spôsob. `infinitive`: the neurčitok;
+ * `alsoInfinitive`: other answers that count (e.g. without „sa“).
+ * Every verb in the sentence has the same spôsob (the "which sentence" task relies on it).
+ */
+export interface VerbForm {
+  sentence: string;
+  form: string;
+  person: 1 | 2 | 3;
+  number: 'j' | 'm';
+  mood: Mood;
+  tense?: Tense;
+  infinitive: string;
+  alsoInfinitive?: string[];
+}
+
+export const SLOVESA: VerbForm[] = [
+  { sentence: 'Každý večer čítam knihu.', form: 'čítam', person: 1, number: 'j', mood: 'ozn', tense: 'pritomny', infinitive: 'čítať' },
+  { sentence: 'Sestra pekne spieva.', form: 'spieva', person: 3, number: 'j', mood: 'ozn', tense: 'pritomny', infinitive: 'spievať' },
+  { sentence: 'Na ihrisku hráme futbal.', form: 'hráme', person: 1, number: 'm', mood: 'ozn', tense: 'pritomny', infinitive: 'hrať' },
+  { sentence: 'Prečo sa smejete?', form: 'smejete', person: 2, number: 'm', mood: 'ozn', tense: 'pritomny', infinitive: 'smiať sa', alsoInfinitive: ['smiať'] },
+  { sentence: 'Vtáky na jeseň odlietajú na juh.', form: 'odlietajú', person: 3, number: 'm', mood: 'ozn', tense: 'pritomny', infinitive: 'odlietať' },
+  { sentence: 'Ty vždy všetko vieš.', form: 'vieš', person: 2, number: 'j', mood: 'ozn', tense: 'pritomny', infinitive: 'vedieť' },
+  { sentence: 'Mačka pije mlieko.', form: 'pije', person: 3, number: 'j', mood: 'ozn', tense: 'pritomny', infinitive: 'piť' },
+  { sentence: 'Ty pečieš najlepšie koláče.', form: 'pečieš', person: 2, number: 'j', mood: 'ozn', tense: 'pritomny', infinitive: 'piecť' },
+  { sentence: 'Včera sme boli v kine.', form: 'sme boli', person: 1, number: 'm', mood: 'ozn', tense: 'minuly', infinitive: 'byť' },
+  { sentence: 'Tomáš napísal list starej mame.', form: 'napísal', person: 3, number: 'j', mood: 'ozn', tense: 'minuly', infinitive: 'napísať' },
+  { sentence: 'Kde si bol celý deň?', form: 'si bol', person: 2, number: 'j', mood: 'ozn', tense: 'minuly', infinitive: 'byť' },
+  { sentence: 'Deti postavili snehuliaka.', form: 'postavili', person: 3, number: 'm', mood: 'ozn', tense: 'minuly', infinitive: 'postaviť' },
+  { sentence: 'Rozbil som pohár.', form: 'Rozbil som', person: 1, number: 'j', mood: 'ozn', tense: 'minuly', infinitive: 'rozbiť' },
+  { sentence: 'Videli ste ten film?', form: 'Videli ste', person: 2, number: 'm', mood: 'ozn', tense: 'minuly', infinitive: 'vidieť' },
+  { sentence: 'Vlani som bola v Tatrách.', form: 'som bola', person: 1, number: 'j', mood: 'ozn', tense: 'minuly', infinitive: 'byť' },
+  { sentence: 'Zajtra budeme písať diktát.', form: 'budeme písať', person: 1, number: 'm', mood: 'ozn', tense: 'buduci', infinitive: 'písať' },
+  { sentence: 'Cez prázdniny budem bývať u babky.', form: 'budem bývať', person: 1, number: 'j', mood: 'ozn', tense: 'buduci', infinitive: 'bývať' },
+  { sentence: 'Budúci týždeň pôjdete na výlet.', form: 'pôjdete', person: 2, number: 'm', mood: 'ozn', tense: 'buduci', infinitive: 'ísť' },
+  { sentence: 'Lekár bude ordinovať až poobede.', form: 'bude ordinovať', person: 3, number: 'j', mood: 'ozn', tense: 'buduci', infinitive: 'ordinovať' },
+  { sentence: 'V máji budú kvitnúť gaštany.', form: 'budú kvitnúť', person: 3, number: 'm', mood: 'ozn', tense: 'buduci', infinitive: 'kvitnúť' },
+  { sentence: 'Budeš sa učiť aj cez víkend?', form: 'Budeš sa učiť', person: 2, number: 'j', mood: 'ozn', tense: 'buduci', infinitive: 'učiť sa', alsoInfinitive: ['učiť'] },
+  { sentence: 'Zatvor dvere.', form: 'Zatvor', person: 2, number: 'j', mood: 'rozk', infinitive: 'zatvoriť' },
+  { sentence: 'Napíšme babke pohľadnicu.', form: 'Napíšme', person: 1, number: 'm', mood: 'rozk', infinitive: 'napísať' },
+  { sentence: 'Deti, umyte si ruky.', form: 'umyte', person: 2, number: 'm', mood: 'rozk', infinitive: 'umyť' },
+  { sentence: 'Nezabudni si dáždnik.', form: 'Nezabudni', person: 2, number: 'j', mood: 'rozk', infinitive: 'nezabudnúť', alsoInfinitive: ['zabudnúť'] },
+  { sentence: 'Čítajte pozorne zadanie.', form: 'Čítajte', person: 2, number: 'm', mood: 'rozk', infinitive: 'čítať' },
+  { sentence: 'Počkajme na Petra pri bráne.', form: 'Počkajme', person: 1, number: 'm', mood: 'rozk', infinitive: 'počkať' },
+  { sentence: 'Keby som mal čas, išiel by som s vami.', form: 'išiel by som', person: 1, number: 'j', mood: 'podm', infinitive: 'ísť' },
+  { sentence: 'Kúpili by sme si psa, keby sme mali záhradu.', form: 'Kúpili by sme', person: 1, number: 'm', mood: 'podm', infinitive: 'kúpiť' },
+  { sentence: 'Pomohol by si mi s úlohou?', form: 'Pomohol by si', person: 2, number: 'j', mood: 'podm', infinitive: 'pomôcť' },
+  { sentence: 'Tvoja sestra by vyhrala aj tento rok.', form: 'by vyhrala', person: 3, number: 'j', mood: 'podm', infinitive: 'vyhrať' },
+  { sentence: 'Urobili by ste to inak?', form: 'Urobili by ste', person: 2, number: 'm', mood: 'podm', infinitive: 'urobiť' },
+  { sentence: 'Susedia by predali dom.', form: 'by predali', person: 3, number: 'm', mood: 'podm', infinitive: 'predať' },
+];
+
+// ── zámená a číslovky ───────────────────────────────────────────────────────
+
+export type PronounKind = 'osobne' | 'privlastnovacie' | 'ukazovacie' | 'opytovacie' | 'neurcite' | 'vymedzovacie';
+export type NumeralKind = 'zakladna' | 'radova' | 'nasobna' | 'druhova' | 'neurcita';
+
+/** A word in a sentence (it occurs there exactly once) and its kind. */
+export interface MarkedWord<K extends string> {
+  sentence: string;
+  word: string;
+  kind: K;
+}
+
+export const PRONOUN_KINDS: Record<PronounKind, { label: string; why: string }> = {
+  osobne: { label: 'osobné zámeno', why: 'Osobné zámená zastupujú osoby, zvieratá a veci (ja, ty, on, ona, my, vy, oni).' },
+  privlastnovacie: { label: 'privlastňovacie zámeno', why: 'Privlastňovacie zámená vyjadrujú, komu niečo patrí (môj, tvoj, jeho, náš, váš, ich, svoj).' },
+  ukazovacie: { label: 'ukazovacie zámeno', why: 'Ukazovacie zámená ukazujú na osobu, vec alebo vlastnosť (ten, tá, to, tento, tamten, taký).' },
+  opytovacie: { label: 'opytovacie zámeno', why: 'Opytovacími zámenami sa pýtame (kto, čo, aký, ktorý, čí).' },
+  neurcite: { label: 'neurčité zámeno', why: 'Neurčité zámená označujú osobu alebo vec, ktorú bližšie nepoznáme (niekto, niečo, nejaký, niektorý, hocikto).' },
+  vymedzovacie: { label: 'vymedzovacie zámeno', why: 'Vymedzovacie zámená vymedzujú, koho alebo čoho sa niečo týka (každý, všetok, sám).' },
+};
+
+/** Wrong options per kind. Osobné and privlastňovacie are never offered against each other (some textbooks count privlastňovacie zámená among osobné). */
+export const PRONOUN_CONFUSIONS: Record<PronounKind, PronounKind[]> = {
+  osobne: ['ukazovacie', 'opytovacie', 'neurcite', 'vymedzovacie'],
+  privlastnovacie: ['ukazovacie', 'opytovacie', 'neurcite', 'vymedzovacie'],
+  ukazovacie: ['osobne', 'privlastnovacie', 'opytovacie', 'neurcite', 'vymedzovacie'],
+  opytovacie: ['osobne', 'privlastnovacie', 'ukazovacie', 'neurcite', 'vymedzovacie'],
+  neurcite: ['osobne', 'privlastnovacie', 'ukazovacie', 'opytovacie', 'vymedzovacie'],
+  vymedzovacie: ['osobne', 'privlastnovacie', 'ukazovacie', 'opytovacie', 'neurcite'],
+};
+
+export const ZAMENA: MarkedWord<PronounKind>[] = [
+  { sentence: 'Ona chodí do tanečného krúžku.', word: 'Ona', kind: 'osobne' },
+  { sentence: 'Zajtra ti zavolám.', word: 'ti', kind: 'osobne' },
+  { sentence: 'My sme vyhrali turnaj.', word: 'My', kind: 'osobne' },
+  { sentence: 'Babka nám upiekla koláč.', word: 'nám', kind: 'osobne' },
+  { sentence: 'Videl som ho na ihrisku.', word: 'ho', kind: 'osobne' },
+  { sentence: 'Môj brat hrá na gitare.', word: 'Môj', kind: 'privlastnovacie' },
+  { sentence: 'Tvoja taška zostala v triede.', word: 'Tvoja', kind: 'privlastnovacie' },
+  { sentence: 'Náš pes rád pláva.', word: 'Náš', kind: 'privlastnovacie' },
+  { sentence: 'Zober si svoj zošit.', word: 'svoj', kind: 'privlastnovacie' },
+  { sentence: 'Ich dom stojí pri rieke.', word: 'Ich', kind: 'privlastnovacie' },
+  { sentence: 'Ten film som už videl.', word: 'Ten', kind: 'ukazovacie' },
+  { sentence: 'Taký dlhý deň som ešte nezažil.', word: 'Taký', kind: 'ukazovacie' },
+  { sentence: 'Tamto auto patrí susedovi.', word: 'Tamto', kind: 'ukazovacie' },
+  { sentence: 'Tieto jablká sú kyslé.', word: 'Tieto', kind: 'ukazovacie' },
+  { sentence: 'Kto zjedol posledný koláč?', word: 'Kto', kind: 'opytovacie' },
+  { sentence: 'Čo si dnes robil?', word: 'Čo', kind: 'opytovacie' },
+  { sentence: 'Aké ovocie máš najradšej?', word: 'Aké', kind: 'opytovacie' },
+  { sentence: 'Ktorý autobus ide na stanicu?', word: 'Ktorý', kind: 'opytovacie' },
+  { sentence: 'Čí je ten bicykel?', word: 'Čí', kind: 'opytovacie' },
+  { sentence: 'Niekto klope na dvere.', word: 'Niekto', kind: 'neurcite' },
+  { sentence: 'Niečo mi spadlo pod stôl.', word: 'Niečo', kind: 'neurcite' },
+  { sentence: 'Nejaký pán sa pýtal na cestu.', word: 'Nejaký', kind: 'neurcite' },
+  { sentence: 'Hocikto to môže skúsiť.', word: 'Hocikto', kind: 'neurcite' },
+  { sentence: 'Niektoré úlohy boli ťažké.', word: 'Niektoré', kind: 'neurcite' },
+  { sentence: 'Každý žiak dostal diplom.', word: 'Každý', kind: 'vymedzovacie' },
+  { sentence: 'Všetci sa tešili na výlet.', word: 'Všetci', kind: 'vymedzovacie' },
+  { sentence: 'Úlohu vyriešil sám.', word: 'sám', kind: 'vymedzovacie' },
+  { sentence: 'Všetky okná boli otvorené.', word: 'Všetky', kind: 'vymedzovacie' },
+];
+
+export const NUMERAL_KINDS: Record<NumeralKind, { label: string; short: string; why: string }> = {
+  zakladna: { label: 'základná číslovka', short: 'základná', why: 'Základné číslovky vyjadrujú počet (koľko? – dva, šesť, dvadsať).' },
+  radova: { label: 'radová číslovka', short: 'radová', why: 'Radové číslovky vyjadrujú poradie (koľký? – prvý, tretí, desiaty).' },
+  nasobna: { label: 'násobná číslovka', short: 'násobná', why: 'Násobné číslovky vyjadrujú, koľkokrát sa niečo opakuje alebo zväčšuje (koľkokrát? koľkonásobný? – trikrát, dvojnásobný).' },
+  druhova: { label: 'druhová číslovka', short: 'druhová', why: 'Druhové číslovky vyjadrujú počet druhov (koľkoraký? – dvojaký, trojaký).' },
+  neurcita: { label: 'neurčitá číslovka', short: 'neurčitá', why: 'Neurčité číslovky vyjadrujú počet, ktorý presne neurčujú (veľa, málo, niekoľko, mnoho).' },
+};
+
+/** Neurčité číslovky (veľa, málo) are also základné, so základná is never a wrong option for them. */
+export const NUMERAL_CONFUSIONS: Record<NumeralKind, NumeralKind[]> = {
+  zakladna: ['radova', 'nasobna', 'druhova', 'neurcita'],
+  radova: ['zakladna', 'nasobna', 'druhova', 'neurcita'],
+  nasobna: ['zakladna', 'radova', 'druhova', 'neurcita'],
+  druhova: ['zakladna', 'radova', 'nasobna', 'neurcita'],
+  neurcita: ['radova', 'nasobna', 'druhova'],
+};
+
+export const CISLOVKY: MarkedWord<NumeralKind>[] = [
+  { sentence: 'V triede je dvadsať žiakov.', word: 'dvadsať', kind: 'zakladna' },
+  { sentence: 'Kúpil som tri rožky.', word: 'tri', kind: 'zakladna' },
+  { sentence: 'Na strome sedeli dva vtáky.', word: 'dva', kind: 'zakladna' },
+  { sentence: 'Dnes máme šesť vyučovacích hodín.', word: 'šesť', kind: 'zakladna' },
+  { sentence: 'Bývame na treťom poschodí.', word: 'treťom', kind: 'radova' },
+  { sentence: 'Prvý deň prázdnin sme spali dlho.', word: 'Prvý', kind: 'radova' },
+  { sentence: 'Je to jej desiate víťazstvo.', word: 'desiate', kind: 'radova' },
+  { sentence: 'Náš tím skončil na druhom mieste.', word: 'druhom', kind: 'radova' },
+  { sentence: 'Už som ti to povedal trikrát.', word: 'trikrát', kind: 'nasobna' },
+  { sentence: 'Za lístok zaplatil dvojnásobnú cenu.', word: 'dvojnásobnú', kind: 'nasobna' },
+  { sentence: 'Tento týždeň som bol dvakrát plávať.', word: 'dvakrát', kind: 'nasobna' },
+  { sentence: 'Je to trojnásobný víťaz pretekov.', word: 'trojnásobný', kind: 'nasobna' },
+  { sentence: 'Babka upiekla dvojaké koláče: makové a orechové.', word: 'dvojaké', kind: 'druhova' },
+  { sentence: 'Úlohu môžeš vyriešiť dvojakým spôsobom.', word: 'dvojakým', kind: 'druhova' },
+  { sentence: 'V záhrade rastú trojaké ríbezle: červené, biele a čierne.', word: 'trojaké', kind: 'druhova' },
+  { sentence: 'Na trhu predávali päťoraký med.', word: 'päťoraký', kind: 'druhova' },
+  { sentence: 'Na koncert prišlo veľa ľudí.', word: 'veľa', kind: 'neurcita' },
+  { sentence: 'Mám len málo času.', word: 'málo', kind: 'neurcita' },
+  { sentence: 'Niekoľko detí sa hralo na pieskovisku.', word: 'Niekoľko', kind: 'neurcita' },
+  { sentence: 'Na lúke rástlo mnoho kvetov.', word: 'mnoho', kind: 'neurcita' },
+];
+
+// ── druhy viet ──────────────────────────────────────────────────────────────
+
+export type SentenceIntent = 'oznamovacia' | 'opytovacia' | 'rozkazovacia' | 'zelacia' | 'zvolacia';
+
+export const INTENTS: Record<SentenceIntent, { label: string; why: string }> = {
+  oznamovacia: { label: 'oznamovacia', why: 'Oznamovacia veta niečo oznamuje, končí sa bodkou.' },
+  opytovacia: { label: 'opytovacia', why: 'Opytovacou vetou sa pýtame, končí sa otáznikom.' },
+  rozkazovacia: { label: 'rozkazovacia', why: 'Rozkazovacia veta vyjadruje rozkaz, výzvu alebo prosbu; končí sa bodkou alebo výkričníkom.' },
+  zelacia: { label: 'želacia', why: 'Želacia veta vyjadruje želanie, často so slovami kiežby, nech, bodaj.' },
+  zvolacia: { label: 'zvolacia', why: 'Zvolacia veta vyjadruje silný cit (obdiv, prekvapenie, radosť), končí sa výkričníkom.' },
+};
+
+/**
+ * A simple sentence has `intent` (and `note` when it looks like a compound one, e.g. a multiple
+ * predicate). A compound sentence has its `clauses`; a two-clause one also `link`.
+ */
+export interface SentenceType {
+  text: string;
+  intent?: SentenceIntent;
+  note?: string;
+  clauses?: string[];
+  link?: 'priraďovacie' | 'podraďovacie';
+}
+
+export const DRUHY_VIET: SentenceType[] = [
+  { text: 'Na lúke sa pásli kravy.', intent: 'oznamovacia' },
+  { text: 'Moja sestra chodí do hudobnej školy.', intent: 'oznamovacia' },
+  { text: 'Cez prázdniny pôjdeme k moru.', intent: 'oznamovacia' },
+  { text: 'Prší.', intent: 'oznamovacia', note: 'Je to jednočlenná veta – nemá podmet ani prísudok, len jeden vetný základ. Stále je to jedna jednoduchá veta.' },
+  { text: 'Kedy sa vrátiš domov?', intent: 'opytovacia' },
+  { text: 'Prečo si mi nezavolal?', intent: 'opytovacia' },
+  { text: 'Prídeš zajtra na tréning?', intent: 'opytovacia' },
+  { text: 'Kto ti to povedal?', intent: 'opytovacia' },
+  { text: 'Podaj mi soľ.', intent: 'rozkazovacia' },
+  { text: 'Dávaj pozor na cestu!', intent: 'rozkazovacia' },
+  { text: 'Nehovor tak nahlas.', intent: 'rozkazovacia' },
+  { text: 'Kiežby už boli Vianoce!', intent: 'zelacia' },
+  { text: 'Nech sa vám darí!', intent: 'zelacia' },
+  { text: 'Bodaj by sme vyhrali!', intent: 'zelacia' },
+  { text: 'Aký krásny západ slnka!', intent: 'zvolacia' },
+  { text: 'To je ale prekvapenie!', intent: 'zvolacia' },
+  { text: 'Aké nádherné šaty!', intent: 'zvolacia' },
+  {
+    text: 'Pes zaštekal a rozbehol sa k bráne.',
+    intent: 'oznamovacia',
+    note: 'Má jeden podmet (pes) a viacnásobný prísudok (zaštekal a rozbehol sa), preto je to jednoduchá veta.',
+  },
+  {
+    text: 'Dedko sedel na lavičke a čítal noviny.',
+    intent: 'oznamovacia',
+    note: 'Má jeden podmet (dedko) a viacnásobný prísudok (sedel a čítal), preto je to jednoduchá veta.',
+  },
+  {
+    text: 'V košíku boli jablká, hrušky a slivky.',
+    intent: 'oznamovacia',
+    note: 'Má viacnásobný podmet (jablká, hrušky a slivky) a jeden prísudok (boli), preto je to jednoduchá veta.',
+  },
+  {
+    text: 'Mama a otec pracujú v nemocnici.',
+    intent: 'oznamovacia',
+    note: 'Má viacnásobný podmet (mama a otec) a jeden prísudok (pracujú), preto je to jednoduchá veta.',
+  },
+  { text: 'Otec umýval riad a mama vysávala.', clauses: ['Otec umýval riad', 'a mama vysávala'], link: 'priraďovacie' },
+  { text: 'Peter hrá na gitare a jeho sestra spieva v zbore.', clauses: ['Peter hrá na gitare', 'a jeho sestra spieva v zbore'], link: 'priraďovacie' },
+  { text: 'Svietilo slnko a vtáky spievali.', clauses: ['Svietilo slnko', 'a vtáky spievali'], link: 'priraďovacie' },
+  { text: 'Mama varila obed, otec čítal noviny.', clauses: ['Mama varila obed', 'otec čítal noviny'], link: 'priraďovacie' },
+  { text: 'Chcel som ísť von, ale pršalo.', clauses: ['Chcel som ísť von', 'ale pršalo'], link: 'priraďovacie' },
+  { text: 'Vonku bola zima, preto sme ostali doma.', clauses: ['Vonku bola zima', 'preto sme ostali doma'], link: 'priraďovacie' },
+  { text: 'Myslím, že zajtra bude pršať.', clauses: ['Myslím', 'že zajtra bude pršať'], link: 'podraďovacie' },
+  { text: 'Neprišiel do školy, lebo bol chorý.', clauses: ['Neprišiel do školy', 'lebo bol chorý'], link: 'podraďovacie' },
+  { text: 'Kniha, ktorú mi požičala Jana, bola napínavá.', clauses: ['Kniha bola napínavá', 'ktorú mi požičala Jana'], link: 'podraďovacie' },
+  { text: 'Pôjdem von, keď dopíšem úlohu.', clauses: ['Pôjdem von', 'keď dopíšem úlohu'], link: 'podraďovacie' },
+  { text: 'Neviem, kde som nechal kľúče.', clauses: ['Neviem', 'kde som nechal kľúče'], link: 'podraďovacie' },
+  { text: 'Keď sme prišli na stanicu, vlak už odchádzal a museli sme bežať.', clauses: ['Keď sme prišli na stanicu', 'vlak už odchádzal', 'a museli sme bežať'] },
+  { text: 'Mama povedala, že ak bude pršať, výlet zrušíme.', clauses: ['Mama povedala', 'že výlet zrušíme', 'ak bude pršať'] },
+  { text: 'Brat čítal, sestra kreslila a ja som písal úlohu.', clauses: ['Brat čítal', 'sestra kreslila', 'a ja som písal úlohu'] },
+  { text: 'Viem, kto to urobil, ale nikomu to nepoviem.', clauses: ['Viem', 'kto to urobil', 'ale nikomu to nepoviem'] },
+];
