@@ -20,7 +20,7 @@ export const VYBRANE_SLOVA: IySentence[] = [
   { text: 'Na lúke sa pásol veľký b[ý]k.', why: 'Býk je vybrané slovo po b.' },
   { text: 'Chcel by som b[y]ť lekárom.', why: 'Byť (existovať, jestvovať) je vybrané slovo po b.' },
   { text: 'Nesmieš b[i]ť mladšieho brata.', why: 'Biť (udierať) nie je vybrané slovo, píšeme i. Vybrané slovo je byť (existovať).' },
-  { text: 'Náš nový b[y]t je na treťom poschodí.', why: 'Byt je príbuzné slovo s vybraným slovom byť (bývať).' },
+  { text: 'Náš nový b[y]t je na treťom poschodí.', why: 'Byt patrí medzi vybrané slová po b (príbuzné slová: bývať, obyvateľ).' },
   { text: 'Starý otec zbiera liečivé b[y]liny.', why: 'Bylina je vybrané slovo po b.' },
   { text: 'Peter je b[y]strý chlapec.', why: 'Bystrý je vybrané slovo po b.' },
   { text: 'V obývačke máme nový náb[y]tok.', why: 'Nábytok je vybrané slovo po b.' },
@@ -63,7 +63,7 @@ export const VYBRANE_SLOVA: IySentence[] = [
   { text: 'Ako sa naz[ý]va tvoj pes?', why: 'Nazývať sa je vybrané slovo po z.' },
   { text: 'Z[i]ma bola tento rok mierna.', why: 'Zima nie je vybrané slovo, píšeme i.' },
   // po l
-  { text: 'V zime chodíme na l[y]že.', why: 'Lyže je vybrané slovo po l.' },
+  { text: 'V zime chodíme na l[y]že.', why: 'Lyže (lyža) patria medzi vybrané slová po l.' },
   { text: 'Polievku jem l[y]žicou.', why: 'Lyžica sa píše s y, patrí k vybraným slovám po l.' },
   { text: 'V lete sme sa kúpali v pl[y]tkej vode.', why: 'Plytký je vybrané slovo po l.' },
   { text: 'Starý ml[y]n stojí pri potoku.', why: 'Mlyn je vybrané slovo po l.' },
@@ -140,11 +140,11 @@ export interface ProperName {
 }
 
 const RULE_MESTO = 'V názvoch miest a obcí píšeme veľké písmeno v každom slove okrem predložiek.';
-const RULE_POHORIE = 'Tatry a Karpaty sú vlastné mená, preto ich píšeme s veľkým písmenom; veľké písmeno má aj prvé slovo názvu.';
+const RULE_POHORIE = 'V názvoch pohorí píšeme veľké písmeno na začiatku názvu aj vo vlastnom mene v ňom: Vysoké Tatry, Malé Karpaty.';
 const RULE_VODA = 'V názvoch oceánov a morí píšeme veľké písmeno len v prvom slove, slovo oceán alebo more píšeme malým.';
-const RULE_STAT = 'V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; slová republika, štáty, kráľovstvo píšeme malým.';
-const RULE_INSTITUCIA = 'V názvoch inštitúcií a organizácií píšeme veľké písmeno len v prvom slove.';
-const RULE_UDALOST = 'V názvoch historických udalostí píšeme veľké písmeno v prvom slove.';
+const RULE_STAT = 'V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; všeobecné slová ako republika či štáty sú v týchto názvoch s malým písmenom.';
+const RULE_INSTITUCIA = 'V názvoch inštitúcií a organizácií píšeme veľké písmeno spravidla len v prvom slove; vlastné mená vo vnútri názvu si veľké písmeno ponechávajú.';
+const RULE_UDALOST = 'V názvoch povstaní a revolúcií píšeme veľké písmeno v prvom slove.';
 const RULE_STAVBA = 'V názvoch hradov a zámkov píšeme veľké písmeno len v prvom slove; slovo hrad alebo zámok píšeme malým.';
 const RULE_ULICA = 'V názvoch ulíc a námestí píšeme veľké písmeno v prvom slove.';
 const RULE_SVIATOK = 'Názvy sviatkov píšeme s veľkým písmenom na začiatku.';
@@ -314,7 +314,7 @@ export const VETY: AnnotatedSentence[] = [
   },
   {
     text: 'Babka nám večer rozprávala starú rozprávku.',
-    words: [['Babka', 'pm'], ['nám', 'zam'], ['večer', null], ['rozprávala', 'slov'], ['starú', 'prid'], ['rozprávku', 'pm']],
+    words: [['Babka', 'pm'], ['nám', 'zam'], ['večer', 'prisl'], ['rozprávala', 'slov'], ['starú', 'prid'], ['rozprávku', 'pm']],
     podmet: 'Babka',
     prisudok: 'rozprávala',
   },
@@ -435,7 +435,7 @@ export type NoCommaRule = 'a-clen' | 'a-vety' | 'porovnanie' | 'podmet' | 'priam
 export const NO_COMMA_RULES: Record<NoCommaRule, string> = {
   'a-clen': 'Pred spojkou a medzi členmi viacnásobného vetného člena čiarku nepíšeme.',
   'a-vety': 'Pred spojkou a medzi vetami, ktoré sa k sebe len pridávajú, čiarku nepíšeme.',
-  porovnanie: 'Pred ako a než pri porovnávaní čiarku nepíšeme, ak za nimi nenasleduje celá veta so slovesom.',
+  porovnanie: 'Pri jednoduchom porovnaní pred ako a než čiarku nepíšeme (vyšší ako ja, rýchlejší než autobus).',
   podmet: 'Podmet od prísudku čiarkou neoddeľujeme, ani keď je dlhý.',
   'priama-rec-znak': 'Ak sa priama reč končí otáznikom alebo výkričníkom, čiarku za ňu nepíšeme.',
 };
@@ -699,8 +699,8 @@ export type Tense = 'pritomny' | 'minuly' | 'buduci';
 
 /**
  * A verb form in a sentence. `form` is written exactly as in the sentence (with the auxiliary
- * som/sme/by/budem). `tense` only for the oznamovací spôsob. `infinitive`: the neurčitok;
- * `alsoInfinitive`: other answers that count (e.g. without „sa“).
+ * som/sme/by/budem). `tense` only for the oznamovací spôsob. `infinitive`: the neurčitok, the only accepted answer
+ * (with „sa“ for reflexive verbs, with „ne-“ for a negated form).
  * Every verb in the sentence has the same spôsob (the "which sentence" task relies on it).
  */
 export interface VerbForm {
@@ -711,14 +711,13 @@ export interface VerbForm {
   mood: Mood;
   tense?: Tense;
   infinitive: string;
-  alsoInfinitive?: string[];
 }
 
 export const SLOVESA: VerbForm[] = [
   { sentence: 'Každý večer čítam knihu.', form: 'čítam', person: 1, number: 'j', mood: 'ozn', tense: 'pritomny', infinitive: 'čítať' },
   { sentence: 'Sestra pekne spieva.', form: 'spieva', person: 3, number: 'j', mood: 'ozn', tense: 'pritomny', infinitive: 'spievať' },
   { sentence: 'Na ihrisku hráme futbal.', form: 'hráme', person: 1, number: 'm', mood: 'ozn', tense: 'pritomny', infinitive: 'hrať' },
-  { sentence: 'Prečo sa smejete?', form: 'smejete', person: 2, number: 'm', mood: 'ozn', tense: 'pritomny', infinitive: 'smiať sa', alsoInfinitive: ['smiať'] },
+  { sentence: 'Prečo sa smejete?', form: 'smejete', person: 2, number: 'm', mood: 'ozn', tense: 'pritomny', infinitive: 'smiať sa' },
   { sentence: 'Vtáky na jeseň odlietajú na juh.', form: 'odlietajú', person: 3, number: 'm', mood: 'ozn', tense: 'pritomny', infinitive: 'odlietať' },
   { sentence: 'Ty vždy všetko vieš.', form: 'vieš', person: 2, number: 'j', mood: 'ozn', tense: 'pritomny', infinitive: 'vedieť' },
   { sentence: 'Mačka pije mlieko.', form: 'pije', person: 3, number: 'j', mood: 'ozn', tense: 'pritomny', infinitive: 'piť' },
@@ -735,11 +734,11 @@ export const SLOVESA: VerbForm[] = [
   { sentence: 'Budúci týždeň pôjdete na výlet.', form: 'pôjdete', person: 2, number: 'm', mood: 'ozn', tense: 'buduci', infinitive: 'ísť' },
   { sentence: 'Lekár bude ordinovať až poobede.', form: 'bude ordinovať', person: 3, number: 'j', mood: 'ozn', tense: 'buduci', infinitive: 'ordinovať' },
   { sentence: 'V máji budú kvitnúť gaštany.', form: 'budú kvitnúť', person: 3, number: 'm', mood: 'ozn', tense: 'buduci', infinitive: 'kvitnúť' },
-  { sentence: 'Budeš sa učiť aj cez víkend?', form: 'Budeš sa učiť', person: 2, number: 'j', mood: 'ozn', tense: 'buduci', infinitive: 'učiť sa', alsoInfinitive: ['učiť'] },
+  { sentence: 'Budeš sa učiť aj cez víkend?', form: 'Budeš sa učiť', person: 2, number: 'j', mood: 'ozn', tense: 'buduci', infinitive: 'učiť sa' },
   { sentence: 'Zatvor dvere.', form: 'Zatvor', person: 2, number: 'j', mood: 'rozk', infinitive: 'zatvoriť' },
   { sentence: 'Napíšme babke pohľadnicu.', form: 'Napíšme', person: 1, number: 'm', mood: 'rozk', infinitive: 'napísať' },
   { sentence: 'Deti, umyte si ruky.', form: 'umyte', person: 2, number: 'm', mood: 'rozk', infinitive: 'umyť' },
-  { sentence: 'Nezabudni si dáždnik.', form: 'Nezabudni', person: 2, number: 'j', mood: 'rozk', infinitive: 'nezabudnúť', alsoInfinitive: ['zabudnúť'] },
+  { sentence: 'Nezabudni si dáždnik.', form: 'Nezabudni', person: 2, number: 'j', mood: 'rozk', infinitive: 'nezabudnúť' },
   { sentence: 'Čítajte pozorne zadanie.', form: 'Čítajte', person: 2, number: 'm', mood: 'rozk', infinitive: 'čítať' },
   { sentence: 'Počkajme na Petra pri bráne.', form: 'Počkajme', person: 1, number: 'm', mood: 'rozk', infinitive: 'počkať' },
   { sentence: 'Keby som mal čas, išiel by som s vami.', form: 'išiel by som', person: 1, number: 'j', mood: 'podm', infinitive: 'ísť' },

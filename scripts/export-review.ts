@@ -278,7 +278,7 @@ function wordListsMarkdown(): string {
     '',
     '## Vety so slovnými druhmi a vetnými členmi',
     '',
-    'Pri každom slove je slovný druh; pomlčka znamená, že sa naň aplikácia nepýta.',
+    'Pri každom slove je slovný druh. Pomlčka neznamená, že slovo nemá slovný druh – len že sa naň aplikácia nepýta, lebo by sa dal obhájiť aj iný druh (napr. už, naozaj: príslovka alebo častica; zvratné sa).',
     '',
   ];
   LISTS.VETY.forEach((s, i) => {
@@ -321,7 +321,7 @@ function wordListsMarkdown(): string {
     '|---|---|---|---|---|',
     ...LISTS.SLOVESA.map(
       (v) =>
-        `| ${v.sentence} | ${v.form} | ${v.person}. ${v.number === 'j' ? 'jedn.' : 'mn.'} č. | ${MOOD_NAMES[v.mood]}${v.tense ? `, ${TENSE_NAMES[v.tense]}` : ''} | ${[v.infinitive, ...(v.alsoInfinitive ?? [])].join(', ')} |`,
+        `| ${v.sentence} | ${v.form} | ${v.person}. ${v.number === 'j' ? 'jedn.' : 'mn.'} č. | ${MOOD_NAMES[v.mood]}${v.tense ? `, ${TENSE_NAMES[v.tense]}` : ''} | ${v.infinitive} |`,
     ),
     '',
     '## Zámená',
@@ -381,7 +381,7 @@ function wordListsMarkdown(): string {
     '',
     '## Umelecké prostriedky',
     '',
-    'Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo obhájiť) – aplikácia ich pri tejto ukážke nikdy neponúkne ako nesprávnu možnosť.',
+    'Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo obhájiť). Nie sú to uznávané odpovede – aplikácia ich pri tejto ukážke len nikdy neponúkne ako nesprávnu možnosť.',
     '',
     '| ukážka | prostriedok | slová | aj |',
     '|---|---|---|---|',

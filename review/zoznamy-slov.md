@@ -7,7 +7,7 @@ Z týchto zoznamov aplikácia skladá úlohy. Každý riadok, tvar a vysvetlenie
 1. Na lúke sa pásol veľký b**ý**k. – _Býk je vybrané slovo po b._
 2. Chcel by som b**y**ť lekárom. – _Byť (existovať, jestvovať) je vybrané slovo po b._
 3. Nesmieš b**i**ť mladšieho brata. – _Biť (udierať) nie je vybrané slovo, píšeme i. Vybrané slovo je byť (existovať)._
-4. Náš nový b**y**t je na treťom poschodí. – _Byt je príbuzné slovo s vybraným slovom byť (bývať)._
+4. Náš nový b**y**t je na treťom poschodí. – _Byt patrí medzi vybrané slová po b (príbuzné slová: bývať, obyvateľ)._
 5. Starý otec zbiera liečivé b**y**liny. – _Bylina je vybrané slovo po b._
 6. Peter je b**y**strý chlapec. – _Bystrý je vybrané slovo po b._
 7. V obývačke máme nový náb**y**tok. – _Nábytok je vybrané slovo po b._
@@ -43,7 +43,7 @@ Z týchto zoznamov aplikácia skladá úlohy. Každý riadok, tvar a vysvetlenie
 37. Pes mi oblizol ruku jaz**y**kom. – _Jazyk je vybrané slovo po z._
 38. Ako sa naz**ý**va tvoj pes? – _Nazývať sa je vybrané slovo po z._
 39. Z**i**ma bola tento rok mierna. – _Zima nie je vybrané slovo, píšeme i._
-40. V zime chodíme na l**y**že. – _Lyže je vybrané slovo po l._
+40. V zime chodíme na l**y**že. – _Lyže (lyža) patria medzi vybrané slová po l._
 41. Polievku jem l**y**žicou. – _Lyžica sa píše s y, patrí k vybraným slovám po l._
 42. V lete sme sa kúpali v pl**y**tkej vode. – _Plytký je vybrané slovo po l._
 43. Starý ml**y**n stojí pri potoku. – _Mlyn je vybrané slovo po l._
@@ -111,23 +111,23 @@ Z týchto zoznamov aplikácia skladá úlohy. Každý riadok, tvar a vysvetlenie
 
 | názov | pravidlo |
 |---|---|
-| Vysoké Tatry | Tatry a Karpaty sú vlastné mená, preto ich píšeme s veľkým písmenom; veľké písmeno má aj prvé slovo názvu. |
-| Nízke Tatry | Tatry a Karpaty sú vlastné mená, preto ich píšeme s veľkým písmenom; veľké písmeno má aj prvé slovo názvu. |
-| Malé Karpaty | Tatry a Karpaty sú vlastné mená, preto ich píšeme s veľkým písmenom; veľké písmeno má aj prvé slovo názvu. |
+| Vysoké Tatry | V názvoch pohorí píšeme veľké písmeno na začiatku názvu aj vo vlastnom mene v ňom: Vysoké Tatry, Malé Karpaty. |
+| Nízke Tatry | V názvoch pohorí píšeme veľké písmeno na začiatku názvu aj vo vlastnom mene v ňom: Vysoké Tatry, Malé Karpaty. |
+| Malé Karpaty | V názvoch pohorí píšeme veľké písmeno na začiatku názvu aj vo vlastnom mene v ňom: Vysoké Tatry, Malé Karpaty. |
 | Banská Bystrica | V názvoch miest a obcí píšeme veľké písmeno v každom slove okrem predložiek. |
 | Nové Mesto nad Váhom | V názvoch miest a obcí píšeme veľké písmeno v každom slove okrem predložiek. |
 | Spišská Nová Ves | V názvoch miest a obcí píšeme veľké písmeno v každom slove okrem predložiek. |
 | Dunajská Streda | V názvoch miest a obcí píšeme veľké písmeno v každom slove okrem predložiek. |
 | Tichý oceán | V názvoch oceánov a morí píšeme veľké písmeno len v prvom slove, slovo oceán alebo more píšeme malým. |
 | Severné more | V názvoch oceánov a morí píšeme veľké písmeno len v prvom slove, slovo oceán alebo more píšeme malým. |
-| Slovenská republika | V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; slová republika, štáty, kráľovstvo píšeme malým. |
-| Česká republika | V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; slová republika, štáty, kráľovstvo píšeme malým. |
-| Veľká Británia | V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; slová republika, štáty, kráľovstvo píšeme malým. |
-| Spojené štáty americké | V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; slová republika, štáty, kráľovstvo píšeme malým. |
-| Európska únia | V názvoch inštitúcií a organizácií píšeme veľké písmeno len v prvom slove. |
-| Slovenské národné divadlo | V názvoch inštitúcií a organizácií píšeme veľké písmeno len v prvom slove. |
-| Matica slovenská | V názvoch inštitúcií a organizácií píšeme veľké písmeno len v prvom slove. |
-| Slovenské národné povstanie | V názvoch historických udalostí píšeme veľké písmeno v prvom slove. |
+| Slovenská republika | V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; všeobecné slová ako republika či štáty sú v týchto názvoch s malým písmenom. |
+| Česká republika | V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; všeobecné slová ako republika či štáty sú v týchto názvoch s malým písmenom. |
+| Veľká Británia | V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; všeobecné slová ako republika či štáty sú v týchto názvoch s malým písmenom. |
+| Spojené štáty americké | V názvoch štátov píšeme veľké písmeno v prvom slove a vo vlastných menách; všeobecné slová ako republika či štáty sú v týchto názvoch s malým písmenom. |
+| Európska únia | V názvoch inštitúcií a organizácií píšeme veľké písmeno spravidla len v prvom slove; vlastné mená vo vnútri názvu si veľké písmeno ponechávajú. |
+| Slovenské národné divadlo | V názvoch inštitúcií a organizácií píšeme veľké písmeno spravidla len v prvom slove; vlastné mená vo vnútri názvu si veľké písmeno ponechávajú. |
+| Matica slovenská | V názvoch inštitúcií a organizácií píšeme veľké písmeno spravidla len v prvom slove; vlastné mená vo vnútri názvu si veľké písmeno ponechávajú. |
+| Slovenské národné povstanie | V názvoch povstaní a revolúcií píšeme veľké písmeno v prvom slove. |
 | Spišský hrad | V názvoch hradov a zámkov píšeme veľké písmeno len v prvom slove; slovo hrad alebo zámok píšeme malým. |
 | Bojnický zámok | V názvoch hradov a zámkov píšeme veľké písmeno len v prvom slove; slovo hrad alebo zámok píšeme malým. |
 | Hlavné námestie | V názvoch ulíc a námestí píšeme veľké písmeno v prvom slove. |
@@ -181,7 +181,7 @@ Z týchto zoznamov aplikácia skladá úlohy. Každý riadok, tvar a vysvetlenie
 
 ## Vety so slovnými druhmi a vetnými členmi
 
-Pri každom slove je slovný druh; pomlčka znamená, že sa naň aplikácia nepýta.
+Pri každom slove je slovný druh. Pomlčka neznamená, že slovo nemá slovný druh – len že sa naň aplikácia nepýta, lebo by sa dal obhájiť aj iný druh (napr. už, naozaj: príslovka alebo častica; zvratné sa).
 
 1. Moja sestra včera upiekla tri čokoládové koláče.
    Moja _(zámeno)_, sestra _(podstatné meno)_, včera _(príslovka)_, upiekla _(sloveso)_, tri _(číslovka)_, čokoládové _(prídavné meno)_, koláče _(podstatné meno)_
@@ -195,7 +195,7 @@ Pri každom slove je slovný druh; pomlčka znamená, že sa naň aplikácia nep
    podmet: **učebnice**, prísudok: **ležali**
 
 4. Babka nám večer rozprávala starú rozprávku.
-   Babka _(podstatné meno)_, nám _(zámeno)_, večer _(–)_, rozprávala _(sloveso)_, starú _(prídavné meno)_, rozprávku _(podstatné meno)_
+   Babka _(podstatné meno)_, nám _(zámeno)_, večer _(príslovka)_, rozprávala _(sloveso)_, starú _(prídavné meno)_, rozprávku _(podstatné meno)_
    podmet: **Babka**, prísudok: **rozprávala**
 
 5. Ach, ten film bol naozaj výborný!
@@ -326,9 +326,9 @@ Pri každej čiarke je pravidlo. Znak ^ označuje miesto, kam žiaci často chyb
 36. „Poďme sa hrať!“ **^** zavolal Jakub na kamarátov.  
    _^: Ak sa priama reč končí otáznikom alebo výkričníkom, čiarku za ňu nepíšeme._
 37. Môj brat je vyšší **^** ako ja.  
-   _^: Pred ako a než pri porovnávaní čiarku nepíšeme, ak za nimi nenasleduje celá veta so slovesom._
+   _^: Pri jednoduchom porovnaní pred ako a než čiarku nepíšeme (vyšší ako ja, rýchlejší než autobus)._
 38. Vlak bol rýchlejší **^** než autobus.  
-   _^: Pred ako a než pri porovnávaní čiarku nepíšeme, ak za nimi nenasleduje celá veta so slovesom._
+   _^: Pri jednoduchom porovnaní pred ako a než čiarku nepíšeme (vyšší ako ja, rýchlejší než autobus)._
 39. Najlepší žiak z našej triedy **^** vyhral súťaž.  
    _^: Podmet od prísudku čiarkou neoddeľujeme, ani keď je dlhý._
 40. Všetky deti z druhého poschodia **^** išli na výlet.  
@@ -447,7 +447,7 @@ Nesprávne možnosti pri určovaní skupiny: spisovné neutrálne slovo → cito
 | Každý večer čítam knihu. | čítam | 1. jedn. č. | oznamovací, prítomný | čítať |
 | Sestra pekne spieva. | spieva | 3. jedn. č. | oznamovací, prítomný | spievať |
 | Na ihrisku hráme futbal. | hráme | 1. mn. č. | oznamovací, prítomný | hrať |
-| Prečo sa smejete? | smejete | 2. mn. č. | oznamovací, prítomný | smiať sa, smiať |
+| Prečo sa smejete? | smejete | 2. mn. č. | oznamovací, prítomný | smiať sa |
 | Vtáky na jeseň odlietajú na juh. | odlietajú | 3. mn. č. | oznamovací, prítomný | odlietať |
 | Ty vždy všetko vieš. | vieš | 2. jedn. č. | oznamovací, prítomný | vedieť |
 | Mačka pije mlieko. | pije | 3. jedn. č. | oznamovací, prítomný | piť |
@@ -464,11 +464,11 @@ Nesprávne možnosti pri určovaní skupiny: spisovné neutrálne slovo → cito
 | Budúci týždeň pôjdete na výlet. | pôjdete | 2. mn. č. | oznamovací, budúci | ísť |
 | Lekár bude ordinovať až poobede. | bude ordinovať | 3. jedn. č. | oznamovací, budúci | ordinovať |
 | V máji budú kvitnúť gaštany. | budú kvitnúť | 3. mn. č. | oznamovací, budúci | kvitnúť |
-| Budeš sa učiť aj cez víkend? | Budeš sa učiť | 2. jedn. č. | oznamovací, budúci | učiť sa, učiť |
+| Budeš sa učiť aj cez víkend? | Budeš sa učiť | 2. jedn. č. | oznamovací, budúci | učiť sa |
 | Zatvor dvere. | Zatvor | 2. jedn. č. | rozkazovací | zatvoriť |
 | Napíšme babke pohľadnicu. | Napíšme | 1. mn. č. | rozkazovací | napísať |
 | Deti, umyte si ruky. | umyte | 2. mn. č. | rozkazovací | umyť |
-| Nezabudni si dáždnik. | Nezabudni | 2. jedn. č. | rozkazovací | nezabudnúť, zabudnúť |
+| Nezabudni si dáždnik. | Nezabudni | 2. jedn. č. | rozkazovací | nezabudnúť |
 | Čítajte pozorne zadanie. | Čítajte | 2. mn. č. | rozkazovací | čítať |
 | Počkajme na Petra pri bráne. | Počkajme | 1. mn. č. | rozkazovací | počkať |
 | Keby som mal čas, išiel by som s vami. | išiel by som | 1. jedn. č. | podmieňovací | ísť |
@@ -725,34 +725,34 @@ Pri neurčitých číslovkách sa neponúka možnosť „základná“ (veľa, m
 
 ## Umelecké prostriedky
 
-Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo obhájiť) – aplikácia ich pri tejto ukážke nikdy neponúkne ako nesprávnu možnosť.
+Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo obhájiť). Nie sú to uznávané odpovede – aplikácia ich pri tejto ukážke len nikdy neponúkne ako nesprávnu možnosť.
 
 | ukážka | prostriedok | slová | aj |
 |---|---|---|---|
 | Pod oknom kvitne snehobiela jabloň. | epiteton | snehobiela | – |
 | Na stole voňal zlatistý chlieb. | epiteton | zlatistý | – |
 | Za oknom svietil bledý mesiac. | epiteton | bledý | – |
-| Z neba padali perleťové vločky. | epiteton | perleťové | metafora |
+| Z neba padali perleťové vločky. | epiteton | perleťové | – |
 | Jej oči svietili ako dve hviezdy. | prirovnanie | ako dve hviezdy | – |
 | Rieka sa kľukatila údolím ako stužka. | prirovnanie | ako stužka | – |
-| Brat je silný ako medveď. | prirovnanie | ako medveď | epiteton |
-| Sneh bol mäkký sťa perina. | prirovnanie | sťa perina | epiteton |
+| Brat je silný ako medveď. | prirovnanie | ako medveď | – |
+| Sneh bol mäkký sťa perina. | prirovnanie | sťa perina | – |
 | V triede bolo ticho ako v kostole. | prirovnanie | ako v kostole | – |
 | Moja sestra je ranné vtáča – vstáva vždy prvá. | metafora | ranné vtáča | epiteton |
 | Na oblohe žiari zlatá minca mesiaca. | metafora | zlatá minca mesiaca | epiteton |
 | Lúka je zelený koberec plný kvetov. | metafora | zelený koberec | epiteton |
-| Babkine ruky sú zlato – všetko vedia ušiť. | metafora | ruky sú zlato | epiteton |
+| Babkine ruky sú zlato – všetko vedia ušiť. | metafora | ruky sú zlato | – |
 | Vietor si spieval v korunách stromov. | personifikácia | vietor si spieval | – |
 | Slnko sa usmievalo na deti na ihrisku. | personifikácia | slnko sa usmievalo | – |
 | Potok štebotal medzi kameňmi. | personifikácia | potok štebotal | – |
-| Starý dom smutne hľadel na prázdnu ulicu. | personifikácia | dom smutne hľadel | epiteton |
+| Starý dom smutne hľadel na prázdnu ulicu. | personifikácia | dom smutne hľadel | – |
 | Čakal som na teba sto rokov! | hyperbola | sto rokov | – |
 | Povedal som ti to už tisíckrát. | hyperbola | tisíckrát | – |
-| Som taký hladný, že by som zjedol aj vola. | hyperbola | zjedol aj vola | epiteton |
+| Som taký hladný, že by som zjedol aj vola. | hyperbola | zjedol aj vola | – |
 | Smiali sme sa tak, až sa triasli steny. | hyperbola | až sa triasli steny | – |
-| Mám more domácich úloh. | hyperbola | more domácich úloh | metafora, epiteton |
+| Mám more domácich úloh. | hyperbola | more domácich úloh | metafora |
 | Kto by nemal rád jar, keď všetko kvitne? | básnická otázka | Kto by nemal rád jar…? | – |
-| Kde sú tie letá, keď sme behali bosí? | básnická otázka | Kde sú tie letá…? | epiteton |
+| Kde sú tie letá, keď sme behali bosí? | básnická otázka | Kde sú tie letá…? | – |
 | Kto by sa netešil z prvého snehu? | básnická otázka | Kto by sa netešil z prvého snehu? | – |
 | Ticho v lese, / ticho v poli, / ticho všade naokolo. | anafora | ticho | – |
 | Snívaj o mori, / snívaj o horách, / snívaj o všetkom, čo chceš. | anafora | snívaj | – |
@@ -764,8 +764,8 @@ Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo 
 | Bum, bum, búcha bubon na námestí. | zvukomaľba | bum, bum, búcha | – |
 | Cvrlik-cvrlik, ozýva sa z kríka. | zvukomaľba | cvrlik-cvrlik | – |
 | Ráno plakal, večer sa smial. | kontrast | plakal – smial | – |
-| Deň bol horúci, noc studená. | kontrast | horúci – studená | epiteton |
-| Brat je hlučný, sestra tichá. | kontrast | hlučný – tichá | epiteton |
+| Deň bol horúci, noc studená. | kontrast | horúci – studená | – |
+| Brat je hlučný, sestra tichá. | kontrast | hlučný – tichá | – |
 
 ## Strofy (rým)
 

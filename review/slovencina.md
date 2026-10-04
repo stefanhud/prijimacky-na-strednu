@@ -1881,7 +1881,7 @@ V ktorom názve je chyba vo veľkých písmenách?
 A) slovenské národné divadlo · B) Vysoké Tatry · C) Severné more · D) Veľká Británia
 
 **Správna odpoveď:** A) slovenské národné divadlo  
-**Vysvetlenie:** Správne: Slovenské národné divadlo. V názvoch inštitúcií a organizácií píšeme veľké písmeno len v prvom slove.  
+**Vysvetlenie:** Správne: Slovenské národné divadlo. V názvoch inštitúcií a organizácií píšeme veľké písmeno spravidla len v prvom slove; vlastné mená vo vnútri názvu si veľké písmeno ponechávajú.  
 **Typická chyba:** Veľké písmeno patrí na začiatok názvu a do vlastných mien, nie do všeobecných slov ako more, hrad, ulica.
 
 ### Čiarka vo vete a v súvetí · `sjl-interpunkcia`
@@ -2666,7 +2666,7 @@ Napíš neurčitok slovesa „Počkajme“ z vety: Počkajme na Petra pri bráne
 
 **Správna odpoveď:** počkať  
 **Vysvetlenie:** Neurčitok je základný tvar slovesa: počkať. „Počkajme“ – rozkazovací spôsob, 1. osoba, množné číslo (my). Rozkazovací spôsob vyjadruje rozkaz, výzvu alebo prosbu.  
-**Typická chyba:** Neurčitok sa končí na -ť alebo -cť (písať, piecť); zvratné slovesá majú aj sa alebo si.
+**Typická chyba:** Neurčitok sa končí na -ť alebo -cť (písať, piecť). Zvratné sloveso má v neurčitku aj sa alebo si (smiať sa), zápor ostáva (nezabudnúť).
 
 #### `sjl-slovesa:mc:404`
 
@@ -3393,10 +3393,10 @@ Napíš názov umeleckého prostriedku, ktorý je v ukážke: Leto už odišlo p
 
 otvorená · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft
 
-Napíš názov umeleckého prostriedku, ktorý je v ukážke: Ráno plakal, večer sa smial.
+Napíš názov umeleckého prostriedku, ktorý je v ukážke: Deň bol horúci, noc studená.
 
 **Správna odpoveď:** kontrast  
-**Vysvetlenie:** Kontrast stavia vedľa seba protiklady, aby vynikli. V ukážke: „plakal – smial“.  
+**Vysvetlenie:** Kontrast stavia vedľa seba protiklady, aby vynikli. V ukážke: „horúci – studená“.  
 **Typická chyba:** Prirovnanie má slovo ako (sťa, akoby), metafora nie. Personifikácia dáva veciam a zvieratám ľudské vlastnosti alebo činnosti.
 
 #### `sjl-umelecke-prostriedky:open:303`
@@ -3439,7 +3439,7 @@ uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · 
 
 V ktorej ukážke je hyperbola?
 
-A) Mám more domácich úloh. · B) Jej oči svietili ako dve hviezdy. · C) Starý dom smutne hľadel na prázdnu ulicu. · D) Kto by sa netešil z prvého snehu?
+A) Mám more domácich úloh. · B) Šuš-šuš, šuchoce lístie pod nohami. · C) Kto by nemal rád jar, keď všetko kvitne? · D) Vietor si spieval v korunách stromov.
 
 **Správna odpoveď:** A) Mám more domácich úloh.  
 **Vysvetlenie:** Hyperbola (zveličenie) zámerne zveličuje, aby zdôraznila pocit alebo vlastnosť. V ukážke: „more domácich úloh“.  

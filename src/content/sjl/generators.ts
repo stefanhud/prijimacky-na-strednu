@@ -952,10 +952,9 @@ export const slovesa: MathTemplate = {
       correct: v.infinitive,
       distractors: [],
       explanation: `Neurčitok je základný tvar slovesa: ${v.infinitive}. ${explainVerb(v)}`,
-      commonMistake: 'Neurčitok sa končí na -ť alebo -cť (písať, piecť); zvratné slovesá majú aj sa alebo si.',
+      commonMistake: 'Neurčitok sa končí na -ť alebo -cť (písať, piecť). Zvratné sloveso má v neurčitku aj sa alebo si (smiať sa), zápor ostáva (nezabudnúť).',
       difficulty: 2,
       answerKind: 'text',
-      acceptedAnswers: v.alsoInfinitive,
     };
   },
 };

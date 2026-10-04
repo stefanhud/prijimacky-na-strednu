@@ -41,8 +41,8 @@ export const DEVICE_OVERLAP: Partial<Record<Device, Device[]>> = {
 /**
  * An own example. `part`: the words that carry the device (shown in the explanation).
  * `also`: other devices that are, or could be argued to be, in the example too – never offered as
- * wrong options. Every example with an adjective lists epiteton here, since some teachers call any
- * adjective in a literary text an epiteton.
+ * wrong options. `also` is NOT an accepted answer. Epiteton is listed only where an attributive
+ * adjective is part of the image (zlatá minca); an adjective in the predicate (je silný) is no epiteton.
  */
 export interface DeviceExample {
   text: string;
@@ -55,27 +55,27 @@ export const PROSTRIEDKY: DeviceExample[] = [
   { text: 'Pod oknom kvitne snehobiela jabloň.', device: 'epiteton', part: 'snehobiela' },
   { text: 'Na stole voňal zlatistý chlieb.', device: 'epiteton', part: 'zlatistý' },
   { text: 'Za oknom svietil bledý mesiac.', device: 'epiteton', part: 'bledý' },
-  { text: 'Z neba padali perleťové vločky.', device: 'epiteton', part: 'perleťové', also: ['metafora'] },
+  { text: 'Z neba padali perleťové vločky.', device: 'epiteton', part: 'perleťové' },
   { text: 'Jej oči svietili ako dve hviezdy.', device: 'prirovnanie', part: 'ako dve hviezdy' },
   { text: 'Rieka sa kľukatila údolím ako stužka.', device: 'prirovnanie', part: 'ako stužka' },
-  { text: 'Brat je silný ako medveď.', device: 'prirovnanie', part: 'ako medveď', also: ['epiteton'] },
-  { text: 'Sneh bol mäkký sťa perina.', device: 'prirovnanie', part: 'sťa perina', also: ['epiteton'] },
+  { text: 'Brat je silný ako medveď.', device: 'prirovnanie', part: 'ako medveď' },
+  { text: 'Sneh bol mäkký sťa perina.', device: 'prirovnanie', part: 'sťa perina' },
   { text: 'V triede bolo ticho ako v kostole.', device: 'prirovnanie', part: 'ako v kostole' },
   { text: 'Moja sestra je ranné vtáča – vstáva vždy prvá.', device: 'metafora', part: 'ranné vtáča', also: ['epiteton'] },
   { text: 'Na oblohe žiari zlatá minca mesiaca.', device: 'metafora', part: 'zlatá minca mesiaca', also: ['epiteton'] },
   { text: 'Lúka je zelený koberec plný kvetov.', device: 'metafora', part: 'zelený koberec', also: ['epiteton'] },
-  { text: 'Babkine ruky sú zlato – všetko vedia ušiť.', device: 'metafora', part: 'ruky sú zlato', also: ['epiteton'] },
+  { text: 'Babkine ruky sú zlato – všetko vedia ušiť.', device: 'metafora', part: 'ruky sú zlato' },
   { text: 'Vietor si spieval v korunách stromov.', device: 'personifikacia', part: 'vietor si spieval' },
   { text: 'Slnko sa usmievalo na deti na ihrisku.', device: 'personifikacia', part: 'slnko sa usmievalo' },
   { text: 'Potok štebotal medzi kameňmi.', device: 'personifikacia', part: 'potok štebotal' },
-  { text: 'Starý dom smutne hľadel na prázdnu ulicu.', device: 'personifikacia', part: 'dom smutne hľadel', also: ['epiteton'] },
+  { text: 'Starý dom smutne hľadel na prázdnu ulicu.', device: 'personifikacia', part: 'dom smutne hľadel' },
   { text: 'Čakal som na teba sto rokov!', device: 'hyperbola', part: 'sto rokov' },
   { text: 'Povedal som ti to už tisíckrát.', device: 'hyperbola', part: 'tisíckrát' },
-  { text: 'Som taký hladný, že by som zjedol aj vola.', device: 'hyperbola', part: 'zjedol aj vola', also: ['epiteton'] },
+  { text: 'Som taký hladný, že by som zjedol aj vola.', device: 'hyperbola', part: 'zjedol aj vola' },
   { text: 'Smiali sme sa tak, až sa triasli steny.', device: 'hyperbola', part: 'až sa triasli steny' },
-  { text: 'Mám more domácich úloh.', device: 'hyperbola', part: 'more domácich úloh', also: ['metafora', 'epiteton'] },
+  { text: 'Mám more domácich úloh.', device: 'hyperbola', part: 'more domácich úloh', also: ['metafora'] },
   { text: 'Kto by nemal rád jar, keď všetko kvitne?', device: 'basnicka-otazka', part: 'Kto by nemal rád jar…?' },
-  { text: 'Kde sú tie letá, keď sme behali bosí?', device: 'basnicka-otazka', part: 'Kde sú tie letá…?', also: ['epiteton'] },
+  { text: 'Kde sú tie letá, keď sme behali bosí?', device: 'basnicka-otazka', part: 'Kde sú tie letá…?' },
   { text: 'Kto by sa netešil z prvého snehu?', device: 'basnicka-otazka', part: 'Kto by sa netešil z prvého snehu?' },
   { text: 'Ticho v lese, / ticho v poli, / ticho všade naokolo.', device: 'anafora', part: 'ticho' },
   { text: 'Snívaj o mori, / snívaj o horách, / snívaj o všetkom, čo chceš.', device: 'anafora', part: 'snívaj' },
@@ -87,8 +87,8 @@ export const PROSTRIEDKY: DeviceExample[] = [
   { text: 'Bum, bum, búcha bubon na námestí.', device: 'zvukomalba', part: 'bum, bum, búcha' },
   { text: 'Cvrlik-cvrlik, ozýva sa z kríka.', device: 'zvukomalba', part: 'cvrlik-cvrlik' },
   { text: 'Ráno plakal, večer sa smial.', device: 'kontrast', part: 'plakal – smial' },
-  { text: 'Deň bol horúci, noc studená.', device: 'kontrast', part: 'horúci – studená', also: ['epiteton'] },
-  { text: 'Brat je hlučný, sestra tichá.', device: 'kontrast', part: 'hlučný – tichá', also: ['epiteton'] },
+  { text: 'Deň bol horúci, noc studená.', device: 'kontrast', part: 'horúci – studená' },
+  { text: 'Brat je hlučný, sestra tichá.', device: 'kontrast', part: 'hlučný – tichá' },
 ];
 
 // ── metrika: rým ────────────────────────────────────────────────────────────
