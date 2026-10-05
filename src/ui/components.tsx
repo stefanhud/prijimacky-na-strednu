@@ -28,16 +28,21 @@ export function Txt({
   return <Text style={[styles[variant], { color: color ?? (muted ? c.textMuted : c.text) }, style]} {...rest} />;
 }
 
-/** Scrollable screen body. Keeps content clear of the home indicator and the keyboard (iOS). */
+/**
+ * Scrollable screen body. Keeps content clear of the home indicator and the keyboard (iOS).
+ * `statusBarShade`: for screens without a header (the tabs) – a strip in the background colour
+ * behind the status bar, so scrolled content doesn't run under the clock.
+ */
 export function Screen({
   children,
   contentContainerStyle,
   ref,
+  statusBarShade,
   ...rest
-}: ScrollViewProps & { children: ReactNode; ref?: Ref<ScrollView> }) {
+}: ScrollViewProps & { children: ReactNode; ref?: Ref<ScrollView>; statusBarShade?: boolean }) {
   const c = useColors();
   const insets = useSafeAreaInsets();
-  return (
+  const body = (
     <ScrollView
       ref={ref}
       style={{ flex: 1, backgroundColor: c.background }}
@@ -50,6 +55,13 @@ export function Screen({
       {...rest}>
       {children}
     </ScrollView>
+  );
+  if (!statusBarShade) return body;
+  return (
+    <View style={{ flex: 1 }}>
+      {body}
+      <View pointerEvents="none" style={{ position: 'absolute', top: 0, left: 0, right: 0, height: insets.top, backgroundColor: c.background }} />
+    </View>
   );
 }
 

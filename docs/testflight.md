@@ -49,6 +49,12 @@ An update only reaches builds with the same `version` (`runtimeVersion` policy `
 
 TestFlight build 1 and the first APK were made before expo-updates was added and never receive updates; build 2 and later (still version 0.1.0, so no new Beta App Review) do.
 
+## Screenshots (needed for the App Store release, not for TestFlight)
+
+`store/screenshots/app-store/` – 8 images, 1320 × 2868 (iPhone 6.9″, the size App Store Connect requires; smaller iPhones get them scaled down), RGB without transparency. Upload them in App Store Connect → the app → the version page → iPhone screenshots, in the file order.
+
+How they are made: a demo profile („Ema“, 7-day streak, some stars) is written into the app's storage on the iOS simulator, the status bar is set with `xcrun simctl status_bar <device> override --time 9:41 …`, Expo Go's floating tools button is turned off in its menu, and each screen is captured with `xcrun simctl io <device> screenshot`. `scripts/make-screenshots.js` then adds the background and caption.
+
 ## Texts for App Store Connect
 
 **App name:** Prijímačky na strednú (if the name is taken: „Prijímačky na strednú – T9“) · **Subtitle:** Príprava na Testovanie 9

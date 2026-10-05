@@ -39,7 +39,7 @@ export default function About() {
   };
 
   return (
-    <Screen contentContainerStyle={{ paddingTop: insets.top + space.lg + TAB_BAR_TOP, gap: space.lg }}>
+    <Screen statusBarShade contentContainerStyle={{ paddingTop: insets.top + space.lg + TAB_BAR_TOP, gap: space.lg }}>
       <Txt variant="title">O aplikácii</Txt>
 
       <SectionTitle>Nastavenia</SectionTitle>

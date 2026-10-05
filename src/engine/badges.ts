@@ -34,7 +34,7 @@ export const BADGES: Badge[] = [
   {
     id: 'test-80',
     title: 'Na výbornú',
-    detail: 'Cvičný test na 80 % a viac',
+    detail: 'Cvičný test na 80\u00a0% a viac',
     earned: (p) => p.mocks.some((m) => m.total > 0 && m.score / m.total >= 0.8),
   },
   {
@@ -80,13 +80,13 @@ export const BADGES: Badge[] = [
   {
     id: 'polovica',
     title: 'Polovica cesty',
-    detail: 'Pripravenosť 50 % v jednom predmete',
+    detail: 'Pripravenosť 50\u00a0% v jednom predmete',
     earned: (p) => SUBJECTS.some((s) => readiness(p, s).percent >= 50),
   },
   {
     id: 'v-cieli',
     title: 'Takmer v cieli',
-    detail: 'Pripravenosť 80 % v jednom predmete',
+    detail: 'Pripravenosť 80\u00a0% v jednom predmete',
     earned: (p) => SUBJECTS.some((s) => readiness(p, s).percent >= 80),
   },
 ];

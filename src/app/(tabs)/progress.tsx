@@ -30,7 +30,7 @@ export default function ProgressScreen() {
   const next = recommendTopics(progress);
 
   return (
-    <Screen contentContainerStyle={{ paddingTop: insets.top + space.lg + TAB_BAR_TOP, gap: space.lg }}>
+    <Screen statusBarShade contentContainerStyle={{ paddingTop: insets.top + space.lg + TAB_BAR_TOP, gap: space.lg }}>
       <Txt variant="title">Môj pokrok</Txt>
 
       <View style={{ flexDirection: 'row', gap: space.sm }}>

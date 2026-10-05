@@ -33,7 +33,7 @@ export default function Home() {
   const mistakes = progress.mistakes.length;
 
   return (
-    <Screen contentContainerStyle={{ paddingTop: insets.top + space.lg + TAB_BAR_TOP, gap: space.lg }}>
+    <Screen statusBarShade contentContainerStyle={{ paddingTop: insets.top + space.lg + TAB_BAR_TOP, gap: space.lg }}>
       <Row style={{ justifyContent: 'space-between', alignItems: 'flex-start' }}>
         <View style={{ flex: 1, gap: 2 }}>
           <Txt variant="small" muted>
@@ -179,7 +179,7 @@ function SubjectTile({ subject, progress }: { subject: Subject; progress: Progre
           {title}
         </Txt>
         <Txt variant="small" color={p.onMainMuted}>
-          {practised ? `pripravenosť ${readiness(progress, subject).percent} %` : content}
+          {practised ? `pripravenosť ${readiness(progress, subject).percent}\u00a0%` : content}
         </Txt>
       </View>
     </Chunky>

@@ -83,7 +83,7 @@ Android build config, store graphics and texts are prepared. You create the acco
 
 - **App icon:** `store/google-play/icon-512.png`
 - **Feature graphic:** `store/google-play/feature-graphic.png`
-- **Phone screenshots:** 2–8, taken on the Android phone. Suggested: Domov, a math task with the explanation, an SJL reading text, Cesta k testu (subject screen), the result of a drill with the celebration, and Môj pokrok with the badges.
+- **Phone screenshots:** `store/screenshots/google-play/` – 8 images, 1080 × 1920, each with a Slovak caption (made by `scripts/make-screenshots.js` from the iPhone simulator shots in `store/screenshots/raw/`). Play accepts them as they are. Phone shots from Android would show its own status bar; worth replacing later, the captions and order can stay.
 - **Category:** Education. **Tags:** e.g. Education, Exam prep.
 - **Contact e-mail:** stefan.hud@gmail.com. **Website:** https://prijimacky.stevoserver.work
 
