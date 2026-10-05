@@ -8,9 +8,12 @@ import { NOUNS, withCount } from '@/content/forms';
 import { resultPraise } from '@/content/praise';
 import { findTopic, SUBJECT_TITLES } from '@/content/topics';
 import type { Subject } from '@/content/types';
+import { celebrations, type Celebration } from '@/engine/celebrate';
 import { checkAnswer, type CheckResult } from '@/engine/check';
 import { mockTest, MOCK_FORMAT, type SessionItem } from '@/engine/session';
-import { recordMock } from '@/storage/progress';
+import type { Progress } from '@/storage/progress-model';
+import { loadProgress, recordMock } from '@/storage/progress';
+import { CelebrationCards, Confetti } from '@/ui/celebration';
 import { Button, Card, ProgressBar, Row, Screen, SectionTitle, Txt } from '@/ui/components';
 import { confirm, notify } from '@/ui/confirm';
 import { answerFeedback, tap } from '@/ui/haptics';
@@ -48,6 +51,8 @@ export default function Mock() {
   const [results, setResults] = useState<CheckResult[]>([]);
   const [finishedAt, setFinishedAt] = useState(0);
   const [showGrid, setShowGrid] = useState(false);
+  const [before, setBefore] = useState<Progress | null>(null);
+  const [achieved, setAchieved] = useState<Celebration[]>([]);
 
   const endAt = startedAt + format.minutes * 60_000;
   const answeredCount = answers.filter((a) => a?.trim()).length;
@@ -61,6 +66,9 @@ export default function Mock() {
     setNow(Date.now());
     setResults([]);
     setShowGrid(false);
+    setAchieved([]);
+    setBefore(null);
+    loadProgress().then(setBefore, () => undefined);
     setPhase('running');
   };
 
@@ -81,8 +89,16 @@ export default function Mock() {
         total: items.length,
         durationSec: Math.round((end - startedAt) / 1000),
       },
-      items.map((item, i) => ({ subject, topic: item.task.topic, taskId: item.task.id, correct: checked[i].correct })),
-    ).catch(() => undefined);
+      items.map((item, i) => ({
+        subject,
+        topic: item.task.topic,
+        taskId: item.task.id,
+        correct: checked[i].correct,
+        blank: !answers[i]?.trim(),
+      })),
+    )
+      .then((after) => setAchieved(before ? celebrations(before, after) : []))
+      .catch(() => undefined);
     if (timeUp) notify('Čas vypršal', 'Test sa automaticky odovzdal. Pozri si svoj výsledok.');
   };
 
@@ -148,6 +164,7 @@ export default function Mock() {
         results={results}
         durationMs={finishedAt - startedAt}
         subject={subject}
+        achieved={achieved}
         onRestart={start}
         scroll={scroll}
       />
@@ -269,6 +286,7 @@ function Results({
   results,
   durationMs,
   subject,
+  achieved,
   onRestart,
   scroll,
 }: {
@@ -277,6 +295,7 @@ function Results({
   results: CheckResult[];
   durationMs: number;
   subject: Subject;
+  achieved: Celebration[];
   onRestart: () => void;
   scroll: RefObject<ScrollView | null>;
 }) {
@@ -296,74 +315,79 @@ function Results({
   });
 
   return (
-    <Screen ref={scroll} contentContainerStyle={{ gap: space.lg }}>
-      <Stack.Screen options={{ title: 'Výsledok testu', headerRight: () => null }} />
-      <View style={[styles.hero, { backgroundColor: p.main, borderBottomColor: p.edge, alignItems: 'center' }]}>
-        <Icon name={score / items.length >= 0.7 ? 'trophy' : 'sparkles'} color={c.onColor} size={40} />
-        <Txt variant="display" color={c.onColor}>
-          {score} / {items.length}
-        </Txt>
-        <Txt variant="heading" color={c.onColor}>
-          {praise.title}
-        </Txt>
-        <Txt variant="small" color={p.onMainMuted} style={{ textAlign: 'center' }}>
-          {withCount(score, NOUNS.bod)} · úspešnosť {Math.round((score / items.length) * 100)} % · čas{' '}
-          {Math.max(1, Math.round(durationMs / 60_000))} min
-        </Txt>
-      </View>
+    <View style={{ flex: 1 }}>
+      <Screen ref={scroll} contentContainerStyle={{ gap: space.lg }}>
+        <Stack.Screen options={{ title: 'Výsledok testu', headerRight: () => null }} />
+        <View style={[styles.hero, { backgroundColor: p.main, borderBottomColor: p.edge, alignItems: 'center' }]}>
+          <Icon name={score / items.length >= 0.7 ? 'trophy' : 'sparkles'} color={c.onColor} size={40} />
+          <Txt variant="display" color={c.onColor}>
+            {score} / {items.length}
+          </Txt>
+          <Txt variant="heading" color={c.onColor}>
+            {praise.title}
+          </Txt>
+          <Txt variant="small" color={p.onMainMuted} style={{ textAlign: 'center' }}>
+            {withCount(score, NOUNS.bod)} · úspešnosť {Math.round((score / items.length) * 100)} % · čas{' '}
+            {Math.max(1, Math.round(durationMs / 60_000))} min
+          </Txt>
+        </View>
 
-      <SectionTitle>Podľa tém</SectionTitle>
-      <Card>
-        {[...byTopic.entries()].map(([topic, { correct, total }]) => (
-          <View key={topic} style={{ gap: 4 }}>
-            <Row style={{ justifyContent: 'space-between' }}>
-              <Txt variant="small" style={{ flex: 1 }}>
-                {findTopic(subject, topic)?.title ?? topic}
-              </Txt>
-              <Txt variant="small" style={{ fontWeight: '700', fontVariant: ['tabular-nums'] }}>
-                {correct} / {total}
-              </Txt>
-            </Row>
-            <ProgressBar value={correct / total} color={correct === total ? c.success : p.main} height={6} />
-          </View>
-        ))}
-      </Card>
+        <CelebrationCards items={achieved} />
 
-      <SectionTitle>Všetky úlohy</SectionTitle>
-      <Txt variant="small" muted style={{ marginTop: -space.sm }}>
-        Ťukni na úlohu a uvidíš riešenie.
-      </Txt>
-      {items.map((item, i) => (
-        <Card key={item.task.id} onPress={open === i ? undefined : () => setOpen(i)}>
-          <Row style={{ alignItems: 'flex-start' }}>
-            <View style={[styles.num, { backgroundColor: results[i].correct ? c.successSoft : c.dangerSoft }]}>
-              <Text style={{ color: results[i].correct ? c.successText : c.dangerText, fontWeight: '800', fontFamily: roundedFont }}>
-                {i + 1}
-              </Text>
+        <SectionTitle>Podľa tém</SectionTitle>
+        <Card>
+          {[...byTopic.entries()].map(([topic, { correct, total }]) => (
+            <View key={topic} style={{ gap: 4 }}>
+              <Row style={{ justifyContent: 'space-between' }}>
+                <Txt variant="small" style={{ flex: 1 }}>
+                  {findTopic(subject, topic)?.title ?? topic}
+                </Txt>
+                <Txt variant="small" style={{ fontWeight: '700', fontVariant: ['tabular-nums'] }}>
+                  {correct} / {total}
+                </Txt>
+              </Row>
+              <ProgressBar value={correct / total} color={correct === total ? c.success : p.main} height={6} />
             </View>
-            {open !== i && (
-              <Txt variant="small" numberOfLines={2} style={{ flex: 1 }}>
-                {item.task.prompt}
-              </Txt>
-            )}
-          </Row>
-          {open === i && (
-            <>
-              <TaskView item={item} answer={answers[i] ?? ''} onChange={() => undefined} revealed result={results[i]} />
-              {!answers[i]?.trim() && (
-                <Txt variant="small" muted>
-                  Táto úloha zostala bez odpovede.
+          ))}
+        </Card>
+
+        <SectionTitle>Všetky úlohy</SectionTitle>
+        <Txt variant="small" muted style={{ marginTop: -space.sm }}>
+          Ťukni na úlohu a uvidíš riešenie.
+        </Txt>
+        {items.map((item, i) => (
+          <Card key={item.task.id} onPress={open === i ? undefined : () => setOpen(i)}>
+            <Row style={{ alignItems: 'flex-start' }}>
+              <View style={[styles.num, { backgroundColor: results[i].correct ? c.successSoft : c.dangerSoft }]}>
+                <Text style={{ color: results[i].correct ? c.successText : c.dangerText, fontWeight: '800', fontFamily: roundedFont }}>
+                  {i + 1}
+                </Text>
+              </View>
+              {open !== i && (
+                <Txt variant="small" numberOfLines={2} style={{ flex: 1 }}>
+                  {item.task.prompt}
                 </Txt>
               )}
-              <Button title="Zavrieť" kind="ghost" fill={p.main} onPress={() => setOpen(null)} />
-            </>
-          )}
-        </Card>
-      ))}
+            </Row>
+            {open === i && (
+              <>
+                <TaskView item={item} answer={answers[i] ?? ''} onChange={() => undefined} revealed result={results[i]} />
+                {!answers[i]?.trim() && (
+                  <Txt variant="small" muted>
+                    Táto úloha zostala bez odpovede.
+                  </Txt>
+                )}
+                <Button title="Zavrieť" kind="ghost" fill={p.main} onPress={() => setOpen(null)} />
+              </>
+            )}
+          </Card>
+        ))}
 
-      <Button title="Nový cvičný test" fill={p.main} edge={p.edge} onPress={onRestart} />
-      <Button title="Hotovo" kind="secondary" onPress={() => router.back()} />
-    </Screen>
+        <Button title="Nový cvičný test" fill={p.main} edge={p.edge} onPress={onRestart} />
+        <Button title="Hotovo" kind="secondary" onPress={() => router.back()} />
+      </Screen>
+      <Confetti active={achieved.length > 0 || score === items.length} />
+    </View>
   );
 }
 

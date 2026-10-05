@@ -9,10 +9,12 @@ import { NOUNS, withCount } from '@/content/forms';
 import { resultPraise } from '@/content/praise';
 import { findTopic } from '@/content/topics';
 import type { Subject } from '@/content/types';
+import { celebrations } from '@/engine/celebrate';
 import { checkAnswer, type CheckResult } from '@/engine/check';
 import { mistakesDrill, textDrill, topicDrill, type SessionItem } from '@/engine/session';
 import { answeredToday, streak, type Progress } from '@/storage/progress-model';
 import { loadProgress, recordAnswers } from '@/storage/progress';
+import { CelebrationCards, Confetti } from '@/ui/celebration';
 import { Button, Pill, ProgressBar, Row, Screen, Txt } from '@/ui/components';
 import { answerFeedback } from '@/ui/haptics';
 import { Icon } from '@/ui/icon';
@@ -36,19 +38,22 @@ export default function Drill() {
   const [index, setIndex] = useState(0);
   const [answer, setAnswer] = useState('');
   const [results, setResults] = useState<(CheckResult & { answer: string })[]>([]);
+  // Progress before and after this session: the difference is what the summary celebrates.
+  const [before, setBefore] = useState<Progress | null>(null);
   const [after, setAfter] = useState<Progress | null>(null);
 
   const start = () => {
     setIndex(0);
     setAnswer('');
     setResults([]);
+    setBefore(null);
     setAfter(null);
-    if (mistakesMode) {
-      setItems(null);
-      loadProgress().then((p) => setItems(mistakesDrill(p.mistakes)));
-    } else {
-      setItems(params.text ? textDrill(params.text) : topicDrill(subject, params.topic ?? ''));
-    }
+    if (mistakesMode) setItems(null);
+    else setItems(params.text ? textDrill(params.text) : topicDrill(subject, params.topic ?? ''));
+    loadProgress().then((p) => {
+      setBefore(p);
+      if (mistakesMode) setItems(mistakesDrill(p.mistakes));
+    });
   };
   // Build the session once on mount.
   useEffect(start, []);
@@ -79,7 +84,9 @@ export default function Drill() {
   }
 
   if (index >= items.length) {
-    return <Summary items={items} results={results} after={after} mistakesMode={mistakesMode} subject={subject} onAgain={start} header={header} />;
+    return (
+      <Summary items={items} results={results} before={before} after={after} mistakesMode={mistakesMode} subject={subject} onAgain={start} header={header} />
+    );
   }
 
   const item = items[index];
@@ -155,6 +162,7 @@ export default function Drill() {
 function Summary({
   items,
   results,
+  before,
   after,
   mistakesMode,
   subject,
@@ -163,6 +171,7 @@ function Summary({
 }: {
   items: SessionItem[];
   results: (CheckResult & { answer: string })[];
+  before: Progress | null;
   after: Progress | null;
   mistakesMode: boolean;
   subject: Subject;
@@ -176,62 +185,68 @@ function Summary({
   const series = after ? streak(after) : 0;
   const today = after ? answeredToday(after) : 0;
   const goal = after?.profile.dailyGoal ?? 10;
+  const achieved = before && after ? celebrations(before, after) : [];
 
   return (
-    <Screen contentContainerStyle={{ gap: space.lg, alignItems: 'stretch' }}>
-      {header}
-      <View style={{ alignItems: 'center', gap: space.sm, paddingTop: space.lg }}>
-        <View style={[styles.badge, { backgroundColor: c.amberSoft }]}>
-          <Icon name={correct / items.length >= 0.7 ? 'trophy' : 'sparkles'} color={c.amber} size={44} />
+    <View style={{ flex: 1 }}>
+      <Screen contentContainerStyle={{ gap: space.lg, alignItems: 'stretch' }}>
+        {header}
+        <View style={{ alignItems: 'center', gap: space.sm, paddingTop: space.lg }}>
+          <View style={[styles.badge, { backgroundColor: c.amberSoft }]}>
+            <Icon name={correct / items.length >= 0.7 ? 'trophy' : 'sparkles'} color={c.amber} size={44} />
+          </View>
+          <Txt variant="title" style={{ textAlign: 'center' }}>
+            {praise.title}
+          </Txt>
+          <Txt muted style={{ textAlign: 'center' }}>
+            {praise.subtitle}
+          </Txt>
         </View>
-        <Txt variant="title" style={{ textAlign: 'center' }}>
-          {praise.title}
-        </Txt>
-        <Txt muted style={{ textAlign: 'center' }}>
-          {praise.subtitle}
-        </Txt>
-      </View>
 
-      <View style={[styles.scoreCard, { backgroundColor: p.soft }]}>
-        <Txt variant="display" color={p.softText}>
-          {correct} z {items.length}
-        </Txt>
-        <Txt variant="small" color={p.softText}>
-          správne
-        </Txt>
-      </View>
+        <View style={[styles.scoreCard, { backgroundColor: p.soft }]}>
+          <Txt variant="display" color={p.softText}>
+            {correct} z {items.length}
+          </Txt>
+          <Txt variant="small" color={p.softText}>
+            správne
+          </Txt>
+        </View>
 
-      {after && (
-        <Row style={{ justifyContent: 'center', gap: space.sm, flexWrap: 'wrap' }}>
-          <Pill
-            label={`Séria: ${withCount(series, NOUNS.den)}`}
-            color={c.amberText}
-            background={c.amberSoft}
-            icon={<Icon name="flame" color={c.amber} size={15} />}
-          />
-          <Pill
-            label={`Dnes: ${Math.min(today, goal)} / ${goal}`}
-            color={c.amberText}
-            background={c.amberSoft}
-            icon={<Icon name="goal" color={c.amber} size={15} />}
-          />
-        </Row>
-      )}
+        <CelebrationCards items={achieved} />
 
-      <View style={{ gap: space.sm }}>
-        {items.map((item, i) => (
-          <Row key={item.task.id} style={{ alignItems: 'flex-start' }}>
-            <Icon name={results[i]?.correct ? 'check' : 'close'} color={results[i]?.correct ? c.success : c.danger} size={18} />
-            <Txt variant="small" numberOfLines={2} style={{ flex: 1 }}>
-              {item.task.prompt}
-            </Txt>
+        {after && (
+          <Row style={{ justifyContent: 'center', gap: space.sm, flexWrap: 'wrap' }}>
+            <Pill
+              label={`Séria: ${withCount(series, NOUNS.den)}`}
+              color={c.amberText}
+              background={c.amberSoft}
+              icon={<Icon name="flame" color={c.amber} size={15} />}
+            />
+            <Pill
+              label={`Dnes: ${Math.min(today, goal)} / ${goal}`}
+              color={c.amberText}
+              background={c.amberSoft}
+              icon={<Icon name="goal" color={c.amber} size={15} />}
+            />
           </Row>
-        ))}
-      </View>
+        )}
 
-      <Button title={mistakesMode ? 'Opakovať zvyšné chyby' : 'Precvičiť znova'} fill={p.main} edge={p.edge} onPress={onAgain} />
-      <Button title="Hotovo" kind="secondary" onPress={() => router.back()} />
-    </Screen>
+        <View style={{ gap: space.sm }}>
+          {items.map((item, i) => (
+            <Row key={item.task.id} style={{ alignItems: 'flex-start' }}>
+              <Icon name={results[i]?.correct ? 'check' : 'close'} color={results[i]?.correct ? c.success : c.danger} size={18} />
+              <Txt variant="small" numberOfLines={2} style={{ flex: 1 }}>
+                {item.task.prompt}
+              </Txt>
+            </Row>
+          ))}
+        </View>
+
+        <Button title={mistakesMode ? 'Opakovať zvyšné chyby' : 'Precvičiť znova'} fill={p.main} edge={p.edge} onPress={onAgain} />
+        <Button title="Hotovo" kind="secondary" onPress={() => router.back()} />
+      </Screen>
+      <Confetti active={achieved.length > 0 || correct === items.length} />
+    </View>
   );
 }
 

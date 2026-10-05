@@ -9,7 +9,7 @@ import type { Subject } from '@/content/types';
 import { recommendTopics } from '@/engine/recommend';
 import { formatHour } from '@/notifications/plan';
 import { remindersSupported } from '@/notifications/reminders';
-import { answeredToday, streak, totalAnswered, type Progress } from '@/storage/progress-model';
+import { answeredToday, dayKey, streakInfo, totalAnswered, type Progress } from '@/storage/progress-model';
 import { saveProfile, useProgress } from '@/storage/progress';
 import { Button, Card, Chunky, Pill, ProgressBar, Row, Screen, Txt } from '@/ui/components';
 import { Icon, type IconName } from '@/ui/icon';
@@ -35,7 +35,7 @@ export default function Home() {
   const today = answeredToday(progress);
   const goal = progress.profile.dailyGoal;
   const goalDone = today >= goal;
-  const series = streak(progress);
+  const { days: series, freeDay } = streakInfo(progress);
   const name = progress.profile.nickname.trim();
   const mistakes = progress.mistakes.length;
 
@@ -69,7 +69,13 @@ export default function Home() {
         <ProgressBar value={today / goal} color={c.amber} height={14} />
         {!goalDone && (
           <Txt variant="caption" muted>
-            {today === 0 ? 'Vyrieš dnes pár úloh a začni sériu.' : 'Ešte kúsok – stačí pokračovať v ktorejkoľvek téme.'}
+            {today > 0
+              ? 'Ešte kúsok – stačí pokračovať v ktorejkoľvek téme.'
+              : freeDay === yesterdayKey()
+                ? 'Včera bol voľný deň a séria ti zostala. Dnes ju predĺž – ďalší voľný deň máš o týždeň.'
+                : series > 0
+                  ? 'Vyrieš dnes pár úloh a predĺž sériu.'
+                  : 'Vyrieš dnes pár úloh a začni sériu.'}
           </Txt>
         )}
       </Card>
@@ -107,6 +113,12 @@ export default function Home() {
       </Txt>
     </Screen>
   );
+}
+
+function yesterdayKey(): string {
+  const d = new Date();
+  d.setDate(d.getDate() - 1);
+  return dayKey(d);
 }
 
 /** Offer reminders once, after the student has tried the app – never on the first launch. */

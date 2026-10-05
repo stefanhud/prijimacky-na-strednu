@@ -48,6 +48,8 @@ export interface AnswerRecord {
   topic: string;
   taskId: string;
   correct: boolean;
+  /** Left blank in a mock test: counts as wrong for the topic, but not as practice for the daily goal and streak. */
+  blank?: boolean;
 }
 
 export const DAILY_GOAL_OPTIONS = [5, 10, 20];
@@ -83,7 +85,8 @@ export function applyAnswers(progress: Progress, answers: AnswerRecord[], now = 
     if (!a.correct) mistakes.unshift(a.taskId);
   }
   const today = dayKey(now);
-  const daily = { ...progress.daily, [today]: (progress.daily[today] ?? 0) + answers.length };
+  const practised = answers.filter((a) => !a.blank).length;
+  const daily = practised ? { ...progress.daily, [today]: (progress.daily[today] ?? 0) + practised } : { ...progress.daily };
   // Keep the history bounded.
   const days = Object.keys(daily).sort();
   for (const old of days.slice(0, Math.max(0, days.length - MAX_DAYS))) delete daily[old];
@@ -109,19 +112,44 @@ export function answeredToday(progress: Progress, now = new Date()): number {
   return progress.daily[dayKey(now)] ?? 0;
 }
 
+/** At most one day without practice in any 7 days keeps the streak alive ("voľný deň"). */
+export const FREE_DAY_EVERY = 7;
+
+export interface StreakInfo {
+  /** Days with practice in the current streak (a free day keeps the streak but does not add to it). */
+  days: number;
+  /** The newest free day inside the streak, "2026-10-04", or null. */
+  freeDay: string | null;
+}
+
 /**
- * Days in a row with at least one answer. If today has no answer yet, the streak from
- * yesterday still counts (it only breaks after a whole day without practice).
+ * The current streak, counted back from today. Today without an answer is not a miss yet.
+ * A single day without practice is forgiven when the day before it was practised and no other
+ * free day lies within the 7 days after it; two missed days in a row always end the streak.
+ * Kids get ill or go on trips – losing a long streak to one day makes them quit, not practise.
  */
-export function streak(progress: Progress, now = new Date()): number {
+export function streakInfo(progress: Progress, now = new Date()): StreakInfo {
+  const practised = (d: Date) => (progress.daily[dayKey(d)] ?? 0) > 0;
   const day = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  if (!progress.daily[dayKey(day)]) day.setDate(day.getDate() - 1);
-  let count = 0;
-  while (progress.daily[dayKey(day)]) {
-    count++;
-    day.setDate(day.getDate() - 1);
+  if (!practised(day)) day.setDate(day.getDate() - 1);
+  let days = 0;
+  let freeDay: string | null = null;
+  let lastFree = -Infinity;
+  for (let offset = 0; ; offset++, day.setDate(day.getDate() - 1)) {
+    if (practised(day)) {
+      days++;
+      continue;
+    }
+    const before = new Date(day.getFullYear(), day.getMonth(), day.getDate() - 1);
+    if (!practised(before) || offset - lastFree < FREE_DAY_EVERY) break;
+    freeDay ??= dayKey(day);
+    lastFree = offset;
   }
-  return count;
+  return { days, freeDay };
+}
+
+export function streak(progress: Progress, now = new Date()): number {
+  return streakInfo(progress, now).days;
 }
 
 export function totalAnswered(progress: Progress): number {

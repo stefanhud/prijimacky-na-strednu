@@ -171,9 +171,10 @@ describe('streak, daily goal and mistakes', () => {
     for (const d of [1, 2, 3]) p = applyAnswers(p, [answer('x', true)], at(2026, 10, d));
     assert.equal(streak(p, at(2026, 10, 3)), 3);
     assert.equal(streak(p, at(2026, 10, 4)), 3, 'not practised yet today – yesterday still counts');
-    assert.equal(streak(p, at(2026, 10, 5)), 0, 'a whole day missed');
+    assert.equal(streak(p, at(2026, 10, 5)), 3, 'one missed day is a free day');
+    assert.equal(streak(p, at(2026, 10, 6)), 0, 'two missed days end it');
     p = applyAnswers(p, [answer('x', true)], at(2026, 10, 5));
-    assert.equal(streak(p, at(2026, 10, 5)), 1);
+    assert.equal(streak(p, at(2026, 10, 5)), 4);
   });
 
   test('streak crosses month boundaries', () => {

@@ -14,3 +14,10 @@ export function answerFeedback(correct: boolean) {
     () => undefined,
   );
 }
+
+/** A goal reached or a star earned: a success buzz followed by a light tap. */
+export function celebrateFeedback() {
+  if (!enabled) return;
+  Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => undefined);
+  setTimeout(() => Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => undefined), 180);
+}
