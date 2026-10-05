@@ -4,6 +4,7 @@ import { useEffect } from 'react';
 import { AppState } from 'react-native';
 
 import { configureNotifications, syncReminders } from '@/notifications/reminders';
+import { fetchUpdateInBackground } from '@/updates';
 import { loadProgress } from '@/storage/progress';
 
 import { roundedFont, useColors } from '@/ui/theme';
@@ -15,13 +16,16 @@ import { roundedFont, useColors } from '@/ui/theme';
 export default function RootLayout() {
   const c = useColors();
 
-  // Renew the 7-day reminder plan whenever the app comes to the foreground.
+  // Renew the 7-day reminder plan and look for a content update whenever the app comes to the foreground.
   useEffect(() => {
     configureNotifications();
     const sync = () => loadProgress().then(syncReminders, () => undefined);
     sync();
     const sub = AppState.addEventListener('change', (state) => {
-      if (state === 'active') sync();
+      if (state === 'active') {
+        sync();
+        fetchUpdateInBackground();
+      }
     });
     return () => sub.remove();
   }, []);

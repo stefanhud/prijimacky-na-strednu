@@ -1,4 +1,3 @@
-import Constants from 'expo-constants';
 import { openBrowserAsync } from 'expo-web-browser';
 import { useEffect, useState } from 'react';
 import { Linking, Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
@@ -8,6 +7,7 @@ import { NOUNS, withCount } from '@/content/forms';
 import { DAILY_GOAL_OPTIONS } from '@/storage/progress-model';
 import { saveProfile, useProgress } from '@/storage/progress';
 import { Button, Card, Row, Screen, SectionTitle, Txt } from '@/ui/components';
+import { versionLabel } from '@/updates';
 import { tap } from '@/ui/haptics';
 import { ReminderSettings } from '@/ui/reminder-settings';
 import { Icon } from '@/ui/icon';
@@ -29,7 +29,7 @@ export default function About() {
   const insets = useSafeAreaInsets();
   const [progress, reload] = useProgress();
   const [name, setName] = useState('');
-  const version = Constants.expoConfig?.version ?? '';
+  const version = versionLabel();
 
   useEffect(() => setName(progress.profile.nickname), [progress.profile.nickname]);
 
@@ -127,8 +127,8 @@ export default function About() {
       <SectionTitle>Súkromie</SectionTitle>
       <Card>
         <Txt>
-          Aplikácia nemá účty ani server. Tvoj pokrok sa ukladá iba v tomto telefóne a nikam sa neposiela. Zmazať ho môžeš v
-          časti Pokrok.
+          Aplikácia nemá účty. Tvoj pokrok sa ukladá iba v tomto telefóne a nikam sa neposiela. Z internetu si aplikácia
+          sťahuje len nové úlohy a opravy. Pokrok môžeš zmazať v časti Pokrok.
         </Txt>
         <Button title="Zásady ochrany súkromia" kind="secondary" onPress={() => openLink(PRIVACY_URL)} />
       </Card>

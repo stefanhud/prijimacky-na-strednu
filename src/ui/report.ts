@@ -1,8 +1,8 @@
-import Constants from 'expo-constants';
 import * as MailComposer from 'expo-mail-composer';
 import { Linking, Platform, Share } from 'react-native';
 
 import type { Task } from '@/content/types';
+import { versionLabel } from '@/updates';
 
 /**
  * Where reports go (empty = the student fills in the address in the mail app).
@@ -11,7 +11,7 @@ import type { Task } from '@/content/types';
 export const FEEDBACK_EMAIL = 'stefan.hud@gmail.com';
 
 function reportText(task: Task, answer: string): { subject: string; body: string } {
-  const version = Constants.expoConfig?.version ?? '';
+  const version = versionLabel();
   const lines = [
     `Kód úlohy: ${task.id}`,
     '',

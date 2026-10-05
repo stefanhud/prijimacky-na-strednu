@@ -35,6 +35,20 @@ Everything below is prepared; it can start as soon as Apple confirms the Apple D
    - External testing for the teachers: create a group (e.g. „Učiteľky“), fill in the test information below, add the build and submit it for Beta App Review (usually within 1–2 days). Then add the teachers' e-mails; they get an invitation, install the TestFlight app and then Prijímačky.
    - Every new build (`npm run build:ios` + `npm run submit:ios`) reaches the testers automatically; small updates of an already reviewed version usually skip the review.
 
+## Updates without a new build (EAS Update)
+
+Content and JavaScript changes (new tasks, text fixes, screens) do not need a new build:
+
+```bash
+npm run update
+```
+
+This publishes the current code to the `production` channel, which TestFlight builds and the Android APK both read. The app checks on every launch and whenever it returns to the foreground (at most every 30 minutes), downloads quietly and switches to the new version on the next launch – never in the middle of a test. „O aplikácii“ and the error e-mails then show e.g. „0.1.0 · aktualizácia 1a2b3c4d“.
+
+An update only reaches builds with the same `version` (`runtimeVersion` policy `appVersion`). After a **native** change – a new package with native code, `npx expo install` of an Expo module, changes to `app.json` (icon, name, plugins, permissions) or an Expo SDK upgrade – raise `version` in `app.json` and make new builds (`npm run build:ios -- --auto-submit`, `npm run build:android-apk`). Otherwise an update with incompatible JS could reach an old binary.
+
+TestFlight build 1 and the first APK were made before expo-updates was added and never receive updates; build 2 and later (still version 0.1.0, so no new Beta App Review) do.
+
 ## Texts for App Store Connect
 
 **App name:** Prijímačky na strednú (if the name is taken: „Prijímačky na strednú – T9“) · **Subtitle:** Príprava na Testovanie 9
@@ -58,11 +72,13 @@ Use „Testovanie 9“ only descriptively (subtitle, keywords, description) – 
 
 **Review notes for Apple (in English):**
 
-> Unofficial practice app for the Slovak national test for 9th graders (Testovanie 9) in mathematics and Slovak language. All content is in Slovak and written for the app. No account, no backend: progress is stored only on the device. The optional daily reminder is a local notification. "Nahlásiť chybu" opens the system mail composer with a prefilled report.
+> Unofficial practice app for the Slovak national test for 9th graders (Testovanie 9) in mathematics and Slovak language. All content is in Slovak and written for the app. No account, no backend: progress is stored only on the device; content fixes are delivered with EAS Update (Expo). The optional daily reminder is a local notification. "Nahlásiť chybu" opens the system mail composer with a prefilled report.
 
 ## App Privacy (privacy "nutrition label")
 
-Answer **Data Not Collected**: the app has no account, no analytics, no ads and no server; progress, the optional nickname and reminder settings stay on the device. An error report is an e-mail the user writes and sends from their own mail app.
+The app has no account, no analytics, no ads and no own server; progress, the optional nickname and reminder settings stay on the device. An error report is an e-mail the user writes and sends from their own mail app.
+
+Since build 2 the app checks for EAS updates. Expo's update service receives the OS, the project id and a random installation token (EAS client ID) and keeps the token for update statistics ([Expo: privacy explained](https://expo.dev/privacy-explained)). Declare it, to be safe: **Identifiers → Device ID**, purpose **App Functionality**, **not linked** to the user's identity, **not used for tracking**. Everything else stays „not collected“.
 
 **Age rating:** answer „None“ to every question → 4+.
 
@@ -72,9 +88,11 @@ Answer **Data Not Collected**: the app has no account, no analytics, no ads and 
 
 > **Ochrana súkromia – Prijímačky na strednú**
 >
-> Aplikácia Prijímačky na strednú nezbiera žiadne osobné údaje. Nevyžaduje registráciu ani prihlásenie, neobsahuje reklamy ani analytické nástroje a nekomunikuje so žiadnym serverom.
+> Aplikácia Prijímačky na strednú nezbiera žiadne osobné údaje. Nevyžaduje registráciu ani prihlásenie a neobsahuje reklamy ani analytické nástroje.
 >
 > Váš pokrok (vyriešené úlohy, úspešnosť, séria), nepovinná prezývka a nastavenie pripomienok sa ukladajú iba vo vašom zariadení. Ak aplikáciu vymažete, vymažú sa aj tieto údaje. Pripomienky sú miestne upozornenia, ktoré naplánuje samotné zariadenie.
+>
+> Nové úlohy a opravy si aplikácia sťahuje zo služby EAS Update od spoločnosti Expo. Odosiela pritom len verziu aplikácie, operačný systém a náhodný kód inštalácie; pokrok ani odpovede sa neodosielajú.
 >
 > Ak nahlásite chybu v úlohe, aplikácia otvorí váš e-mailový program s pripraveným textom. Správu odosielate vy a obsahuje len to, čo v nej necháte.
 >

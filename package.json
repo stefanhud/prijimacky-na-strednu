@@ -15,7 +15,8 @@
     "build:ios": "npx --yes eas-cli@latest build --platform ios --profile production",
     "submit:ios": "npx --yes eas-cli@latest submit --platform ios --latest",
     "build:android-apk": "npx --yes eas-cli@latest build --platform android --profile preview-android",
-    "export:sjl-docx": "tsx scripts/export-sjl-docx.ts"
+    "export:sjl-docx": "tsx scripts/export-sjl-docx.ts",
+    "update": "npx --yes eas-cli@latest update --channel production --auto --non-interactive"
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
@@ -31,6 +32,7 @@
     "expo-status-bar": "~57.0.1",
     "expo-symbols": "~57.0.3",
     "expo-system-ui": "~57.0.4",
+    "expo-updates": "~57.0.24",
     "expo-web-browser": "~57.0.3",
     "react": "19.2.3",
     "react-dom": "19.2.3",

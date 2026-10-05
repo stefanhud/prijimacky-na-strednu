@@ -55,6 +55,12 @@
         "projectId": "2214b979-0553-4edd-9eca-1903f5677375"
       }
     },
-    "owner": "stefanhud"
+    "owner": "stefanhud",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/2214b979-0553-4edd-9eca-1903f5677375"
+    }
   }
 }
