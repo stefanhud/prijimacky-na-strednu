@@ -5,21 +5,13 @@ import { mockTestAvailable, READING_TEXTS, SJL_MOCK_TEXTS_NEEDED, topicsWithCont
 import { NOUNS, withCount } from '@/content/forms';
 import { areasOf, SUBJECT_TITLES } from '@/content/topics';
 import type { Subject } from '@/content/types';
+import { topicStars as stars } from '@/engine/recommend';
 import { DRILL_LENGTH, MOCK_FORMAT } from '@/engine/session';
-import { successRate, topicKey, type TopicStats } from '@/storage/progress-model';
+import { successRate, topicKey } from '@/storage/progress-model';
 import { useProgress } from '@/storage/progress';
 import { Button, Card, ProgressBar, Row, Screen, SectionTitle, Txt } from '@/ui/components';
 import { Icon } from '@/ui/icon';
 import { radius, space, useColors, useSubjectPalette } from '@/ui/theme';
-
-/** 0–3 stars: 30 %, 60 %, and 85 % over at least 10 answers. */
-function stars(stats: TopicStats | undefined): number {
-  const rate = successRate(stats);
-  if (rate === null || !stats) return 0;
-  if (rate >= 85 && stats.attempts >= 10) return 3;
-  if (rate >= 60) return 2;
-  return rate >= 30 ? 1 : 0;
-}
 
 export default function SubjectScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();

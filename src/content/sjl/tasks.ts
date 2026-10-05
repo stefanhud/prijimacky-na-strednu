@@ -1,4 +1,5 @@
 import type { Task } from '../types';
+import { TASKS_2 } from './tasks-2';
 
 /**
  * SJL tasks. Each reading text has 7 tasks (5 MC + 2 open, the ratio of the real test);
@@ -1775,4 +1776,5 @@ export const SJL_TASKS: Task[] = [
     commonMistake: 'Slovo „prosím“ vetu nemení na opytovaciu ani oznamovaciu – stále ide o výzvu.',
     reviewStatus: 'draft',
   },
+  ...TASKS_2,
 ];

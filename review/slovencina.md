@@ -1402,6 +1402,1442 @@ Vypíš z postupu kuchynskú pomôcku, ktorou vlievaš cesto do panvice. Napíš
 **Vysvetlenie:** V piatom kroku: „Naberačkou vlej trochu cesta…“ Slovo naberačkou je inštrumentál, základný tvar je naberačka.  
 **Typická chyba:** Základný tvar podstatného mena je nominatív jednotného čísla (kto? čo?) – naberačka.
 
+## Ukážka: Spadnutá reťaz · `retaz`
+
+_Zdroj: vlastný text_
+
+> Bolo päť minút pred ôsmou, keď mi na polceste do školy spadla z bicykla reťaz. Zastal som pri kraji chodníka a pozeral na ňu ako na hada, ktorý sa mi vysmieva. Ruky som mal o chvíľu čierne od oleja a reťaz stále visela.
+>
+> „Potrebuješ pomôcť?“ ozval sa za mnou hlas. Stál tam Dávid z vedľajšej triedy, s ktorým som sa od jari nerozprával. Pohádali sme sa vtedy kvôli hlúpemu futbalovému zápasu a odvtedy sme sa na chodbe obchádzali.
+>
+> „Zvládnem to sám,“ zamrmlal som. Dávid si však bez slova čupol k bicyklu. Pootočil pedálom, nadvihol reťaz palcom a tá zrazu ľahko skĺzla na ozubené koliesko. Trvalo mu to sotva desať sekúnd.
+>
+> „Ako si to urobil?“ vyhŕkol som.
+>
+> „Môj dedo opravuje bicykle. Vraví, že všetko ide ľahšie, keď s tým nebojuješ,“ usmial sa a utrel si prsty o tričko.
+>
+> Do školy sme prišli spolu a, samozrejme, neskoro. Pani učiteľka nám obom zapísala poznámku. Napodiv mi to vôbec neprekážalo.
+>
+
+### Úloha 1 · `sjl-retaz-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Spadnutá reťaz
+
+Prečo sa rozprávač s Dávidom od jari nerozprával?
+
+A) Pohádali sa kvôli futbalovému zápasu. · B) Dávid mu pokazil bicykel. · C) Dávid prestúpil do inej školy. · D) Rozprávač mu nevrátil požičanú loptu.
+
+**Správna odpoveď:** A) Pohádali sa kvôli futbalovému zápasu.  
+**Vysvetlenie:** V druhom odseku rozprávač hovorí: „Pohádali sme sa vtedy kvôli hlúpemu futbalovému zápasu.“  
+
+### Úloha 2 · `sjl-retaz-2`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Spadnutá reťaz
+
+Kto v ukážke rozpráva príbeh?
+
+A) chlapec, ktorému spadla reťaz (ja-rozprávanie) · B) Dávid (ja-rozprávanie) · C) nezúčastnený rozprávač (on-rozprávanie) · D) pani učiteľka (on-rozprávanie)
+
+**Správna odpoveď:** A) chlapec, ktorému spadla reťaz (ja-rozprávanie)  
+**Vysvetlenie:** Rozprávač hovorí o sebe v 1. osobe („spadla mi“, „zastal som“, „zamrmlal som“). Je to chlapec, ktorému spadla reťaz – ide o ja-rozprávanie (ich-formu).  
+**Typická chyba:** Dávid v príbehu hovorí, ale len v priamej reči. Rozprávač je ten, kto celý príbeh podáva.
+
+### Úloha 3 · `sjl-retaz-3`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Spadnutá reťaz
+
+Ktorý umelecký prostriedok je v spojení „pozeral na ňu ako na hada, ktorý sa mi vysmieva“?
+
+A) prirovnanie · B) metafora · C) hyperbola · D) epiteton
+
+**Správna odpoveď:** A) prirovnanie  
+**Vysvetlenie:** Reťaz sa porovnáva s hadom pomocou slova „ako“ – je to prirovnanie.  
+**Typická chyba:** Metafora prenáša pomenovanie bez slova „ako“. Tu slovo „ako“ je, preto ide o prirovnanie.
+
+### Úloha 4 · `sjl-retaz-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Spadnutá reťaz
+
+Čo naznačuje posledná veta ukážky „Napodiv mi to vôbec neprekážalo.“?
+
+A) Rozprávač je rád, že sa s Dávidom znova udobril. · B) Rozprávačovi nezáleží na poznámkach zo školy. · C) Rozprávač sa teší, že poznámku dostal aj Dávid. · D) Rozprávač nechápe, prečo dostal poznámku.
+
+**Správna odpoveď:** A) Rozprávač je rád, že sa s Dávidom znova udobril.  
+**Vysvetlenie:** Chlapci sa po dlhom čase znova rozprávali a do školy prišli spolu. Poznámka mu neprekážala, lebo bol rád, že sa s Dávidom zmieril.  
+
+### Úloha 5 · `sjl-retaz-5`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: ľahká · stav: draft · ukážka: Spadnutá reťaz
+
+Ktorým slovným druhom je slovo „desať“ vo vete „Trvalo mu to sotva desať sekúnd.“?
+
+A) číslovka · B) podstatné meno · C) prídavné meno · D) príslovka
+
+**Správna odpoveď:** A) číslovka  
+**Vysvetlenie:** Slovo „desať“ vyjadruje počet (koľko?). Je to základná číslovka.  
+
+### Úloha 6 · `sjl-retaz-6`
+
+otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: stredná · stav: draft · ukážka: Spadnutá reťaz
+
+Vypíš z tretieho odseku sloveso, ktoré znamená „povedal potichu a nezreteľne“.
+
+**Správna odpoveď:** zamrmlal  
+**Uznať aj:** zamrmlal som  
+**Vysvetlenie:** „Zvládnem to sám,“ zamrmlal som. Zamrmlať znamená povedať niečo potichu a nezreteľne.  
+
+### Úloha 7 · `sjl-retaz-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Spadnutá reťaz
+
+Kto z Dávidovej rodiny opravuje bicykle? Odpovedz jedným slovom.
+
+**Správna odpoveď:** dedo  
+**Uznať aj:** dedko, starý otec, jeho dedo  
+**Vysvetlenie:** Dávid hovorí: „Môj dedo opravuje bicykle.“  
+
+## Ukážka: Fotografia zo zásuvky · `fotografia`
+
+_Zdroj: vlastný text_
+
+> Babka poslala Ninu do spálne po nožnice. V zásuvke pod nimi ležala stará čiernobiela fotografia so zúbkovaným okrajom. Stálo na nej asi dvanásťročné dievča v pruhovaných šatách, s copmi až po pás, a v rukách držalo husle.
+>
+> „Babi, kto je to?“ spýtala sa Nina, keď sa vrátila do kuchyne.
+>
+> Babka si utrela ruky do zástery a dlho sa na fotografiu dívala. „To som ja. V to leto som mala hrať na svojom prvom koncerte v Bratislave.“
+>
+> „Ty si hrala na husliach? Prečo si mi to nikdy nepovedala?“
+>
+> „Lebo som na tom koncerte nikdy nehrala,“ povedala babka potichu. „Týždeň predtým som si zlomila ruku. A potom… potom prišli iné starosti. Husle zostali ležať na skrini.“
+>
+> Nina mlčala. Babku si vedela predstaviť pri sporáku, v záhrade aj s okuliarmi na nose nad krížovkou. Ale s husľami? Pozrela sa na jej ruky, vráskavé a pokojné, a zrazu jej prišlo ľúto, že o nej vie tak málo.
+>
+> „A ešte ich máš?“ spýtala sa.
+>
+> Babka sa prvýkrát za celé popoludnie usmiala. „Sú na povale. Ak mi pomôžeš zniesť rebrík, ukážem ti ich.“
+>
+
+### Úloha 1 · `sjl-fotografia-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Fotografia zo zásuvky
+
+Prečo babka na koncerte v Bratislave nehrala?
+
+A) Týždeň pred koncertom si zlomila ruku. · B) Husle sa jej tesne pred koncertom pokazili. · C) Bála sa vystupovať pred ľuďmi. · D) Koncert pre zlé počasie zrušili.
+
+**Správna odpoveď:** A) Týždeň pred koncertom si zlomila ruku.  
+**Vysvetlenie:** Babka hovorí: „Týždeň predtým som si zlomila ruku.“  
+
+### Úloha 2 · `sjl-fotografia-2`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Fotografia zo zásuvky
+
+Akú úlohu má v príbehu stará fotografia?
+
+A) Pripomenie udalosť z minulosti, o ktorej babka vnučke rozpráva. · B) Je to darček, ktorý chce babka dať Nine. · C) Nina ju potrebuje na školskú úlohu. · D) Babka ju celé popoludnie hľadala.
+
+**Správna odpoveď:** A) Pripomenie udalosť z minulosti, o ktorej babka vnučke rozpráva.  
+**Vysvetlenie:** Fotografia otvorí rozhovor o babkinom detstve – dej sa vďaka nej na chvíľu vráti do minulosti (retrospektíva).  
+
+### Úloha 3 · `sjl-fotografia-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Fotografia zo zásuvky
+
+Čo naznačuje babkin úsmev na konci ukážky?
+
+A) Teší sa, že sa vnučka zaujíma o jej minulosť. · B) Smeje sa, že Nina nevie hrať na husliach. · C) Je rada, že už nemusí hovoriť o koncerte. · D) Spomenula si na vtip z detstva.
+
+**Správna odpoveď:** A) Teší sa, že sa vnučka zaujíma o jej minulosť.  
+**Vysvetlenie:** Babka bola celé popoludnie smutná, usmeje sa až vtedy, keď sa Nina spýta na husle. Teší ju, že vnučka chce o nej vedieť viac.  
+
+### Úloha 4 · `sjl-fotografia-4`
+
+uzavretá · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: ľahká · stav: draft · ukážka: Fotografia zo zásuvky
+
+Ktoré slovo má v ukážke rovnaký význam ako slovo „pozerala“?
+
+A) dívala · B) spýtala · C) vrátila · D) mlčala
+
+**Správna odpoveď:** A) dívala  
+**Vysvetlenie:** „Dlho sa na fotografiu dívala.“ Dívať sa a pozerať sa sú synonymá.  
+
+### Úloha 5 · `sjl-fotografia-5`
+
+uzavretá · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft · ukážka: Fotografia zo zásuvky
+
+V akom páde je podstatné meno „fotografiu“ vo vete „Dlho sa na fotografiu dívala.“?
+
+A) akuzatív · B) lokál · C) nominatív · D) genitív
+
+**Správna odpoveď:** A) akuzatív  
+**Vysvetlenie:** Na koho? Na čo sa dívala? – na fotografiu. Je to akuzatív (4. pád).  
+**Typická chyba:** Predložka „na“ sa spája s akuzatívom (dívať sa na čo?) aj s lokálom (byť na čom?). Rozhoduje pádová otázka.
+
+### Úloha 6 · `sjl-fotografia-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Fotografia zo zásuvky
+
+Na akom hudobnom nástroji hrala babka? Odpovedz jedným slovom.
+
+**Správna odpoveď:** husle  
+**Uznať aj:** na husliach, husliach  
+**Vysvetlenie:** Na fotografii dievča drží husle a babka potvrdí, že na nich hrala.  
+
+### Úloha 7 · `sjl-fotografia-7`
+
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft · ukážka: Fotografia zo zásuvky
+
+Vypíš z ukážky citovo zafarbené slovo, ktorým Nina oslovuje babku.
+
+**Správna odpoveď:** babi  
+**Vysvetlenie:** „Babi, kto je to?“ Slovo „babi“ je zdrobnené, láskavé oslovenie – citovo zafarbené slovo.  
+
+## Ukážka: Keď zhaslo mesto · `tma`
+
+_Zdroj: vlastný text_
+
+> V utorok večer o pol deviatej zhaslo celé sídlisko naraz. Televízor stíchol uprostred vety, chladnička prestala bzučať a za oknom sa namiesto stoviek svetielok rozprestrela čierna tma.
+>
+> Tomáš stál v kuchyni a nehýbal sa. Ticho bolo také husté, že počul tikať hodiny v obývačke, ktoré si inak nikdy nevšimol. Niekde na chodbe zabuchli dvere a po schodoch zadupotali kroky.
+>
+> „Mami?“ zavolal. Odpoveď neprišla – mama bola ešte v práci a mladšia sestra Ela spala.
+>
+> Pohmatom našiel v zásuvke baterku, ktorú otec pred rokom kúpil „pre každý prípad“. Kužeľ svetla prebehol po stene a zastavil sa na dverách detskej izby. Pootvoril ich. Ela spala ako zarezaná, s plyšovým zajacom pod pazuchou.
+>
+> Tomáš si sadol k oknu. Na oblohe, ktorú inak zakrývalo svetlo lámp, sa zrazu objavilo nespočetné množstvo hviezd. Vyzerali, akoby ich niekto práve rozsypal. Prvýkrát v živote videl Mliečnu cestu.
+>
+> Keď sa o hodinu svetlá znova rozsvietili, bolo mu skoro ľúto.
+>
+
+### Úloha 1 · `sjl-tma-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Keď zhaslo mesto
+
+Prečo Tomášovi nikto neodpovedal, keď zavolal na mamu?
+
+A) Mama bola ešte v práci. · B) Mama spala v detskej izbe. · C) Mama bola u susedov na chodbe. · D) Mama ho pre hluk nepočula.
+
+**Správna odpoveď:** A) Mama bola ešte v práci.  
+**Vysvetlenie:** V treťom odseku sa píše: „mama bola ešte v práci a mladšia sestra Ela spala.“  
+
+### Úloha 2 · `sjl-tma-2`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Keď zhaslo mesto
+
+Ktorý umelecký prostriedok je v spojení „ticho bolo také husté“?
+
+A) metafora · B) prirovnanie · C) zvukomaľba · D) básnická otázka
+
+**Správna odpoveď:** A) metafora  
+**Vysvetlenie:** Ticho nemôže byť husté. Vlastnosť hmoty sa prenáša na ticho na základe podobnosti – je to metafora.  
+**Typická chyba:** Prirovnanie má slovo „ako“ (ticho ako…). Tu sa vlastnosť prenáša priamo, preto je to metafora.
+
+### Úloha 3 · `sjl-tma-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Keď zhaslo mesto
+
+Prečo bolo Tomášovi na konci skoro ľúto, že sa svetlá rozsvietili?
+
+A) V tme videl hviezdy a Mliečnu cestu, ktoré pri svetle lámp nevidno. · B) Bál sa, že svetlo zobudí sestru. · C) Rozsvietený televízor ho rušil. · D) Chcel si ešte svietiť baterkou.
+
+**Správna odpoveď:** A) V tme videl hviezdy a Mliečnu cestu, ktoré pri svetle lámp nevidno.  
+**Vysvetlenie:** Hviezdy inak zakrýva svetlo lámp. Keď sa svetlá rozsvietili, Mliečna cesta zmizla – preto mu bolo ľúto.  
+
+### Úloha 4 · `sjl-tma-4`
+
+uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: ľahká · stav: draft · ukážka: Keď zhaslo mesto
+
+Čo znamená spojenie „spala ako zarezaná“?
+
+A) spala veľmi tvrdo · B) bola zranená · C) spala nepokojne · D) spala s otvorenými očami
+
+**Správna odpoveď:** A) spala veľmi tvrdo  
+**Vysvetlenie:** „Spať ako zarezaný“ je ustálené prirovnanie (frazeologizmus) s významom spať veľmi tvrdo, nič nepočuť.  
+**Typická chyba:** Frazeologizmus nechápeme doslovne – s nožom ani zranením nemá nič spoločné.
+
+### Úloha 5 · `sjl-tma-5`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: ľahká · stav: draft · ukážka: Keď zhaslo mesto
+
+Urči spôsob a čas slovesa vo vete „Odpoveď neprišla.“
+
+A) oznamovací spôsob, minulý čas · B) oznamovací spôsob, prítomný čas · C) podmieňovací spôsob · D) rozkazovací spôsob
+
+**Správna odpoveď:** A) oznamovací spôsob, minulý čas  
+**Vysvetlenie:** Sloveso „neprišla“ oznamuje dej, ktorý sa stal (neprísť – neprišla). Je to oznamovací spôsob, minulý čas.  
+
+### Úloha 6 · `sjl-tma-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Keď zhaslo mesto
+
+Čo našiel Tomáš pohmatom v zásuvke? Odpovedz jedným slovom.
+
+**Správna odpoveď:** baterku  
+**Uznať aj:** baterka, baterku  
+**Vysvetlenie:** „Pohmatom našiel v zásuvke baterku…“  
+
+### Úloha 7 · `sjl-tma-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Keď zhaslo mesto
+
+V ktorý deň v týždni zhaslo sídlisko?
+
+**Správna odpoveď:** utorok  
+**Uznať aj:** v utorok, v utorok večer, utorok večer  
+**Vysvetlenie:** Ukážka začína vetou: „V utorok večer o pol deviatej zhaslo celé sídlisko naraz.“  
+
+## Ukážka: Povesť o Zlatej studničke · `studnicka`
+
+_Zdroj: vlastný text_
+
+> Pod kopcom nad dedinou Hôrka vyviera prameň, ktorému ľudia odnepamäti hovoria Zlatá studnička. Starí ľudia rozprávajú, ako k tomu menu prišiel.
+>
+> Kedysi dávno, keď na hrade nad dolinou sídlil zlý pán Žigmund, žila v Hôrke chudobná pradlena Marta. Každé ráno chodila k prameňu prať plátno pre hradnú kuchyňu. Raz pri vode sedel starček v roztrhanom kabáte a prosil o dúšok vody. Marta mu podala svoj krčah a dala mu aj posledný kúsok chleba, ktorý mala na celý deň.
+>
+> Starček sa napil a povedal: „Za dobré srdce ti voda oplatí.“ Potom zmizol, akoby sa rozplynul v hmle.
+>
+> Keď Marta na druhý deň namočila plátno do prameňa, na dne sa zablyšťali zlaté zrnká. Pozbierala ich toľko, koľko potrebovala, aby jej deti netrpeli hladom. Keď sa o zlate dopočul pán Žigmund, prikázal sluhom vykopať celý prameň. No čím hlbšie kopali, tým viac kalnej vody vytekalo, až zaplavila hradnú pivnicu. Zlato sa už nikdy neukázalo.
+>
+> Prameň sa však ľuďom dodnes ligoce v rannom slnku. Preto ho volajú Zlatá studnička.
+>
+
+### Úloha 1 · `sjl-studnicka-1`
+
+uzavretá · Literatúra – Literárne žánre · náročnosť: stredná · stav: draft · ukážka: Povesť o Zlatej studničke
+
+Do ktorého literárneho žánru patrí ukážka?
+
+A) povesť · B) bájka · C) balada · D) poviedka
+
+**Správna odpoveď:** A) povesť  
+**Vysvetlenie:** Príbeh sa viaže na konkrétne miesto (prameň pod dedinou Hôrka) a vysvetľuje, ako vznikol jeho názov. Takýto žáner je povesť.  
+**Typická chyba:** Bájka má zvieratá s ľudskými vlastnosťami a ponaučenie, balada je báseň s tragickým koncom.
+
+### Úloha 2 · `sjl-studnicka-2`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Povesť o Zlatej studničke
+
+Čo urobila Marta pre starčeka?
+
+A) Dala mu napiť a dala mu aj posledný kúsok chleba. · B) Zobrala ho na noc k sebe domov. · C) Vyprala mu roztrhaný kabát. · D) Zaviedla ho na hrad k pánovi Žigmundovi.
+
+**Správna odpoveď:** A) Dala mu napiť a dala mu aj posledný kúsok chleba.  
+**Vysvetlenie:** „Marta mu podala svoj krčah a dala mu aj posledný kúsok chleba, ktorý mala na celý deň.“  
+
+### Úloha 3 · `sjl-studnicka-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Povesť o Zlatej studničke
+
+Ktorá myšlienka najlepšie vystihuje povesť?
+
+A) Dobrota sa odmení, chamtivosť sa nevypláca. · B) Kto veľa pracuje, ten zbohatne. · C) Cudzím ľuďom netreba pomáhať. · D) Zlato sa najlepšie hľadá v prameňoch.
+
+**Správna odpoveď:** A) Dobrota sa odmení, chamtivosť sa nevypláca.  
+**Vysvetlenie:** Marta pomohla starčekovi a dostala odmenu. Chamtivý pán Žigmund chcel celé zlato a nezískal nič.  
+
+### Úloha 4 · `sjl-studnicka-4`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Povesť o Zlatej studničke
+
+Ktorá postava je v povesti zápornou postavou?
+
+A) pán Žigmund · B) pradlena Marta · C) starček · D) Martine deti
+
+**Správna odpoveď:** A) pán Žigmund  
+**Vysvetlenie:** Pán Žigmund je v povesti označený ako zlý a z chamtivosti dá vykopať prameň.  
+
+### Úloha 5 · `sjl-studnicka-5`
+
+uzavretá · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: stredná · stav: draft · ukážka: Povesť o Zlatej studničke
+
+Čo znamená slovo „odnepamäti“?
+
+A) odjakživa, od veľmi dávnych čias · B) odnedávna · C) bez toho, aby si to niekto pamätal · D) iba v rozprávkach
+
+**Správna odpoveď:** A) odjakživa, od veľmi dávnych čias  
+**Vysvetlenie:** „Ľudia odnepamäti hovoria“ znamená, že tak hovoria odjakživa – tak dávno, že si nikto nepamätá, odkedy.  
+
+### Úloha 6 · `sjl-studnicka-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Povesť o Zlatej studničke
+
+Ako sa volá prameň, o ktorom povesť rozpráva?
+
+**Správna odpoveď:** Zlatá studnička  
+**Vysvetlenie:** Názov prameňa je v prvej vete aj v poslednej vete povesti: Zlatá studnička.  
+
+### Úloha 7 · `sjl-studnicka-7`
+
+otvorená · Významová rovina – Tvorenie slov · náročnosť: stredná · stav: draft · ukážka: Povesť o Zlatej studničke
+
+Vypíš z druhého odseku podstatné meno, ktoré pomenúva ženu, ktorá perie.
+
+**Správna odpoveď:** pradlena  
+**Vysvetlenie:** Pradlena je žena, ktorá perie. Slovo je odvodené od slovesa prať.  
+
+## Ukážka: Generálka · `generalka`
+
+_Zdroj: vlastný text_
+
+> (Školská telocvičňa. Na provizórnom javisku stoja tri stoličky. LUCIA prechádza sem a tam s papierom v ruke, MAREK sedí na zemi a ladí gitaru.)
+>
+> LUCIA: Zajtra o desiatej. Zajtra o desiatej! A ja si nepamätám ani prvú vetu.
+>
+> MAREK (bez toho, aby zdvihol hlavu): Pamätáš. Včera si ju povedala trikrát.
+>
+> LUCIA: Včera tu nesedelo tristo ľudí.
+>
+> (Vojde SAMO s krabicou kostýmov, potkne sa o kábel. Kostýmy sa rozsypú po zemi.)
+>
+> SAMO: Dobre, že sa to nestalo zajtra. (Zbiera klobúky.) Lucka, ty si zase bledá ako stena.
+>
+> LUCIA: Lebo viem, ako to dopadne. Postavím sa, pozriem do hľadiska a… nič. Prázdno. (Ukáže si na čelo.)
+>
+> MAREK (odloží gitaru): Vieš, čo robím ja, keď sa bojím? Nájdem si v publiku jednu tvár. Napríklad mamu. A hrám len pre ňu.
+>
+> SAMO: A ja si predstavím, že všetci v hľadisku sedia v pyžamách.
+>
+> (Lucia sa prvýkrát zasmeje.)
+>
+> LUCIA: V pyžamách? Aj pani riaditeľka?
+>
+> SAMO: Hlavne pani riaditeľka. S medvedíkmi.
+>
+> (Všetci traja sa smejú. Lucia zloží papier do vrecka, postaví sa doprostred javiska a zhlboka sa nadýchne.)
+>
+> LUCIA: Dobre. Ešte raz od začiatku. Bez papiera.
+>
+
+### Úloha 1 · `sjl-generalka-1`
+
+uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: ľahká · stav: draft · ukážka: Generálka
+
+Do ktorého literárneho druhu patrí ukážka?
+
+A) dráma · B) epika · C) lyrika · D) vecný text
+
+**Správna odpoveď:** A) dráma  
+**Vysvetlenie:** Ukážka sa skladá z replík postáv a scénických poznámok a je určená na hranie na javisku – je to dráma.  
+
+### Úloha 2 · `sjl-generalka-2`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Generálka
+
+Čo sú v ukážke texty v zátvorkách, napríklad „(Zbiera klobúky.)“?
+
+A) scénické poznámky – opisujú, kde sa dej odohráva a čo postavy robia · B) repliky postáv · C) myšlienky rozprávača · D) vysvetlivky ťažkých slov
+
+**Správna odpoveď:** A) scénické poznámky – opisujú, kde sa dej odohráva a čo postavy robia  
+**Vysvetlenie:** V dráme nie je rozprávač. Čo postavy robia a kde sa dej odohráva, sa dozvieme zo scénických poznámok.  
+
+### Úloha 3 · `sjl-generalka-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Generálka
+
+Prečo Samo hovorí o divákoch v pyžamách?
+
+A) Chce Luciu rozosmiať a zbaviť ju trémy. · B) Myslí si, že predstavenie bude neskoro večer. · C) Chce sa Lucii posmievať. · D) Kostýmy, ktoré priniesol, sú pyžamá.
+
+**Správna odpoveď:** A) Chce Luciu rozosmiať a zbaviť ju trémy.  
+**Vysvetlenie:** Lucia má trému. Samo jej ukáže, ako si predstavu divákov odľahčiť – a podarí sa mu to, Lucia sa prvýkrát zasmeje.  
+
+### Úloha 4 · `sjl-generalka-4`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Generálka
+
+Ktorý umelecký prostriedok je v spojení „bledá ako stena“?
+
+A) prirovnanie · B) metafora · C) hyperbola · D) zvukomaľba
+
+**Správna odpoveď:** A) prirovnanie  
+**Vysvetlenie:** Lucia sa porovnáva so stenou pomocou slova „ako“ – je to prirovnanie.  
+
+### Úloha 5 · `sjl-generalka-5`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Generálka
+
+Kedy bude predstavenie?
+
+A) zajtra o desiatej · B) dnes večer · C) o tri dni · D) v sobotu o desiatej
+
+**Správna odpoveď:** A) zajtra o desiatej  
+**Vysvetlenie:** Lucia hneď na začiatku hovorí: „Zajtra o desiatej.“  
+
+### Úloha 6 · `sjl-generalka-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Generálka
+
+Na akom hudobnom nástroji hrá Marek? Odpovedz jedným slovom.
+
+**Správna odpoveď:** gitara  
+**Uznať aj:** na gitare, gitare, gitaru  
+**Vysvetlenie:** V úvodnej scénickej poznámke sa píše, že Marek sedí na zemi a ladí gitaru.  
+
+### Úloha 7 · `sjl-generalka-7`
+
+otvorená · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Generálka
+
+Vypíš meno postavy, ktorá má pred predstavením trému.
+
+**Správna odpoveď:** Lucia  
+**Uznať aj:** Lucka  
+**Vysvetlenie:** Lucia hovorí, že si nepamätá prvú vetu, a bojí sa, že pred divákmi zabudne text.  
+
+## Ukážka: Mesto v noci · `mesto-v-noci`
+
+_Zdroj: vlastný text_
+
+> Mesto si v noci zhaslo okná,  
+> rieka sa schúlila pod most,  
+> len lampa stojí osamotná  
+> a svieti sama pre radosť.
+>
+> Na strechách sedia sivé mačky,  
+> mesiac im leje mlieko z hviezd,  
+> a vietor hrá sa na schovávačky  
+> v korunách starých líp a briez.
+>
+> Kto by len v takej noci spal,  
+> keď svet je tichý ako sen?  
+> Ja pri okne by som tu stál,  
+> kým nezačne sa nový deň.
+>
+
+### Úloha 1 · `sjl-mesto-v-noci-1`
+
+uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Mesto v noci
+
+Aký rým je v prvej strofe básne?
+
+A) striedavý (ABAB) · B) združený (AABB) · C) obkročný (ABBA) · D) prerývaný (ABCB)
+
+**Správna odpoveď:** A) striedavý (ABAB)  
+**Vysvetlenie:** Rýmuje sa prvý verš s tretím (okná – osamotná) a druhý so štvrtým (most – radosť). Je to striedavý rým.  
+
+### Úloha 2 · `sjl-mesto-v-noci-2`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Mesto v noci
+
+Ktorý umelecký prostriedok je vo verši „a vietor hrá sa na schovávačky“?
+
+A) personifikácia · B) prirovnanie · C) epiteton · D) hyperbola
+
+**Správna odpoveď:** A) personifikácia  
+**Vysvetlenie:** Vietor sa hrá ako dieťa – neživý jav dostáva ľudskú činnosť. Je to personifikácia (zosobnenie).  
+
+### Úloha 3 · `sjl-mesto-v-noci-3`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Mesto v noci
+
+Ktorý verš obsahuje prirovnanie?
+
+A) keď svet je tichý ako sen? · B) mesiac im leje mlieko z hviezd, · C) len lampa stojí osamotná · D) Na strechách sedia sivé mačky,
+
+**Správna odpoveď:** A) keď svet je tichý ako sen?  
+**Vysvetlenie:** Svet sa porovnáva so snom pomocou slova „ako“ – je to prirovnanie.  
+**Typická chyba:** „Mesiac im leje mlieko z hviezd“ je metafora – svetlo sa nazýva mliekom bez slova „ako“.
+
+### Úloha 4 · `sjl-mesto-v-noci-4`
+
+uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: ľahká · stav: draft · ukážka: Mesto v noci
+
+Do ktorého literárneho druhu patrí báseň?
+
+A) lyrika · B) epika · C) dráma · D) vecný text
+
+**Správna odpoveď:** A) lyrika  
+**Vysvetlenie:** Báseň nemá dej ani postavy, vyjadruje náladu a pocity lyrického subjektu – patrí do lyriky.  
+
+### Úloha 5 · `sjl-mesto-v-noci-5`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Mesto v noci
+
+Akú náladu vyjadruje báseň?
+
+A) pokojnú a snivú náladu tichej noci · B) strach z tmy a samoty · C) smútok za koncom leta · D) hnev na hlučné mesto
+
+**Správna odpoveď:** A) pokojnú a snivú náladu tichej noci  
+**Vysvetlenie:** Mesto zaspáva, svet je „tichý ako sen“ a lyrický subjekt by pri okne vydržal až do rána – nálada je pokojná a snivá.  
+
+### Úloha 6 · `sjl-mesto-v-noci-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Mesto v noci
+
+Čo podľa básne leje mesiac mačkám? Odpovedz jedným slovom.
+
+**Správna odpoveď:** mlieko  
+**Uznať aj:** mlieko z hviezd  
+**Vysvetlenie:** „Mesiac im leje mlieko z hviezd“ – mesačné svetlo je v básni mlieko.  
+
+### Úloha 7 · `sjl-mesto-v-noci-7`
+
+otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Mesto v noci
+
+Ktoré slovo z prvej strofy sa rýmuje so slovom „okná“? Vypíš ho.
+
+**Správna odpoveď:** osamotná  
+**Vysvetlenie:** Prvý verš končí slovom „okná“, tretí slovom „osamotná“ – tieto slová sa rýmujú.  
+
+## Ukážka: Kamarát · `kamarat`
+
+_Zdroj: vlastný text_
+
+> Kamarát nie je ten, čo iba sľúbi,  
+> kamarát príde, keď je ti zle,  
+> kamarát vie aj mlčať pri tebe  
+> a podelí sa s tebou o chlieb na stole.
+>
+> Kde ho len nájsť, keď ho práve hľadáš?  
+> Nehľadaj ďaleko za horami –  
+> možno ti práve teraz zvoní  
+> a čaká s úsmevom za dverami.
+>
+> A keď ho máš, tak si ho chráň –  
+> nie zlatom, nie veľkými slovami,  
+> len tým, že aj ty prídeš k nemu,  
+> keď mu bude ťažko, s otvorenými rukami.
+>
+
+### Úloha 1 · `sjl-kamarat-1`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Kamarát
+
+Ako sa nazýva umelecký prostriedok, keď sa na začiatku veršov prvej strofy opakuje slovo „kamarát“?
+
+A) anafora · B) epifora · C) prirovnanie · D) zvukomaľba
+
+**Správna odpoveď:** A) anafora  
+**Vysvetlenie:** Opakovanie toho istého slova na začiatku po sebe idúcich veršov je anafora.  
+**Typická chyba:** Epifora je opakovanie slova na konci veršov.
+
+### Úloha 2 · `sjl-kamarat-2`
+
+uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Kamarát
+
+Aký rým je v básni?
+
+A) prerývaný (ABCB) · B) striedavý (ABAB) · C) združený (AABB) · D) obkročný (ABBA)
+
+**Správna odpoveď:** A) prerývaný (ABCB)  
+**Vysvetlenie:** V každej strofe sa rýmuje len druhý a štvrtý verš (zle – stole, horami – dverami, slovami – rukami). Je to prerývaný rým.  
+
+### Úloha 3 · `sjl-kamarat-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: ľahká · stav: draft · ukážka: Kamarát
+
+Čo podľa básne robí skutočného kamaráta?
+
+A) Pomôže, keď je človeku zle. · B) Dáva drahé darčeky. · C) Veľa a rád sľubuje. · D) Býva ďaleko za horami.
+
+**Správna odpoveď:** A) Pomôže, keď je človeku zle.  
+**Vysvetlenie:** „Kamarát príde, keď je ti zle“ a „nie je ten, čo iba sľúbi“. Skutočný kamarát pomôže, keď ho potrebuješ.  
+
+### Úloha 4 · `sjl-kamarat-4`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft · ukážka: Kamarát
+
+Ktorým slovným druhom je slovo „ťažko“ vo verši „keď mu bude ťažko“?
+
+A) príslovka · B) prídavné meno · C) podstatné meno · D) sloveso
+
+**Správna odpoveď:** A) príslovka  
+**Vysvetlenie:** „Ťažko“ vyjadruje stav (ako mu bude?) a nedá sa skloňovať. Je to príslovka.  
+**Typická chyba:** Prídavné meno by bolo „ťažký“ – to sa skloňuje a zhoduje s podstatným menom.
+
+### Úloha 5 · `sjl-kamarat-5`
+
+uzavretá · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft · ukážka: Kamarát
+
+Aký druh zámena je slovo „ho“ vo verši „tak si ho chráň“?
+
+A) osobné zámeno · B) ukazovacie zámeno · C) opytovacie zámeno · D) neurčité zámeno
+
+**Správna odpoveď:** A) osobné zámeno  
+**Vysvetlenie:** „Ho“ zastupuje osobu (kamaráta) – je to tvar osobného zámena on.  
+
+### Úloha 6 · `sjl-kamarat-6`
+
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft · ukážka: Kamarát
+
+Vypíš prídavné meno zo štvrtého verša tretej strofy.
+
+**Správna odpoveď:** otvorenými  
+**Uznať aj:** otvorený  
+**Vysvetlenie:** „keď mu bude ťažko, s otvorenými rukami“ – „otvorenými“ je prídavné meno (aké ruky?).  
+
+### Úloha 7 · `sjl-kamarat-7`
+
+otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Kamarát
+
+Ktoré slovo z druhej strofy sa rýmuje so slovom „horami“? Vypíš ho.
+
+**Správna odpoveď:** dverami  
+**Uznať aj:** za dverami  
+**Vysvetlenie:** Druhý verš končí slovom „horami“ a štvrtý slovom „dverami“.  
+
+## Ukážka: Ako vzniká dúha · `duha`
+
+_Zdroj: vlastný text_
+
+_Fakty overené v zdrojoch: https://sk.wikipedia.org/wiki/Dúha, https://chandra.cfa.harvard.edu/edu/stop/rainbow_guide.pdf_
+
+> Dúhu najčastejšie uvidíme po letnej búrke, keď sa mraky začnú trhať a vykukne slnko. Vznikne však len vtedy, keď sú splnené dve podmienky: vo vzduchu sú kvapky vody a slnko svieti pozorovateľovi do chrbta.
+>
+> Slnečné svetlo sa nám zdá biele, no v skutočnosti je zmesou všetkých farieb. Keď lúč vnikne do kvapky vody, láme sa. Na zadnej stene kvapky sa odrazí a pri výstupe z nej sa láme znova. Každá farba sa pritom láme trochu inak, a tak sa biele svetlo rozloží na farebné pásy – podobne ako v sklenom hranole.
+>
+> Vo vonkajšom oblúku dúhy je vždy červená farba, vo vnútornom fialová. Medzi nimi sú postupne oranžová, žltá, zelená a modrá. Niekedy si nad hlavnou dúhou všimneme aj druhú, slabšiu dúhu. Vzniká, keď sa svetlo v kvapke odrazí dvakrát, preto má farby v opačnom poradí.
+>
+> Na poludnie v lete, keď je slnko vysoko, dúhu zo zeme spravidla neuvidíme. Najlepšie ju pozorujeme ráno alebo podvečer, keď je slnko nízko nad obzorom. Dúhu si môžeš vyrobiť aj sám: postav sa chrbtom k slnku a rozstrekuj vodu z hadice.
+>
+
+### Úloha 1 · `sjl-duha-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ako vzniká dúha
+
+Za akých podmienok podľa textu vzniká dúha?
+
+A) keď sú vo vzduchu kvapky vody a slnko svieti pozorovateľovi do chrbta · B) keď slnko svieti pozorovateľovi priamo do očí · C) len počas búrky, keď sa blýska · D) keď je slnko na poludnie najvyššie
+
+**Správna odpoveď:** A) keď sú vo vzduchu kvapky vody a slnko svieti pozorovateľovi do chrbta  
+**Vysvetlenie:** V prvom odseku sa píše o dvoch podmienkach: kvapky vody vo vzduchu a slnko za chrbtom pozorovateľa.  
+
+### Úloha 2 · `sjl-duha-2`
+
+uzavretá · Sloh – Jazykové štýly · náročnosť: ľahká · stav: draft · ukážka: Ako vzniká dúha
+
+Do ktorého jazykového štýlu patrí text?
+
+A) náučný · B) umelecký · C) hovorový · D) administratívny
+
+**Správna odpoveď:** A) náučný  
+**Vysvetlenie:** Text vecne a presne vysvetľuje prírodný jav, používa odborné slová (lom svetla, odraz) – je to náučný štýl.  
+
+### Úloha 3 · `sjl-duha-3`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ako vzniká dúha
+
+Ktorá farba je vo vonkajšom oblúku hlavnej dúhy?
+
+A) červená · B) fialová · C) zelená · D) modrá
+
+**Správna odpoveď:** A) červená  
+**Vysvetlenie:** „Vo vonkajšom oblúku dúhy je vždy červená farba, vo vnútornom fialová.“  
+
+### Úloha 4 · `sjl-duha-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Ako vzniká dúha
+
+Kedy máš podľa textu najväčšiu šancu uvidieť dúhu?
+
+A) podvečer po letnej búrke, keď ti slnko svieti do chrbta · B) na poludnie počas jasného letného dňa · C) v noci počas dažďa · D) ráno v hustej hmle, keď slnko nesvieti
+
+**Správna odpoveď:** A) podvečer po letnej búrke, keď ti slnko svieti do chrbta  
+**Vysvetlenie:** Treba spojiť tri informácie z textu: kvapky vody (po búrke), slnko nízko (ráno alebo podvečer) a slnko za chrbtom.  
+
+### Úloha 5 · `sjl-duha-5`
+
+uzavretá · Čítanie s porozumením – Fakt a názor, porovnanie textov · náročnosť: stredná · stav: draft · ukážka: Ako vzniká dúha
+
+Ktoré tvrdenie je názor, nie fakt?
+
+A) Dúha je najkrajší prírodný úkaz. · B) Vo vonkajšom oblúku dúhy je červená farba. · C) Slnečné svetlo je zmesou všetkých farieb. · D) Vedľajšia dúha má farby v opačnom poradí.
+
+**Správna odpoveď:** A) Dúha je najkrajší prírodný úkaz.  
+**Vysvetlenie:** Či je dúha najkrajší úkaz, sa nedá overiť – každý to môže vidieť inak. Ostatné tvrdenia sa dajú overiť pozorovaním alebo meraním.  
+
+### Úloha 6 · `sjl-duha-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ako vzniká dúha
+
+S akým skleným predmetom text porovnáva kvapku, ktorá rozkladá svetlo? Odpovedz jedným slovom.
+
+**Správna odpoveď:** hranol  
+**Uznať aj:** hranole, sklený hranol, hranolom, v sklenom hranole  
+**Vysvetlenie:** „…biele svetlo sa rozloží na farebné pásy – podobne ako v sklenom hranole.“  
+
+### Úloha 7 · `sjl-duha-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ako vzniká dúha
+
+Koľkokrát sa svetlo v kvapke odrazí, keď vzniká druhá, slabšia dúha? Napíš číslo.
+
+**Správna odpoveď:** 2  
+**Uznať aj:** dvakrát, 2-krát, 2krát, dva razy  
+**Vysvetlenie:** „Vzniká, keď sa svetlo v kvapke odrazí dvakrát, preto má farby v opačnom poradí.“  
+
+## Ukážka: Bežali sme pre útulok · `beh`
+
+_Zdroj: vlastný text_
+
+> V piatok 25. septembra sa na školskom ihrisku ZŠ Lipová uskutočnil tretí ročník charitatívneho behu. Zúčastnilo sa na ňom 214 žiakov, 18 učiteľov a niekoľko desiatok rodičov.
+>
+> Pravidlá boli jednoduché: každý bežec si pred štartom našiel sponzora – rodiča, suseda alebo starých rodičov –, ktorý mu za každé prebehnuté kolo daroval vopred dohodnutú sumu. Najviac kôl, až 38, zabehol Patrik Novák z 8. B. Najmladšou bežkyňou bola prváčka Sofia, ktorá s maminou pomocou zvládla desať kôl.
+>
+> Spolu sa vyzbieralo 2 760 eur. Celá suma poputuje do útulku pre opustené zvieratá v Lipove. Vedúca útulku Mária Kováčová sa prišla na beh pozrieť a priviedla aj dvoch psíkov, ktorí sa stali hviezdami popoludnia.
+>
+> „Za peniaze kúpime krmivo na celú zimu a opravíme strechu nad kotercami,“ povedala nám. Podľa nás to bol najlepší ročník zo všetkých a už teraz sa tešíme na ten budúci.
+>
+> Text: Ema Horváthová, 9. A
+>
+
+### Úloha 1 · `sjl-beh-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Bežali sme pre útulok
+
+Komu poputujú peniaze vyzbierané na behu?
+
+A) útulku pre opustené zvieratá · B) škole na nové ihrisko · C) najlepším bežcom · D) mestskej nemocnici
+
+**Správna odpoveď:** A) útulku pre opustené zvieratá  
+**Vysvetlenie:** „Celá suma poputuje do útulku pre opustené zvieratá v Lipove.“  
+
+### Úloha 2 · `sjl-beh-2`
+
+uzavretá · Čítanie s porozumením – Fakt a názor, porovnanie textov · náročnosť: ľahká · stav: draft · ukážka: Bežali sme pre útulok
+
+Ktorá veta z článku vyjadruje názor?
+
+A) Podľa nás to bol najlepší ročník zo všetkých. · B) Spolu sa vyzbieralo 2 760 eur. · C) Zúčastnilo sa na ňom 214 žiakov. · D) Najviac kôl, až 38, zabehol Patrik Novák z 8. B.
+
+**Správna odpoveď:** A) Podľa nás to bol najlepší ročník zo všetkých.  
+**Vysvetlenie:** Slová „podľa nás“ a „najlepší“ vyjadrujú hodnotenie autorov. Ostatné vety obsahujú údaje, ktoré sa dajú overiť.  
+
+### Úloha 3 · `sjl-beh-3`
+
+uzavretá · Sloh – Jazykové štýly · náročnosť: ľahká · stav: draft · ukážka: Bežali sme pre útulok
+
+Do ktorého jazykového štýlu patrí článok?
+
+A) publicistický · B) umelecký · C) administratívny · D) rečnícky
+
+**Správna odpoveď:** A) publicistický  
+**Vysvetlenie:** Článok zo školského časopisu informuje o aktuálnej udalosti – patrí do publicistického štýlu.  
+
+### Úloha 4 · `sjl-beh-4`
+
+uzavretá · Sloh – Slohové postupy a útvary · náročnosť: ľahká · stav: draft · ukážka: Bežali sme pre útulok
+
+Ktorý slohový útvar je článok?
+
+A) správa · B) úvaha · C) charakteristika · D) žiadosť
+
+**Správna odpoveď:** A) správa  
+**Vysvetlenie:** Článok stručne odpovedá na otázky čo, kde, kedy, kto a s akým výsledkom – je to správa.  
+
+### Úloha 5 · `sjl-beh-5`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Bežali sme pre útulok
+
+Čo znamená, že psíky sa stali „hviezdami popoludnia“?
+
+A) Všetci si ich všímali a tešili sa z nich. · B) Vyhrali beh. · C) Mali na sebe trblietavé obojky. · D) Objavili sa až večer, keď vyšli hviezdy.
+
+**Správna odpoveď:** A) Všetci si ich všímali a tešili sa z nich.  
+**Vysvetlenie:** Slovo „hviezda“ je tu použité v prenesenom význame: psíky boli stredobodom pozornosti.  
+
+### Úloha 6 · `sjl-beh-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Bežali sme pre útulok
+
+Koľko eur sa na behu vyzbieralo? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 2 760  
+**Vysvetlenie:** „Spolu sa vyzbieralo 2 760 eur.“  
+
+### Úloha 7 · `sjl-beh-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Bežali sme pre útulok
+
+Kto napísal článok? Napíš meno a priezvisko autorky.
+
+**Správna odpoveď:** Ema Horváthová  
+**Uznať aj:** Horváthová, Ema Horváthová, 9. A  
+**Vysvetlenie:** Pod článkom je uvedené: „Text: Ema Horváthová, 9. A“.  
+
+## Ukážka: Včely ma naučili trpezlivosti · `vcelar`
+
+_Zdroj: vlastný text_
+
+> Jakub Šimko chodí do 9. B a vo voľnom čase sa stará o štyri včelie úle. Opýtali sme sa ho, ako sa z neho stal včelár.
+>
+> REDAKCIA: Ako si sa k včelám dostal?
+>
+> JAKUB: Vďaka dedovi. Keď som mal desať rokov, vzal ma prvýkrát k úľom. Bál som sa, že ma včely poštípu, ale dedo mi požičal ochrannú kuklu a ukázal mi, ako sa pri včelách treba správať.
+>
+> REDAKCIA: A ako sa treba správať?
+>
+> JAKUB: Hlavne pokojne. Včely nemajú rady prudké pohyby ani silné vône. Keď pri úli mávaš rukami, berú to ako útok. Preto hovorím, že ma naučili trpezlivosti.
+>
+> REDAKCIA: Čo je na včelárení najťažšie?
+>
+> JAKUB: Zima. Včely sú celý čas v úli a ja im nemôžem pomôcť. Na jar potom s napätím otváram úle a dúfam, že všetky rodiny prežili.
+>
+> REDAKCIA: Máš aj vlastný med?
+>
+> JAKUB: Áno, vlani som vytočil asi dvadsať kilogramov. Väčšinu sme rozdali v rodine a kamarátom. Najlepšie mi chutí ten z lipy.
+>
+> REDAKCIA: Čo by si odkázal spolužiakom?
+>
+> JAKUB: Aby sa včiel nebáli. Bez nich by sme nemali ani jablká, ani čerešne.
+>
+
+### Úloha 1 · `sjl-vcelar-1`
+
+uzavretá · Sloh – Slohové postupy a útvary · náročnosť: ľahká · stav: draft · ukážka: Včely ma naučili trpezlivosti
+
+Aký publicistický útvar je text?
+
+A) rozhovor (interview) · B) správa · C) úvaha · D) oznámenie
+
+**Správna odpoveď:** A) rozhovor (interview)  
+**Vysvetlenie:** Text sa skladá z otázok redakcie a odpovedí Jakuba – je to rozhovor (interview).  
+
+### Úloha 2 · `sjl-vcelar-2`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Včely ma naučili trpezlivosti
+
+Kto Jakuba priviedol k včelárstvu?
+
+A) dedo · B) otec · C) sused · D) učiteľ biológie
+
+**Správna odpoveď:** A) dedo  
+**Vysvetlenie:** „Vďaka dedovi. Keď som mal desať rokov, vzal ma prvýkrát k úľom.“  
+
+### Úloha 3 · `sjl-vcelar-3`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Včely ma naučili trpezlivosti
+
+Prečo Jakub hovorí, že ho včely naučili trpezlivosti?
+
+A) Pri včelách musí byť pokojný a nesmie robiť prudké pohyby. · B) Včely ho veľakrát poštípali. · C) Musí každý deň vstávať skoro ráno. · D) Dedo mu dlho nechcel požičať kuklu.
+
+**Správna odpoveď:** A) Pri včelách musí byť pokojný a nesmie robiť prudké pohyby.  
+**Vysvetlenie:** Jakub vysvetľuje, že včely nemajú rady prudké pohyby, a preto pri nich musí byť pokojný: „Preto hovorím, že ma naučili trpezlivosti.“  
+
+### Úloha 4 · `sjl-vcelar-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Včely ma naučili trpezlivosti
+
+Prečo Jakub odkazuje spolužiakom, aby sa včiel nebáli?
+
+A) Včely sú užitočné – bez nich by ovocné stromy nemali plody. · B) Včely nikdy nepoštípu. · C) Chce spolužiakom predať svoj med. · D) Včely žijú len v úľoch a nikam nelietajú.
+
+**Správna odpoveď:** A) Včely sú užitočné – bez nich by ovocné stromy nemali plody.  
+**Vysvetlenie:** „Bez nich by sme nemali ani jablká, ani čerešne.“ Jakub tým naznačuje, že včely opeľujú kvety ovocných stromov.  
+
+### Úloha 5 · `sjl-vcelar-5`
+
+uzavretá · Pravopis a zvuková rovina – Interpunkcia, priama reč · náročnosť: stredná · stav: draft · ukážka: Včely ma naučili trpezlivosti
+
+Prečo je čiarka vo vete „Keď pri úli mávaš rukami, berú to ako útok.“?
+
+A) oddeľuje vety v súvetí · B) oddeľuje oslovenie · C) oddeľuje členy pri vymenúvaní · D) stojí pred spojkou ale
+
+**Správna odpoveď:** A) oddeľuje vety v súvetí  
+**Vysvetlenie:** Súvetie sa skladá z dvoch viet: „Keď pri úli mávaš rukami“ a „berú to ako útok“. Vedľajšiu vetu so spojkou keď oddeľujeme čiarkou.  
+
+### Úloha 6 · `sjl-vcelar-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Včely ma naučili trpezlivosti
+
+O koľko včelích úľov sa Jakub stará? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 4  
+**Vysvetlenie:** V úvode sa píše, že Jakub sa stará o štyri včelie úle.  
+
+### Úloha 7 · `sjl-vcelar-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Včely ma naučili trpezlivosti
+
+Z ktorého stromu chutí Jakubovi med najviac? Odpovedz jedným slovom.
+
+**Správna odpoveď:** lipa  
+**Uznať aj:** z lipy, lipy, lipový  
+**Vysvetlenie:** „Najlepšie mi chutí ten z lipy.“  
+
+## Ukážka: Žiadosť o zriadenie krúžku · `ziadost`
+
+_Zdroj: vlastný text_
+
+> Tamara Kollárová, 9. A  
+> Základná škola Lipová  
+> Lipovo
+>
+> Mgr. Peter Hudec  
+> riaditeľ Základnej školy Lipová  
+> Lipovo
+>
+> Lipovo 2. októbra 2026
+>
+> Vec  
+> Žiadosť o zriadenie šachového krúžku
+>
+> Vážený pán riaditeľ,
+>
+> v mene žiakov 8. a 9. ročníka Vás žiadam o zriadenie šachového krúžku. Na šachu sa nás pravidelne cez veľkú prestávku stretáva viac ako pätnásť. Máme vlastné šachovnice, chýba nám však miestnosť a vedúci, ktorý by nás pripravil na okresnú súťaž.
+>
+> Pani učiteľka Mgr. Jana Malá, ktorá hrá šach od detstva, súhlasila, že by krúžok viedla každý utorok od 14.00 do 15.30 v učebni č. 12. Zoznam záujemcov s podpismi prikladám.
+>
+> Ďakujem za kladné vybavenie mojej žiadosti.
+>
+> S pozdravom  
+> Tamara Kollárová
+>
+> Príloha: zoznam záujemcov (16 podpisov)
+>
+
+### Úloha 1 · `sjl-ziadost-1`
+
+uzavretá · Sloh – Jazykové štýly · náročnosť: ľahká · stav: draft · ukážka: Žiadosť o zriadenie krúžku
+
+Do ktorého jazykového štýlu patrí text?
+
+A) administratívny · B) publicistický · C) umelecký · D) hovorový
+
+**Správna odpoveď:** A) administratívny  
+**Vysvetlenie:** Žiadosť má pevnú formu (odosielateľ, adresát, dátum, vec, oslovenie, podpis, príloha) a vecný jazyk – patrí do administratívneho štýlu.  
+
+### Úloha 2 · `sjl-ziadost-2`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Žiadosť o zriadenie krúžku
+
+Kto by podľa žiadosti viedol šachový krúžok?
+
+A) pani učiteľka Jana Malá · B) pán riaditeľ Peter Hudec · C) Tamara Kollárová · D) tréner z okresného šachového klubu
+
+**Správna odpoveď:** A) pani učiteľka Jana Malá  
+**Vysvetlenie:** „Pani učiteľka Mgr. Jana Malá… súhlasila, že by krúžok viedla každý utorok…“  
+
+### Úloha 3 · `sjl-ziadost-3`
+
+uzavretá · Sloh – Slohové postupy a útvary · náročnosť: stredná · stav: draft · ukážka: Žiadosť o zriadenie krúžku
+
+Čo je v žiadosti uvedené pod slovom „Vec“?
+
+A) stručný obsah (predmet) listu · B) adresa odosielateľa · C) zoznam príloh · D) dátum napísania listu
+
+**Správna odpoveď:** A) stručný obsah (predmet) listu  
+**Vysvetlenie:** V úradnom liste sa pod slovom „Vec“ stručne uvádza, o čo v liste ide – tu „Žiadosť o zriadenie šachového krúžku“.  
+
+### Úloha 4 · `sjl-ziadost-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Žiadosť o zriadenie krúžku
+
+Prečo Tamara k žiadosti prikladá zoznam podpisov?
+
+A) Aby ukázala, že o krúžok má záujem veľa žiakov. · B) Aby riaditeľ vedel, kto má doma šachovnicu. · C) Lebo podpisy vyžaduje okresná súťaž. · D) Aby sa žiaci mohli prihlásiť na obedy.
+
+**Správna odpoveď:** A) Aby ukázala, že o krúžok má záujem veľa žiakov.  
+**Vysvetlenie:** Podpisy 16 žiakov dokazujú, že krúžok by mal dosť členov – žiadosť je tak presvedčivejšia.  
+
+### Úloha 5 · `sjl-ziadost-5`
+
+uzavretá · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: stredná · stav: draft · ukážka: Žiadosť o zriadenie krúžku
+
+Prečo je v žiadosti slovo „Vás“ napísané s veľkým písmenom?
+
+A) Z úcty k adresátovi – v listoch tak píšeme zámená, ktorými ho oslovujeme. · B) Lebo stojí na začiatku vety. · C) Lebo je to vlastné meno. · D) Lebo je to skratka.
+
+**Správna odpoveď:** A) Z úcty k adresátovi – v listoch tak píšeme zámená, ktorými ho oslovujeme.  
+**Vysvetlenie:** V listoch a žiadostiach píšeme zámená Vy, Váš, Vás s veľkým písmenom, keď nimi zdvorilo oslovujeme adresáta.  
+
+### Úloha 6 · `sjl-ziadost-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Žiadosť o zriadenie krúžku
+
+V ktorý deň v týždni by sa krúžok stretával?
+
+**Správna odpoveď:** utorok  
+**Uznať aj:** v utorok, každý utorok  
+**Vysvetlenie:** Krúžok by bol „každý utorok od 14.00 do 15.30 v učebni č. 12“.  
+
+### Úloha 7 · `sjl-ziadost-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Žiadosť o zriadenie krúžku
+
+Koľko podpisov je na zozname záujemcov? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 16  
+**Vysvetlenie:** Na konci žiadosti je uvedené: „Príloha: zoznam záujemcov (16 podpisov)“.  
+
+## Ukážka: Letné kúpalisko Lipovo – cenník · `kupalisko`
+
+_Zdroj: vlastný text_
+
+> Otvorené od 15. júna do 31. augusta, denne od 9.00 do 19.00. Ak je teplota vzduchu nižšia ako 20 °C, kúpalisko je zatvorené.
+>
+
+| Vstupné | celý deň | od 15.00 |
+| --- | --- | --- |
+| dospelý | 6,00 € | 4,00 € |
+| dieťa od 6 do 15 rokov | 3,50 € | 2,50 € |
+| dieťa do 6 rokov | zadarmo | zadarmo |
+| rodinné (2 dospelí + 2 deti) | 16,00 € | 11,00 € |
+| požičanie ležadla | 2,00 € | 2,00 € |
+
+_* Deti do 10 rokov môžu na kúpalisko len v sprievode dospelej osoby._  
+_* Študenti s platným preukazom študenta majú zľavu 1 € z celodenného vstupného._  
+
+### Úloha 1 · `sjl-kupalisko-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Letné kúpalisko Lipovo – cenník
+
+Koľko zaplatí 12-ročné dieťa za celodenné vstupné?
+
+A) 3,50 € · B) 2,50 € · C) 6,00 € · D) nič, má vstup zadarmo
+
+**Správna odpoveď:** A) 3,50 €  
+**Vysvetlenie:** 12-ročné dieťa patrí do skupiny „dieťa od 6 do 15 rokov“, celodenné vstupné je 3,50 €.  
+
+### Úloha 2 · `sjl-kupalisko-2`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Letné kúpalisko Lipovo – cenník
+
+Kedy je kúpalisko zatvorené, aj keď je leto?
+
+A) keď je teplota vzduchu nižšia ako 20 °C · B) každý pondelok · C) keď prší dlhšie ako hodinu · D) každý deň po 15.00
+
+**Správna odpoveď:** A) keď je teplota vzduchu nižšia ako 20 °C  
+**Vysvetlenie:** Pod nadpisom je uvedené: „Ak je teplota vzduchu nižšia ako 20 °C, kúpalisko je zatvorené.“  
+
+### Úloha 3 · `sjl-kupalisko-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Letné kúpalisko Lipovo – cenník
+
+Rodina s dvoma dospelými a dvoma deťmi (8 a 11 rokov) ide na kúpalisko na celý deň. Čo sa jej oplatí najviac?
+
+A) kúpiť rodinné vstupné za 16,00 € · B) kúpiť štyri samostatné celodenné vstupenky · C) kúpiť vstupenky len pre dospelých, deti majú vstup zadarmo · D) kúpiť rodinné vstupné od 15.00 za 11,00 €
+
+**Správna odpoveď:** A) kúpiť rodinné vstupné za 16,00 €  
+**Vysvetlenie:** Štyri samostatné vstupenky by stáli 6 + 6 + 3,50 + 3,50 = 19 €, rodinné vstupné len 16 €. Vstupné od 15.00 neplatí na celý deň a deti nad 6 rokov platia.  
+
+### Úloha 4 · `sjl-kupalisko-4`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Letné kúpalisko Lipovo – cenník
+
+Kto môže ísť na kúpalisko len v sprievode dospelej osoby?
+
+A) deti do 10 rokov · B) deti do 6 rokov · C) deti do 15 rokov · D) študenti s preukazom
+
+**Správna odpoveď:** A) deti do 10 rokov  
+**Vysvetlenie:** V poznámke je uvedené: „Deti do 10 rokov môžu na kúpalisko len v sprievode dospelej osoby.“  
+
+### Úloha 5 · `sjl-kupalisko-5`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Letné kúpalisko Lipovo – cenník
+
+Aký je hlavný účel textu?
+
+A) informovať návštevníkov o cenách a otváracích hodinách · B) presvedčiť ľudí, že plávanie je zdravé · C) rozprávať zážitok z kúpaliska · D) opísať, ako kúpalisko vyzerá
+
+**Správna odpoveď:** A) informovať návštevníkov o cenách a otváracích hodinách  
+**Vysvetlenie:** Cenník s otváracími hodinami a pravidlami podáva návštevníkom praktické informácie.  
+
+### Úloha 6 · `sjl-kupalisko-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Letné kúpalisko Lipovo – cenník
+
+Do koľkej je kúpalisko otvorené? Napíš čas.
+
+**Správna odpoveď:** 19.00  
+**Uznať aj:** 19:00, 19, do 19.00, do 19:00, 19 h, 19 hod, do 19  
+**Vysvetlenie:** Kúpalisko je otvorené „denne od 9.00 do 19.00“.  
+
+### Úloha 7 · `sjl-kupalisko-7`
+
+otvorená · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: stredná · stav: draft · ukážka: Letné kúpalisko Lipovo – cenník
+
+Koľko eur zaplatí za vstup dospelý, ktorý príde o 16.00? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 4  
+**Vysvetlenie:** Po 15.00 platí znížené vstupné – pre dospelého 4,00 €.  
+
+## Ukážka: Anketa: Čítame? · `anketa-citanie`
+
+_Zdroj: vlastný text_
+
+> V septembri odpovedalo na otázku „Ako často čítaš knihy vo voľnom čase?“ 90 žiakov 9. ročníka. Každý vybral jednu odpoveď.
+>
+
+**Graf: Ako často čítaš knihy vo voľnom čase? (počet žiakov)**
+
+| | počet |
+| --- | --- |
+| každý deň | 14 |
+| 1- až 2-krát týždenne | 22 |
+| raz za mesiac | 18 |
+| menej často | 26 |
+| vôbec | 10 |
+
+_* Do čítania sa nezapočítavajú učebnice ani povinné čítanie._  
+
+### Úloha 1 · `sjl-anketa-citanie-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Anketa: Čítame?
+
+Ktorú odpoveď vybralo najviac žiakov?
+
+A) menej často · B) 1- až 2-krát týždenne · C) raz za mesiac · D) každý deň
+
+**Správna odpoveď:** A) menej často  
+**Vysvetlenie:** Najdlhší stĺpec patrí odpovedi „menej často“ – vybralo ju 26 žiakov.  
+
+### Úloha 2 · `sjl-anketa-citanie-2`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Anketa: Čítame?
+
+Koľko žiakov číta knihy vo voľnom čase každý deň?
+
+A) 14 · B) 22 · C) 10 · D) 18
+
+**Správna odpoveď:** A) 14  
+**Vysvetlenie:** Pri odpovedi „každý deň“ je v grafe číslo 14.  
+
+### Úloha 3 · `sjl-anketa-citanie-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Anketa: Čítame?
+
+Ktoré tvrdenie vyplýva z grafu?
+
+A) Aspoň raz týždenne číta viac žiakov ako tých, čo nečítajú vôbec. · B) Väčšina žiakov číta každý deň. · C) Všetci žiaci čítajú aspoň raz za mesiac. · D) Najmenej žiakov číta raz za mesiac.
+
+**Správna odpoveď:** A) Aspoň raz týždenne číta viac žiakov ako tých, čo nečítajú vôbec.  
+**Vysvetlenie:** Aspoň raz týždenne číta 14 + 22 = 36 žiakov, vôbec nečíta 10. Ostatné tvrdenia graf vyvracia.  
+
+### Úloha 4 · `sjl-anketa-citanie-4`
+
+uzavretá · Čítanie s porozumením – Fakt a názor, porovnanie textov · náročnosť: ľahká · stav: draft · ukážka: Anketa: Čítame?
+
+Ktorá veta je názor, nie údaj z grafu?
+
+A) Žiaci by mali čítať viac. · B) Vôbec nečíta 10 žiakov. · C) Na otázku odpovedalo 90 žiakov. · D) Raz alebo dvakrát týždenne číta 22 žiakov.
+
+**Správna odpoveď:** A) Žiaci by mali čítať viac.  
+**Vysvetlenie:** Veta „Žiaci by mali čítať viac“ je hodnotenie – vyjadruje, čo si niekto myslí. Ostatné vety sú údaje z ankety.  
+
+### Úloha 5 · `sjl-anketa-citanie-5`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Anketa: Čítame?
+
+Čo sa v ankete do čítania nezapočítavalo?
+
+A) učebnice a povinné čítanie · B) komiksy · C) časopisy · D) elektronické knihy
+
+**Správna odpoveď:** A) učebnice a povinné čítanie  
+**Vysvetlenie:** V poznámke pod grafom je uvedené: „Do čítania sa nezapočítavajú učebnice ani povinné čítanie.“  
+
+### Úloha 6 · `sjl-anketa-citanie-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Anketa: Čítame?
+
+Koľko žiakov odpovedalo, že knihy vo voľnom čase nečíta vôbec? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 10  
+**Vysvetlenie:** Pri odpovedi „vôbec“ je v grafe číslo 10.  
+
+### Úloha 7 · `sjl-anketa-citanie-7`
+
+otvorená · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: stredná · stav: draft · ukážka: Anketa: Čítame?
+
+Koľko žiakov číta knihy aspoň raz týždenne (každý deň alebo 1- až 2-krát týždenne)? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 36  
+**Vysvetlenie:** Každý deň číta 14 žiakov, 1- až 2-krát týždenne 22 žiakov: 14 + 22 = 36.  
+
+## Ukážka: Plagát: Divadlo v telocvični · `plagat`
+
+_Zdroj: vlastný text_
+
+> Divadelný krúžok ZŠ Lipová uvádza
+>
+> Generálka  
+> komédia o tréme, priateľstve a jednom stratenom papieri
+>
+> Kedy: piatok 20. novembra 2026 o 17.00  
+> Kde: školská telocvičňa  
+> Vstupné: dobrovoľné – výťažok pôjde na nové kostýmy
+>
+> Hrajú: Lucia Bieliková, Marek Danko, Samuel Krajčí a ďalší žiaci 7. – 9. ročníka  
+> Réžia: Mgr. Zuzana Vargová
+>
+> Predstavenie trvá 50 minút. Po predstavení vás čaká malé občerstvenie, ktoré pripravili rodičia.
+>
+> Miesta si môžete rezervovať do 18. novembra u pani Vargovej v kabinete slovenčiny.
+>
+
+### Úloha 1 · `sjl-plagat-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Plagát: Divadlo v telocvični
+
+Kde sa predstavenie odohrá?
+
+A) v školskej telocvični · B) v kabinete slovenčiny · C) v mestskom divadle · D) v školskej jedálni
+
+**Správna odpoveď:** A) v školskej telocvični  
+**Vysvetlenie:** Na plagáte je uvedené: „Kde: školská telocvičňa“.  
+
+### Úloha 2 · `sjl-plagat-2`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Plagát: Divadlo v telocvični
+
+Na čo sa použijú peniaze zo vstupného?
+
+A) na nové kostýmy · B) na občerstvenie po predstavení · C) na výlet do divadla · D) na novú gitaru
+
+**Správna odpoveď:** A) na nové kostýmy  
+**Vysvetlenie:** „Vstupné: dobrovoľné – výťažok pôjde na nové kostýmy“.  
+
+### Úloha 3 · `sjl-plagat-3`
+
+uzavretá · Literatúra – Literárne žánre · náročnosť: ľahká · stav: draft · ukážka: Plagát: Divadlo v telocvični
+
+Aký dramatický žáner je hra Generálka podľa plagátu?
+
+A) komédia · B) tragédia · C) rozprávka · D) bájka
+
+**Správna odpoveď:** A) komédia  
+**Vysvetlenie:** Na plagáte je hra označená ako „komédia o tréme, priateľstve a jednom stratenom papieri“.  
+
+### Úloha 4 · `sjl-plagat-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Plagát: Divadlo v telocvični
+
+Prečo plagát uvádza, dokedy si treba rezervovať miesta?
+
+A) Organizátori potrebujú vopred vedieť, koľko divákov príde. · B) Po 18. novembri sa vstupné zdraží. · C) Predstavenie sa koná 18. novembra. · D) Pani Vargová potom odchádza na dovolenku.
+
+**Správna odpoveď:** A) Organizátori potrebujú vopred vedieť, koľko divákov príde.  
+**Vysvetlenie:** Rezervácie pomáhajú organizátorom pripraviť dosť miest aj občerstvenia. Predstavenie je až 20. novembra a vstupné je dobrovoľné.  
+
+### Úloha 5 · `sjl-plagat-5`
+
+uzavretá · Sloh – Slohové postupy a útvary · náročnosť: ľahká · stav: draft · ukážka: Plagát: Divadlo v telocvični
+
+Ktorý slohový postup na plagáte prevláda?
+
+A) informačný · B) rozprávací · C) úvahový · D) výkladový
+
+**Správna odpoveď:** A) informačný  
+**Vysvetlenie:** Plagát stručne informuje, čo, kde a kedy sa uskutoční – prevláda informačný slohový postup.  
+
+### Úloha 6 · `sjl-plagat-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Plagát: Divadlo v telocvični
+
+Koľko minút trvá predstavenie? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 50  
+**Vysvetlenie:** „Predstavenie trvá 50 minút.“  
+
+### Úloha 7 · `sjl-plagat-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Plagát: Divadlo v telocvični
+
+Ako sa volá režisérka predstavenia? Napíš jej priezvisko.
+
+**Správna odpoveď:** Vargová  
+**Uznať aj:** Zuzana Vargová, Mgr. Zuzana Vargová  
+**Vysvetlenie:** „Réžia: Mgr. Zuzana Vargová“.  
+
+## Ukážka: Denný program – letný tábor Pod Hájom · `tabor`
+
+_Zdroj: vlastný text_
+
+> Program platí od pondelka do piatka. V sobotu je celodenný výlet, v nedeľu odchod domov.
+>
+
+| Čas | Program |
+| --- | --- |
+| 7.30 | budíček a rozcvička |
+| 8.00 | raňajky |
+| 8.45 | dopoludňajšia hra |
+| 12.00 | obed |
+| 12.45 | poludňajší oddych |
+| 14.00 | popoludňajšia súťaž alebo kúpanie |
+| 16.30 | olovrant |
+| 17.00 | krúžky (lukostreľba, keramika, varenie) |
+| 18.30 | večera |
+| 19.30 | večerný program |
+| 21.30 | večierka |
+
+_* Kúpať sa môžete len pod dohľadom plavčíka._  
+_* Mobilné telefóny si deti môžu vziať od 12.45 do 14.00._  
+
+### Úloha 1 · `sjl-tabor-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Denný program – letný tábor Pod Hájom
+
+Čo je v tábore na programe o 16.30?
+
+A) olovrant · B) večera · C) obed · D) krúžky
+
+**Správna odpoveď:** A) olovrant  
+**Vysvetlenie:** V tabuľke je pri čase 16.30 uvedený olovrant.  
+
+### Úloha 2 · `sjl-tabor-2`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: stredná · stav: draft · ukážka: Denný program – letný tábor Pod Hájom
+
+Kedy si môžu deti vziať mobilné telefóny?
+
+A) počas poludňajšieho oddychu · B) počas večerného programu · C) po večierke · D) počas raňajok
+
+**Správna odpoveď:** A) počas poludňajšieho oddychu  
+**Vysvetlenie:** Podľa poznámky si deti môžu vziať telefóny od 12.45 do 14.00 – v tabuľke je to poludňajší oddych.  
+
+### Úloha 3 · `sjl-tabor-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Denný program – letný tábor Pod Hájom
+
+Koľko času majú deti na obed (od začiatku obeda po poludňajší oddych)?
+
+A) 45 minút · B) 30 minút · C) 1 hodinu · D) 1 hodinu a 45 minút
+
+**Správna odpoveď:** A) 45 minút  
+**Vysvetlenie:** Obed sa začína o 12.00 a oddych o 12.45 – na obed je 45 minút.  
+
+### Úloha 4 · `sjl-tabor-4`
+
+uzavretá · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: ľahká · stav: draft · ukážka: Denný program – letný tábor Pod Hájom
+
+Čo znamená slovo „večierka“ v programe tábora?
+
+A) čas, keď majú všetci ísť spať · B) večerná zábava s hudbou · C) malá večera · D) večerná prechádzka
+
+**Správna odpoveď:** A) čas, keď majú všetci ísť spať  
+**Vysvetlenie:** Večierka je čas, keď sa končí deň a všetci majú ísť spať. Nezamieňaj si ju s večierkom, čo je spoločenská zábava.  
+
+### Úloha 5 · `sjl-tabor-5`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Denný program – letný tábor Pod Hájom
+
+Ktoré krúžky môžu deti v tábore navštevovať?
+
+A) lukostreľbu, keramiku a varenie · B) plávanie, keramiku a tanec · C) lukostreľbu, šach a varenie · D) keramiku, maľovanie a spev
+
+**Správna odpoveď:** A) lukostreľbu, keramiku a varenie  
+**Vysvetlenie:** V tabuľke pri čase 17.00: „krúžky (lukostreľba, keramika, varenie)“.  
+
+### Úloha 6 · `sjl-tabor-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Denný program – letný tábor Pod Hájom
+
+O koľkej je v tábore budíček? Napíš čas.
+
+**Správna odpoveď:** 7.30  
+**Uznať aj:** 7:30, 7,30, o 7.30, o 7:30  
+**Vysvetlenie:** V tabuľke je pri čase 7.30 uvedené „budíček a rozcvička“.  
+
+### Úloha 7 · `sjl-tabor-7`
+
+otvorená · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Denný program – letný tábor Pod Hájom
+
+Čo robia deti v tábore v sobotu? Odpovedz krátko.
+
+**Správna odpoveď:** celodenný výlet  
+**Uznať aj:** výlet, idú na výlet, idú na celodenný výlet  
+**Vysvetlenie:** Nad tabuľkou je uvedené: „V sobotu je celodenný výlet, v nedeľu odchod domov.“  
+
 ## Voľné úlohy
 
 ### `sjl-v-vybrane-1`

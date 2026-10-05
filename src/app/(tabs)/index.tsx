@@ -6,12 +6,14 @@ import { READING_TEXTS, topicsWithContent } from '@/content';
 import { NOUNS, withCount } from '@/content/forms';
 import { SUBJECT_TITLES } from '@/content/topics';
 import type { Subject } from '@/content/types';
+import { recommendTopics } from '@/engine/recommend';
 import { formatHour } from '@/notifications/plan';
 import { remindersSupported } from '@/notifications/reminders';
 import { answeredToday, streak, totalAnswered, type Progress } from '@/storage/progress-model';
 import { saveProfile, useProgress } from '@/storage/progress';
 import { Button, Card, Chunky, Pill, ProgressBar, Row, Screen, Txt } from '@/ui/components';
 import { Icon, type IconName } from '@/ui/icon';
+import { RecommendationCard } from '@/ui/recommendation-card';
 import { enableReminders } from '@/ui/reminder-settings';
 import { radius, space, useColors, useSubjectPalette, TAB_BAR_TOP } from '@/ui/theme';
 
@@ -78,6 +80,13 @@ export default function Home() {
       </View>
 
       {showReminderOffer(progress) && <ReminderOffer progress={progress} onDone={reload} />}
+
+      {totalAnswered(progress) > 0 && recommendTopics(progress, 1).map((r) => (
+        <View key="tip" style={{ gap: space.sm }}>
+          <Txt variant="bodyStrong">Tip na dnes</Txt>
+          <RecommendationCard r={r} />
+        </View>
+      ))}
 
       {mistakes > 0 ? (
         <ListRow

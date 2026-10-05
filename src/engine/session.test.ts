@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
 
-import { MATH_LOGIC, READING_TEXTS, topicsWithContent } from '../content';
+import { READING_TEXTS, SJL_STANDALONE_MIX, topicsWithContent } from '../content';
 import { createRng } from '../content/math/rng';
-import { DRILL_LENGTH, mathMockTest, mistakesDrill, sjlMockTest, textDrill, topicDrill } from './session';
+import { DRILL_LENGTH, MOCK_AREAS, MOCK_FORMAT, mathMockTest, mistakesDrill, sjlMockTest, textDrill, topicDrill } from './session';
 import {
   answeredToday,
   applyAnswers,
@@ -27,9 +27,13 @@ describe('math mock test', () => {
         [...Array(15).fill('open'), ...Array(15).fill('mc')],
       );
       assert.equal(new Set(items.map((i) => i.task.id)).size, 30, 'no duplicate tasks');
-      assert.equal(new Set(items.map((i) => i.task.area)).size, 5, 'all five areas');
-      const logic = items.filter((i) => MATH_LOGIC.some((t) => t.id === i.task.id));
-      assert.deepEqual(logic.map((i) => i.task.type).sort(), ['mc', 'open'], 'one hand-written logic task of each type');
+      for (const [area, [open, mc]] of Object.entries(MOCK_AREAS.math)) {
+        assert.equal(items.filter((i) => i.task.area === area && i.task.type === 'open').length, open, `${area} open`);
+        assert.equal(items.filter((i) => i.task.area === area && i.task.type === 'mc').length, mc, `${area} MC`);
+      }
+      // Topics are spread: a topic repeats only when its area has fewer topics than tasks.
+      const topics = items.map((i) => i.task.topic);
+      assert.ok(new Set(topics).size >= 22, `only ${new Set(topics).size} different topics`);
       for (const item of items) {
         if (item.task.type === 'mc') {
           assert.deepEqual([...item.options!].sort(), [...item.task.options].sort(), 'options are a permutation');
@@ -63,8 +67,27 @@ describe('SJL mock test', () => {
       assert.ok(genres.includes('umelecky'), `needs an umelecký text: ${genres}`);
       assert.ok(genres.some((g) => g !== 'umelecky'), `needs a vecný or nesúvislý text: ${genres}`);
       assert.equal(items.slice(21).filter((i) => i.task.textId).length, 0, 'standalone tasks come after the texts');
+      const free = items.slice(21);
+      for (const [area, [open, mc]] of Object.entries(MOCK_AREAS.sjl)) {
+        assert.equal(free.filter((i) => i.task.area === area && i.task.type === 'open').length, open, `${area} open`);
+        assert.equal(free.filter((i) => i.task.area === area && i.task.type === 'mc').length, mc, `${area} MC`);
+      }
+      assert.equal(new Set(free.map((i) => i.task.topic)).size, 9, 'the 9 free tasks are from 9 different topics');
     });
   }
+});
+
+describe('mock test plans', () => {
+  test('the area plans add up to the official format', () => {
+    const sum = (subject: 'math' | 'sjl', k: 0 | 1) => Object.values(MOCK_AREAS[subject]).reduce((a, x) => a + x[k], 0);
+    assert.deepEqual([sum('math', 0), sum('math', 1)], [MOCK_FORMAT.math.open, MOCK_FORMAT.math.mc]);
+    assert.deepEqual([sum('sjl', 0), sum('sjl', 1)], [SJL_STANDALONE_MIX.open, SJL_STANDALONE_MIX.mc]);
+  });
+
+  test('hand-written samples show up sometimes, not in every math test', () => {
+    const counts = Array.from({ length: 40 }, (_, s) => mathMockTest(seeded(s + 1)).filter((i) => i.task.id.startsWith('m-ukazka')).length);
+    assert.ok(Math.max(...counts) < 8 && counts.some((c) => c > 0), `samples per test: ${counts}`);
+  });
 });
 
 describe('drills', () => {

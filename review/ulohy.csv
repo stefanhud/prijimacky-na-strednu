@@ -1268,3 +1268,333 @@ D) reportáž";"žiadosť";"";"Žiadosť je úradný útvar s pevnou formou, kto
 "sjl-v-vzor-1";"Slovenský jazyk a literatúra";"Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor";"otvorená";"stredná";"";"Podľa ktorého vzoru sa skloňuje podstatné meno „stanica“? Napíš názov vzoru.";"";"ulica";"";"Stanica je podstatné meno ženského rodu, ktoré sa končí na -a po mäkkej spoluhláske c. Skloňuje sa podľa vzoru ulica.";"Vzor žena majú podstatné mená, ktoré sa končia na -a po tvrdej alebo obojakej spoluhláske (napríklad hora, škola).";"draft"
 "sjl-v-zanre-1";"Slovenský jazyk a literatúra";"Literatúra – Literárne žánre";"otvorená";"ľahká";"";"Ako sa nazýva krátky epický útvar, v ktorom vystupujú zvieratá s ľudskými vlastnosťami a ktorý sa končí ponaučením?";"";"bájka";"";"Bájka je krátky epický útvar. Zvieratá v nej predstavujú ľudské vlastnosti a na konci býva ponaučenie.";"";"draft"
 "sjl-v-druhy-viet-1";"Slovenský jazyk a literatúra";"Skladobná rovina – Druhy viet, jednoduchá veta a súvetie";"otvorená";"stredná";"";"Aká je podľa zámeru hovoriaceho veta „Zatvor, prosím, okno.“? Napíš názov druhu vety.";"";"rozkazovacia";"rozkazovacia veta";"Veta vyjadruje výzvu alebo prosbu, aby niekto niečo urobil. Je to rozkazovacia veta.";"Slovo „prosím“ vetu nemení na opytovaciu ani oznamovaciu – stále ide o výzvu.";"draft"
+"sjl-retaz-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"retaz";"Prečo sa rozprávač s Dávidom od jari nerozprával?";"A) Pohádali sa kvôli futbalovému zápasu.
+B) Dávid mu pokazil bicykel.
+C) Dávid prestúpil do inej školy.
+D) Rozprávač mu nevrátil požičanú loptu.";"Pohádali sa kvôli futbalovému zápasu.";"";"V druhom odseku rozprávač hovorí: „Pohádali sme sa vtedy kvôli hlúpemu futbalovému zápasu.“";"";"draft"
+"sjl-retaz-2";"Slovenský jazyk a literatúra";"Literatúra – Štruktúra diela: dej, postavy, rozprávač";"uzavretá";"stredná";"retaz";"Kto v ukážke rozpráva príbeh?";"A) chlapec, ktorému spadla reťaz (ja-rozprávanie)
+B) Dávid (ja-rozprávanie)
+C) nezúčastnený rozprávač (on-rozprávanie)
+D) pani učiteľka (on-rozprávanie)";"chlapec, ktorému spadla reťaz (ja-rozprávanie)";"";"Rozprávač hovorí o sebe v 1. osobe („spadla mi“, „zastal som“, „zamrmlal som“). Je to chlapec, ktorému spadla reťaz – ide o ja-rozprávanie (ich-formu).";"Dávid v príbehu hovorí, ale len v priamej reči. Rozprávač je ten, kto celý príbeh podáva.";"draft"
+"sjl-retaz-3";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"ľahká";"retaz";"Ktorý umelecký prostriedok je v spojení „pozeral na ňu ako na hada, ktorý sa mi vysmieva“?";"A) prirovnanie
+B) metafora
+C) hyperbola
+D) epiteton";"prirovnanie";"";"Reťaz sa porovnáva s hadom pomocou slova „ako“ – je to prirovnanie.";"Metafora prenáša pomenovanie bez slova „ako“. Tu slovo „ako“ je, preto ide o prirovnanie.";"draft"
+"sjl-retaz-4";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"retaz";"Čo naznačuje posledná veta ukážky „Napodiv mi to vôbec neprekážalo.“?";"A) Rozprávač je rád, že sa s Dávidom znova udobril.
+B) Rozprávačovi nezáleží na poznámkach zo školy.
+C) Rozprávač sa teší, že poznámku dostal aj Dávid.
+D) Rozprávač nechápe, prečo dostal poznámku.";"Rozprávač je rád, že sa s Dávidom znova udobril.";"";"Chlapci sa po dlhom čase znova rozprávali a do školy prišli spolu. Poznámka mu neprekážala, lebo bol rád, že sa s Dávidom zmieril.";"";"draft"
+"sjl-retaz-5";"Slovenský jazyk a literatúra";"Tvarová rovina – Určovanie slovných druhov";"uzavretá";"ľahká";"retaz";"Ktorým slovným druhom je slovo „desať“ vo vete „Trvalo mu to sotva desať sekúnd.“?";"A) číslovka
+B) podstatné meno
+C) prídavné meno
+D) príslovka";"číslovka";"";"Slovo „desať“ vyjadruje počet (koľko?). Je to základná číslovka.";"";"draft"
+"sjl-retaz-6";"Slovenský jazyk a literatúra";"Významová rovina – Synonymá, antonymá, homonymá";"otvorená";"stredná";"retaz";"Vypíš z tretieho odseku sloveso, ktoré znamená „povedal potichu a nezreteľne“.";"";"zamrmlal";"zamrmlal som";"„Zvládnem to sám,“ zamrmlal som. Zamrmlať znamená povedať niečo potichu a nezreteľne.";"";"draft"
+"sjl-retaz-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"retaz";"Kto z Dávidovej rodiny opravuje bicykle? Odpovedz jedným slovom.";"";"dedo";"dedko, starý otec, jeho dedo";"Dávid hovorí: „Môj dedo opravuje bicykle.“";"";"draft"
+"sjl-fotografia-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"fotografia";"Prečo babka na koncerte v Bratislave nehrala?";"A) Týždeň pred koncertom si zlomila ruku.
+B) Husle sa jej tesne pred koncertom pokazili.
+C) Bála sa vystupovať pred ľuďmi.
+D) Koncert pre zlé počasie zrušili.";"Týždeň pred koncertom si zlomila ruku.";"";"Babka hovorí: „Týždeň predtým som si zlomila ruku.“";"";"draft"
+"sjl-fotografia-2";"Slovenský jazyk a literatúra";"Literatúra – Štruktúra diela: dej, postavy, rozprávač";"uzavretá";"stredná";"fotografia";"Akú úlohu má v príbehu stará fotografia?";"A) Pripomenie udalosť z minulosti, o ktorej babka vnučke rozpráva.
+B) Je to darček, ktorý chce babka dať Nine.
+C) Nina ju potrebuje na školskú úlohu.
+D) Babka ju celé popoludnie hľadala.";"Pripomenie udalosť z minulosti, o ktorej babka vnučke rozpráva.";"";"Fotografia otvorí rozhovor o babkinom detstve – dej sa vďaka nej na chvíľu vráti do minulosti (retrospektíva).";"";"draft"
+"sjl-fotografia-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"fotografia";"Čo naznačuje babkin úsmev na konci ukážky?";"A) Teší sa, že sa vnučka zaujíma o jej minulosť.
+B) Smeje sa, že Nina nevie hrať na husliach.
+C) Je rada, že už nemusí hovoriť o koncerte.
+D) Spomenula si na vtip z detstva.";"Teší sa, že sa vnučka zaujíma o jej minulosť.";"";"Babka bola celé popoludnie smutná, usmeje sa až vtedy, keď sa Nina spýta na husle. Teší ju, že vnučka chce o nej vedieť viac.";"";"draft"
+"sjl-fotografia-4";"Slovenský jazyk a literatúra";"Významová rovina – Synonymá, antonymá, homonymá";"uzavretá";"ľahká";"fotografia";"Ktoré slovo má v ukážke rovnaký význam ako slovo „pozerala“?";"A) dívala
+B) spýtala
+C) vrátila
+D) mlčala";"dívala";"";"„Dlho sa na fotografiu dívala.“ Dívať sa a pozerať sa sú synonymá.";"";"draft"
+"sjl-fotografia-5";"Slovenský jazyk a literatúra";"Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor";"uzavretá";"stredná";"fotografia";"V akom páde je podstatné meno „fotografiu“ vo vete „Dlho sa na fotografiu dívala.“?";"A) akuzatív
+B) lokál
+C) nominatív
+D) genitív";"akuzatív";"";"Na koho? Na čo sa dívala? – na fotografiu. Je to akuzatív (4. pád).";"Predložka „na“ sa spája s akuzatívom (dívať sa na čo?) aj s lokálom (byť na čom?). Rozhoduje pádová otázka.";"draft"
+"sjl-fotografia-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"fotografia";"Na akom hudobnom nástroji hrala babka? Odpovedz jedným slovom.";"";"husle";"na husliach, husliach";"Na fotografii dievča drží husle a babka potvrdí, že na nich hrala.";"";"draft"
+"sjl-fotografia-7";"Slovenský jazyk a literatúra";"Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová";"otvorená";"stredná";"fotografia";"Vypíš z ukážky citovo zafarbené slovo, ktorým Nina oslovuje babku.";"";"babi";"";"„Babi, kto je to?“ Slovo „babi“ je zdrobnené, láskavé oslovenie – citovo zafarbené slovo.";"";"draft"
+"sjl-tma-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"tma";"Prečo Tomášovi nikto neodpovedal, keď zavolal na mamu?";"A) Mama bola ešte v práci.
+B) Mama spala v detskej izbe.
+C) Mama bola u susedov na chodbe.
+D) Mama ho pre hluk nepočula.";"Mama bola ešte v práci.";"";"V treťom odseku sa píše: „mama bola ešte v práci a mladšia sestra Ela spala.“";"";"draft"
+"sjl-tma-2";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"stredná";"tma";"Ktorý umelecký prostriedok je v spojení „ticho bolo také husté“?";"A) metafora
+B) prirovnanie
+C) zvukomaľba
+D) básnická otázka";"metafora";"";"Ticho nemôže byť husté. Vlastnosť hmoty sa prenáša na ticho na základe podobnosti – je to metafora.";"Prirovnanie má slovo „ako“ (ticho ako…). Tu sa vlastnosť prenáša priamo, preto je to metafora.";"draft"
+"sjl-tma-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"tma";"Prečo bolo Tomášovi na konci skoro ľúto, že sa svetlá rozsvietili?";"A) V tme videl hviezdy a Mliečnu cestu, ktoré pri svetle lámp nevidno.
+B) Bál sa, že svetlo zobudí sestru.
+C) Rozsvietený televízor ho rušil.
+D) Chcel si ešte svietiť baterkou.";"V tme videl hviezdy a Mliečnu cestu, ktoré pri svetle lámp nevidno.";"";"Hviezdy inak zakrýva svetlo lámp. Keď sa svetlá rozsvietili, Mliečna cesta zmizla – preto mu bolo ľúto.";"";"draft"
+"sjl-tma-4";"Slovenský jazyk a literatúra";"Významová rovina – Frazeologizmy, príslovia, porekadlá";"uzavretá";"ľahká";"tma";"Čo znamená spojenie „spala ako zarezaná“?";"A) spala veľmi tvrdo
+B) bola zranená
+C) spala nepokojne
+D) spala s otvorenými očami";"spala veľmi tvrdo";"";"„Spať ako zarezaný“ je ustálené prirovnanie (frazeologizmus) s významom spať veľmi tvrdo, nič nepočuť.";"Frazeologizmus nechápeme doslovne – s nožom ani zranením nemá nič spoločné.";"draft"
+"sjl-tma-5";"Slovenský jazyk a literatúra";"Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob";"uzavretá";"ľahká";"tma";"Urči spôsob a čas slovesa vo vete „Odpoveď neprišla.“";"A) oznamovací spôsob, minulý čas
+B) oznamovací spôsob, prítomný čas
+C) podmieňovací spôsob
+D) rozkazovací spôsob";"oznamovací spôsob, minulý čas";"";"Sloveso „neprišla“ oznamuje dej, ktorý sa stal (neprísť – neprišla). Je to oznamovací spôsob, minulý čas.";"";"draft"
+"sjl-tma-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"tma";"Čo našiel Tomáš pohmatom v zásuvke? Odpovedz jedným slovom.";"";"baterku";"baterka, baterku";"„Pohmatom našiel v zásuvke baterku…“";"";"draft"
+"sjl-tma-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"tma";"V ktorý deň v týždni zhaslo sídlisko?";"";"utorok";"v utorok, v utorok večer, utorok večer";"Ukážka začína vetou: „V utorok večer o pol deviatej zhaslo celé sídlisko naraz.“";"";"draft"
+"sjl-studnicka-1";"Slovenský jazyk a literatúra";"Literatúra – Literárne žánre";"uzavretá";"stredná";"studnicka";"Do ktorého literárneho žánru patrí ukážka?";"A) povesť
+B) bájka
+C) balada
+D) poviedka";"povesť";"";"Príbeh sa viaže na konkrétne miesto (prameň pod dedinou Hôrka) a vysvetľuje, ako vznikol jeho názov. Takýto žáner je povesť.";"Bájka má zvieratá s ľudskými vlastnosťami a ponaučenie, balada je báseň s tragickým koncom.";"draft"
+"sjl-studnicka-2";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"studnicka";"Čo urobila Marta pre starčeka?";"A) Dala mu napiť a dala mu aj posledný kúsok chleba.
+B) Zobrala ho na noc k sebe domov.
+C) Vyprala mu roztrhaný kabát.
+D) Zaviedla ho na hrad k pánovi Žigmundovi.";"Dala mu napiť a dala mu aj posledný kúsok chleba.";"";"„Marta mu podala svoj krčah a dala mu aj posledný kúsok chleba, ktorý mala na celý deň.“";"";"draft"
+"sjl-studnicka-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"studnicka";"Ktorá myšlienka najlepšie vystihuje povesť?";"A) Dobrota sa odmení, chamtivosť sa nevypláca.
+B) Kto veľa pracuje, ten zbohatne.
+C) Cudzím ľuďom netreba pomáhať.
+D) Zlato sa najlepšie hľadá v prameňoch.";"Dobrota sa odmení, chamtivosť sa nevypláca.";"";"Marta pomohla starčekovi a dostala odmenu. Chamtivý pán Žigmund chcel celé zlato a nezískal nič.";"";"draft"
+"sjl-studnicka-4";"Slovenský jazyk a literatúra";"Literatúra – Štruktúra diela: dej, postavy, rozprávač";"uzavretá";"ľahká";"studnicka";"Ktorá postava je v povesti zápornou postavou?";"A) pán Žigmund
+B) pradlena Marta
+C) starček
+D) Martine deti";"pán Žigmund";"";"Pán Žigmund je v povesti označený ako zlý a z chamtivosti dá vykopať prameň.";"";"draft"
+"sjl-studnicka-5";"Slovenský jazyk a literatúra";"Významová rovina – Synonymá, antonymá, homonymá";"uzavretá";"stredná";"studnicka";"Čo znamená slovo „odnepamäti“?";"A) odjakživa, od veľmi dávnych čias
+B) odnedávna
+C) bez toho, aby si to niekto pamätal
+D) iba v rozprávkach";"odjakživa, od veľmi dávnych čias";"";"„Ľudia odnepamäti hovoria“ znamená, že tak hovoria odjakživa – tak dávno, že si nikto nepamätá, odkedy.";"";"draft"
+"sjl-studnicka-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"studnicka";"Ako sa volá prameň, o ktorom povesť rozpráva?";"";"Zlatá studnička";"";"Názov prameňa je v prvej vete aj v poslednej vete povesti: Zlatá studnička.";"";"draft"
+"sjl-studnicka-7";"Slovenský jazyk a literatúra";"Významová rovina – Tvorenie slov";"otvorená";"stredná";"studnicka";"Vypíš z druhého odseku podstatné meno, ktoré pomenúva ženu, ktorá perie.";"";"pradlena";"";"Pradlena je žena, ktorá perie. Slovo je odvodené od slovesa prať.";"";"draft"
+"sjl-generalka-1";"Slovenský jazyk a literatúra";"Literatúra – Literárne druhy: lyrika, epika, dráma";"uzavretá";"ľahká";"generalka";"Do ktorého literárneho druhu patrí ukážka?";"A) dráma
+B) epika
+C) lyrika
+D) vecný text";"dráma";"";"Ukážka sa skladá z replík postáv a scénických poznámok a je určená na hranie na javisku – je to dráma.";"";"draft"
+"sjl-generalka-2";"Slovenský jazyk a literatúra";"Literatúra – Štruktúra diela: dej, postavy, rozprávač";"uzavretá";"ľahká";"generalka";"Čo sú v ukážke texty v zátvorkách, napríklad „(Zbiera klobúky.)“?";"A) scénické poznámky – opisujú, kde sa dej odohráva a čo postavy robia
+B) repliky postáv
+C) myšlienky rozprávača
+D) vysvetlivky ťažkých slov";"scénické poznámky – opisujú, kde sa dej odohráva a čo postavy robia";"";"V dráme nie je rozprávač. Čo postavy robia a kde sa dej odohráva, sa dozvieme zo scénických poznámok.";"";"draft"
+"sjl-generalka-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"generalka";"Prečo Samo hovorí o divákoch v pyžamách?";"A) Chce Luciu rozosmiať a zbaviť ju trémy.
+B) Myslí si, že predstavenie bude neskoro večer.
+C) Chce sa Lucii posmievať.
+D) Kostýmy, ktoré priniesol, sú pyžamá.";"Chce Luciu rozosmiať a zbaviť ju trémy.";"";"Lucia má trému. Samo jej ukáže, ako si predstavu divákov odľahčiť – a podarí sa mu to, Lucia sa prvýkrát zasmeje.";"";"draft"
+"sjl-generalka-4";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"ľahká";"generalka";"Ktorý umelecký prostriedok je v spojení „bledá ako stena“?";"A) prirovnanie
+B) metafora
+C) hyperbola
+D) zvukomaľba";"prirovnanie";"";"Lucia sa porovnáva so stenou pomocou slova „ako“ – je to prirovnanie.";"";"draft"
+"sjl-generalka-5";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"generalka";"Kedy bude predstavenie?";"A) zajtra o desiatej
+B) dnes večer
+C) o tri dni
+D) v sobotu o desiatej";"zajtra o desiatej";"";"Lucia hneď na začiatku hovorí: „Zajtra o desiatej.“";"";"draft"
+"sjl-generalka-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"generalka";"Na akom hudobnom nástroji hrá Marek? Odpovedz jedným slovom.";"";"gitara";"na gitare, gitare, gitaru";"V úvodnej scénickej poznámke sa píše, že Marek sedí na zemi a ladí gitaru.";"";"draft"
+"sjl-generalka-7";"Slovenský jazyk a literatúra";"Literatúra – Štruktúra diela: dej, postavy, rozprávač";"otvorená";"ľahká";"generalka";"Vypíš meno postavy, ktorá má pred predstavením trému.";"";"Lucia";"Lucka";"Lucia hovorí, že si nepamätá prvú vetu, a bojí sa, že pred divákmi zabudne text.";"";"draft"
+"sjl-mesto-v-noci-1";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"uzavretá";"stredná";"mesto-v-noci";"Aký rým je v prvej strofe básne?";"A) striedavý (ABAB)
+B) združený (AABB)
+C) obkročný (ABBA)
+D) prerývaný (ABCB)";"striedavý (ABAB)";"";"Rýmuje sa prvý verš s tretím (okná – osamotná) a druhý so štvrtým (most – radosť). Je to striedavý rým.";"";"draft"
+"sjl-mesto-v-noci-2";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"ľahká";"mesto-v-noci";"Ktorý umelecký prostriedok je vo verši „a vietor hrá sa na schovávačky“?";"A) personifikácia
+B) prirovnanie
+C) epiteton
+D) hyperbola";"personifikácia";"";"Vietor sa hrá ako dieťa – neživý jav dostáva ľudskú činnosť. Je to personifikácia (zosobnenie).";"";"draft"
+"sjl-mesto-v-noci-3";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"stredná";"mesto-v-noci";"Ktorý verš obsahuje prirovnanie?";"A) keď svet je tichý ako sen?
+B) mesiac im leje mlieko z hviezd,
+C) len lampa stojí osamotná
+D) Na strechách sedia sivé mačky,";"keď svet je tichý ako sen?";"";"Svet sa porovnáva so snom pomocou slova „ako“ – je to prirovnanie.";"„Mesiac im leje mlieko z hviezd“ je metafora – svetlo sa nazýva mliekom bez slova „ako“.";"draft"
+"sjl-mesto-v-noci-4";"Slovenský jazyk a literatúra";"Literatúra – Literárne druhy: lyrika, epika, dráma";"uzavretá";"ľahká";"mesto-v-noci";"Do ktorého literárneho druhu patrí báseň?";"A) lyrika
+B) epika
+C) dráma
+D) vecný text";"lyrika";"";"Báseň nemá dej ani postavy, vyjadruje náladu a pocity lyrického subjektu – patrí do lyriky.";"";"draft"
+"sjl-mesto-v-noci-5";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"mesto-v-noci";"Akú náladu vyjadruje báseň?";"A) pokojnú a snivú náladu tichej noci
+B) strach z tmy a samoty
+C) smútok za koncom leta
+D) hnev na hlučné mesto";"pokojnú a snivú náladu tichej noci";"";"Mesto zaspáva, svet je „tichý ako sen“ a lyrický subjekt by pri okne vydržal až do rána – nálada je pokojná a snivá.";"";"draft"
+"sjl-mesto-v-noci-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"mesto-v-noci";"Čo podľa básne leje mesiac mačkám? Odpovedz jedným slovom.";"";"mlieko";"mlieko z hviezd";"„Mesiac im leje mlieko z hviezd“ – mesačné svetlo je v básni mlieko.";"";"draft"
+"sjl-mesto-v-noci-7";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"otvorená";"stredná";"mesto-v-noci";"Ktoré slovo z prvej strofy sa rýmuje so slovom „okná“? Vypíš ho.";"";"osamotná";"";"Prvý verš končí slovom „okná“, tretí slovom „osamotná“ – tieto slová sa rýmujú.";"";"draft"
+"sjl-kamarat-1";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"ľahká";"kamarat";"Ako sa nazýva umelecký prostriedok, keď sa na začiatku veršov prvej strofy opakuje slovo „kamarát“?";"A) anafora
+B) epifora
+C) prirovnanie
+D) zvukomaľba";"anafora";"";"Opakovanie toho istého slova na začiatku po sebe idúcich veršov je anafora.";"Epifora je opakovanie slova na konci veršov.";"draft"
+"sjl-kamarat-2";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"uzavretá";"stredná";"kamarat";"Aký rým je v básni?";"A) prerývaný (ABCB)
+B) striedavý (ABAB)
+C) združený (AABB)
+D) obkročný (ABBA)";"prerývaný (ABCB)";"";"V každej strofe sa rýmuje len druhý a štvrtý verš (zle – stole, horami – dverami, slovami – rukami). Je to prerývaný rým.";"";"draft"
+"sjl-kamarat-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"ľahká";"kamarat";"Čo podľa básne robí skutočného kamaráta?";"A) Pomôže, keď je človeku zle.
+B) Dáva drahé darčeky.
+C) Veľa a rád sľubuje.
+D) Býva ďaleko za horami.";"Pomôže, keď je človeku zle.";"";"„Kamarát príde, keď je ti zle“ a „nie je ten, čo iba sľúbi“. Skutočný kamarát pomôže, keď ho potrebuješ.";"";"draft"
+"sjl-kamarat-4";"Slovenský jazyk a literatúra";"Tvarová rovina – Určovanie slovných druhov";"uzavretá";"stredná";"kamarat";"Ktorým slovným druhom je slovo „ťažko“ vo verši „keď mu bude ťažko“?";"A) príslovka
+B) prídavné meno
+C) podstatné meno
+D) sloveso";"príslovka";"";"„Ťažko“ vyjadruje stav (ako mu bude?) a nedá sa skloňovať. Je to príslovka.";"Prídavné meno by bolo „ťažký“ – to sa skloňuje a zhoduje s podstatným menom.";"draft"
+"sjl-kamarat-5";"Slovenský jazyk a literatúra";"Tvarová rovina – Prídavné mená, zámená, číslovky";"uzavretá";"stredná";"kamarat";"Aký druh zámena je slovo „ho“ vo verši „tak si ho chráň“?";"A) osobné zámeno
+B) ukazovacie zámeno
+C) opytovacie zámeno
+D) neurčité zámeno";"osobné zámeno";"";"„Ho“ zastupuje osobu (kamaráta) – je to tvar osobného zámena on.";"";"draft"
+"sjl-kamarat-6";"Slovenský jazyk a literatúra";"Tvarová rovina – Prídavné mená, zámená, číslovky";"otvorená";"stredná";"kamarat";"Vypíš prídavné meno zo štvrtého verša tretej strofy.";"";"otvorenými";"otvorený";"„keď mu bude ťažko, s otvorenými rukami“ – „otvorenými“ je prídavné meno (aké ruky?).";"";"draft"
+"sjl-kamarat-7";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"otvorená";"stredná";"kamarat";"Ktoré slovo z druhej strofy sa rýmuje so slovom „horami“? Vypíš ho.";"";"dverami";"za dverami";"Druhý verš končí slovom „horami“ a štvrtý slovom „dverami“.";"";"draft"
+"sjl-duha-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"duha";"Za akých podmienok podľa textu vzniká dúha?";"A) keď sú vo vzduchu kvapky vody a slnko svieti pozorovateľovi do chrbta
+B) keď slnko svieti pozorovateľovi priamo do očí
+C) len počas búrky, keď sa blýska
+D) keď je slnko na poludnie najvyššie";"keď sú vo vzduchu kvapky vody a slnko svieti pozorovateľovi do chrbta";"";"V prvom odseku sa píše o dvoch podmienkach: kvapky vody vo vzduchu a slnko za chrbtom pozorovateľa.";"";"draft"
+"sjl-duha-2";"Slovenský jazyk a literatúra";"Sloh – Jazykové štýly";"uzavretá";"ľahká";"duha";"Do ktorého jazykového štýlu patrí text?";"A) náučný
+B) umelecký
+C) hovorový
+D) administratívny";"náučný";"";"Text vecne a presne vysvetľuje prírodný jav, používa odborné slová (lom svetla, odraz) – je to náučný štýl.";"";"draft"
+"sjl-duha-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"duha";"Ktorá farba je vo vonkajšom oblúku hlavnej dúhy?";"A) červená
+B) fialová
+C) zelená
+D) modrá";"červená";"";"„Vo vonkajšom oblúku dúhy je vždy červená farba, vo vnútornom fialová.“";"";"draft"
+"sjl-duha-4";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"duha";"Kedy máš podľa textu najväčšiu šancu uvidieť dúhu?";"A) podvečer po letnej búrke, keď ti slnko svieti do chrbta
+B) na poludnie počas jasného letného dňa
+C) v noci počas dažďa
+D) ráno v hustej hmle, keď slnko nesvieti";"podvečer po letnej búrke, keď ti slnko svieti do chrbta";"";"Treba spojiť tri informácie z textu: kvapky vody (po búrke), slnko nízko (ráno alebo podvečer) a slnko za chrbtom.";"";"draft"
+"sjl-duha-5";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Fakt a názor, porovnanie textov";"uzavretá";"stredná";"duha";"Ktoré tvrdenie je názor, nie fakt?";"A) Dúha je najkrajší prírodný úkaz.
+B) Vo vonkajšom oblúku dúhy je červená farba.
+C) Slnečné svetlo je zmesou všetkých farieb.
+D) Vedľajšia dúha má farby v opačnom poradí.";"Dúha je najkrajší prírodný úkaz.";"";"Či je dúha najkrajší úkaz, sa nedá overiť – každý to môže vidieť inak. Ostatné tvrdenia sa dajú overiť pozorovaním alebo meraním.";"";"draft"
+"sjl-duha-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"duha";"S akým skleným predmetom text porovnáva kvapku, ktorá rozkladá svetlo? Odpovedz jedným slovom.";"";"hranol";"hranole, sklený hranol, hranolom, v sklenom hranole";"„…biele svetlo sa rozloží na farebné pásy – podobne ako v sklenom hranole.“";"";"draft"
+"sjl-duha-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"duha";"Koľkokrát sa svetlo v kvapke odrazí, keď vzniká druhá, slabšia dúha? Napíš číslo.";"";"2";"dvakrát, 2-krát, 2krát, dva razy";"„Vzniká, keď sa svetlo v kvapke odrazí dvakrát, preto má farby v opačnom poradí.“";"";"draft"
+"sjl-beh-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"beh";"Komu poputujú peniaze vyzbierané na behu?";"A) útulku pre opustené zvieratá
+B) škole na nové ihrisko
+C) najlepším bežcom
+D) mestskej nemocnici";"útulku pre opustené zvieratá";"";"„Celá suma poputuje do útulku pre opustené zvieratá v Lipove.“";"";"draft"
+"sjl-beh-2";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Fakt a názor, porovnanie textov";"uzavretá";"ľahká";"beh";"Ktorá veta z článku vyjadruje názor?";"A) Podľa nás to bol najlepší ročník zo všetkých.
+B) Spolu sa vyzbieralo 2 760 eur.
+C) Zúčastnilo sa na ňom 214 žiakov.
+D) Najviac kôl, až 38, zabehol Patrik Novák z 8. B.";"Podľa nás to bol najlepší ročník zo všetkých.";"";"Slová „podľa nás“ a „najlepší“ vyjadrujú hodnotenie autorov. Ostatné vety obsahujú údaje, ktoré sa dajú overiť.";"";"draft"
+"sjl-beh-3";"Slovenský jazyk a literatúra";"Sloh – Jazykové štýly";"uzavretá";"ľahká";"beh";"Do ktorého jazykového štýlu patrí článok?";"A) publicistický
+B) umelecký
+C) administratívny
+D) rečnícky";"publicistický";"";"Článok zo školského časopisu informuje o aktuálnej udalosti – patrí do publicistického štýlu.";"";"draft"
+"sjl-beh-4";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"uzavretá";"ľahká";"beh";"Ktorý slohový útvar je článok?";"A) správa
+B) úvaha
+C) charakteristika
+D) žiadosť";"správa";"";"Článok stručne odpovedá na otázky čo, kde, kedy, kto a s akým výsledkom – je to správa.";"";"draft"
+"sjl-beh-5";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"beh";"Čo znamená, že psíky sa stali „hviezdami popoludnia“?";"A) Všetci si ich všímali a tešili sa z nich.
+B) Vyhrali beh.
+C) Mali na sebe trblietavé obojky.
+D) Objavili sa až večer, keď vyšli hviezdy.";"Všetci si ich všímali a tešili sa z nich.";"";"Slovo „hviezda“ je tu použité v prenesenom význame: psíky boli stredobodom pozornosti.";"";"draft"
+"sjl-beh-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"beh";"Koľko eur sa na behu vyzbieralo? Odpoveď napíš číslom.";"";"2 760";"";"„Spolu sa vyzbieralo 2 760 eur.“";"";"draft"
+"sjl-beh-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"beh";"Kto napísal článok? Napíš meno a priezvisko autorky.";"";"Ema Horváthová";"Horváthová, Ema Horváthová, 9. A";"Pod článkom je uvedené: „Text: Ema Horváthová, 9. A“.";"";"draft"
+"sjl-vcelar-1";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"uzavretá";"ľahká";"vcelar";"Aký publicistický útvar je text?";"A) rozhovor (interview)
+B) správa
+C) úvaha
+D) oznámenie";"rozhovor (interview)";"";"Text sa skladá z otázok redakcie a odpovedí Jakuba – je to rozhovor (interview).";"";"draft"
+"sjl-vcelar-2";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"vcelar";"Kto Jakuba priviedol k včelárstvu?";"A) dedo
+B) otec
+C) sused
+D) učiteľ biológie";"dedo";"";"„Vďaka dedovi. Keď som mal desať rokov, vzal ma prvýkrát k úľom.“";"";"draft"
+"sjl-vcelar-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"vcelar";"Prečo Jakub hovorí, že ho včely naučili trpezlivosti?";"A) Pri včelách musí byť pokojný a nesmie robiť prudké pohyby.
+B) Včely ho veľakrát poštípali.
+C) Musí každý deň vstávať skoro ráno.
+D) Dedo mu dlho nechcel požičať kuklu.";"Pri včelách musí byť pokojný a nesmie robiť prudké pohyby.";"";"Jakub vysvetľuje, že včely nemajú rady prudké pohyby, a preto pri nich musí byť pokojný: „Preto hovorím, že ma naučili trpezlivosti.“";"";"draft"
+"sjl-vcelar-4";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"vcelar";"Prečo Jakub odkazuje spolužiakom, aby sa včiel nebáli?";"A) Včely sú užitočné – bez nich by ovocné stromy nemali plody.
+B) Včely nikdy nepoštípu.
+C) Chce spolužiakom predať svoj med.
+D) Včely žijú len v úľoch a nikam nelietajú.";"Včely sú užitočné – bez nich by ovocné stromy nemali plody.";"";"„Bez nich by sme nemali ani jablká, ani čerešne.“ Jakub tým naznačuje, že včely opeľujú kvety ovocných stromov.";"";"draft"
+"sjl-vcelar-5";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Interpunkcia, priama reč";"uzavretá";"stredná";"vcelar";"Prečo je čiarka vo vete „Keď pri úli mávaš rukami, berú to ako útok.“?";"A) oddeľuje vety v súvetí
+B) oddeľuje oslovenie
+C) oddeľuje členy pri vymenúvaní
+D) stojí pred spojkou ale";"oddeľuje vety v súvetí";"";"Súvetie sa skladá z dvoch viet: „Keď pri úli mávaš rukami“ a „berú to ako útok“. Vedľajšiu vetu so spojkou keď oddeľujeme čiarkou.";"";"draft"
+"sjl-vcelar-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"vcelar";"O koľko včelích úľov sa Jakub stará? Odpoveď napíš číslom.";"";"4";"";"V úvode sa píše, že Jakub sa stará o štyri včelie úle.";"";"draft"
+"sjl-vcelar-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"vcelar";"Z ktorého stromu chutí Jakubovi med najviac? Odpovedz jedným slovom.";"";"lipa";"z lipy, lipy, lipový";"„Najlepšie mi chutí ten z lipy.“";"";"draft"
+"sjl-ziadost-1";"Slovenský jazyk a literatúra";"Sloh – Jazykové štýly";"uzavretá";"ľahká";"ziadost";"Do ktorého jazykového štýlu patrí text?";"A) administratívny
+B) publicistický
+C) umelecký
+D) hovorový";"administratívny";"";"Žiadosť má pevnú formu (odosielateľ, adresát, dátum, vec, oslovenie, podpis, príloha) a vecný jazyk – patrí do administratívneho štýlu.";"";"draft"
+"sjl-ziadost-2";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"ziadost";"Kto by podľa žiadosti viedol šachový krúžok?";"A) pani učiteľka Jana Malá
+B) pán riaditeľ Peter Hudec
+C) Tamara Kollárová
+D) tréner z okresného šachového klubu";"pani učiteľka Jana Malá";"";"„Pani učiteľka Mgr. Jana Malá… súhlasila, že by krúžok viedla každý utorok…“";"";"draft"
+"sjl-ziadost-3";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"uzavretá";"stredná";"ziadost";"Čo je v žiadosti uvedené pod slovom „Vec“?";"A) stručný obsah (predmet) listu
+B) adresa odosielateľa
+C) zoznam príloh
+D) dátum napísania listu";"stručný obsah (predmet) listu";"";"V úradnom liste sa pod slovom „Vec“ stručne uvádza, o čo v liste ide – tu „Žiadosť o zriadenie šachového krúžku“.";"";"draft"
+"sjl-ziadost-4";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"ziadost";"Prečo Tamara k žiadosti prikladá zoznam podpisov?";"A) Aby ukázala, že o krúžok má záujem veľa žiakov.
+B) Aby riaditeľ vedel, kto má doma šachovnicu.
+C) Lebo podpisy vyžaduje okresná súťaž.
+D) Aby sa žiaci mohli prihlásiť na obedy.";"Aby ukázala, že o krúžok má záujem veľa žiakov.";"";"Podpisy 16 žiakov dokazujú, že krúžok by mal dosť členov – žiadosť je tak presvedčivejšia.";"";"draft"
+"sjl-ziadost-5";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch";"uzavretá";"stredná";"ziadost";"Prečo je v žiadosti slovo „Vás“ napísané s veľkým písmenom?";"A) Z úcty k adresátovi – v listoch tak píšeme zámená, ktorými ho oslovujeme.
+B) Lebo stojí na začiatku vety.
+C) Lebo je to vlastné meno.
+D) Lebo je to skratka.";"Z úcty k adresátovi – v listoch tak píšeme zámená, ktorými ho oslovujeme.";"";"V listoch a žiadostiach píšeme zámená Vy, Váš, Vás s veľkým písmenom, keď nimi zdvorilo oslovujeme adresáta.";"";"draft"
+"sjl-ziadost-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"ziadost";"V ktorý deň v týždni by sa krúžok stretával?";"";"utorok";"v utorok, každý utorok";"Krúžok by bol „každý utorok od 14.00 do 15.30 v učebni č. 12“.";"";"draft"
+"sjl-ziadost-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"ziadost";"Koľko podpisov je na zozname záujemcov? Odpoveď napíš číslom.";"";"16";"";"Na konci žiadosti je uvedené: „Príloha: zoznam záujemcov (16 podpisov)“.";"";"draft"
+"sjl-kupalisko-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"kupalisko";"Koľko zaplatí 12-ročné dieťa za celodenné vstupné?";"A) 3,50 €
+B) 2,50 €
+C) 6,00 €
+D) nič, má vstup zadarmo";"3,50 €";"";"12-ročné dieťa patrí do skupiny „dieťa od 6 do 15 rokov“, celodenné vstupné je 3,50 €.";"";"draft"
+"sjl-kupalisko-2";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"uzavretá";"ľahká";"kupalisko";"Kedy je kúpalisko zatvorené, aj keď je leto?";"A) keď je teplota vzduchu nižšia ako 20 °C
+B) každý pondelok
+C) keď prší dlhšie ako hodinu
+D) každý deň po 15.00";"keď je teplota vzduchu nižšia ako 20 °C";"";"Pod nadpisom je uvedené: „Ak je teplota vzduchu nižšia ako 20 °C, kúpalisko je zatvorené.“";"";"draft"
+"sjl-kupalisko-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"kupalisko";"Rodina s dvoma dospelými a dvoma deťmi (8 a 11 rokov) ide na kúpalisko na celý deň. Čo sa jej oplatí najviac?";"A) kúpiť rodinné vstupné za 16,00 €
+B) kúpiť štyri samostatné celodenné vstupenky
+C) kúpiť vstupenky len pre dospelých, deti majú vstup zadarmo
+D) kúpiť rodinné vstupné od 15.00 za 11,00 €";"kúpiť rodinné vstupné za 16,00 €";"";"Štyri samostatné vstupenky by stáli 6 + 6 + 3,50 + 3,50 = 19 €, rodinné vstupné len 16 €. Vstupné od 15.00 neplatí na celý deň a deti nad 6 rokov platia.";"";"draft"
+"sjl-kupalisko-4";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"uzavretá";"ľahká";"kupalisko";"Kto môže ísť na kúpalisko len v sprievode dospelej osoby?";"A) deti do 10 rokov
+B) deti do 6 rokov
+C) deti do 15 rokov
+D) študenti s preukazom";"deti do 10 rokov";"";"V poznámke je uvedené: „Deti do 10 rokov môžu na kúpalisko len v sprievode dospelej osoby.“";"";"draft"
+"sjl-kupalisko-5";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"uzavretá";"ľahká";"kupalisko";"Aký je hlavný účel textu?";"A) informovať návštevníkov o cenách a otváracích hodinách
+B) presvedčiť ľudí, že plávanie je zdravé
+C) rozprávať zážitok z kúpaliska
+D) opísať, ako kúpalisko vyzerá";"informovať návštevníkov o cenách a otváracích hodinách";"";"Cenník s otváracími hodinami a pravidlami podáva návštevníkom praktické informácie.";"";"draft"
+"sjl-kupalisko-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"kupalisko";"Do koľkej je kúpalisko otvorené? Napíš čas.";"";"19.00";"19:00, 19, do 19.00, do 19:00, 19 h, 19 hod, do 19";"Kúpalisko je otvorené „denne od 9.00 do 19.00“.";"";"draft"
+"sjl-kupalisko-7";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"otvorená";"stredná";"kupalisko";"Koľko eur zaplatí za vstup dospelý, ktorý príde o 16.00? Odpoveď napíš číslom.";"";"4";"";"Po 15.00 platí znížené vstupné – pre dospelého 4,00 €.";"";"draft"
+"sjl-anketa-citanie-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"anketa-citanie";"Ktorú odpoveď vybralo najviac žiakov?";"A) menej často
+B) 1- až 2-krát týždenne
+C) raz za mesiac
+D) každý deň";"menej často";"";"Najdlhší stĺpec patrí odpovedi „menej často“ – vybralo ju 26 žiakov.";"";"draft"
+"sjl-anketa-citanie-2";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"uzavretá";"ľahká";"anketa-citanie";"Koľko žiakov číta knihy vo voľnom čase každý deň?";"A) 14
+B) 22
+C) 10
+D) 18";"14";"";"Pri odpovedi „každý deň“ je v grafe číslo 14.";"";"draft"
+"sjl-anketa-citanie-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"anketa-citanie";"Ktoré tvrdenie vyplýva z grafu?";"A) Aspoň raz týždenne číta viac žiakov ako tých, čo nečítajú vôbec.
+B) Väčšina žiakov číta každý deň.
+C) Všetci žiaci čítajú aspoň raz za mesiac.
+D) Najmenej žiakov číta raz za mesiac.";"Aspoň raz týždenne číta viac žiakov ako tých, čo nečítajú vôbec.";"";"Aspoň raz týždenne číta 14 + 22 = 36 žiakov, vôbec nečíta 10. Ostatné tvrdenia graf vyvracia.";"";"draft"
+"sjl-anketa-citanie-4";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Fakt a názor, porovnanie textov";"uzavretá";"ľahká";"anketa-citanie";"Ktorá veta je názor, nie údaj z grafu?";"A) Žiaci by mali čítať viac.
+B) Vôbec nečíta 10 žiakov.
+C) Na otázku odpovedalo 90 žiakov.
+D) Raz alebo dvakrát týždenne číta 22 žiakov.";"Žiaci by mali čítať viac.";"";"Veta „Žiaci by mali čítať viac“ je hodnotenie – vyjadruje, čo si niekto myslí. Ostatné vety sú údaje z ankety.";"";"draft"
+"sjl-anketa-citanie-5";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"uzavretá";"ľahká";"anketa-citanie";"Čo sa v ankete do čítania nezapočítavalo?";"A) učebnice a povinné čítanie
+B) komiksy
+C) časopisy
+D) elektronické knihy";"učebnice a povinné čítanie";"";"V poznámke pod grafom je uvedené: „Do čítania sa nezapočítavajú učebnice ani povinné čítanie.“";"";"draft"
+"sjl-anketa-citanie-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"anketa-citanie";"Koľko žiakov odpovedalo, že knihy vo voľnom čase nečíta vôbec? Odpoveď napíš číslom.";"";"10";"";"Pri odpovedi „vôbec“ je v grafe číslo 10.";"";"draft"
+"sjl-anketa-citanie-7";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"otvorená";"stredná";"anketa-citanie";"Koľko žiakov číta knihy aspoň raz týždenne (každý deň alebo 1- až 2-krát týždenne)? Odpoveď napíš číslom.";"";"36";"";"Každý deň číta 14 žiakov, 1- až 2-krát týždenne 22 žiakov: 14 + 22 = 36.";"";"draft"
+"sjl-plagat-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"plagat";"Kde sa predstavenie odohrá?";"A) v školskej telocvični
+B) v kabinete slovenčiny
+C) v mestskom divadle
+D) v školskej jedálni";"v školskej telocvični";"";"Na plagáte je uvedené: „Kde: školská telocvičňa“.";"";"draft"
+"sjl-plagat-2";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"uzavretá";"ľahká";"plagat";"Na čo sa použijú peniaze zo vstupného?";"A) na nové kostýmy
+B) na občerstvenie po predstavení
+C) na výlet do divadla
+D) na novú gitaru";"na nové kostýmy";"";"„Vstupné: dobrovoľné – výťažok pôjde na nové kostýmy“.";"";"draft"
+"sjl-plagat-3";"Slovenský jazyk a literatúra";"Literatúra – Literárne žánre";"uzavretá";"ľahká";"plagat";"Aký dramatický žáner je hra Generálka podľa plagátu?";"A) komédia
+B) tragédia
+C) rozprávka
+D) bájka";"komédia";"";"Na plagáte je hra označená ako „komédia o tréme, priateľstve a jednom stratenom papieri“.";"";"draft"
+"sjl-plagat-4";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"plagat";"Prečo plagát uvádza, dokedy si treba rezervovať miesta?";"A) Organizátori potrebujú vopred vedieť, koľko divákov príde.
+B) Po 18. novembri sa vstupné zdraží.
+C) Predstavenie sa koná 18. novembra.
+D) Pani Vargová potom odchádza na dovolenku.";"Organizátori potrebujú vopred vedieť, koľko divákov príde.";"";"Rezervácie pomáhajú organizátorom pripraviť dosť miest aj občerstvenia. Predstavenie je až 20. novembra a vstupné je dobrovoľné.";"";"draft"
+"sjl-plagat-5";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"uzavretá";"ľahká";"plagat";"Ktorý slohový postup na plagáte prevláda?";"A) informačný
+B) rozprávací
+C) úvahový
+D) výkladový";"informačný";"";"Plagát stručne informuje, čo, kde a kedy sa uskutoční – prevláda informačný slohový postup.";"";"draft"
+"sjl-plagat-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"plagat";"Koľko minút trvá predstavenie? Odpoveď napíš číslom.";"";"50";"";"„Predstavenie trvá 50 minút.“";"";"draft"
+"sjl-plagat-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"plagat";"Ako sa volá režisérka predstavenia? Napíš jej priezvisko.";"";"Vargová";"Zuzana Vargová, Mgr. Zuzana Vargová";"„Réžia: Mgr. Zuzana Vargová“.";"";"draft"
+"sjl-tabor-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"tabor";"Čo je v tábore na programe o 16.30?";"A) olovrant
+B) večera
+C) obed
+D) krúžky";"olovrant";"";"V tabuľke je pri čase 16.30 uvedený olovrant.";"";"draft"
+"sjl-tabor-2";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"uzavretá";"stredná";"tabor";"Kedy si môžu deti vziať mobilné telefóny?";"A) počas poludňajšieho oddychu
+B) počas večerného programu
+C) po večierke
+D) počas raňajok";"počas poludňajšieho oddychu";"";"Podľa poznámky si deti môžu vziať telefóny od 12.45 do 14.00 – v tabuľke je to poludňajší oddych.";"";"draft"
+"sjl-tabor-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"tabor";"Koľko času majú deti na obed (od začiatku obeda po poludňajší oddych)?";"A) 45 minút
+B) 30 minút
+C) 1 hodinu
+D) 1 hodinu a 45 minút";"45 minút";"";"Obed sa začína o 12.00 a oddych o 12.45 – na obed je 45 minút.";"";"draft"
+"sjl-tabor-4";"Slovenský jazyk a literatúra";"Významová rovina – Synonymá, antonymá, homonymá";"uzavretá";"ľahká";"tabor";"Čo znamená slovo „večierka“ v programe tábora?";"A) čas, keď majú všetci ísť spať
+B) večerná zábava s hudbou
+C) malá večera
+D) večerná prechádzka";"čas, keď majú všetci ísť spať";"";"Večierka je čas, keď sa končí deň a všetci majú ísť spať. Nezamieňaj si ju s večierkom, čo je spoločenská zábava.";"";"draft"
+"sjl-tabor-5";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"tabor";"Ktoré krúžky môžu deti v tábore navštevovať?";"A) lukostreľbu, keramiku a varenie
+B) plávanie, keramiku a tanec
+C) lukostreľbu, šach a varenie
+D) keramiku, maľovanie a spev";"lukostreľbu, keramiku a varenie";"";"V tabuľke pri čase 17.00: „krúžky (lukostreľba, keramika, varenie)“.";"";"draft"
+"sjl-tabor-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"tabor";"O koľkej je v tábore budíček? Napíš čas.";"";"7.30";"7:30, 7,30, o 7.30, o 7:30";"V tabuľke je pri čase 7.30 uvedené „budíček a rozcvička“.";"";"draft"
+"sjl-tabor-7";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"otvorená";"ľahká";"tabor";"Čo robia deti v tábore v sobotu? Odpovedz krátko.";"";"celodenný výlet";"výlet, idú na výlet, idú na celodenný výlet";"Nad tabuľkou je uvedené: „V sobotu je celodenný výlet, v nedeľu odchod domov.“";"";"draft"

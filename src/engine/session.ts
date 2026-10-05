@@ -1,10 +1,7 @@
 import {
-  MATH_LOGIC,
-  MATH_SAMPLES,
   READING_TEXTS,
   SJL_GENERATORS,
   SJL_MOCK_TEXTS_NEEDED,
-  SJL_STANDALONE_MIX,
   SJL_TASKS,
   findTask,
   findText,
@@ -13,6 +10,7 @@ import {
 } from '../content';
 import { generateTask, type MathTemplate } from '../content/math/template';
 import { MATH_TEMPLATES } from '../content/math/templates';
+import { topicArea } from '../content/topics';
 import type { Subject, Task, TaskType } from '../content/types';
 
 export interface SessionItem {
@@ -88,21 +86,67 @@ export function mistakesDrill(ids: string[], random: Random = Math.random): Sess
 }
 
 /**
- * Math mock test in the official format: 15 open tasks, then 15 MC tasks.
- * Uses all 8 hand-written samples and fills the rest from the templates: 11 open and 11 MC tasks,
- * each drawn from a different template (in random order), so a test covers most topics.
+ * How many tasks of each area a mock test has, as [open, MC].
+ *
+ * Math (all 30 tasks): NIVaM's specification names the five areas but gives no counts. These
+ * follow NIVaM's published task analyses of T9 2023 and T9 2025 – about a third geometria, a
+ * third čísla, and the rest split between vzťahy, kombinatorika/štatistika and logika.
+ *
+ * SJL (the 9 free tasks, 5 MC + 4 open; the 21 text tasks come with their texts): the texts
+ * already test reading and literature, so the free tasks are mostly about language – one or two
+ * per rovina, plus one each from sloh and literatúra.
  */
+export const MOCK_AREAS: Record<Subject, Record<string, readonly [open: number, mc: number]>> = {
+  math: { cisla: [5, 5], vztahy: [2, 2], geometria: [5, 4], kombinatorika: [2, 2], logika: [1, 2] },
+  sjl: { pravopis: [1, 1], vyznam: [1, 1], tvar: [1, 1], sklad: [1, 0], sloh: [0, 1], literatura: [0, 1] },
+};
+
+/** Chance that a slot takes a hand-written task when its topic also has a generator. */
+const STATIC_SHARE = 0.25;
+
+const pickOne = <T>(items: readonly T[], random: Random): T => items[Math.floor(random() * items.length)];
+
+/**
+ * `count` tasks of one type from one area, each from a topic not used yet in this test (when
+ * possible). Hand-written free tasks (math samples and logic, SJL standalone tasks) are mixed in
+ * now and then, so a test is not the same samples every time. `used` collects task ids and topics.
+ */
+function pickForArea(subject: Subject, area: string, type: TaskType, count: number, used: Set<string>, random: Random): Task[] {
+  const templates = (subject === 'math' ? MATH_TEMPLATES : SJL_GENERATORS).filter((g) => topicArea(subject, g.topic) === area);
+  const fixed = staticTasks(subject).filter((t) => !t.textId && t.area === area && t.type === type);
+  const out: Task[] = [];
+  for (let i = 0; i < count; i++) {
+    const free = fixed.filter((t) => !used.has(t.id));
+    const topics = [...new Set([...templates.map((g) => g.topic), ...free.map((t) => t.topic)])];
+    if (!topics.length) throw new Error(`No ${type} tasks for the ${subject} area ${area}`);
+    const fresh = topics.filter((t) => !used.has(`topic:${t}`));
+    const topic = pickOne(fresh.length ? fresh : topics, random);
+    const statics = free.filter((t) => t.topic === topic);
+    const generators = templates.filter((g) => g.topic === topic);
+    const task =
+      statics.length && (!generators.length || random() < STATIC_SHARE)
+        ? pickOne(statics, random)
+        : generateTask(pickOne(generators, random), type, newSeed(random));
+    used.add(task.id);
+    used.add(`topic:${topic}`);
+    out.push(task);
+  }
+  return out;
+}
+
+/** Tasks of one type for all areas of the plan, in random order. */
+function byPlan(subject: Subject, type: TaskType, used: Set<string>, random: Random): Task[] {
+  const plan = Object.entries(MOCK_AREAS[subject]);
+  return shuffle(
+    plan.flatMap(([area, [open, mc]]) => pickForArea(subject, area, type, type === 'open' ? open : mc, used, random)),
+    random,
+  );
+}
+
+/** Math mock test in the official format: 15 open tasks, then 15 MC tasks, areas as in MOCK_AREAS. */
 export function mathMockTest(random: Random = Math.random): SessionItem[] {
-  const { open, mc } = MOCK_FORMAT.math;
-  const pick = (type: TaskType, count: number) => {
-    // All samples of this type plus one logic task (výroky / logické úlohy are hand-written).
-    const logic = shuffle(MATH_LOGIC.filter((t) => t.type === type), random).slice(0, 1);
-    const fixed = [...MATH_SAMPLES.filter((t) => t.type === type), ...logic];
-    const templates = [...shuffle(MATH_TEMPLATES, random), ...shuffle(MATH_TEMPLATES, random)];
-    const fill = generated(templates, count - fixed.length, random, Array(count).fill(type));
-    return shuffle([...fixed, ...fill], random);
-  };
-  return [...pick('open', open), ...pick('mc', mc)].map((t) => toItem(t, random));
+  const used = new Set<string>();
+  return [...byPlan('math', 'open', used, random), ...byPlan('math', 'mc', used, random)].map((t) => toItem(t, random));
 }
 
 /**
@@ -118,18 +162,13 @@ function pickTexts(random: Random) {
 }
 
 /**
- * SJL mock test: 3 reading texts × 7 tasks (5 MC + 2 open each) + 9 standalone tasks,
- * drawn as 5 MC + 4 open so the whole test has the official 20 MC + 10 open.
+ * SJL mock test: 3 reading texts × 7 tasks (5 MC + 2 open each) + 9 free tasks (5 MC + 4 open,
+ * areas as in MOCK_AREAS), so the whole test has the official 20 MC + 10 open.
  */
 export function sjlMockTest(random: Random = Math.random): SessionItem[] {
   const texts = pickTexts(random);
-  // Free tasks: the hand-written ones plus one fresh task of each type from every SJL generator.
-  const standalone = [
-    ...SJL_TASKS.filter((t) => !t.textId),
-    ...SJL_GENERATORS.flatMap((g) => (g.types ?? (['mc', 'open'] as TaskType[])).map((type) => generateTask(g, type, newSeed(random)))),
-  ];
-  const pick = (type: TaskType, count: number) => shuffle(standalone.filter((t) => t.type === type), random).slice(0, count);
-  const free = shuffle([...pick('mc', SJL_STANDALONE_MIX.mc), ...pick('open', SJL_STANDALONE_MIX.open)], random);
+  const used = new Set<string>();
+  const free = shuffle([...byPlan('sjl', 'mc', used, random), ...byPlan('sjl', 'open', used, random)], random);
   return [...texts.flatMap((t) => textDrill(t.id, random)), ...free.map((t) => toItem(t, random))];
 }
 
