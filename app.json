@@ -8,9 +8,15 @@
     "scheme": "prijimacky",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "bundleIdentifier": "sk.stefanhudzik.prijimacky",
+      "supportsTablet": false,
+      "icon": "./assets/expo.icon",
+      "config": {
+        "usesNonExemptEncryption": false
+      }
     },
     "android": {
+      "package": "sk.stefanhudzik.prijimacky",
       "adaptiveIcon": {
         "backgroundColor": "#7F77DD",
         "foregroundImage": "./assets/images/android-icon-foreground.png",

@@ -65,6 +65,7 @@ Mock tests (`MOCK_AREAS` in `src/engine/session.ts`): math 30 tasks as čísla 1
 - `npm run typecheck` – TypeScript
 - `npm run export:review` – writes `review/` sheets for the teacher reviewers (incl. `zoznamy-slov.md`, the SJL word lists)
 - `npm run task -- <task-id>` – prints one task (e.g. the id a reviewer reported)
+- `npm run build:ios` / `npm run submit:ios` – EAS cloud build for the App Store / TestFlight and upload to App Store Connect (steps and store texts in `docs/testflight.md`); `npm run build:android-apk` – an installable Android file
 - `npm i --no-save sharp && node scripts/make-icons.js` – re-renders the app icon, splash and favicon from the SVG drawing in the script
 
 ## Design

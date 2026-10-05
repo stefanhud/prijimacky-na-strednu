@@ -11,7 +11,10 @@
     "test": "tsx --test \"src/**/*.test.ts\"",
     "export:review": "tsx scripts/export-review.ts",
     "task": "tsx scripts/show-task.ts",
-    "lint": "expo lint"
+    "lint": "expo lint",
+    "build:ios": "npx --yes eas-cli@latest build --platform ios --profile production",
+    "submit:ios": "npx --yes eas-cli@latest submit --platform ios --latest",
+    "build:android-apk": "npx --yes eas-cli@latest build --platform android --profile preview-android"
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
