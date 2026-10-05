@@ -8,12 +8,15 @@ export const MIN_ATTEMPTS = 5;
 /** Topics under this success rate are worth repeating. */
 export const WEAK_BELOW = 70;
 
-/** 0–3 stars: 30 %, 60 %, and 85 % over at least 10 answers. */
+/**
+ * 0–3 stars: 30 %; 60 % over at least 5 answers; 85 % over at least 10 answers. Without the
+ * minimum, one lucky answer gave two stars – and readiness and the weekly plan count from stars.
+ */
 export function topicStars(stats: TopicStats | undefined): number {
   const rate = successRate(stats);
   if (rate === null || !stats) return 0;
   if (rate >= 85 && stats.attempts >= 10) return 3;
-  if (rate >= 60) return 2;
+  if (rate >= 60 && stats.attempts >= MIN_ATTEMPTS) return 2;
   return rate >= 30 ? 1 : 0;
 }
 

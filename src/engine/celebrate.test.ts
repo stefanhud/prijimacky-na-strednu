@@ -78,7 +78,7 @@ describe('celebrations', () => {
       kind: 'stars',
       gains: [
         { subject: 'math', topic: 'zlomky', from: 2, to: 3 },
-        { subject: 'math', topic: 'percenta', from: 0, to: 2 },
+        { subject: 'math', topic: 'percenta', from: 0, to: 1 }, // one answer: at most one star
       ],
     });
   });

@@ -68,12 +68,15 @@ describe('summaries and stars', () => {
     assert.deepEqual(summarize(emptyProgress(), 'math', topics), { practised: 0, total: topics.length, rate: null });
   });
 
-  test('stars: 30, 60 and 85 % (three stars only after 10 answers)', () => {
+  test('stars: 30, 60 and 85 % (two stars only after 5 answers, three only after 10)', () => {
     assert.equal(topicStars(undefined), 0);
     assert.equal(topicStars({ attempts: 10, correct: 2 }), 0);
     assert.equal(topicStars({ attempts: 10, correct: 3 }), 1);
     assert.equal(topicStars({ attempts: 10, correct: 6 }), 2);
     assert.equal(topicStars({ attempts: 5, correct: 5 }), 2);
+    assert.equal(topicStars({ attempts: 1, correct: 1 }), 1, 'one lucky answer is not two stars');
+    assert.equal(topicStars({ attempts: 4, correct: 4 }), 1);
+    assert.equal(topicStars({ attempts: 2, correct: 0 }), 0);
     assert.equal(topicStars({ attempts: 10, correct: 9 }), 3);
   });
 });

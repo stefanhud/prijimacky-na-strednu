@@ -3,6 +3,7 @@ import { useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
 
 import { applyBadges } from '../engine/badges';
+import { dropMissingMistakes } from '../engine/session';
 import { syncReminders } from '../notifications/reminders';
 
 import {
@@ -24,13 +25,16 @@ import {
  */
 const KEY = 'progress:v1';
 
+/** Applied on every load and save: drop mistakes of removed tasks first, then check the badges. */
+const tidy = (p: Progress) => applyBadges(dropMissingMistakes(p));
+
 // Writes are chained so two quick answers can't overwrite each other.
 let queue: Promise<unknown> = Promise.resolve();
 
 function update(change: (p: Progress) => Progress): Promise<Progress> {
   const next = queue.then(async () => {
     // Badges are checked after every change, so they never depend on which screen caused it.
-    const updated = applyBadges(change(parseProgress(await AsyncStorage.getItem(KEY))));
+    const updated = tidy(change(parseProgress(await AsyncStorage.getItem(KEY))));
     await AsyncStorage.setItem(KEY, JSON.stringify(updated));
     // Practising today cancels today's reminder; settings changes take effect at once.
     syncReminders(updated);
@@ -43,7 +47,7 @@ function update(change: (p: Progress) => Progress): Promise<Progress> {
 /** Badges already earned show up at once (e.g. after an app update), not only after the next answer. */
 export async function loadProgress(): Promise<Progress> {
   await queue;
-  return applyBadges(parseProgress(await AsyncStorage.getItem(KEY)));
+  return tidy(parseProgress(await AsyncStorage.getItem(KEY)));
 }
 
 export const recordAnswers = (answers: AnswerRecord[]) => update((p) => applyAnswers(p, answers));

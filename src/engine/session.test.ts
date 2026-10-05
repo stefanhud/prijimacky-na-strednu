@@ -3,7 +3,7 @@ import { describe, test } from 'node:test';
 
 import { READING_TEXTS, SJL_STANDALONE_MIX, topicsWithContent } from '../content';
 import { createRng } from '../content/math/rng';
-import { DRILL_LENGTH, MOCK_AREAS, MOCK_FORMAT, mathMockTest, mistakesDrill, sjlMockTest, textDrill, topicDrill } from './session';
+import { DRILL_LENGTH, dropMissingMistakes, MOCK_AREAS, MOCK_FORMAT, mathMockTest, mistakesDrill, sjlMockTest, textDrill, topicDrill } from './session';
 import {
   answeredToday,
   applyAnswers,
@@ -198,5 +198,15 @@ describe('streak, daily goal and mistakes', () => {
       items.map((i) => i.task.id),
       ['pomer:mc:404', 'm-ukazka-3'],
     );
+  });
+});
+
+describe('dropMissingMistakes', () => {
+  test('keeps hand-written and generated tasks, drops ids that no longer exist', () => {
+    const generated = topicDrill('math', 'percenta')[0].task.id;
+    const p = { ...emptyProgress(), mistakes: ['m-ukazka-1', generated, 'm-ukazka-999', 'zrusena-sablona:mc:7', 'nonsense'] };
+    assert.deepEqual(dropMissingMistakes(p).mistakes, ['m-ukazka-1', generated]);
+    const clean = { ...emptyProgress(), mistakes: ['m-ukazka-1'] };
+    assert.equal(dropMissingMistakes(clean), clean, 'nothing to drop → the same object');
   });
 });

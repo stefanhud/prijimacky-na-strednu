@@ -6,12 +6,14 @@ import {
   findTask,
   findText,
   staticTasks,
+  taskExists,
   templatesForTopic,
 } from '../content';
 import { generateTask, type MathTemplate } from '../content/math/template';
 import { MATH_TEMPLATES } from '../content/math/templates';
 import { topicArea } from '../content/topics';
 import type { Subject, Task, TaskType } from '../content/types';
+import type { Progress } from '../storage/progress-model';
 
 export interface SessionItem {
   task: Task;
@@ -77,6 +79,16 @@ export function textDrill(textId: string, random: Random = Math.random): Session
 }
 
 /** "Moje chyby": the most recent wrong answers again (generated tasks are rebuilt from their id). */
+/**
+ * "Moje chyby" without ids of tasks that no longer exist (after a content update). Otherwise they
+ * would stay in the list for ever: counted on the home screen, never shown in the drill, and
+ * blocking the "Chyby opravené" badge.
+ */
+export function dropMissingMistakes(progress: Progress): Progress {
+  const mistakes = progress.mistakes.filter(taskExists);
+  return mistakes.length === progress.mistakes.length ? progress : { ...progress, mistakes };
+}
+
 export function mistakesDrill(ids: string[], random: Random = Math.random): SessionItem[] {
   return ids
     .map((id) => findTask(id))

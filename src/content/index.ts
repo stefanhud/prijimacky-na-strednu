@@ -31,6 +31,16 @@ export function findText(id: string): ReadingText | undefined {
 }
 
 /** Any task by id, including generated ones ("zlava-zdrazenie:mc:12345" is rebuilt from its seed). */
+let staticIds: Set<string> | null = null;
+
+/** Whether a task id still exists – a content update can rename or remove tasks and templates. */
+export function taskExists(id: string): boolean {
+  staticIds ??= new Set([...staticTasks('math'), ...SJL_TASKS].map((t) => t.id));
+  if (staticIds.has(id)) return true;
+  const parsed = parseTaskId(id);
+  return !!parsed && !!findTemplate(parsed.templateId);
+}
+
 export function findTask(id: string): Task | undefined {
   const fixed = [...staticTasks('math'), ...SJL_TASKS].find((t) => t.id === id);
   if (fixed) return fixed;
