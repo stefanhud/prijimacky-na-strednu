@@ -16,11 +16,12 @@ export interface StarGain {
 export type Celebration =
   | { kind: 'goal'; goal: number }
   | { kind: 'streak'; days: number }
-  | { kind: 'stars'; gains: StarGain[] };
+  | { kind: 'stars'; gains: StarGain[] }
+  | { kind: 'badges'; ids: string[] };
 
 /**
  * What a finished drill or mock test achieved: the daily goal reached, a streak milestone,
- * stars gained. Only gains are celebrated – a star lost is not announced.
+ * stars gained, new badges. Only gains are celebrated – a star lost is not announced.
  */
 export function celebrations(before: Progress, after: Progress, now = new Date()): Celebration[] {
   const out: Celebration[] = [];
@@ -41,6 +42,9 @@ export function celebrations(before: Progress, after: Progress, now = new Date()
     if (is > was) gains.push({ subject, topic, from: was, to: is });
   }
   if (gains.length) out.push({ kind: 'stars', gains: gains.sort((a, b) => b.to - a.to) });
+
+  const badges = Object.keys(after.badges).filter((id) => !before.badges[id]);
+  if (badges.length) out.push({ kind: 'badges', ids: badges });
 
   return out;
 }

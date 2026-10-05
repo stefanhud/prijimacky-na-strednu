@@ -6,6 +6,7 @@ import { READING_TEXTS, topicsWithContent } from '@/content';
 import { NOUNS, withCount } from '@/content/forms';
 import { SUBJECT_TITLES } from '@/content/topics';
 import type { Subject } from '@/content/types';
+import { daysUntilExam, readiness } from '@/engine/readiness';
 import { recommendTopics } from '@/engine/recommend';
 import { formatHour } from '@/notifications/plan';
 import { remindersSupported } from '@/notifications/reminders';
@@ -16,14 +17,6 @@ import { Icon, type IconName } from '@/ui/icon';
 import { RecommendationCard } from '@/ui/recommendation-card';
 import { enableReminders } from '@/ui/reminder-settings';
 import { radius, space, useColors, useSubjectPalette, TAB_BAR_TOP } from '@/ui/theme';
-
-const EXAM_DATE = new Date(2027, 2, 17); // 17. 3. 2027
-
-function daysUntilExam(): number {
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  return Math.round((EXAM_DATE.getTime() - today.getTime()) / 86_400_000);
-}
 
 export default function Home() {
   const c = useColors();
@@ -167,10 +160,7 @@ function ReminderOffer({ progress, onDone }: { progress: Progress; onDone: () =>
 function SubjectTile({ subject, progress }: { subject: Subject; progress: Progress }) {
   const c = useColors();
   const p = useSubjectPalette(subject);
-  const stats = Object.entries(progress.topics)
-    .filter(([key]) => key.startsWith(`${subject}/`))
-    .reduce((acc, [, s]) => ({ attempts: acc.attempts + s.attempts, correct: acc.correct + s.correct }), { attempts: 0, correct: 0 });
-  const rate = stats.attempts ? Math.round((stats.correct / stats.attempts) * 100) : null;
+  const practised = Object.keys(progress.topics).some((key) => key.startsWith(`${subject}/`));
   const content =
     subject === 'math' ? withCount(topicsWithContent('math').length, NOUNS.tema) : withCount(READING_TEXTS.length, NOUNS.ukazka);
   const title = subject === 'math' ? 'Matematika' : 'Slovenčina';
@@ -189,7 +179,7 @@ function SubjectTile({ subject, progress }: { subject: Subject; progress: Progre
           {title}
         </Txt>
         <Txt variant="small" color={p.onMainMuted}>
-          {rate === null ? content : `${rate} % · ${content}`}
+          {practised ? `pripravenosť ${readiness(progress, subject).percent} %` : content}
         </Txt>
       </View>
     </Chunky>

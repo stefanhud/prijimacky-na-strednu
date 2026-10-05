@@ -41,6 +41,10 @@ const ICONS = {
   pencil: { ios: 'pencil', md: 'edit' },
   textformat: { ios: 'textformat', md: 'text_fields' },
   spellcheck: { ios: 'character.book.closed', md: 'spellcheck' },
+  medal: { ios: 'medal.fill', md: 'military_tech' },
+  seal: { ios: 'checkmark.seal.fill', md: 'verified' },
+  map: { ios: 'map.fill', md: 'map' },
+  finish: { ios: 'flag.checkered', md: 'sports_score' },
 } satisfies Record<string, { ios: SFSymbol; md: AndroidSymbol }>;
 
 export type IconName = keyof typeof ICONS;

@@ -6,6 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { topicsWithContent } from '@/content';
 import { areasOf, SUBJECT_TITLES } from '@/content/topics';
 import type { Subject } from '@/content/types';
+import { BADGES } from '@/engine/badges';
 import { recommendTopics, summarize, topicStars } from '@/engine/recommend';
 import { answeredToday, streak, successRate, topicKey, totalAnswered, type Progress } from '@/storage/progress-model';
 import { resetProgress, useProgress } from '@/storage/progress';
@@ -13,6 +14,7 @@ import { Button, Card, ProgressBar, Row, Screen, SectionTitle, Txt } from '@/ui/
 import { confirm } from '@/ui/confirm';
 import { tap } from '@/ui/haptics';
 import { Icon, type IconName } from '@/ui/icon';
+import { BadgeGrid } from '@/ui/badges';
 import { RecommendationCard } from '@/ui/recommendation-card';
 import { radius, space, useColors, useSubjectPalette, TAB_BAR_TOP } from '@/ui/theme';
 
@@ -53,6 +55,16 @@ export default function ProgressScreen() {
         </View>
       )}
 
+      <View style={{ gap: space.sm + 2 }}>
+        <Row style={{ justifyContent: 'space-between', alignItems: 'baseline', marginTop: space.md }}>
+          <Txt variant="heading">Odznaky</Txt>
+          <Txt variant="small" muted style={{ fontWeight: '700' }}>
+            {Object.keys(progress.badges).length} z {BADGES.length}
+          </Txt>
+        </Row>
+        <BadgeGrid progress={progress} />
+      </View>
+
       {SUBJECTS.map((subject) => (
         <SubjectProgress key={subject} subject={subject} progress={progress} />
       ))}
@@ -84,7 +96,7 @@ export default function ProgressScreen() {
           kind="ghost"
           fill={c.danger}
           onPress={() =>
-            confirm('Vymazať pokrok?', 'Zmaže sa úspešnosť v témach, séria, chyby aj výsledky testov.', 'Vymazať', true).then((ok) => {
+            confirm('Vymazať pokrok?', 'Zmaže sa úspešnosť v témach, séria, chyby, odznaky aj výsledky testov.', 'Vymazať', true).then((ok) => {
               if (ok) resetProgress().then(reload);
             })
           }

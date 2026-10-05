@@ -3,7 +3,9 @@ import { AccessibilityInfo, Animated, Easing, Platform, StyleSheet, useWindowDim
 
 import { NOUNS, withCount } from '@/content/forms';
 import { findTopic } from '@/content/topics';
+import { findBadge } from '@/engine/badges';
 import { streakMilestoneText, type Celebration, type StarGain } from '@/engine/celebrate';
+import { BADGE_ICONS } from '@/ui/badges';
 import { Row, Txt } from '@/ui/components';
 import { celebrateFeedback } from '@/ui/haptics';
 import { Icon, type IconName } from '@/ui/icon';
@@ -192,18 +194,33 @@ export function CelebrationCards({ items }: { items: Celebration[] }) {
         const delay = 250 + i * 350;
         return (
           <PopIn key={item.kind} delay={delay}>
-            {item.kind === 'goal' ? (
-              <AchievementCard icon="goal" title="Dnešný cieľ splnený!" detail={`${withCount(item.goal, NOUNS.uloha)} za dnes. Zajtra pokračuj!`} />
-            ) : item.kind === 'streak' ? (
-              <AchievementCard icon="flame" title={`Séria ${withCount(item.days, NOUNS.den)}!`} detail={streakMilestoneText(item.days)} />
-            ) : (
-              <StarsCard gains={item.gains} delay={delay} />
-            )}
+            <CelebrationCard item={item} delay={delay} />
           </PopIn>
         );
       })}
     </View>
   );
+}
+
+function CelebrationCard({ item, delay }: { item: Celebration; delay: number }) {
+  switch (item.kind) {
+    case 'goal':
+      return <AchievementCard icon="goal" title="Dnešný cieľ splnený!" detail={`${withCount(item.goal, NOUNS.uloha)} za dnes. Zajtra pokračuj!`} />;
+    case 'streak':
+      return <AchievementCard icon="flame" title={`Séria ${withCount(item.days, NOUNS.den)}!`} detail={streakMilestoneText(item.days)} />;
+    case 'stars':
+      return <StarsCard gains={item.gains} delay={delay} />;
+    case 'badges': {
+      const badges = item.ids.map(findBadge).filter((b) => b !== undefined);
+      const [first] = badges;
+      if (!first) return null;
+      return badges.length === 1 ? (
+        <AchievementCard icon={BADGE_ICONS[first.id] ?? 'medal'} title={`Nový odznak: ${first.title}`} detail={first.detail} />
+      ) : (
+        <AchievementCard icon="medal" title="Nové odznaky!" detail={badges.map((b) => b.title).join(', ')} />
+      );
+    }
+  }
 }
 
 const styles = StyleSheet.create({

@@ -40,6 +40,8 @@ export interface Progress {
   daily: Record<string, number>;
   /** Ids of tasks answered wrong, newest first. A correct answer removes the id. */
   mistakes: string[];
+  /** Earned badges: badge id → day earned ("2026-10-05"). A badge once earned is kept. */
+  badges: Record<string, string>;
   profile: Profile;
 }
 
@@ -62,6 +64,7 @@ export const emptyProgress = (): Progress => ({
   mocks: [],
   daily: {},
   mistakes: [],
+  badges: {},
   profile: { nickname: '', dailyGoal: 10, reminders: { enabled: false, hour: 18 }, reminderPromptDismissed: false },
 });
 
@@ -171,6 +174,7 @@ export function parseProgress(raw: string | null): Progress {
       mocks: data.mocks,
       daily: data.daily ?? {},
       mistakes: Array.isArray(data.mistakes) ? data.mistakes : [],
+      badges: typeof data.badges === 'object' && data.badges ? data.badges : {},
       profile: {
         ...base.profile,
         ...data.profile,
