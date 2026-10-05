@@ -3,6 +3,7 @@
  * as SVG and writes every image the Expo config uses:
  *   assets/images/icon.png, android-icon-*.png, splash-icon.png, favicon.png
  *   assets/expo.icon/Assets/*.svg (layers of the iOS 26 Icon Composer icon; settings in icon.json)
+ *   store/google-play/icon-512.png, feature-graphic.png (Play Store listing)
  *
  * Run: npm i --no-save sharp && node scripts/make-icons.js
  * (sharp is not a project dependency – it is only needed to render the PNGs.)
@@ -14,6 +15,7 @@ const sharp = require('sharp');
 const ASSETS = path.join(__dirname, '..', 'assets');
 const OUT_IMAGES = path.join(ASSETS, 'images');
 const OUT_LAYERS = path.join(ASSETS, 'expo.icon', 'Assets');
+const OUT_PLAY = path.join(__dirname, '..', 'store', 'google-play');
 
 const C = {
   top: '#8E87E6',
@@ -86,6 +88,24 @@ const files = {
   'sparkles.svg': svg(sparkleParts()),
 };
 
+/** Play Store feature graphic, 1024 × 500: the icon tile on the left, the name and subject line on the right. */
+const featureGraphic = `<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="${C.top}"/><stop offset="1" stop-color="${C.bottom}"/></linearGradient></defs>
+  <rect width="1024" height="500" fill="url(#bg)"/>
+  <path d="${star(905, 92, 34)}" fill="${C.amber}"/>
+  <path d="${star(968, 410, 22)}" fill="#FFFFFF" opacity="0.85"/>
+  <g transform="translate(70 90) scale(0.3125)">
+    <rect width="1024" height="1024" rx="230" fill="#FFFFFF" opacity="0.14"/>
+    ${sparkleParts()}${mark()}
+  </g>
+  <g font-family="Arial Rounded MT Bold, Helvetica Neue, Arial, sans-serif" fill="#FFFFFF">
+    <text x="440" y="222" font-size="64" font-weight="700">Prijímačky</text>
+    <text x="440" y="292" font-size="64" font-weight="700">na strednú</text>
+    <text x="442" y="352" font-size="27" opacity="0.92">Matematika a slovenčina · Testovanie 9</text>
+  </g>
+</svg>`;
+
 const SIZES = { 'android-icon-monochrome.png': 432, 'android-icon-foreground.png': 512, 'android-icon-background.png': 512 };
 
 (async () => {
@@ -98,5 +118,9 @@ const SIZES = { 'android-icon-monochrome.png': 432, 'android-icon-foreground.png
     await sharp(Buffer.from(content)).resize(size, size).png().toFile(path.join(OUT_IMAGES, name));
   }
   await sharp(Buffer.from(files['splash-icon.png'])).resize(48, 48).png().toFile(path.join(OUT_IMAGES, 'favicon.png'));
-  console.log('Hotovo: assets/images a assets/expo.icon/Assets');
+  // Play Store: 512 × 512 icon (Play rounds the corners itself) and a feature graphic without transparency.
+  fs.mkdirSync(OUT_PLAY, { recursive: true });
+  await sharp(Buffer.from(files['icon.png'])).resize(512, 512).png().toFile(path.join(OUT_PLAY, 'icon-512.png'));
+  await sharp(Buffer.from(featureGraphic)).flatten({ background: C.purple }).png().toFile(path.join(OUT_PLAY, 'feature-graphic.png'));
+  console.log('Hotovo: assets/images, assets/expo.icon/Assets a store/google-play');
 })();

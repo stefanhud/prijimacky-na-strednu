@@ -24,6 +24,10 @@
         "appName": "Prijímačky na strednú",
         "language": "sk",
         "sku": "prijimacky-t9"
+      },
+      "android": {
+        "track": "internal",
+        "releaseStatus": "draft"
       }
     }
   }

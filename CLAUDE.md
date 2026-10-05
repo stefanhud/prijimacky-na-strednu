@@ -69,7 +69,8 @@ Mock tests (`MOCK_AREAS` in `src/engine/session.ts`): math 30 tasks as čísla 1
 - `npm run export:sjl-docx` – after `export:review`: two Word documents for the SJL teacher reviewer (`review/SJL-1-ukazky-a-ulohy.docx`, `review/SJL-2-zoznamy-a-cvicenia.docx`; the math sheets stay Markdown, the developer reviews math)
 - `website/deploy.sh` – publishes the website (landing page + privacy policy) to the Unraid server; live at https://prijimacky.stevoserver.work via the Cloudflare tunnel (see `website/README.md`)
 - `npm run build:ios` / `npm run submit:ios` – EAS cloud build for the App Store / TestFlight and upload to App Store Connect (steps and store texts in `docs/testflight.md`); `npm run build:android-apk` – an installable Android file
-- `npm i --no-save sharp && node scripts/make-icons.js` – re-renders the app icon, splash and favicon from the SVG drawing in the script
+- `npm run build:android` / `npm run submit:android` – Android App Bundle for Google Play and upload to the internal track (the first upload is manual; steps, store texts, Data safety and content rating in `docs/google-play.md`)
+- `npm i --no-save sharp && node scripts/make-icons.js` – re-renders the app icon, splash, favicon and the Play Store icon and feature graphic (`store/google-play/`) from the SVG drawing in the script
 
 ## Design
 
