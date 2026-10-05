@@ -40,6 +40,8 @@ Everything below is prepared; it can start as soon as Apple confirms the Apple D
 **App name:** Prijímačky na strednú (if the name is taken: „Prijímačky na strednú – T9“) · **Subtitle:** Príprava na Testovanie 9
 **Keywords:** testovanie 9,t9,prijímačky,monitor,matematika,slovenčina,sjl,stredná škola,príprava,test
 
+The home-screen name is shorter – „Prijímačky“ (`name` in app.json), because iOS cuts longer names; the App Store and TestFlight show the full name set in App Store Connect.
+
 Use „Testovanie 9“ only descriptively (subtitle, keywords, description) – never as the app name: it is the official name of NIVaM's test and the app must not look official.
 **Primary language:** Slovak · **Category:** Education · **Price:** free
 
