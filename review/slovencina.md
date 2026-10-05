@@ -3147,6 +3147,271 @@ Ktoré slovo z prvej strofy úryvku sa rýmuje so slovom „ľudia“? Vypíš h
 **Správna odpoveď:** poblúdia  
 **Vysvetlenie:** Prvý verš končí slovom „ľudia“, tretí slovom „poblúdia“ – tieto slová sa rýmujú.  
 
+## Ukážka: Keď báčik z Chochoľova umre… (úryvok) · `bacik-z-chocholova`
+
+_Zdroj: Martin Kukučín (rok úmrtia 1928), Keď báčik z Chochoľova umre…. Vydanie: Sobrané spisy Martina Kukučina. Z teplého hniezda – Neprebudený – Tichá voda – Keď báčik z Chochoľova umre… – Slepá kura a zrno. V Turčianskom Sv. Martine: Kníhtlačiarsky účastinársky spolok, 1910, s. 169 – 171 (Digitálna knižnica SNK, uuid:904e44b6-056f-43de-a9e4-009475f57540). Upravené: úvodzovky »…« → „…“, zkadesi → skadesi, zkade → skade, s grúňa → z grúňa, soskočiť → zoskočiť, na slepo → naslepo, na veľa → naveľa, sezony → sezóny, čiarky pred „a“, „alebo“, „ani“ a „ako“, pomlčky; vynechaná časť je označená […]._
+
+> Ondrej Tráva, gazda v Kameňanoch, zavesil gazdovanie na klinec a oddal sa na špekuláciu. Gazdovstvo viedol jeho syn a on zaoberal sa kupectvom. Čím vlastne kupčil, ťažko zejmena povedať. Ako mešťan mení dľa sezóny a módy obleky, tak Ondrej Tráva mení dľa okolností články svojho obchodu. Niet azda plodiny ani výrobku, ktoré by nebol za čas svojho pôsobenia dovážal na trh. A čo je zvláštne a svedčí o jeho nadaní: vždy vedel, kedy treba tento článok opustiť a tamten miesto neho pochytiť, aby z toho povstal úžitok a nie škoda.
+>
+> […]
+>
+> Ale on – ako všetci vychytení ľudia – málokoho znal dôkladne alebo dľa mena: zato každému dával sa do známosti ako starému známemu. A často podarilo sa mu zaviesť ľudí, lebo dľa kroja a výrečnosti hneď vynašiel sa, kto z ktorej dediny a jakého je stavu a povolania, a dľa toho vedel sa i držať.
+>
+> „Daj Boh šťastia, Ondrej!“ počul volať chlapa v čiernej, umastenej košeli. Ondrej hneď vedel, že to skadesi valach, ale nevedel, skade ani kedy s ním bol na slove.
+>
+> „Pán Boh ušlyš, Ďuro! Akože sa máš?“ poďakoval mu a hneď ho i obdaril menom len tak naslepo.
+>
+> „Len tak, len tak. Ale ma ešte znáte?“ tešil sa valach. „Ja, že ste ma od zalanska zabudli. Čo som vám tú vlnu predal, už sme sa viac nesňali…“
+>
+> „Kdeže by ťa neznal, Juríčko! Dobre, ako vlastného brata.“ A podával mu usmiaty ruku.
+>
+> „No, keď ma tak znáte – no!“ divil sa natešený valach. „Ale ja som Mišo, nie Ďuro.“
+>
+> „Ľaľa! Bodajže ťa i s hlavou!“ A pľasol sa širokou dlaňou po čele. „Pravdaže, Mišo, teraz mi huplo do hlavy.“
+>
+> „To sa vám plietol náš bača – to je Ďuro.“
+>
+> „To-to-to – teraz už viem, už viem.“
+>
+> „A neprídete po vlnu? Zas jej máme s pol centa. Popri mytošinskom salaši sa vozievate, vídavam vás z grúňa. Len zoskočiť, horou dvadsať-tridsať krokov, a ste tam. Príďte!“
+>
+> „Ak ma nepretiahnete, lebo vy ste…“
+>
+> „Čosi spustíme my, čosi zas vy pridáte – nuž veď sa azda len nepobijeme.“
+>
+> „Veď by to i bolo, aby sme sa rozišli! Prídem niekedy. Len pozdravuj, Mišíčko, baču!“
+>
+> Tak sa hlásili u Ondreja ľudia, keď mali niečo na predaj a peniaze potrebovali. Túto okolnosť vedel znamenite využiť. Keď mu niekto niečo ponúkol, Ondrej nikdy neukázal velikej ochoty do kúpy. Skôr sa vyhováral, že to nemá teraz nijakého odbytu, že sa to zle drží na sklade: vôbec vždy vynašiel nejakú ťažkosť, pre ktorú nehodno to kúpiť. Ale naveľa sa len dal naviesť ku kúpe, i to viac len po známosti a z priateľstva. Ľudia ho vychvaľovali, že je dobrý človek, že hodno s ním kupčiť, lebo že nie je lakomý.
+>
+> A Ondrej chodil si po jarmokoch a dedinách, kupčil a bohatol.
+>
+
+_* zejmena – menovite, presne; dľa – podľa; články obchodu – druhy tovaru; vychytení – vychýrení, známi_  
+_* znal – poznal; jaký – aký; vynašiel sa – zorientoval sa; skadesi – odniekiaľ; byť s niekým na slove – rozprávať sa, jednať_  
+_* Pán Boh ušlyš – odpoveď na pozdrav; od zalanska – od predminulého roka; nesňali sme sa – nestretli sme sa; huplo mi do hlavy – napadlo mi_  
+_* s pol centa – asi päťdesiat kilogramov; grúň – horská pastvina; nepretiahnuť – neoklamať pri cene; spustiť – znížiť cenu_  
+_* naveľa – po dlhom prehováraní; hodno – oplatí sa_  
+
+### Úloha 1 · `sjl-bacik-z-chocholova-1`
+
+uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: ľahká · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
+
+Čo znamená spojenie „zavesil gazdovanie na klinec“?
+
+A) prestal gazdovať · B) zavesil náradie do komory · C) začal gazdovať lepšie · D) predal celý majetok
+
+**Správna odpoveď:** A) prestal gazdovať  
+**Vysvetlenie:** „Zavesiť niečo na klinec“ je frazeologizmus s významom prestať sa niečomu venovať. Ondrej prestal gazdovať – gazdovstvo viedol jeho syn – a začal kupčiť.  
+
+### Úloha 2 · `sjl-bacik-z-chocholova-2`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
+
+Aký je Ondrej Tráva podľa ukážky?
+
+A) vychytralý obchodník, ktorý vie ľudí obratne využiť · B) naivný gazda, ktorého ľudia ľahko oklamú · C) lakomý skupáň, ktorého ľudia nemajú radi · D) nesmelý človek, ktorý sa vyhýba ľuďom
+
+**Správna odpoveď:** A) vychytralý obchodník, ktorý vie ľudí obratne využiť  
+**Vysvetlenie:** Ondrej sa každému tvári ako starý známy, podľa kroja odhadne, s kým hovorí, a pri kúpe predstiera nezáujem, aby kúpil lacnejšie. Ľudia ho pritom chvália – je teda vychytralý a obratný.  
+
+### Úloha 3 · `sjl-bacik-z-chocholova-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
+
+Prečo Ondrej oslovil valacha menom Ďuro?
+
+A) Nepamätal si ho, ale chcel sa tváriť ako starý známy. · B) Valach sa naozaj volal Ďuro. · C) Pomýlil si ho s vlastným bratom. · D) Chcel ho zosmiešniť pred ľuďmi.
+
+**Správna odpoveď:** A) Nepamätal si ho, ale chcel sa tváriť ako starý známy.  
+**Vysvetlenie:** Ondrej valacha nepoznal („nevedel, skade ani kedy s ním bol na slove“), a tak ho „obdaril menom len tak naslepo“, aby vyzeral ako dobrý známy.  
+
+### Úloha 4 · `sjl-bacik-z-chocholova-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: ťažká · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
+
+Ľudia o Ondrejovi vraveli, že „nie je lakomý“. Čo tým rozprávač naznačuje?
+
+A) Opak – Ondrej schválne predstieral nezáujem, aby tovar kúpil lacnejšie. · B) Že Ondrej bol naozaj štedrý a preplácal ľuďom tovar. · C) Že Ondrej rozdával tovar zadarmo. · D) Že ľudia Ondreja nemali radi.
+
+**Správna odpoveď:** A) Opak – Ondrej schválne predstieral nezáujem, aby tovar kúpil lacnejšie.  
+**Vysvetlenie:** Ondrej sa vždy vyhováral, že tovar nemá odbyt, a „dal sa naviesť“ ku kúpe až naveľa – tak zrazil cenu. Ľudia si to vykladali ako dobrotu. Rozprávač to podáva s iróniou: hovorí opak toho, čo si myslí.  
+**Typická chyba:** Rozprávač slová ľudí len opakuje, nesúhlasí s nimi. Pozri sa, čo Ondrej naozaj robil, keď mu niekto niečo ponúkol.
+
+### Úloha 5 · `sjl-bacik-z-chocholova-5`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
+
+Ktorý umelecký prostriedok je vo vete „Ako mešťan mení dľa sezóny a módy obleky, tak Ondrej Tráva mení dľa okolností články svojho obchodu.“?
+
+A) prirovnanie · B) metafora · C) hyperbola · D) zvukomaľba
+
+**Správna odpoveď:** A) prirovnanie  
+**Vysvetlenie:** Ondrej, ktorý mení tovar, sa porovnáva s mešťanom, ktorý mení obleky, pomocou slov „ako… tak“ – je to prirovnanie.  
+
+### Úloha 6 · `sjl-bacik-z-chocholova-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
+
+Ako sa v skutočnosti volal valach, ktorého Ondrej stretol?
+
+**Správna odpoveď:** Mišo  
+**Uznať aj:** Mišíčko  
+**Vysvetlenie:** Valach Ondreja opraví: „Ale ja som Mišo, nie Ďuro.“  
+
+### Úloha 7 · `sjl-bacik-z-chocholova-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
+
+Čo chcel valach Ondrejovi predať? Odpovedz jedným slovom.
+
+**Správna odpoveď:** vlnu  
+**Uznať aj:** vlna  
+**Vysvetlenie:** „A neprídete po vlnu? Zas jej máme s pol centa.“  
+
+## Ukážka: Jej budúci (úryvok) · `jej-buduci`
+
+_Zdroj: Jozef Gregor Tajovský (rok úmrtia 1940), Jej budúci. Komická črta v jednom dejstve. Vydanie: Jej budúci. Komická črta v jednom dejstve. V Ružomberku: Tlačou kníhtlačiarne Karla Salvu, [1898], s. 3 – 6 (Digitálna knižnica SNK, uuid:0a99a544-4de6-4a70-a05a-9df5c71d415c). Upravené: mená postáv pred replikami veľkými písmenami (Váp. → VÁPENICKÝ), na isto → naisto, rychtár → richtár, isť → ísť, zpät → späť, poshováranie → pozhováranie, topanka → topánka, boly → boli, čiarka pred „abo“, opravené tlačové chyby (bcjím → bojím, chýbajúca zátvorka a bodka), pomlčky; vynechaná časť je označená […]._
+
+> (Osoby: Vápenický, 70-ročný učiteľ, vdovec. Ella, jeho 23-ročná dcéra. Julius Kopytko, švec. Števo, mendík u Vápenických. Dej odohráva sa za našich časov v dedine Vyhnalove.)
+>
+> Výstup 1.
+>
+> (Skromne zariadená izba k bývaniu. Vápenický sedí na pohovke s tabačnicou v ruke. Často smrká abo si nos mädlí. Ella šije u stolíka, na ňomž stojí lampa. Števo pri kachľoch drieme na starej pohovke.)
+>
+> VÁPENICKÝ: (vstáva) Elluška!
+>
+> ELLA: Čo? tata.
+>
+> VÁPENICKÝ: Mohla by si prejsť k tomu richtárovi, aby nám naisto toho dreva doviezol zajtra.
+>
+> ELLA: (k sebe) Aj akože. (Hlasno). Ja sa bojím.
+>
+> VÁPENICKÝ: (ako keby nebol rozumel, pristúpi bližšie). Jak?
+>
+> ELLA: Ja sa bojím, je tma.
+>
+> VÁPENICKÝ: A čoho? Nasolený brezovec!
+>
+> ELLA: Mátohy!
+>
+> VÁPENICKÝ: (hodí rukou a prejde izbu). Mátohy? Vari, že ťa Kopytko stretne? Nasolený brezovec! Abych teda Števu poslal, keď sa ty bojíš. (Števo zdvihne hlavu).
+>
+> ELLA: (viac pre seba.) Ja najradšej, keď sami pôjdete.
+>
+> VÁPENICKÝ: (pristúpi k nej). Čo šomreš? Nasolený –
+>
+> ELLA: (do reči). Že ak ten zle vykoná.
+>
+> VÁPENICKÝ: (rýchlo sa zvrtne, trhá rukami a strčí tabačnicu do vrecka). Už ako vidím, sám musím ísť.
+>
+> ELLA: To bude aj najmúdrejšie, keď sa sami dopravíte s richtárom.
+>
+> ŠTEVO: (ide k Vápenickému. Detským, tenkým hlasom). Veď ja pôjdem!
+>
+> VÁPENICKÝ: Eh, iba jiesť a spať! Idem sám. (Vezme palicu, červenú čapicu na hlavu a odíde. Števo vráti sa späť na pohovku a drieme ďalej.)
+>
+> ELLA: (po chvíli). To sa mi podarilo. – Ach, keby on zvedel teraz, že je otec preč. – Takú príležitosť sme už dávno nemali, ani nebudeme mať tak priam k pozhováraniu. Môj bombónik sladký! keby ti dal Pán Boh vnuknutie teraz do nášho (vstane a na kuse odtiahne záclonu) obloka prísť kuknúť. Čož toto (na Števu) by som ľahko odoslala voľakam. (Myslí.) Alebo – už viem! Azda len nepríde. (Odloží šitie a ide k Števovi). Števo, Števko!
+>
+> ŠTEVO: (sa prebudí.) Ruku bozkávam, čo rozkážete?
+>
+> ELLA: Chytro si vezmi čiapku a prebehni k pánu majstrovi, že mám topánku deravú, aby hneď a zaraz prišiel. Ale vieš pobehni!
+>
+> ŠTEVO: (vstane). Idem, ale či ma nebude mátať? Stará mati nám rozprávala –
+>
+> ELLA: (do reči). Nie, neboj sa, to len dievčatá máta.
+>
+> ŠTEVO: (pozerá na nohy). Nuž ale veď ráno boli ešte obe dobré.
+>
+> ELLA: Keď ti vravím, teda poslúchni.
+>
+> […]
+>
+> ŠTEVO: (veselšie). A čo mi dáte, keď som hneď tu?
+>
+> ELLA: Dám ti dva; ale sa musíš – jedna noha tu, druhá tam.
+>
+> ŠTEVO: (vezme čiapku s dôrazom). Teda dva krajciare! Ale že ma neoklamete, lebo ja sa potom nebudem ponáhľať. (Preč).
+>
+
+_* švec – obuvník; mendík – chlapec, ktorý slúžil u učiteľa a popritom sa učil_  
+_* abo – alebo; na ňomž – na ktorom; Jak? – Ako?; mátohy – strašidlá; mátať – strašiť_  
+_* Nasolený brezovec! – žartovné zahrešenie; abych – aby som; dopraviť sa s richtárom – dohodnúť sa s richtárom; jiesť – jesť_  
+_* zvedel – dozvedel sa; priam – práve; obloka – okna; na kuse – kúsok; voľakam – niekam_  
+_* zaraz – hneď; krajciar – drobná minca_  
+
+### Úloha 1 · `sjl-jej-buduci-1`
+
+uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: ľahká · stav: draft · ukážka: Jej budúci (úryvok)
+
+Do ktorého literárneho druhu patrí ukážka?
+
+A) dráma · B) epika · C) lyrika · D) vecný text
+
+**Správna odpoveď:** A) dráma  
+**Vysvetlenie:** Ukážka má zoznam osôb, repliky postáv a scénické poznámky v zátvorkách a je určená na hranie – je to dráma.  
+
+### Úloha 2 · `sjl-jej-buduci-2`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Jej budúci (úryvok)
+
+Prečo Ella nechce ísť k richtárovi sama?
+
+A) Chce, aby odišiel otec a ona mohla doma stretnúť Kopytka. · B) Naozaj sa bojí mátoh. · C) Nevie, kde richtár býva. · D) Musí dokončiť šitie.
+
+**Správna odpoveď:** A) Chce, aby odišiel otec a ona mohla doma stretnúť Kopytka.  
+**Vysvetlenie:** Keď otec odíde, Ella povie „To sa mi podarilo“ a hneď posiela Števa po pána majstra – obuvníka Kopytka. Strach z tmy bola len výhovorka.  
+
+### Úloha 3 · `sjl-jej-buduci-3`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Jej budúci (úryvok)
+
+Pod akou zámienkou posiela Ella Števa k pánu majstrovi?
+
+A) že má deravú topánku a majster má hneď prísť · B) že otec potrebuje nové čižmy · C) že treba doviezť drevo · D) že majster dostane krajciare
+
+**Správna odpoveď:** A) že má deravú topánku a majster má hneď prísť  
+**Vysvetlenie:** „Chytro si vezmi čiapku a prebehni k pánu majstrovi, že mám topánku deravú, aby hneď a zaraz prišiel.“  
+
+### Úloha 4 · `sjl-jej-buduci-4`
+
+uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: ľahká · stav: draft · ukážka: Jej budúci (úryvok)
+
+Čo znamená Ellina veta „jedna noha tu, druhá tam“?
+
+A) Musíš sa veľmi poponáhľať. · B) Musíš skákať po jednej nohe. · C) Môžeš ísť bosý. · D) Nesmieš si zablatiť topánky.
+
+**Správna odpoveď:** A) Musíš sa veľmi poponáhľať.  
+**Vysvetlenie:** „Jedna noha tu, druhá tam“ je ustálené spojenie, ktorým niekoho súrime, aby sa veľmi ponáhľal.  
+
+### Úloha 5 · `sjl-jej-buduci-5`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Jej budúci (úryvok)
+
+Čo prezrádza Števova poznámka „Nuž ale veď ráno boli ešte obe dobré.“?
+
+A) Števo si všimol, že Ellina topánka je v poriadku a zámienka je vymyslená. · B) Števo má sám deravé topánky. · C) Števo sa bojí tmy. · D) Števo chce za cestu dostať nové topánky.
+
+**Správna odpoveď:** A) Števo si všimol, že Ellina topánka je v poriadku a zámienka je vymyslená.  
+**Vysvetlenie:** Števo sa pozerá Elle na nohy a vidí, že topánky sú celé. Komicky tým prezradí, že Ella si deravú topánku vymyslela.  
+
+### Úloha 6 · `sjl-jej-buduci-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Jej budúci (úryvok)
+
+Koľko krajciarov sľúbi Ella Števovi? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 2  
+**Vysvetlenie:** „Dám ti dva…“ – Števo to zopakuje: „Teda dva krajciare!“  
+
+### Úloha 7 · `sjl-jej-buduci-7`
+
+otvorená · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Jej budúci (úryvok)
+
+Vypíš priezvisko postavy, ktorá je Ellin otec.
+
+**Správna odpoveď:** Vápenický  
+**Vysvetlenie:** V zozname osôb: „Vápenický, 70-ročný učiteľ, vdovec. Ella, jeho 23-ročná dcéra.“  
+
 ## Voľné úlohy
 
 ### `sjl-v-vybrane-1`
