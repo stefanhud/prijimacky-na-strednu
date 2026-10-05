@@ -15,6 +15,7 @@ import { radius, roundedFont, space, useColors, useSubjectPalette, TAB_BAR_TOP }
 
 /** NIVaM's Testovanie 9 page; past tests are listed under each school year. */
 const NUCEM_T9_URL = 'https://www2.nucem.sk/sk/merania/narodne-merania/testovanie-9';
+const PRIVACY_URL = 'https://prijimacky.stevoserver.work/ochrana-sukromia/';
 
 function openLink(url: string) {
   // In-app Safari view on the phone, a new tab on web.
@@ -99,8 +100,9 @@ export default function About() {
           školu. Nie je spojená s Národným inštitútom vzdelávania a mládeže (NIVaM) ani s ním nespolupracuje.
         </Txt>
         <Txt>
-          Všetky úlohy a texty v aplikácii sú pôvodné. Nie sú to úlohy z testov NIVaM ani ich upravené verzie – iba
-          napodobňujú formát testu a témy, ktoré sa v ňom objavujú.
+          Všetky úlohy a vlastné texty v aplikácii sú pôvodné. Nie sú to úlohy z testov NIVaM ani ich upravené verzie – iba
+          napodobňujú formát testu a témy, ktoré sa v ňom objavujú. Ukážky z diel klasikov (napríklad Dobšinského či
+          Kukučína) pochádzajú zo starých vydaní, ktoré sú voľným dielom.
         </Txt>
       </Card>
 
@@ -128,6 +130,7 @@ export default function About() {
           Aplikácia nemá účty ani server. Tvoj pokrok sa ukladá iba v tomto telefóne a nikam sa neposiela. Zmazať ho môžeš v
           časti Pokrok.
         </Txt>
+        <Button title="Zásady ochrany súkromia" kind="secondary" onPress={() => openLink(PRIVACY_URL)} />
       </Card>
 
       <SectionTitle>Testovacia verzia</SectionTitle>

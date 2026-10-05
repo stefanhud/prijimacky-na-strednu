@@ -37,7 +37,10 @@ Everything below is prepared; it can start as soon as Apple confirms the Apple D
 
 ## Texts for App Store Connect
 
-**App name:** Prijímačky na strednú (if the name is taken on the App Store: „Prijímačky na strednú – T9“)
+**App name:** Prijímačky na strednú (if the name is taken: „Prijímačky na strednú – T9“) · **Subtitle:** Príprava na Testovanie 9
+**Keywords:** testovanie 9,t9,prijímačky,monitor,matematika,slovenčina,sjl,stredná škola,príprava,test
+
+Use „Testovanie 9“ only descriptively (subtitle, keywords, description) – never as the app name: it is the official name of NIVaM's test and the app must not look official.
 **Primary language:** Slovak · **Category:** Education · **Price:** free
 
 **Beta App Description (Popis):**
@@ -63,7 +66,7 @@ Answer **Data Not Collected**: the app has no account, no analytics, no ads and 
 
 ## Privacy policy (needed for the App Store, recommended for TestFlight)
 
-Needs a public URL – for example a public page on GitHub Pages (from a small separate public repository), Notion or Google Sites. Text:
+**URL:** https://prijimacky.stevoserver.work/ochrana-sukromia/ – the website in `website/`, hosted on the Unraid server (see `website/README.md`). The app links to it in „O aplikácii“. Text on the page (same content):
 
 > **Ochrana súkromia – Prijímačky na strednú**
 >
