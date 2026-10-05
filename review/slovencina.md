@@ -2838,6 +2838,315 @@ otvorená · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnos
 **Uznať aj:** výlet, idú na výlet, idú na celodenný výlet  
 **Vysvetlenie:** Nad tabuľkou je uvedené: „V sobotu je celodenný výlet, v nedeľu odchod domov.“  
 
+## Ukážka: Soľ nad zlato (úryvok) · `sol-nad-zlato`
+
+_Zdroj: Pavol Dobšinský (rok úmrtia 1885), Soľ nad zlato (Prostonárodné slovenské povesti). Vydanie: Prostonárodné slovenské povesti. Usporiadal Pavol Dobšinský. Tretie vydanie, zošit 3. Turčiansky Sv. Martin: Kníhtlačiarsky účastinársky spolok, 1910, s. 22 – 24 (Digitálna knižnica SNK, uuid:8070d718-269d-42dd-b43e-cffea461494d). Upravené: boly → boli, slably → slabli, rozkríkly → rozkríkli, sobrala → zobrala, s očú → z očú, čiarky pred „a“ a „ako“, pomlčky._
+
+> Jeden kráľ mal tri dievky, ktoré si varoval ako oči v hlave. Keď mu už údy slabli a hlava sniežkom pripadala, často mu prichádzalo na um, ktorá by z jeho troch dievok po jeho smrti kráľovnou byť mala. Ťažko mu bolo voliť medzi nimi, lebo všetky boli driečne a všetky rovnako rád mal. Konečne mu prišlo na rozum, aby tú ustanovil za kráľovnú, ktorá by ho najradšej mala. Zavolal svoje dievky pred seba a takto im vravel: „Dievky moje, starý som, vidíte, a neznám, či dlho ešte budem s vami. Chcem tedy ustanoviť, ktorá z vás po mojej smrti bude kráľovnou. Skôr by som však rád vedieť, dievky moje, ako ma ktorá ľúbite. – Nuž, dcéra najstaršia, povedz ty najprv, ako ľúbiš svojho otca?“
+>
+> „Eh, otče môj, milší ste mi nad zlato!“ odpovedala najstaršia dcéra a otcovi pekne pobozkala ruku.
+>
+> „No, dobre; a ty, stredná, akože ty ľúbiš svojho otca?“
+>
+> „Jaj, otče môj drahý, ja vás ľúbim ako môj vienok zelený!“ riekla tá stredná a ovíjala sa otcovi okolo hrdla.
+>
+> „No, dobre; – a ty, dcérka najmladšia, akože ty mňa ľúbiš?“
+>
+> „Ja, tatuško, ľúbim si vás ako soľ!“ povedala Maruška a pozrela milo na otca.
+>
+> „Eh, ty naničhodnica, či ty otca len za toľko máš ako soľ?“ rozkríkli sa na ňu staršie sestry.
+>
+> „Veru ľúbim si ho tak ako tú soľ!“ prisvedčila Maruška ešte raz a ešte ľúbeznejšie pozrela na otca.
+>
+> Ale ani u otca nezdolala nič. Otec rozhneval sa náramne, že či dieťa len za toľko má mať vlastného otca ako tú márnu soľ, ktorú každý medzi prsty berie a rozsýpa. „Iď, iď mi z očú!“ okríkol sa na ňu, „keď si ma za viac nevážiš, len ako soľ! Až nastanú také časy, že bude soľ viacej platiť ako zlato, potom sa ohlás – budeš kráľovnou.“
+>
+> Maruška od ľútosti ani slova preriecť nemohla, keď otec jej lásku takto zaznával. Zvyklá bola otcovo slovo navlas poslúchnuť a vedela, že by sa neobstála pred sestrami viac v dome: nuž zobrala svoje hábky a pobrala sa preč. Dala sa cez hory a doly, až prišla ďaleko do tmavého lesa.
+>
+
+_* varovať – chrániť, strážiť; údy – ruky a nohy; driečne – pekné, urastené_  
+_* neznám – neviem; tedy – teda_  
+_* vienok – venček z kvetov, ktorý nosili slobodné dievčatá_  
+_* nezdolala nič – nič nedosiahla; iď – choď; zaznávať – nevážiť si, podceňovať_  
+_* neobstála by sa – nevydržala by; hábky – šaty a veci_  
+
+### Úloha 1 · `sjl-sol-nad-zlato-1`
+
+uzavretá · Literatúra – Literárne žánre · náročnosť: ľahká · stav: draft · ukážka: Soľ nad zlato (úryvok)
+
+Do ktorého literárneho žánru patrí ukážka?
+
+A) ľudová rozprávka · B) povesť · C) bájka · D) balada
+
+**Správna odpoveď:** A) ľudová rozprávka  
+**Vysvetlenie:** Vystupuje v nej kráľ a jeho tri dcéry, dej sa odohráva v neurčitom čase a mieste a najmladšia, skromná dcéra je postavená proti pyšným sestrám. Pavol Dobšinský takéto ľudové rozprávky zbieral a vydával.  
+**Typická chyba:** Povesť sa viaže na skutočné miesto alebo osobu, bájka má zvieratá s ľudskými vlastnosťami a ponaučenie, balada je báseň s tragickým koncom.
+
+### Úloha 2 · `sjl-sol-nad-zlato-2`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Soľ nad zlato (úryvok)
+
+Ktorý umelecký prostriedok je v spojení „ktoré si varoval ako oči v hlave“?
+
+A) prirovnanie · B) metafora · C) hyperbola · D) epiteton
+
+**Správna odpoveď:** A) prirovnanie  
+**Vysvetlenie:** Kráľ chránil dcéry tak ako vlastné oči – porovnanie so slovom „ako“ je prirovnanie.  
+
+### Úloha 3 · `sjl-sol-nad-zlato-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Soľ nad zlato (úryvok)
+
+Prečo sa otec na Marušku nahneval?
+
+A) Soľ považoval za bezcennú vec, a tak si myslel, že ho Maruška ľúbi málo. · B) Maruška mu odmietla pobozkať ruku. · C) Maruška chcela byť kráľovnou hneď. · D) Sestry mu povedali, že Maruška klame.
+
+**Správna odpoveď:** A) Soľ považoval za bezcennú vec, a tak si myslel, že ho Maruška ľúbi málo.  
+**Vysvetlenie:** Otec sa hnevá, že ho dcéra má „len za toľko… ako tú márnu soľ, ktorú každý medzi prsty berie a rozsýpa“. Nepochopil, že bez soli sa nedá žiť.  
+
+### Úloha 4 · `sjl-sol-nad-zlato-4`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Soľ nad zlato (úryvok)
+
+Ktorý znak ľudovej rozprávky sa v ukážke výrazne prejavuje?
+
+A) číslo tri – tri dcéry a tri odpovede · B) rozprávanie v prvej osobe · C) presný dátum a miesto deja · D) rýmované verše
+
+**Správna odpoveď:** A) číslo tri – tri dcéry a tri odpovede  
+**Vysvetlenie:** Kráľ má tri dcéry a postupne sa pýta všetkých troch. Opakovanie a číslo tri sú typické pre ľudové rozprávky.  
+
+### Úloha 5 · `sjl-sol-nad-zlato-5`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Soľ nad zlato (úryvok)
+
+Čo naznačuje otcova veta „Až nastanú také časy, že bude soľ viacej platiť ako zlato, potom sa ohlás“?
+
+A) Otec si myslí, že taký čas nikdy nenastane, a tak Marušku vyháňa navždy. · B) Otec vie, že soľ čoskoro zdražie. · C) Otec chce, aby Maruška zarobila veľa zlata. · D) Otec Maruške sľubuje, že sa môže o rok vrátiť.
+
+**Správna odpoveď:** A) Otec si myslí, že taký čas nikdy nenastane, a tak Marušku vyháňa navždy.  
+**Vysvetlenie:** Otec si nevie predstaviť, že by soľ mala väčšiu cenu ako zlato. Podmienku dáva preto, lebo verí, že sa nikdy nesplní. (Názov rozprávky však naznačuje, že sa splní.)  
+
+### Úloha 6 · `sjl-sol-nad-zlato-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Soľ nad zlato (úryvok)
+
+Ako sa volá najmladšia kráľova dcéra?
+
+**Správna odpoveď:** Maruška  
+**Vysvetlenie:** „Ja, tatuško, ľúbim si vás ako soľ!“ povedala Maruška…  
+
+### Úloha 7 · `sjl-sol-nad-zlato-7`
+
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft · ukážka: Soľ nad zlato (úryvok)
+
+Vypíš z ukážky citovo zafarbené slovo, ktorým Maruška oslovuje otca.
+
+**Správna odpoveď:** tatuško  
+**Vysvetlenie:** Maruška otca oslovuje láskavo: „Ja, tatuško…“ Staršie sestry hovoria „otče môj“.  
+
+## Ukážka: Dvaja bratia (úryvok) · `dvaja-bratia`
+
+_Zdroj: Ľudmila Podjavorinská (rok úmrtia 1951), Dvaja bratia. Vydanie: Dvaja bratia. Nešťastie – pôvodcom šťastia. Dve rozprávky. Turčiansky Sv. Martin: J. Gašparík, 1909, s. 3 – 5 (Digitálna knižnica SNK, uuid:2cde5ccf-05f0-405b-b85a-46033801bd4e). Upravené: zostaly → zostali, zvalily → zvalili, míňaly → míňali, súsedného → susedného, čiarka pred „a“, pomlčky; vynechaná časť je označená […]._
+
+> Do závodského mlyna zavítala smrť dva razy jedno za druhým. Sotva uplynul mesiac, čo starý mlynár Krúžok odobral sa na večnosť, už zase rozstonala sa vdova Krúžková a po krátkej chorobe i ona odobrala sa za ním. V dobrom chýre stojací mlyn a pekné poľnosti zostali dvom synom, ktorí boli v tom veku, kde vyživí sa človek i sám, keď len je zdravý a má chuť k práci. Starší, Miško, mal už osemadvadsať rokov, Jurko, len čo bol vyzliekol vojenský kabát. Všetky starosti hospodárske zvalili sa teraz na mladých mlynárov.
+>
+> […]
+>
+> Jurko častejšie zašiel si medzi mládež, rád si zatancoval, zažartoval, ale predsa tak veľmi nepáčilo sa mu žiadne dievča v dedine, že by pomýšľal na ženbu.
+>
+> Miško zase nechodil nikde, ani nestaval sa do radu mládencov, súc o veľa rozvažitejší. Jeho najmilšou zábavou bolo čítanie poučných kníh a časopisov.
+>
+> Ešte i za života rodičov, v deň nedeľný, vyšiel si do sádku s knihou v ruke a zasadol si na breh potoka, ktorý tadiaľto preletujúc padal na mlynské koleso. Miško vždy vravieval, že je tam najtichšie a že tam môže pokojne zahrúžiť sa do čítania; ale často stalo sa, že kniha spočívala neroztvorená v tráve, a on, o nízky plôtok opretý, upreno zieral do susedného sádku, prináležajúceho vdove po kováčovi Svoreňovi a jej dcére Betke. Betka – obyčajne v nedeľu – zašla si do sádku s vyšívaním alebo tiež s knihou v ruke, a kto by im mal za zlé, že náhodou oba na čítanie zabudli?
+>
+> Dakedy prišla i matka Betkina a za milého rozhovoru míňali sa sviatočné hodiny, ani sami nevedeli, ako.
+>
+> Betka bola driečna, vysoká, štíhla, mala jemnú, trochu bľadučkú tvár a jasné modré oči, v ktorých Miškovi žiarilo toľko úprimnej vrelosti a nežného citu, že bolo mu až akosi divno z toho…
+>
+
+_* poľnosti – polia; vyzliekol vojenský kabát – vrátil sa z vojenskej služby_  
+_* súc rozvažitejší – keďže bol rozvážnejší, rozumnejší_  
+_* sádok – malý sad, záhrada s ovocnými stromami; zahrúžiť sa – zahĺbiť sa_  
+_* upreno zieral – uprene hľadel; prináležajúci – patriaci; driečna – pekná, urastená_  
+
+### Úloha 1 · `sjl-dvaja-bratia-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Dvaja bratia (úryvok)
+
+Prečo pripadli mlyn a polia dvom bratom?
+
+A) Ich rodičia krátko po sebe zomreli. · B) Otec im ich daroval na svadbu. · C) Kúpili ich za peniaze z vojenskej služby. · D) Vyhrali ich v súdnom spore.
+
+**Správna odpoveď:** A) Ich rodičia krátko po sebe zomreli.  
+**Vysvetlenie:** Starý mlynár zomrel a o mesiac po ňom aj jeho žena. Mlyn a polia „zostali dvom synom“.  
+
+### Úloha 2 · `sjl-dvaja-bratia-2`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Dvaja bratia (úryvok)
+
+Čím sa líšia bratia Jurko a Miško?
+
+A) Jurko rád chodí medzi mládež, Miško je rozvážnejší a rád číta. · B) Miško rád tancuje, Jurko radšej číta. · C) Jurko je starší a už sa oženil. · D) Miško nechce pracovať v mlyne.
+
+**Správna odpoveď:** A) Jurko rád chodí medzi mládež, Miško je rozvážnejší a rád číta.  
+**Vysvetlenie:** Jurko si rád „zatancoval, zažartoval“, Miško „nechodil nikde“ a jeho najmilšou zábavou bolo čítanie poučných kníh.  
+
+### Úloha 3 · `sjl-dvaja-bratia-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Dvaja bratia (úryvok)
+
+Prečo kniha často ležala v tráve neroztvorená?
+
+A) Miško sa namiesto čítania díval na Betku v susednom sádku. · B) Miško nevedel dobre čítať. · C) Kniha bola nudná. · D) Pri potoku bol hluk z mlynského kolesa.
+
+**Správna odpoveď:** A) Miško sa namiesto čítania díval na Betku v susednom sádku.  
+**Vysvetlenie:** Miško „upreno zieral do susedného sádku“, kde sedávala Betka. Rozprávač tým naznačuje, že sa mu Betka páči.  
+
+### Úloha 4 · `sjl-dvaja-bratia-4`
+
+uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: ľahká · stav: draft · ukážka: Dvaja bratia (úryvok)
+
+Čo znamená spojenie „odobral sa na večnosť“?
+
+A) zomrel · B) odišiel na dlhú cestu · C) odsťahoval sa navždy · D) išiel sa pomodliť do kostola
+
+**Správna odpoveď:** A) zomrel  
+**Vysvetlenie:** „Odobrať sa na večnosť“ je jemnejší, slávnostný spôsob, ako povedať, že niekto zomrel.  
+
+### Úloha 5 · `sjl-dvaja-bratia-5`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Dvaja bratia (úryvok)
+
+Akú úlohu má otázka „kto by im mal za zlé, že náhodou oba na čítanie zabudli?“
+
+A) Je to rečnícka otázka – rozprávač s humorom naznačuje, že Miško a Betka sa majú radi. · B) Rozprávač sa pýta čitateľa, kto im zakázal čítať. · C) Betka sa pýta Miška, prečo nečíta. · D) Je to otázka, na ktorú odpovie nasledujúca veta.
+
+**Správna odpoveď:** A) Je to rečnícka otázka – rozprávač s humorom naznačuje, že Miško a Betka sa majú radi.  
+**Vysvetlenie:** Na otázku sa nečaká odpoveď – je rečnícka (básnická). Slovo „náhodou“ je žartovné: Miško a Betka na knihy nezabudli náhodou, ale preto, lebo sa im páčilo byť spolu.  
+
+### Úloha 6 · `sjl-dvaja-bratia-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Dvaja bratia (úryvok)
+
+Koľko rokov mal starší brat Miško? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 28  
+**Vysvetlenie:** „Starší, Miško, mal už osemadvadsať rokov…“ Osemadvadsať je dvadsaťosem.  
+
+### Úloha 7 · `sjl-dvaja-bratia-7`
+
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft · ukážka: Dvaja bratia (úryvok)
+
+Vypíš z posledného odseku zdrobneninu, ktorou rozprávač opisuje Betkinu tvár.
+
+**Správna odpoveď:** bľadučkú  
+**Uznať aj:** bľadučká, bledučkú, bledučká  
+**Vysvetlenie:** Betka mala „jemnú, trochu bľadučkú tvár“. Bľadučký (bledučký) je zdrobnenina od bledý – citovo zafarbené slovo.  
+
+## Ukážka: Smrť Jánošíkova (úryvok z úvodu) · `smrt-janosikova`
+
+_Zdroj: Ján Botto (rok úmrtia 1881), Smrť Jánošíkova. Vydanie: Smrť Jánošíkova, Margita a Besná. Vybrané slovenské spisy I. Zvolen: Kníhtlačiareň Eduarda Bertana, 1908, s. 7 – 8 (Digitálna knižnica SNK, uuid:054718d9-7a64-4211-b8fe-bad26430aa1c). Upravené: jich → ich, pomlčky; doplnené úvodzovky na začiatku úryvku. Interpunkcia veršov je pôvodná. Úvodnú vetu v zátvorke sme pripísali my._
+
+> (Úryvok z úvodu básne. Básnik oslovuje svoje city ako svoje deti. Tie mu odpovedajú, že pôjdu do slovenských hôr za zbojníkmi, a opisujú ich.)
+>
+> „Neboj sa, mamko! dobrí to ľudia,  
+> bárs sa ich ten svet aj bojí;  
+> keď aj v zápale časom poblúdia,  
+> krajšie to, než hniť v pokoji.
+>
+> Nesúď ich! Čistá duša ich mladá –  
+> bárs aj zbroj krvou zfŕkaná.  
+> Mladosť každého objíme rada,  
+> kremä hada a tyrana.
+>
+> Nehaň ich! To nie rytieri draví  
+> krajov, kde slnko zachodí;  
+> to nie východu vzteklé ohavy:  
+> to voľné deti prírody.
+>
+> Hrdí, jak ten ich Kriváň vysoký;  
+> veselí, jak jarnie pole;  
+> smelí, jak tie ich hôrne potoky –  
+> a jak vetor svojej vôle.“
+>
+
+_* bárs – hoci; v zápale – v nadšení; zbroj – zbraň; zfŕkaná – postriekaná_  
+_* kremä – okrem; nehaň – nehovor o nich zle; vzteklé ohavy – zúrivé obludy_  
+_* jak – ako; jarnie – jarné; hôrne – horské; vetor – vietor_  
+_* Kriváň – vrch vo Vysokých Tatrách, symbol Slovenska_  
+
+### Úloha 1 · `sjl-smrt-janosikova-1`
+
+uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
+
+Aký rým je v strofách úryvku?
+
+A) striedavý (ABAB) · B) združený (AABB) · C) obkročný (ABBA) · D) prerývaný (ABCB)
+
+**Správna odpoveď:** A) striedavý (ABAB)  
+**Vysvetlenie:** Rýmuje sa prvý verš s tretím a druhý so štvrtým, napríklad ľudia – poblúdia, bojí – pokoji. Je to striedavý rým.  
+
+### Úloha 2 · `sjl-smrt-janosikova-2`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
+
+Ktorý umelecký prostriedok je vo verši „Hrdí, jak ten ich Kriváň vysoký“?
+
+A) prirovnanie · B) metafora · C) hyperbola · D) zvukomaľba
+
+**Správna odpoveď:** A) prirovnanie  
+**Vysvetlenie:** Zbojníci sa porovnávajú s Kriváňom pomocou slova „jak“ (ako) – je to prirovnanie.  
+
+### Úloha 3 · `sjl-smrt-janosikova-3`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
+
+Ako sa nazýva umelecký prostriedok v spojení „voľné deti prírody“, ktorým básnik pomenúva zbojníkov?
+
+A) metafora · B) prirovnanie · C) epifora · D) zvukomaľba
+
+**Správna odpoveď:** A) metafora  
+**Vysvetlenie:** Zbojníci nie sú naozaj deti prírody – básnik prenáša pomenovanie na základe podobnosti, bez slova „ako“. Je to metafora.  
+**Typická chyba:** Prirovnanie by malo slovo „ako“ (jak): „sú ako deti prírody“.
+
+### Úloha 4 · `sjl-smrt-janosikova-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
+
+Ako sa v úryvku hovorí o zbojníkoch?
+
+A) s obdivom – sú hrdí, veselí, smelí a slobodní · B) s odporom – sú to krutí lupiči · C) so strachom – treba sa im vyhýbať · D) s posmechom – sú smiešni a hlúpi
+
+**Správna odpoveď:** A) s obdivom – sú hrdí, veselí, smelí a slobodní  
+**Vysvetlenie:** Zbojníci majú „čistú dušu“, sú „voľné deti prírody“, hrdí, veselí a smelí. Hoci sa ich svet bojí, úryvok o nich hovorí s obdivom.  
+
+### Úloha 5 · `sjl-smrt-janosikova-5`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
+
+S čím úryvok porovnáva smelosť zbojníkov?
+
+A) s horskými potokmi · B) s Kriváňom · C) s jarným poľom · D) s vetrom
+
+**Správna odpoveď:** A) s horskými potokmi  
+**Vysvetlenie:** „smelí, jak tie ich hôrne potoky“ – hôrne znamená horské. S Kriváňom sa porovnáva ich hrdosť, s poľom veselosť a s vetrom ich voľnosť.  
+
+### Úloha 6 · `sjl-smrt-janosikova-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
+
+Ktorý vrch spomína posledná strofa? Napíš jeho názov.
+
+**Správna odpoveď:** Kriváň  
+**Vysvetlenie:** „Hrdí, jak ten ich Kriváň vysoký“ – Kriváň je vrch vo Vysokých Tatrách.  
+
+### Úloha 7 · `sjl-smrt-janosikova-7`
+
+otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
+
+Ktoré slovo z prvej strofy úryvku sa rýmuje so slovom „ľudia“? Vypíš ho.
+
+**Správna odpoveď:** poblúdia  
+**Vysvetlenie:** Prvý verš končí slovom „ľudia“, tretí slovom „poblúdia“ – tieto slová sa rýmujú.  
+
 ## Voľné úlohy
 
 ### `sjl-v-vybrane-1`

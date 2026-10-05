@@ -102,7 +102,7 @@ function sjlMarkdown(): string {
     const source =
       text.source.kind === 'own'
         ? 'vlastný text'
-        : `${text.source.author} (zomrel ${text.source.yearOfDeath}), ${text.source.work}, ${text.source.edition}`;
+        : `${text.source.author} (rok úmrtia ${text.source.yearOfDeath}), ${text.source.work}. Vydanie: ${text.source.edition}`;
     out.push(`## Ukážka: ${text.title} · \`${text.id}\``, '', `_Zdroj: ${source}_`, '');
     if (text.factSources) out.push(`_Fakty overené v zdrojoch: ${text.factSources.join(', ')}_`, '');
     // Hard line breaks keep the verses of a poem on separate lines.

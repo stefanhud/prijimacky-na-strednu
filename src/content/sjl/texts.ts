@@ -1,5 +1,6 @@
 import type { ReadingText } from '../types';
 import { TEXTS_2 } from './texts-2';
+import { PUBLIC_DOMAIN_TEXTS } from './texts-pd';
 
 /**
  * Reading texts. Only own texts or public-domain Slovak originals (author died 1955 or earlier).
@@ -254,4 +255,5 @@ export const READING_TEXTS: ReadingText[] = [
     taskIds: ['sjl-palacinky-1', 'sjl-palacinky-2', 'sjl-palacinky-3', 'sjl-palacinky-4', 'sjl-palacinky-5', 'sjl-palacinky-6', 'sjl-palacinky-7'],
   },
   ...TEXTS_2,
+  ...PUBLIC_DOMAIN_TEXTS,
 ];
