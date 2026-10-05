@@ -2370,3 +2370,408 @@ A) kosoštvorec, ktorý nie je štvorcom · B) rovnostranný trojuholník · C) 
 **Správna odpoveď:** A) kosoštvorec, ktorý nie je štvorcom  
 **Vysvetlenie:** Útvar „kosoštvorec, ktorý nie je štvorcom“ sa po otočení o 180° okolo stredu kryje sám so sebou. Stredovo súmerné sú štvorec, obdĺžnik, kosoštvorec, rovnobežník a pravidelný šesťuholník; trojuholník ani lichobežník nie.  
 **Typická chyba:** Rovnobežník nemá os súmernosti, ale stredovo súmerný je – stredom je priesečník uhlopriečok.
+
+### Časť, základ, počet percent, úrok · `percenta-zaklad`
+
+- **Parametre:** časť: 200–900 žiakov (po 20), 5–40 % (po 5); počet percent: 40–500 lístkov, 2–75 %; základ: cena 100–600 € (po 10), 10–80 % (po 5); úrok: vklad 1 000–20 000 € (po 500), sadzba 1–4 % (po 0,5)
+- **Obmedzenia:** všetky výsledky sú celé čísla, len úrok môže mať centy; počty v textoch sú aspoň 5
+- **Nesprávne možnosti z typických chýb:** časť: doplnok do 100 %, posun desatinnej čiarky, delenie namiesto násobenia; počet percent: obrátený pomer, doplnok; základ: násobenie namiesto delenia, zvyšok do ceny; úrok: vklad aj s úrokom, posun čiarky
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Do školy chodí {total} žiakov. {p} z nich prichádza do školy na bicykli. Koľko žiakov prichádza do školy na bicykli?
+2. V tombole bolo {total} lístkov a {part} z nich vyhrávalo. Koľko percent lístkov vyhrávalo?
+3. Ema si už našetrila {part}, čo je {p} ceny bicykla, ktorý si chce kúpiť. Koľko eur stojí bicykel?
+4. Pán Kováč uložil do banky {deposit} s ročnou úrokovou sadzbou {p}. Koľko eur úroku mu banka pripíše po jednom roku? Daň z úroku neber do úvahy.
+
+**Príklady úloh:**
+
+#### `percenta-zaklad:open:101`
+
+otvorená · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ľahká · stav: draft
+
+Do školy chodí 740 žiakov. 25 % z nich prichádza do školy na bicykli. Koľko žiakov prichádza do školy na bicykli?
+
+**Správna odpoveď:** 185  
+**Vysvetlenie:** 25 % z 740 je 740 · 0,25 = 185.  
+**Typická chyba:** Pozor na to, na čo sa pýta otázka: 555 je počet žiakov, ktorí na bicykli nechodia (zvyšných 75 %).
+
+#### `percenta-zaklad:open:202`
+
+otvorená · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ľahká · stav: draft
+
+Do školy chodí 880 žiakov. 10 % z nich prichádza do školy na bicykli. Koľko žiakov prichádza do školy na bicykli?
+
+**Správna odpoveď:** 88  
+**Vysvetlenie:** 10 % z 880 je 880 · 0,1 = 88.  
+**Typická chyba:** Pozor na to, na čo sa pýta otázka: 792 je počet žiakov, ktorí na bicykli nechodia (zvyšných 90 %).
+
+#### `percenta-zaklad:open:303`
+
+otvorená · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: stredná · stav: draft
+
+Pán Kováč uložil do banky 16 500 € s ročnou úrokovou sadzbou 2 %. Koľko eur úroku mu banka pripíše po jednom roku? Daň z úroku neber do úvahy.
+
+**Správna odpoveď:** 330,00 €  
+**Vysvetlenie:** Úrok za jeden rok je 2 % z vkladu: 16 500 · 0,02 = 330,00 €.  
+**Typická chyba:** Otázka sa pýta len na úrok. 16 830,00 € je suma na účte aj s vkladom.
+
+#### `percenta-zaklad:mc:404`
+
+uzavretá · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: stredná · stav: draft
+
+V tombole bolo 200 lístkov a 42 z nich vyhrávalo. Koľko percent lístkov vyhrávalo?
+
+A) 21 % · B) 79 % · C) 42 % · D) 210 %
+
+**Správna odpoveď:** A) 21 %  
+**Vysvetlenie:** Počet percent = časť : celok · 100 = 42 : 200 · 100 = 21 %.  
+**Typická chyba:** Počet vyhrávajúcich lístkov (42) nie je počet percent – treba ho porovnať s celkovým počtom lístkov.
+
+#### `percenta-zaklad:mc:505`
+
+uzavretá · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ľahká · stav: draft
+
+Do školy chodí 820 žiakov. 25 % z nich prichádza do školy na bicykli. Koľko žiakov prichádza do školy na bicykli?
+
+A) 205 · B) 615 · C) 2 050 · D) 20,5
+
+**Správna odpoveď:** A) 205  
+**Vysvetlenie:** 25 % z 820 je 820 · 0,25 = 205.  
+**Typická chyba:** Pozor na to, na čo sa pýta otázka: 615 je počet žiakov, ktorí na bicykli nechodia (zvyšných 75 %).
+
+#### `percenta-zaklad:mc:606`
+
+uzavretá · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: stredná · stav: draft
+
+Pán Kováč uložil do banky 12 000 € s ročnou úrokovou sadzbou 4 %. Koľko eur úroku mu banka pripíše po jednom roku? Daň z úroku neber do úvahy.
+
+A) 480,00 € · B) 12 480,00 € · C) 4 800,00 € · D) 48 000,00 €
+
+**Správna odpoveď:** A) 480,00 €  
+**Vysvetlenie:** Úrok za jeden rok je 4 % z vkladu: 12 000 · 0,04 = 480,00 €.  
+**Typická chyba:** Otázka sa pýta len na úrok. 12 480,00 € je suma na účte aj s vkladom.
+
+### Najväčší spoločný deliteľ v praxi · `nsd`
+
+- **Parametre:** kytice a balíčky: NSD 3–12, počty 10–120; dlaždice: NSD 20–60 cm (po 5), rozmery do 600 cm; stuhy: NSD 6–30 cm, dĺžky do 300 cm
+- **Obmedzenia:** obe čísla sú násobky NSD s nesúdeliteľnými podielmi 2–9 (rôznymi); počty sú aspoň 5
+- **Nesprávne možnosti z typických chýb:** najmenší spoločný násobok namiesto deliteľa; menší spoločný deliteľ; rozdiel čísel; pri balíčkoch počet balíčkov namiesto počtu jabĺk
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Kvetinárka má {a} ruží a {b} tulipánov. Chce z nich uviazať čo najviac rovnakých kytíc tak, aby jej žiadny kvet nezostal. Koľko kytíc uviaže?
+2. Podlaha chodby má tvar obdĺžnika s rozmermi {a} a {b}. Chceme ju vydláždiť čo najväčšími štvorcovými dlaždicami rovnakej veľkosti bez rezania. Aká dlhá je strana jednej dlaždice v centimetroch?
+3. Dve stuhy sú dlhé {a} a {b}. Chceme ich rozstrihať na rovnako dlhé kúsky čo najväčšej dĺžky tak, aby nič nezostalo. Aký dlhý bude jeden kúsok v centimetroch?
+4. Na školský výlet kúpili {a} jabĺk a {b} hrušiek. Rozdelia ich do čo najväčšieho počtu rovnakých balíčkov tak, aby nič nezostalo. Koľko jabĺk bude v jednom balíčku?
+
+**Príklady úloh:**
+
+#### `nsd:open:101`
+
+otvorená · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: stredná · stav: draft
+
+Kvetinárka má 60 ruží a 70 tulipánov. Chce z nich uviazať čo najviac rovnakých kytíc tak, aby jej žiadny kvet nezostal. Koľko kytíc uviaže?
+
+**Správna odpoveď:** 10  
+**Vysvetlenie:** Hľadáme najväčšie číslo, ktorým sa dá vydeliť 60 aj 70: 60 = 10 · 6, 70 = 10 · 7, teda NSD(60, 70) = 10.  
+**Typická chyba:** 420 je najmenší spoločný násobok – ten sa hodí, keď hľadáme, kedy sa niečo opäť stretne. Tu delíme na rovnaké časti, preto treba spoločný deliteľ.
+
+#### `nsd:open:202`
+
+otvorená · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: stredná · stav: draft
+
+Kvetinárka má 36 ruží a 60 tulipánov. Chce z nich uviazať čo najviac rovnakých kytíc tak, aby jej žiadny kvet nezostal. Koľko kytíc uviaže?
+
+**Správna odpoveď:** 12  
+**Vysvetlenie:** Hľadáme najväčšie číslo, ktorým sa dá vydeliť 36 aj 60: 36 = 12 · 3, 60 = 12 · 5, teda NSD(36, 60) = 12.  
+**Typická chyba:** 180 je najmenší spoločný násobok – ten sa hodí, keď hľadáme, kedy sa niečo opäť stretne. Tu delíme na rovnaké časti, preto treba spoločný deliteľ.
+
+#### `nsd:open:303`
+
+otvorená · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: ťažká · stav: draft
+
+Na školský výlet kúpili 42 jabĺk a 24 hrušiek. Rozdelia ich do čo najväčšieho počtu rovnakých balíčkov tak, aby nič nezostalo. Koľko jabĺk bude v jednom balíčku?
+
+**Správna odpoveď:** 7  
+**Vysvetlenie:** Najväčší počet balíčkov je NSD(42, 24) = 6. Počet jabĺk v jednom balíčku: 42 : 6 = 7 (počet hrušiek: 24 : 6 = 4).  
+**Typická chyba:** NSD(42, 24) = 6 je počet balíčkov. Otázka sa pýta, koľko jabĺk bude v jednom balíčku: 42 : 6.
+
+#### `nsd:mc:404`
+
+uzavretá · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: stredná · stav: draft
+
+Podlaha chodby má tvar obdĺžnika s rozmermi 240 cm a 280 cm. Chceme ju vydláždiť čo najväčšími štvorcovými dlaždicami rovnakej veľkosti bez rezania. Aká dlhá je strana jednej dlaždice v centimetroch?
+
+A) 40 cm · B) 1 680 cm · C) 20 cm · D) 240 cm
+
+**Správna odpoveď:** A) 40 cm  
+**Vysvetlenie:** Hľadáme najväčšie číslo, ktorým sa dá vydeliť 240 aj 280: 240 = 40 · 6, 280 = 40 · 7, teda NSD(240, 280) = 40.  
+**Typická chyba:** 1 680 je najmenší spoločný násobok – ten sa hodí, keď hľadáme, kedy sa niečo opäť stretne. Tu delíme na rovnaké časti, preto treba spoločný deliteľ.
+
+#### `nsd:mc:505`
+
+uzavretá · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: stredná · stav: draft
+
+Kvetinárka má 30 ruží a 42 tulipánov. Chce z nich uviazať čo najviac rovnakých kytíc tak, aby jej žiadny kvet nezostal. Koľko kytíc uviaže?
+
+A) 6 · B) 210 · C) 3 · D) 12
+
+**Správna odpoveď:** A) 6  
+**Vysvetlenie:** Hľadáme najväčšie číslo, ktorým sa dá vydeliť 30 aj 42: 30 = 6 · 5, 42 = 6 · 7, teda NSD(30, 42) = 6.  
+**Typická chyba:** 210 je najmenší spoločný násobok – ten sa hodí, keď hľadáme, kedy sa niečo opäť stretne. Tu delíme na rovnaké časti, preto treba spoločný deliteľ.
+
+#### `nsd:mc:606`
+
+uzavretá · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: ťažká · stav: draft
+
+Na školský výlet kúpili 72 jabĺk a 16 hrušiek. Rozdelia ich do čo najväčšieho počtu rovnakých balíčkov tak, aby nič nezostalo. Koľko jabĺk bude v jednom balíčku?
+
+A) 9 · B) 8 · C) 2 · D) 18
+
+**Správna odpoveď:** A) 9  
+**Vysvetlenie:** Najväčší počet balíčkov je NSD(72, 16) = 8. Počet jabĺk v jednom balíčku: 72 : 8 = 9 (počet hrušiek: 16 : 8 = 2).  
+**Typická chyba:** NSD(72, 16) = 8 je počet balíčkov. Otázka sa pýta, koľko jabĺk bude v jednom balíčku: 72 : 8.
+
+### Počítanie s desatinnými číslami · `desatinne-operacie`
+
+- **Parametre:** nákup: 5–10 rožkov po 0,09–0,25 €, mlieko 0,79–1,49 €, bankovka 5 € alebo 10 €; skok: 3,05–4,95 m a o 0,05–1,20 m menej; syr/látka: 6–24 € za kg alebo meter (po 0,20 €), množstvo 0,15–2,4 (po 0,05)
+- **Obmedzenia:** všetky ceny vychádzajú presne na centy; pri skoku má jeden výkon jedno a druhý dve desatinné miesta
+- **Nesprávne možnosti z typických chýb:** nákup: zabudnuté násobenie počtom rožkov, cena nákupu namiesto výdavku; skok: čísla zarovnané sprava (4,35 − 3,8 ako 435 − 38), súčet; cena: posun desatinnej čiarky, delenie namiesto násobenia
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Mama kúpila {n} rožkov po {p1} a mlieko za {p2}. Zaplatila bankovkou v hodnote {paid}. Koľko eur jej vydali?
+2. Pri skoku do diaľky skočila Sára {a} a Lea {b}. O koľko metrov skočila Sára ďalej ako Lea?
+3. Kilogram syra stojí {pkg}. Koľko eur zaplatíš za {m} syra?
+4. Meter látky stojí {pkg}. Koľko eur stojí kus látky dlhý {m}?
+
+**Príklady úloh:**
+
+#### `desatinne-operacie:open:101`
+
+otvorená · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: stredná · stav: draft
+
+Mama kúpila 9 rožkov po 0,18 € a mlieko za 1,29 €. Zaplatila bankovkou v hodnote 5 €. Koľko eur jej vydali?
+
+**Správna odpoveď:** 2,09 €  
+**Vysvetlenie:** Rožky: 9 · 0,18 € = 1,62 €. Spolu s mliekom: 1,62 € + 1,29 € = 2,91 €. Vydajú: 5,00 − 2,91 = 2,09 €.  
+**Typická chyba:** Cena jedného rožka sa musí vynásobiť počtom rožkov. Výpočet 5 − 0,18 − 1,29 počíta len s jedným rožkom.
+
+#### `desatinne-operacie:open:202`
+
+otvorená · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: stredná · stav: draft
+
+Mama kúpila 10 rožkov po 0,12 € a mlieko za 1,09 €. Zaplatila bankovkou v hodnote 5 €. Koľko eur jej vydali?
+
+**Správna odpoveď:** 2,71 €  
+**Vysvetlenie:** Rožky: 10 · 0,12 € = 1,20 €. Spolu s mliekom: 1,20 € + 1,09 € = 2,29 €. Vydajú: 5,00 − 2,29 = 2,71 €.  
+**Typická chyba:** Cena jedného rožka sa musí vynásobiť počtom rožkov. Výpočet 5 − 0,12 − 1,09 počíta len s jedným rožkom.
+
+#### `desatinne-operacie:open:303`
+
+otvorená · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: stredná · stav: draft
+
+Meter látky stojí 20,60 €. Koľko eur stojí kus látky dlhý 0,9 m?
+
+**Správna odpoveď:** 18,54 €  
+**Vysvetlenie:** Cena = cena za 1 m · množstvo = 20,60 · 0,9 = 18,54 €.  
+**Typická chyba:** Pri násobení desatinných čísel má výsledok toľko desatinných miest, koľko majú oba činitele spolu. Odhad pomôže: 0,9 m je menej ako 1 m, takže cena je nižšia ako 20,60 €.
+
+#### `desatinne-operacie:mc:404`
+
+uzavretá · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: stredná · stav: draft
+
+Pri skoku do diaľky skočila Sára 3,65 m a Lea 3,3 m. O koľko metrov skočila Sára ďalej ako Lea?
+
+A) 0,35 m · B) 3,32 m · C) 6,95 m · D) 3,5 m
+
+**Správna odpoveď:** A) 0,35 m  
+**Vysvetlenie:** Odčítame pod sebou desatinnú čiarku pod desatinnou čiarkou: 3,65 − 3,30 = 0,35.  
+**Typická chyba:** Čísla sa nesmú zarovnať sprava. 3,3 je to isté ako 3,30, nie 0,33.
+
+#### `desatinne-operacie:mc:505`
+
+uzavretá · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: stredná · stav: draft
+
+Mama kúpila 10 rožkov po 0,17 € a mlieko za 0,79 €. Zaplatila bankovkou v hodnote 10 €. Koľko eur jej vydali?
+
+A) 7,51 € · B) 2,49 € · C) 9,04 € · D) 0,40 €
+
+**Správna odpoveď:** A) 7,51 €  
+**Vysvetlenie:** Rožky: 10 · 0,17 € = 1,70 €. Spolu s mliekom: 1,70 € + 0,79 € = 2,49 €. Vydajú: 10,00 − 2,49 = 7,51 €.  
+**Typická chyba:** Cena jedného rožka sa musí vynásobiť počtom rožkov. Výpočet 10 − 0,17 − 0,79 počíta len s jedným rožkom.
+
+#### `desatinne-operacie:mc:606`
+
+uzavretá · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: stredná · stav: draft
+
+Meter látky stojí 16,40 €. Koľko eur stojí kus látky dlhý 2,2 m?
+
+A) 36,08 € · B) 360,80 € · C) 3,61 € · D) 7,45 €
+
+**Správna odpoveď:** A) 36,08 €  
+**Vysvetlenie:** Cena = cena za 1 m · množstvo = 16,40 · 2,2 = 36,08 €.  
+**Typická chyba:** Pri násobení desatinných čísel má výsledok toľko desatinných miest, koľko majú oba činitele spolu. Odhad pomôže: 2,2 m je viac ako 1 m, takže cena je vyššia ako 16,40 €.
+
+### Modus a medián · `modus-median`
+
+- **Parametre:** známky 1–5 (7, 9 alebo 11 hodnôt), teploty −6 až 8 °C (6–8 hodnôt), góly 0–7 (8–10 hodnôt), veľkosti topánok 35–44 (10 alebo 12 hodnôt)
+- **Obmedzenia:** modus je jediný (žiadna iná hodnota nie je rovnako častá); hodnoty sú v zadaní neusporiadané; pri mediáne sa medián líši od prostrednej hodnoty neusporiadaného zoznamu
+- **Nesprávne možnosti z typických chýb:** prostredná hodnota bez usporiadania; aritmetický priemer; zámena modusu a mediánu; pri moduse počet výskytov namiesto hodnoty
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Žiaci dostali z písomky tieto známky: {list}. Aký je medián známok?
+2. Ranné teploty v °C počas niekoľkých dní boli: {list}. Aký je medián ranných teplôt v °C?
+3. Hokejový tím strelil v jednotlivých zápasoch sezóny takéto počty gólov: {list}. Aký je modus týchto počtov?
+4. Žiaci jednej triedy nosia topánky týchto veľkostí: {list}. Ktorá veľkosť je modus?
+
+**Príklady úloh:**
+
+#### `modus-median:open:101`
+
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: stredná · stav: draft
+
+Žiaci dostali z písomky tieto známky: 3, 4, 2, 4, 3, 5, 2, 1, 2, 4 a 2. Aký je medián známok?
+
+**Správna odpoveď:** 3  
+**Vysvetlenie:** Hodnoty usporiadame podľa veľkosti: 1; 2; 2; 2; 2; 3; 3; 4; 4; 4; 5. Prostredná (6.) hodnota je 3.  
+**Typická chyba:** Medián je prostredná hodnota až po usporiadaní podľa veľkosti. Prostredné číslo neusporiadaného zoznamu (5) nie je medián.
+
+#### `modus-median:open:202`
+
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: stredná · stav: draft
+
+Žiaci dostali z písomky tieto známky: 2, 3, 1, 5, 2, 1, 4, 1, 3, 3 a 4. Aký je medián známok?
+
+**Správna odpoveď:** 3  
+**Vysvetlenie:** Hodnoty usporiadame podľa veľkosti: 1; 1; 1; 2; 2; 3; 3; 3; 4; 4; 5. Prostredná (6.) hodnota je 3.  
+**Typická chyba:** Medián je prostredná hodnota až po usporiadaní podľa veľkosti. Prostredné číslo neusporiadaného zoznamu (1) nie je medián.
+
+#### `modus-median:open:303`
+
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: stredná · stav: draft
+
+Žiaci jednej triedy nosia topánky týchto veľkostí: 38, 40, 38, 41, 38, 38, 36, 39, 40, 39, 41 a 39. Ktorá veľkosť je modus?
+
+**Správna odpoveď:** 38  
+**Vysvetlenie:** Najčastejšia hodnota je 38 – vyskytuje sa 4-krát, žiadna iná hodnota nie je taká častá.  
+**Typická chyba:** Modus je hodnota, ktorá sa vyskytuje najčastejšie, nie počet jej výskytov (4).
+
+#### `modus-median:mc:404`
+
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: ťažká · stav: draft
+
+Ranné teploty v °C počas niekoľkých dní boli: −4, −4, 1, 3, 4, −1, −3 a −2. Aký je medián ranných teplôt v °C?
+
+A) −1,5 · B) 4 · C) −0,7 · D) −4
+
+**Správna odpoveď:** A) −1,5  
+**Vysvetlenie:** Hodnoty usporiadame podľa veľkosti: −4; −4; −3; −2; −1; 1; 3; 4. Počet hodnôt je párny, medián je priemer dvoch prostredných: (−2 + −1) : 2 = −1,5.  
+**Typická chyba:** Medián je prostredná hodnota až po usporiadaní podľa veľkosti. Prostredné číslo neusporiadaného zoznamu (4) nie je medián.
+
+#### `modus-median:mc:505`
+
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: stredná · stav: draft
+
+Žiaci dostali z písomky tieto známky: 1, 1, 4, 1, 5, 1, 1, 4, 2, 2 a 3. Aký je medián známok?
+
+A) 2 · B) 1 · C) 2,3 · D) 3
+
+**Správna odpoveď:** A) 2  
+**Vysvetlenie:** Hodnoty usporiadame podľa veľkosti: 1; 1; 1; 1; 1; 2; 2; 3; 4; 4; 5. Prostredná (6.) hodnota je 2.  
+**Typická chyba:** Medián je prostredná hodnota až po usporiadaní podľa veľkosti. Prostredné číslo neusporiadaného zoznamu (1) nie je medián.
+
+#### `modus-median:mc:606`
+
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: stredná · stav: draft
+
+Žiaci jednej triedy nosia topánky týchto veľkostí: 35, 36, 44, 41, 37, 39, 35, 42, 36, 41, 37 a 41. Ktorá veľkosť je modus?
+
+A) 41 · B) 3 · C) 38 · D) 38,7
+
+**Správna odpoveď:** A) 41  
+**Vysvetlenie:** Najčastejšia hodnota je 41 – vyskytuje sa 3-krát, žiadna iná hodnota nie je taká častá.  
+**Typická chyba:** Modus je hodnota, ktorá sa vyskytuje najčastejšie, nie počet jej výskytov (3).
+
+### Povrch kvádra a kocky · `povrch-kvadra`
+
+- **Parametre:** darček: 10–40 × 8–30 × 4–20 cm (párne); krabica bez veka: 20–60 × 15–40 × 10–30 cm (po 5); kocka: hrana 4–30 cm; bazén: 8–25 × 4–10 m, hĺbka 1,5–2,5 m
+- **Obmedzenia:** rozmery kvádra sú rôzne a prvý je najväčší; pri krabici a bazéne sa nepočíta jedna (horná) stena
+- **Nesprávne možnosti z typických chýb:** objem namiesto povrchu; zabudnuté násobenie dvomi (len tri steny); pri krabici bez veka celý povrch; pri kocke 4 steny alebo 6 · a namiesto 6 · a²
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Darčeková krabica má tvar kvádra s rozmermi {a}, {b} a {c}. Koľko cm² baliaceho papiera treba na jej obalenie, ak sa papier nikde neprekrýva?
+2. Krabica tvaru kvádra nemá veko. Jej dno má rozmery {a} a {b}, výška krabice je {c}. Koľko cm² kartónu treba na jej výrobu (bez spojov)?
+3. Drevená kocka má hranu dlhú {a}. Natrieme ju farbou zo všetkých strán. Koľko cm² natrieme?
+4. Bazén tvaru kvádra je dlhý {a}, široký {b} a hlboký {c}. Koľko m² dlaždíc treba na obloženie dna a stien bazéna?
+
+**Príklady úloh:**
+
+#### `povrch-kvadra:open:101`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: stredná · stav: draft
+
+Darčeková krabica má tvar kvádra s rozmermi 34 cm, 20 cm a 14 cm. Koľko cm² baliaceho papiera treba na jej obalenie, ak sa papier nikde neprekrýva?
+
+**Správna odpoveď:** 2 872 cm²  
+**Vysvetlenie:** Kváder má 3 dvojice rovnakých stien: S = 2 · (34 · 20 + 34 · 14 + 20 · 14) = 2 · (680 + 476 + 280) = 2 872 cm².  
+**Typická chyba:** Súčin 34 · 20 · 14 = 9 520 je objem, nie povrch. A každá stena má na kvádri dvojičku – preto 2 · (…).
+
+#### `povrch-kvadra:open:202`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: stredná · stav: draft
+
+Darčeková krabica má tvar kvádra s rozmermi 20 cm, 14 cm a 12 cm. Koľko cm² baliaceho papiera treba na jej obalenie, ak sa papier nikde neprekrýva?
+
+**Správna odpoveď:** 1 376 cm²  
+**Vysvetlenie:** Kváder má 3 dvojice rovnakých stien: S = 2 · (20 · 14 + 20 · 12 + 14 · 12) = 2 · (280 + 240 + 168) = 1 376 cm².  
+**Typická chyba:** Súčin 20 · 14 · 12 = 3 360 je objem, nie povrch. A každá stena má na kvádri dvojičku – preto 2 · (…).
+
+#### `povrch-kvadra:open:303`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+
+Bazén tvaru kvádra je dlhý 22 m, široký 6 m a hlboký 2 m. Koľko m² dlaždíc treba na obloženie dna a stien bazéna?
+
+**Správna odpoveď:** 244 m²  
+**Vysvetlenie:** Bez hornej steny: dno 22 · 6 = 132 m², dve dlhšie steny 2 · 22 · 2 = 88 m², dve kratšie steny 2 · 6 · 2 = 24 m². Spolu 244 m².  
+**Typická chyba:** Horná stena (veko alebo hladina) sa nepočíta. Celý povrch kvádra (376 m²) je o 132 m² väčší.
+
+#### `povrch-kvadra:mc:404`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+
+Krabica tvaru kvádra nemá veko. Jej dno má rozmery 60 cm a 15 cm, výška krabice je 10 cm. Koľko cm² kartónu treba na jej výrobu (bez spojov)?
+
+A) 2 400 cm² · B) 9 000 cm² · C) 3 300 cm² · D) 1 650 cm²
+
+**Správna odpoveď:** A) 2 400 cm²  
+**Vysvetlenie:** Bez hornej steny: dno 60 · 15 = 900 cm², dve dlhšie steny 2 · 60 · 10 = 1 200 cm², dve kratšie steny 2 · 15 · 10 = 300 cm². Spolu 2 400 cm².  
+**Typická chyba:** Horná stena (veko alebo hladina) sa nepočíta. Celý povrch kvádra (3 300 cm²) je o 900 cm² väčší.
+
+#### `povrch-kvadra:mc:505`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: stredná · stav: draft
+
+Darčeková krabica má tvar kvádra s rozmermi 36 cm, 20 cm a 4 cm. Koľko cm² baliaceho papiera treba na jej obalenie, ak sa papier nikde neprekrýva?
+
+A) 1 888 cm² · B) 2 880 cm² · C) 944 cm² · D) 448 cm²
+
+**Správna odpoveď:** A) 1 888 cm²  
+**Vysvetlenie:** Kváder má 3 dvojice rovnakých stien: S = 2 · (36 · 20 + 36 · 4 + 20 · 4) = 2 · (720 + 144 + 80) = 1 888 cm².  
+**Typická chyba:** Súčin 36 · 20 · 4 = 2 880 je objem, nie povrch. A každá stena má na kvádri dvojičku – preto 2 · (…).
+
+#### `povrch-kvadra:mc:606`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+
+Bazén tvaru kvádra je dlhý 18 m, široký 10 m a hlboký 1,5 m. Koľko m² dlaždíc treba na obloženie dna a stien bazéna?
+
+A) 264 m² · B) 270 m² · C) 444 m² · D) 222 m²
+
+**Správna odpoveď:** A) 264 m²  
+**Vysvetlenie:** Bez hornej steny: dno 18 · 10 = 180 m², dve dlhšie steny 2 · 18 · 1,5 = 54 m², dve kratšie steny 2 · 10 · 1,5 = 30 m². Spolu 264 m².  
+**Typická chyba:** Horná stena (veko alebo hladina) sa nepočíta. Celý povrch kvádra (444 m²) je o 180 m² väčší.

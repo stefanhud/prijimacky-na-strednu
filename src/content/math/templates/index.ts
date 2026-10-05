@@ -1,11 +1,16 @@
 import type { MathTemplate } from '../template';
 import { kruh } from './kruh';
+import { desatinneOperacie } from './desatinne-operacie';
 import { kvaderLitre } from './kvader-litre';
 import { mocniny } from './mocniny';
+import { modusMedian } from './modus-median';
 import { nepriamaUmernost } from './nepriama-umernost';
+import { nsd } from './nsd';
 import { obvodObsah } from './obvod-obsah';
+import { percentaZaklad } from './percenta-zaklad';
 import { pomer } from './pomer';
 import { poradieOperacii } from './poradie-operacii';
+import { povrchKvadra } from './povrch-kvadra';
 import { pravdepodobnost } from './pravdepodobnost';
 import { premenaJednotiek } from './premena-jednotiek';
 import { priemer } from './priemer';
@@ -25,8 +30,9 @@ import { zlavaZdrazenie } from './zlava-zdrazenie';
 import { zlomky } from './zlomky';
 
 /**
- * Generator templates. The first 10 are the ones listed in docs/obsah-matematika.md;
- * the rest cover further topics of the plan's topic map (the last 3 show a table or a chart).
+ * Generator templates. The first 10 are the ones listed in docs/obsah-matematika.md; the next 14
+ * cover the rest of the plan's topic map (one per topic). The last ones add a second kind of task
+ * to topics where one generator alone made drills repetitive.
  */
 export const MATH_TEMPLATES: MathTemplate[] = [
   zlavaZdrazenie,
@@ -53,4 +59,9 @@ export const MATH_TEMPLATES: MathTemplate[] = [
   zavislosti,
   suradnice,
   sumernost,
+  percentaZaklad,
+  nsd,
+  desatinneOperacie,
+  modusMedian,
+  povrchKvadra,
 ];

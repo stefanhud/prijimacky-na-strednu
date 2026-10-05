@@ -78,7 +78,6 @@ export function textDrill(textId: string, random: Random = Math.random): Session
     .map((t) => toItem(t, random));
 }
 
-/** "Moje chyby": the most recent wrong answers again (generated tasks are rebuilt from their id). */
 /**
  * "Moje chyby" without ids of tasks that no longer exist (after a content update). Otherwise they
  * would stay in the list for ever: counted on the home screen, never shown in the drill, and
@@ -89,6 +88,7 @@ export function dropMissingMistakes(progress: Progress): Progress {
   return mistakes.length === progress.mistakes.length ? progress : { ...progress, mistakes };
 }
 
+/** "Moje chyby": the most recent wrong answers again (generated tasks are rebuilt from their id). */
 export function mistakesDrill(ids: string[], random: Random = Math.random): SessionItem[] {
   return ids
     .map((id) => findTask(id))

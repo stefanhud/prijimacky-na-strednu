@@ -7,6 +7,7 @@ import { describe, test } from 'node:test';
 
 import { checkAnswer, parseFraction, parseNumber } from '../../engine/check';
 import { BAG_ITEMS, MONTHS, QUADRANTS, SPORTS, WEEKDAYS } from '../forms';
+import { findTopic } from '../topics';
 import type { Task, TaskType } from '../types';
 import { gcd, lcm } from './rng';
 import { generateTask, type MathTemplate } from './template';
@@ -30,10 +31,11 @@ function allTasks(template: MathTemplate): Task[] {
 }
 
 describe('all templates', () => {
-  test('there are 24 templates with 3–6 wording variants each, each on a different topic', () => {
-    assert.equal(MATH_TEMPLATES.length, 24);
-    assert.equal(new Set(MATH_TEMPLATES.map((t) => t.topic)).size, 24);
+  test('unique ids, 3–6 wording variants each, every generated topic exists in the plan', () => {
+    assert.equal(new Set(MATH_TEMPLATES.map((t) => t.id)).size, MATH_TEMPLATES.length);
+    assert.ok(new Set(MATH_TEMPLATES.map((t) => t.topic)).size >= 24);
     for (const t of MATH_TEMPLATES) {
+      assert.ok(findTopic('math', t.topic), `${t.id}: unknown topic ${t.topic}`);
       assert.ok(t.variants.length >= 3 && t.variants.length <= 6, `${t.id} has ${t.variants.length} variants`);
     }
   });
@@ -540,6 +542,69 @@ describe('súmernosť: answers re-computed from the drawn grid', () => {
       } else {
         const name = /má (.+)\?$/.exec(task.prompt)![1];
         assert.equal(value(task), AXES[name], task.id);
+      }
+    }
+  });
+});
+
+describe('second generators per topic – answers re-solved from the prompt', () => {
+  test('percenta-zaklad', () => {
+    for (const task of allTasks(byId('percenta-zaklad'))) {
+      const n = numbersIn(task.prompt);
+      const x = value(task);
+      if (/na bicykli\?$/.test(task.prompt)) assert.equal(x, (n[0] * n[1]) / 100, task.id);
+      else if (/Koľko percent/.test(task.prompt)) assert.ok(close(x, (n[1] / n[0]) * 100), task.id);
+      else if (/stojí bicykel/.test(task.prompt)) assert.ok(close((x * n[1]) / 100, n[0]), `${task.id}: ${n} → ${x}`);
+      else assert.ok(close(x, (n[0] * n[1]) / 100), `${task.id}: interest`);
+      assert.ok(Number.isInteger(Math.round(x * 100)) && close(x * 100, Math.round(x * 100)), task.id);
+    }
+  });
+
+  test('nsd', () => {
+    for (const task of allTasks(byId('nsd'))) {
+      const [a, b] = numbersIn(task.prompt);
+      const g = gcd(a, b);
+      assert.ok(g > 1 && a !== b && Math.min(a, b) >= 10, task.id);
+      assert.equal(value(task), /jabĺk bude v jednom/.test(task.prompt) ? a / g : g, task.id);
+    }
+  });
+
+  test('desatinne-operacie', () => {
+    for (const task of allTasks(byId('desatinne-operacie'))) {
+      const n = numbersIn(task.prompt);
+      const x = value(task);
+      const cents = (v: number) => Math.round(v * 100);
+      if (/vydali\?$/.test(task.prompt)) {
+        const [count, roll, milk, paid] = n;
+        assert.ok(count >= 5, task.id);
+        assert.equal(cents(x), cents(paid) - count * cents(roll) - cents(milk), task.id);
+        assert.ok(x > 0, task.id);
+      } else if (/ďalej ako Lea/.test(task.prompt)) assert.equal(cents(x), cents(n[0]) - cents(n[1]), task.id);
+      else assert.ok(close(x, Math.round(n[0] * n[1] * 100) / 100) && close(n[0] * n[1] * 100, Math.round(n[0] * n[1] * 100)), `${task.id}: ${n}`);
+    }
+  });
+
+  test('modus-median', async () => {
+    const { median, mode } = await import('./templates/modus-median');
+    for (const task of allTasks(byId('modus-median'))) {
+      const list = numbersIn(task.prompt.split(':')[1]);
+      if (/medián/.test(task.prompt)) assert.equal(value(task), median(list), task.id);
+      else {
+        assert.equal(value(task), mode(list), task.id);
+        assert.notEqual(mode(list), null, `${task.id}: no single mode`);
+      }
+    }
+  });
+
+  test('povrch-kvadra', () => {
+    for (const task of allTasks(byId('povrch-kvadra'))) {
+      const n = numbersIn(task.prompt);
+      const x = value(task);
+      if (n.length === 1) assert.equal(x, 6 * n[0] * n[0], task.id);
+      else {
+        const [a, b, c] = n;
+        const open = /nemá veko|dna a stien/.test(task.prompt);
+        assert.ok(close(x, open ? a * b + 2 * (a * c + b * c) : 2 * (a * b + a * c + b * c)), `${task.id}: ${n} → ${x}`);
       }
     }
   });
