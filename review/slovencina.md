@@ -1,6 +1,6 @@
 # Slovenský jazyk a literatúra – ukážky a úlohy na kontrolu
 
-_Vygenerované 4. 10. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
+_Vygenerované 5. 10. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
 
 Pri každej úlohe použite kontrolný zoznam z obsahového plánu. Pripomienky píšte s kódom úlohy (napr. `m-ukazka-3` alebo `rovnica:mc:404`) – ten istý kód vidíte aj v aplikácii pod každou úlohou.
 
@@ -2192,7 +2192,7 @@ uzavretá · Významová rovina – Spisovné, nárečové, citovo zafarbené, c
 
 Do ktorej skupiny slov patrí slovo „krumple“?
 
-A) nárečové slovo · B) odborné slovo (termín) · C) citovo zafarbené slovo · D) spisovné neutrálne slovo
+A) nárečové slovo · B) odborné slovo (termín) · C) spisovné neutrálne slovo · D) citovo zafarbené slovo
 
 **Správna odpoveď:** A) nárečové slovo  
 **Vysvetlenie:** Slovo „krumple“ je nárečové slovo. Nárečové slová sa používajú len v istom kraji, nepatria do spisovného jazyka. Spisovné slovo s rovnakým významom: zemiaky.  
@@ -2394,7 +2394,7 @@ otvorená · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · n
 Urči pád podstatného mena „námestí“ vo vete: Na námestí stojí stará socha. Napíš názov pádu.
 
 **Správna odpoveď:** lokál  
-**Uznať aj:** 5. pád  
+**Uznať aj:** 5. pád, 5 pád, piaty pád  
 **Vysvetlenie:** Na kom? Na čom stojí socha? – na námestí. Podstatné meno „námestí“ je v 5. páde – lokál ((o) kom? (o) čom?). Základný tvar: námestie, stredný rod, vzor vysvedčenie.  
 **Typická chyba:** Pád zistíš pádovou otázkou položenou z vety. Vzor určíš podľa rodu a zakončenia v 1. páde.
 
@@ -2405,7 +2405,7 @@ otvorená · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · n
 Urči pád podstatného mena „garáže“ vo vete: Kľúč od garáže sa stratil. Napíš názov pádu.
 
 **Správna odpoveď:** genitív  
-**Uznať aj:** 2. pád  
+**Uznať aj:** 2. pád, 2 pád, druhý pád  
 **Vysvetlenie:** Kľúč od koho? Od čoho? – od garáže. Podstatné meno „garáže“ je v 2. páde – genitív ((bez) koho? čoho?). Základný tvar: garáž, ženský rod, vzor dlaň.  
 **Typická chyba:** Pád zistíš pádovou otázkou položenou z vety. Vzor určíš podľa rodu a zakončenia v 1. páde.
 
@@ -2666,7 +2666,7 @@ Napíš neurčitok slovesa „Počkajme“ z vety: Počkajme na Petra pri bráne
 
 **Správna odpoveď:** počkať  
 **Vysvetlenie:** Neurčitok je základný tvar slovesa: počkať. „Počkajme“ – rozkazovací spôsob, 1. osoba, množné číslo (my). Rozkazovací spôsob vyjadruje rozkaz, výzvu alebo prosbu.  
-**Typická chyba:** Neurčitok sa končí na -ť alebo -cť (písať, piecť). Zvratné sloveso má v neurčitku aj sa alebo si (smiať sa), zápor ostáva (nezabudnúť).
+**Typická chyba:** Neurčitok sa končí na -ť alebo -cť (písať, piecť). Zvratné sloveso má v neurčitku aj sa alebo si (smiať sa).
 
 #### `sjl-slovesa:mc:404`
 

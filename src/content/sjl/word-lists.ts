@@ -507,6 +507,7 @@ export const CIARKY: CommaSentence[] = [
  * `meaning`: frazeologizmus – an infinitive phrase without a full stop; príslovie – a sentence.
  * `literal`: a wrong, word-for-word reading (the typical mistake), used as a wrong option.
  * `group`: phrases with a similar meaning are never wrong options for each other.
+ * `accepted`: other common wordings of the bracketed part, also accepted in the gap task.
  */
 export interface Phrase {
   text: string;
@@ -514,6 +515,7 @@ export interface Phrase {
   meaning: string;
   literal?: string;
   group?: string;
+  accepted?: string[];
 }
 
 export const FRAZEOLOGIZMY: Phrase[] = [
@@ -556,10 +558,10 @@ export const FRAZEOLOGIZMY: Phrase[] = [
   { text: 'Trpezlivosť ruže [prináša].', kind: 'príslovie', meaning: 'Kto vie trpezlivo čakať, dočká sa dobrého výsledku.' },
   { text: 'Vrana k vrane [sadá].', kind: 'príslovie', meaning: 'Ľudia sa radi priatelia s takými, ako sú oni sami.', group: 'podobnost' },
   { text: 'Jablko nepadá ďaleko od [stromu].', kind: 'príslovie', meaning: 'Deti sa často podobajú na svojich rodičov.', group: 'podobnost' },
-  { text: 'Darovanému koňovi na zuby [nepozeraj].', kind: 'príslovie', meaning: 'Darček neposudzuj a nekritizuj.' },
+  { text: 'Darovanému koňovi na zuby [nepozeraj].', kind: 'príslovie', meaning: 'Darček neposudzuj a nekritizuj.', accepted: ['nehľaď'] },
   { text: 'Kto neskoro chodí, sám sebe [škodí].', kind: 'príslovie', meaning: 'Kto mešká, o niečo príde.', group: 'odkladat' },
   { text: 'Opakovanie je matka [múdrosti].', kind: 'príslovie', meaning: 'Čo si viackrát zopakuješ, to sa naozaj naučíš.' },
-  { text: 'Kde sa dvaja bijú, tretí [víťazí].', kind: 'príslovie', meaning: 'Zo sporu dvoch má často úžitok niekto tretí.' },
+  { text: 'Kde sa dvaja bijú, tretí [víťazí].', kind: 'príslovie', meaning: 'Zo sporu dvoch má často úžitok niekto tretí.', accepted: ['sa smeje'] },
   { text: 'Sýty hladnému [neverí].', kind: 'príslovie', meaning: 'Kto nemá starosti, nechápe toho, kto ich má.' },
   { text: 'Kto sa smeje naposledy, ten sa smeje [najlepšie].', kind: 'príslovie', meaning: 'Rozhoduje až konečný výsledok, nie to, ako sa veci začali.' },
 ];
@@ -623,16 +625,27 @@ export const LAYERS: Record<
 };
 
 /**
- * Wrong options for each layer: only layers that can never also be right. A cudzie or odborné
- * word is also spisovné and neutral, a slangové word may come from another language, and so on.
+ * „Do ktorej skupiny patrí slovo …?“ – wrong groups for a word of each layer: only groups that can
+ * never also be right. A cudzie or odborné word is also spisovné and neutral, and a slangové or
+ * nárečové word may come from another language (fotr, krumple), so „cudzie“ is never offered there.
  */
 export const LAYER_CONFUSIONS: Record<WordLayer, WordLayer[]> = {
   neutralne: ['citove', 'narecove', 'slangove'],
   citove: ['neutralne', 'cudzie', 'odborne', 'narecove'],
   cudzie: ['citove', 'narecove', 'slangove'],
   odborne: ['citove', 'narecove', 'slangove'],
-  narecove: ['neutralne', 'citove', 'cudzie', 'odborne'],
+  narecove: ['neutralne', 'citove', 'odborne'],
   slangove: ['neutralne', 'citove', 'odborne', 'narecove'],
+};
+
+/**
+ * „Ktoré z týchto slov je …?“ – the layers whose words are wrong options. The same as above,
+ * except for cudzie: slangové and nárečové words are left out, because many of them were borrowed
+ * from another language too (fotr, lóve, krumple, grule) and could be argued to be cudzie.
+ */
+export const LAYER_WORD_CONFUSIONS: Record<WordLayer, WordLayer[]> = {
+  ...LAYER_CONFUSIONS,
+  cudzie: ['neutralne', 'citove', 'odborne'],
 };
 
 /** `neutral`: spisovné neutrálne words with the same meaning (the first one is shown). */
@@ -699,8 +712,9 @@ export type Tense = 'pritomny' | 'minuly' | 'buduci';
 
 /**
  * A verb form in a sentence. `form` is written exactly as in the sentence (with the auxiliary
- * som/sme/by/budem). `tense` only for the oznamovací spôsob. `infinitive`: the neurčitok, the only accepted answer
- * (with „sa“ for reflexive verbs, with „ne-“ for a negated form).
+ * som/sme/by/budem). `tense` only for the oznamovací spôsob. `infinitive`: the neurčitok
+ * (with „sa“ for reflexive verbs: smiať sa, učiť sa). `alsoInfinitive`: other accepted answers –
+ * for a negated form both the form with ne- and the dictionary form count (nezabudnúť, zabudnúť).
  * Every verb in the sentence has the same spôsob (the "which sentence" task relies on it).
  */
 export interface VerbForm {
@@ -711,6 +725,7 @@ export interface VerbForm {
   mood: Mood;
   tense?: Tense;
   infinitive: string;
+  alsoInfinitive?: string[];
 }
 
 export const SLOVESA: VerbForm[] = [
@@ -738,7 +753,7 @@ export const SLOVESA: VerbForm[] = [
   { sentence: 'Zatvor dvere.', form: 'Zatvor', person: 2, number: 'j', mood: 'rozk', infinitive: 'zatvoriť' },
   { sentence: 'Napíšme babke pohľadnicu.', form: 'Napíšme', person: 1, number: 'm', mood: 'rozk', infinitive: 'napísať' },
   { sentence: 'Deti, umyte si ruky.', form: 'umyte', person: 2, number: 'm', mood: 'rozk', infinitive: 'umyť' },
-  { sentence: 'Nezabudni si dáždnik.', form: 'Nezabudni', person: 2, number: 'j', mood: 'rozk', infinitive: 'nezabudnúť' },
+  { sentence: 'Nezabudni si dáždnik.', form: 'Nezabudni', person: 2, number: 'j', mood: 'rozk', infinitive: 'nezabudnúť', alsoInfinitive: ['zabudnúť'] },
   { sentence: 'Čítajte pozorne zadanie.', form: 'Čítajte', person: 2, number: 'm', mood: 'rozk', infinitive: 'čítať' },
   { sentence: 'Počkajme na Petra pri bráne.', form: 'Počkajme', person: 1, number: 'm', mood: 'rozk', infinitive: 'počkať' },
   { sentence: 'Keby som mal čas, išiel by som s vami.', form: 'išiel by som', person: 1, number: 'j', mood: 'podm', infinitive: 'ísť' },
@@ -946,13 +961,14 @@ export const GENDERS: Record<Gender, string> = {
   s: 'stredný rod',
 };
 
-export const CASES: Record<Case, { name: string; number: number; question: string }> = {
-  N: { name: 'nominatív', number: 1, question: 'kto? čo?' },
-  G: { name: 'genitív', number: 2, question: '(bez) koho? čoho?' },
-  D: { name: 'datív', number: 3, question: '(ku) komu? čomu?' },
-  A: { name: 'akuzatív', number: 4, question: '(vidím) koho? čo?' },
-  L: { name: 'lokál', number: 5, question: '(o) kom? (o) čom?' },
-  I: { name: 'inštrumentál', number: 6, question: '(s) kým? (s) čím?' },
+/** `ordinal`: the number as a word, for the accepted answer „druhý pád“. */
+export const CASES: Record<Case, { name: string; number: number; ordinal: string; question: string }> = {
+  N: { name: 'nominatív', number: 1, ordinal: 'prvý', question: 'kto? čo?' },
+  G: { name: 'genitív', number: 2, ordinal: 'druhý', question: '(bez) koho? čoho?' },
+  D: { name: 'datív', number: 3, ordinal: 'tretí', question: '(ku) komu? čomu?' },
+  A: { name: 'akuzatív', number: 4, ordinal: 'štvrtý', question: '(vidím) koho? čo?' },
+  L: { name: 'lokál', number: 5, ordinal: 'piaty', question: '(o) kom? (o) čom?' },
+  I: { name: 'inštrumentál', number: 6, ordinal: 'šiesty', question: '(s) kým? (s) čím?' },
 };
 
 /** The patterns of each gender (wrong options come from the same gender first). */

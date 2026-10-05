@@ -18,6 +18,7 @@ import {
   INTENTS,
   KONCOVKY,
   LAYER_CONFUSIONS,
+  LAYER_WORD_CONFUSIONS,
   LAYERS,
   NUMERAL_CONFUSIONS,
   NUMERAL_KINDS,
@@ -367,7 +368,9 @@ describe('generated SJL tasks: new generators', () => {
       } else if (task.type === 'mc') {
         const layer = layerOf(task.correct);
         assert.ok(task.prompt.includes(LAYERS[layer].adj), task.id);
-        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.ok(LAYER_CONFUSIONS[layer].includes(layerOf(o)), o);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.ok(LAYER_WORD_CONFUSIONS[layer].includes(layerOf(o)), o);
+        // Slang and dialect words are often borrowed too (fotr, krumple), so never „not cudzie“.
+        if (layer === 'cudzie') for (const o of optionsOf(task)) assert.ok(!['slangove', 'narecove'].includes(layerOf(o)), `${task.id}: ${o}`);
       } else {
         const w = SLOVNA_ZASOBA.find((x) => task.prompt.includes(`„${x.word}“`))!;
         assert.deepEqual([task.correct, ...(task.acceptedAnswers ?? [])], w.neutral, task.id);
@@ -394,6 +397,7 @@ describe('generated SJL tasks: new generators', () => {
         assert.equal(task.correct, String(v.person), task.id);
       } else {
         assert.equal(task.correct, v.infinitive, task.id);
+        assert.deepEqual(task.type === 'open' ? (task.acceptedAnswers ?? []) : [], v.alsoInfinitive ?? [], task.id);
       }
     }
   });

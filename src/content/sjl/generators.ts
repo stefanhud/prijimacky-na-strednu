@@ -23,6 +23,7 @@ import {
   INTENTS,
   KONCOVKY,
   LAYER_CONFUSIONS,
+  LAYER_WORD_CONFUSIONS,
   LAYERS,
   NO_COMMA_RULES,
   NUMERAL_CONFUSIONS,
@@ -760,10 +761,11 @@ export const frazeologizmy: MathTemplate = {
         .replace('{meaning}', p.meaning.endsWith('.') ? p.meaning : `${p.meaning}.`),
       correct: phrase.word(p),
       distractors: [],
-      explanation: explainPhrase(p),
+      explanation: explainPhrase(p) + (p.accepted ? ` Uznáva sa aj: ${p.accepted.join(', ')}.` : ''),
       commonMistake: PHRASE_TIP[p.kind],
       difficulty: 2,
       answerKind: 'text',
+      acceptedAnswers: p.accepted,
     };
   },
 };
@@ -814,7 +816,7 @@ export const slovnaZasoba: MathTemplate = {
       return {
         prompt: variant.text.replace('{adj}', LAYERS[layer].adj),
         correct: w.word,
-        distractors: rng.shuffle(LAYER_CONFUSIONS[layer]).map((l) => rng.pick(wordsOf(l)).word),
+        distractors: rng.shuffle(LAYER_WORD_CONFUSIONS[layer]).map((l) => rng.pick(wordsOf(l)).word),
         explanation: explainLayer(w),
         commonMistake: LAYER_TIP,
         difficulty: 2,
@@ -951,10 +953,11 @@ export const slovesa: MathTemplate = {
       prompt: fill(variant.text),
       correct: v.infinitive,
       distractors: [],
-      explanation: `Neurčitok je základný tvar slovesa: ${v.infinitive}. ${explainVerb(v)}`,
-      commonMistake: 'Neurčitok sa končí na -ť alebo -cť (písať, piecť). Zvratné sloveso má v neurčitku aj sa alebo si (smiať sa), zápor ostáva (nezabudnúť).',
+      explanation: `Neurčitok je základný tvar slovesa: ${[v.infinitive, ...(v.alsoInfinitive ?? [])].join(' alebo ')}. ${explainVerb(v)}`,
+      commonMistake: 'Neurčitok sa končí na -ť alebo -cť (písať, piecť). Zvratné sloveso má v neurčitku aj sa alebo si (smiať sa).',
       difficulty: 2,
       answerKind: 'text',
+      acceptedAnswers: v.alsoInfinitive,
     };
   },
 };
@@ -1169,7 +1172,14 @@ export const podstatneMena: MathTemplate = {
     }
     if (variant.id === 'pad-napis') {
       const c = CASES[n.case];
-      return { ...base, correct: c.name, distractors: [], difficulty: 2, answerKind: 'text', acceptedAnswers: [`${c.number}. pád`] };
+      return {
+        ...base,
+        correct: c.name,
+        distractors: [],
+        difficulty: 2,
+        answerKind: 'text',
+        acceptedAnswers: [`${c.number}. pád`, `${c.number} pád`, `${c.ordinal} pád`],
+      };
     }
     if (variant.id === 'rod') {
       return {

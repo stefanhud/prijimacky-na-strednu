@@ -5,10 +5,10 @@ import { Linking, Platform, Share } from 'react-native';
 import type { Task } from '@/content/types';
 
 /**
- * Where reports go. Empty = the student fills in the address in the mail app.
- * TODO: set a dedicated project address before the app goes to the teachers.
+ * Where reports go (empty = the student fills in the address in the mail app).
+ * For now the developer's personal address; replace it with a project address before a public release.
  */
-export const FEEDBACK_EMAIL = '';
+export const FEEDBACK_EMAIL = 'stefan.hud@gmail.com';
 
 function reportText(task: Task, answer: string): { subject: string; body: string } {
   const version = Constants.expoConfig?.version ?? '';

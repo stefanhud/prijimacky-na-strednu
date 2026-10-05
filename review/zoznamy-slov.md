@@ -336,59 +336,59 @@ Pri každej čiarke je pravidlo. Znak ^ označuje miesto, kam žiaci často chyb
 
 ## Frazeologizmy a príslovia
 
-V hranatých zátvorkách je slovo, ktoré žiak dopĺňa. Doslovný výklad je nesprávna možnosť (typická chyba). Spojenia v rovnakej skupine majú podobný význam, preto ich aplikácia nikdy nedá ako možnosti k sebe.
+V hranatých zátvorkách je slovo, ktoré žiak dopĺňa; v stĺpci „uznať aj“ sú ďalšie bežné znenia. Doslovný výklad je nesprávna možnosť (typická chyba). Spojenia v rovnakej skupine majú podobný význam, preto ich aplikácia nikdy nedá ako možnosti k sebe.
 
-| spojenie | druh | význam | doslovný výklad | skupina |
-|---|---|---|---|---|
-| mať maslo na [hlave] | frazeologizmus | mať niečo na svedomí | mať zašpinené vlasy | – |
-| robiť z komára [somára] | frazeologizmus | zveličovať maličkosť | – | – |
-| hádzať hrach na [stenu] | frazeologizmus | zbytočne niekoho napomínať, lebo aj tak nepočúva | – | zbytocne |
-| nosiť drevo do [lesa] | frazeologizmus | dávať niečo tam, kde je toho dosť | – | zbytocne |
-| chodiť ako mačka okolo horúcej [kaše] | frazeologizmus | vyhýbať sa tomu podstatnému, nehovoriť priamo | – | – |
-| mať dlhé [prsty] | frazeologizmus | kradnúť | mať veľké ruky | – |
-| kúpiť mačku vo [vreci] | frazeologizmus | kúpiť niečo bez toho, aby si to vopred poriadne pozrel | – | – |
-| mať hlavu v [oblakoch] | frazeologizmus | byť zasnený a nevnímať, čo sa deje okolo | – | snivat |
-| stavať vzdušné [zámky] | frazeologizmus | snívať o niečom, čo sa nedá splniť | – | snivat |
-| ťahať za kratší [koniec] | frazeologizmus | byť v nevýhode, prehrať | – | – |
-| dostať sa z blata do [kaluže] | frazeologizmus | dostať sa z jednej zlej situácie do ďalšej | – | – |
-| sedieť na dvoch [stoličkách] | frazeologizmus | nevedieť sa rozhodnúť a chcieť mať výhody z oboch strán | – | – |
-| mať srdce na [dlani] | frazeologizmus | byť dobrosrdečný a štedrý | – | – |
-| lámať si [hlavu] | frazeologizmus | usilovne premýšľať nad niečím ťažkým | zraniť sa pri páde | – |
-| vziať nohy na [plecia] | frazeologizmus | rýchlo utiecť | – | utiect |
-| mať zajačie [úmysly] | frazeologizmus | chcieť zo strachu ujsť | – | utiect |
-| ísť ako po [masle] | frazeologizmus | dariť sa hladko, bez problémov | – | darit |
-| byť na [koni] | frazeologizmus | mať úspech, byť vo výhode | vedieť jazdiť na koni | darit |
-| mať zlaté [ruky] | frazeologizmus | byť veľmi zručný | nosiť zlaté prstene | vediet |
-| hrať druhé [husle] | frazeologizmus | mať menej dôležitú úlohu ako niekto iný | hrať v orchestri | – |
-| byť ako ryba vo [vode] | frazeologizmus | cítiť sa niekde výborne a isto | vedieť dobre plávať | – |
-| strkať nos do cudzích [vecí] | frazeologizmus | starať sa do toho, čo sa ho netýka | – | – |
-| hľadať ihlu v kope [sena] | frazeologizmus | hľadať niečo, čo sa takmer nedá nájsť | – | – |
-| žiť ako pes s [mačkou] | frazeologizmus | stále sa hádať | – | – |
-| dať niekomu [košom] | frazeologizmus | odmietnuť niekoho | – | – |
-| prísť ako na [zavolanie] | frazeologizmus | prísť práve vo chvíli, keď je to potrebné | – | – |
-| trafiť klinec po [hlavičke] | frazeologizmus | presne vystihnúť podstatu veci | – | – |
-| sľubovať hory-[doly] | frazeologizmus | sľubovať veľa vecí, ktoré sa nedajú splniť | – | – |
-| zabiť dve muchy jednou [ranou] | frazeologizmus | vybaviť dve veci naraz | – | – |
-| mať niečo v [malíčku] | frazeologizmus | vedieť niečo výborne | – | vediet |
-| Kto druhému jamu kope, sám do nej [padne]. | príslovie | Kto chce ublížiť inému, často ublíži sám sebe. | – | – |
-| Bez práce nie sú [koláče]. | príslovie | Bez námahy nedosiahneš nič dobré. | – | praca |
-| Komu sa nelení, tomu sa [zelení]. | príslovie | Kto je usilovný, tomu sa darí. | – | praca |
-| Aká práca, taká [pláca]. | príslovie | Za dobrú prácu je dobrá odmena, za zlú zlá. | – | praca |
-| Lepší vrabec v hrsti ako holub na [streche]. | príslovie | Radšej mať istú menšiu vec ako čakať na neistú väčšiu. | – | – |
-| Čo môžeš urobiť dnes, neodkladaj na [zajtra]. | príslovie | Povinnosti treba urobiť hneď a neodkladať ich. | – | odkladat |
-| Trpezlivosť ruže [prináša]. | príslovie | Kto vie trpezlivo čakať, dočká sa dobrého výsledku. | – | – |
-| Vrana k vrane [sadá]. | príslovie | Ľudia sa radi priatelia s takými, ako sú oni sami. | – | podobnost |
-| Jablko nepadá ďaleko od [stromu]. | príslovie | Deti sa často podobajú na svojich rodičov. | – | podobnost |
-| Darovanému koňovi na zuby [nepozeraj]. | príslovie | Darček neposudzuj a nekritizuj. | – | – |
-| Kto neskoro chodí, sám sebe [škodí]. | príslovie | Kto mešká, o niečo príde. | – | odkladat |
-| Opakovanie je matka [múdrosti]. | príslovie | Čo si viackrát zopakuješ, to sa naozaj naučíš. | – | – |
-| Kde sa dvaja bijú, tretí [víťazí]. | príslovie | Zo sporu dvoch má často úžitok niekto tretí. | – | – |
-| Sýty hladnému [neverí]. | príslovie | Kto nemá starosti, nechápe toho, kto ich má. | – | – |
-| Kto sa smeje naposledy, ten sa smeje [najlepšie]. | príslovie | Rozhoduje až konečný výsledok, nie to, ako sa veci začali. | – | – |
+| spojenie | uznať aj | druh | význam | doslovný výklad | skupina |
+|---|---|---|---|---|---|
+| mať maslo na [hlave] | – | frazeologizmus | mať niečo na svedomí | mať zašpinené vlasy | – |
+| robiť z komára [somára] | – | frazeologizmus | zveličovať maličkosť | – | – |
+| hádzať hrach na [stenu] | – | frazeologizmus | zbytočne niekoho napomínať, lebo aj tak nepočúva | – | zbytocne |
+| nosiť drevo do [lesa] | – | frazeologizmus | dávať niečo tam, kde je toho dosť | – | zbytocne |
+| chodiť ako mačka okolo horúcej [kaše] | – | frazeologizmus | vyhýbať sa tomu podstatnému, nehovoriť priamo | – | – |
+| mať dlhé [prsty] | – | frazeologizmus | kradnúť | mať veľké ruky | – |
+| kúpiť mačku vo [vreci] | – | frazeologizmus | kúpiť niečo bez toho, aby si to vopred poriadne pozrel | – | – |
+| mať hlavu v [oblakoch] | – | frazeologizmus | byť zasnený a nevnímať, čo sa deje okolo | – | snivat |
+| stavať vzdušné [zámky] | – | frazeologizmus | snívať o niečom, čo sa nedá splniť | – | snivat |
+| ťahať za kratší [koniec] | – | frazeologizmus | byť v nevýhode, prehrať | – | – |
+| dostať sa z blata do [kaluže] | – | frazeologizmus | dostať sa z jednej zlej situácie do ďalšej | – | – |
+| sedieť na dvoch [stoličkách] | – | frazeologizmus | nevedieť sa rozhodnúť a chcieť mať výhody z oboch strán | – | – |
+| mať srdce na [dlani] | – | frazeologizmus | byť dobrosrdečný a štedrý | – | – |
+| lámať si [hlavu] | – | frazeologizmus | usilovne premýšľať nad niečím ťažkým | zraniť sa pri páde | – |
+| vziať nohy na [plecia] | – | frazeologizmus | rýchlo utiecť | – | utiect |
+| mať zajačie [úmysly] | – | frazeologizmus | chcieť zo strachu ujsť | – | utiect |
+| ísť ako po [masle] | – | frazeologizmus | dariť sa hladko, bez problémov | – | darit |
+| byť na [koni] | – | frazeologizmus | mať úspech, byť vo výhode | vedieť jazdiť na koni | darit |
+| mať zlaté [ruky] | – | frazeologizmus | byť veľmi zručný | nosiť zlaté prstene | vediet |
+| hrať druhé [husle] | – | frazeologizmus | mať menej dôležitú úlohu ako niekto iný | hrať v orchestri | – |
+| byť ako ryba vo [vode] | – | frazeologizmus | cítiť sa niekde výborne a isto | vedieť dobre plávať | – |
+| strkať nos do cudzích [vecí] | – | frazeologizmus | starať sa do toho, čo sa ho netýka | – | – |
+| hľadať ihlu v kope [sena] | – | frazeologizmus | hľadať niečo, čo sa takmer nedá nájsť | – | – |
+| žiť ako pes s [mačkou] | – | frazeologizmus | stále sa hádať | – | – |
+| dať niekomu [košom] | – | frazeologizmus | odmietnuť niekoho | – | – |
+| prísť ako na [zavolanie] | – | frazeologizmus | prísť práve vo chvíli, keď je to potrebné | – | – |
+| trafiť klinec po [hlavičke] | – | frazeologizmus | presne vystihnúť podstatu veci | – | – |
+| sľubovať hory-[doly] | – | frazeologizmus | sľubovať veľa vecí, ktoré sa nedajú splniť | – | – |
+| zabiť dve muchy jednou [ranou] | – | frazeologizmus | vybaviť dve veci naraz | – | – |
+| mať niečo v [malíčku] | – | frazeologizmus | vedieť niečo výborne | – | vediet |
+| Kto druhému jamu kope, sám do nej [padne]. | – | príslovie | Kto chce ublížiť inému, často ublíži sám sebe. | – | – |
+| Bez práce nie sú [koláče]. | – | príslovie | Bez námahy nedosiahneš nič dobré. | – | praca |
+| Komu sa nelení, tomu sa [zelení]. | – | príslovie | Kto je usilovný, tomu sa darí. | – | praca |
+| Aká práca, taká [pláca]. | – | príslovie | Za dobrú prácu je dobrá odmena, za zlú zlá. | – | praca |
+| Lepší vrabec v hrsti ako holub na [streche]. | – | príslovie | Radšej mať istú menšiu vec ako čakať na neistú väčšiu. | – | – |
+| Čo môžeš urobiť dnes, neodkladaj na [zajtra]. | – | príslovie | Povinnosti treba urobiť hneď a neodkladať ich. | – | odkladat |
+| Trpezlivosť ruže [prináša]. | – | príslovie | Kto vie trpezlivo čakať, dočká sa dobrého výsledku. | – | – |
+| Vrana k vrane [sadá]. | – | príslovie | Ľudia sa radi priatelia s takými, ako sú oni sami. | – | podobnost |
+| Jablko nepadá ďaleko od [stromu]. | – | príslovie | Deti sa často podobajú na svojich rodičov. | – | podobnost |
+| Darovanému koňovi na zuby [nepozeraj]. | nehľaď | príslovie | Darček neposudzuj a nekritizuj. | – | – |
+| Kto neskoro chodí, sám sebe [škodí]. | – | príslovie | Kto mešká, o niečo príde. | – | odkladat |
+| Opakovanie je matka [múdrosti]. | – | príslovie | Čo si viackrát zopakuješ, to sa naozaj naučíš. | – | – |
+| Kde sa dvaja bijú, tretí [víťazí]. | sa smeje | príslovie | Zo sporu dvoch má často úžitok niekto tretí. | – | – |
+| Sýty hladnému [neverí]. | – | príslovie | Kto nemá starosti, nechápe toho, kto ich má. | – | – |
+| Kto sa smeje naposledy, ten sa smeje [najlepšie]. | – | príslovie | Rozhoduje až konečný výsledok, nie to, ako sa veci začali. | – | – |
 
 ## Spisovné, citovo zafarbené, cudzie, odborné, nárečové a slangové slová
 
-Nesprávne možnosti pri určovaní skupiny: spisovné neutrálne slovo → citovo zafarbené slovo, nárečové slovo, slangové slovo; citovo zafarbené slovo → spisovné neutrálne slovo, cudzie slovo, odborné slovo (termín), nárečové slovo; cudzie slovo → citovo zafarbené slovo, nárečové slovo, slangové slovo; odborné slovo (termín) → citovo zafarbené slovo, nárečové slovo, slangové slovo; nárečové slovo → spisovné neutrálne slovo, citovo zafarbené slovo, cudzie slovo, odborné slovo (termín); slangové slovo → spisovné neutrálne slovo, citovo zafarbené slovo, odborné slovo (termín), nárečové slovo.
+Nesprávne možnosti pri určovaní skupiny: spisovné neutrálne slovo → citovo zafarbené slovo, nárečové slovo, slangové slovo; citovo zafarbené slovo → spisovné neutrálne slovo, cudzie slovo, odborné slovo (termín), nárečové slovo; cudzie slovo → citovo zafarbené slovo, nárečové slovo, slangové slovo; odborné slovo (termín) → citovo zafarbené slovo, nárečové slovo, slangové slovo; nárečové slovo → spisovné neutrálne slovo, citovo zafarbené slovo, odborné slovo (termín); slangové slovo → spisovné neutrálne slovo, citovo zafarbené slovo, odborné slovo (termín), nárečové slovo. Pri otázke „Ktoré z týchto slov je cudzie?“ sa nikdy neponúkajú slangové ani nárečové slová, lebo aj tie často pochádzajú z iného jazyka (fotr, krumple).
 
 | slovo | skupina | náhrada (uznávané odpovede) |
 |---|---|---|
@@ -442,6 +442,8 @@ Nesprávne možnosti pri určovaní skupiny: spisovné neutrálne slovo → cito
 
 ## Slovesá
 
+V stĺpci neurčitok sú všetky uznávané odpovede (oddelené lomkou). Zvratné slovesá sa uznávajú len so sa/si (smiať sa); pri zápornom tvare sa uznáva neurčitok s ne- aj bez neho (nezabudnúť / zabudnúť). Prosím, potvrďte, či to tak chcete aj vy.
+
 | veta | tvar | osoba, číslo | spôsob, čas | neurčitok |
 |---|---|---|---|---|
 | Každý večer čítam knihu. | čítam | 1. jedn. č. | oznamovací, prítomný | čítať |
@@ -468,7 +470,7 @@ Nesprávne možnosti pri určovaní skupiny: spisovné neutrálne slovo → cito
 | Zatvor dvere. | Zatvor | 2. jedn. č. | rozkazovací | zatvoriť |
 | Napíšme babke pohľadnicu. | Napíšme | 1. mn. č. | rozkazovací | napísať |
 | Deti, umyte si ruky. | umyte | 2. mn. č. | rozkazovací | umyť |
-| Nezabudni si dáždnik. | Nezabudni | 2. jedn. č. | rozkazovací | nezabudnúť |
+| Nezabudni si dáždnik. | Nezabudni | 2. jedn. č. | rozkazovací | nezabudnúť / zabudnúť |
 | Čítajte pozorne zadanie. | Čítajte | 2. mn. č. | rozkazovací | čítať |
 | Počkajme na Petra pri bráne. | Počkajme | 1. mn. č. | rozkazovací | počkať |
 | Keby som mal čas, išiel by som s vami. | išiel by som | 1. jedn. č. | podmieňovací | ísť |
