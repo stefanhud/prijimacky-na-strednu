@@ -1,5 +1,6 @@
 import type { MathTemplate } from '../template';
 import { kruh } from './kruh';
+import { kruhUlohy } from './kruh-ulohy';
 import { desatinneOperacie } from './desatinne-operacie';
 import { kvaderLitre } from './kvader-litre';
 import { mocniny } from './mocniny';
@@ -17,14 +18,17 @@ import { priemer } from './priemer';
 import { pytagorovaVeta } from './pytagorova-veta';
 import { rovnica } from './rovnica';
 import { slovneUlohy } from './slovne-ulohy';
+import { stvoruholniky } from './stvoruholniky';
 import { spolocnyOdchod } from './spolocny-odchod';
 import { suradnice } from './suradnice';
 import { sumernost } from './sumernost';
 import { sucinovePravidlo } from './sucinove-pravidlo';
 import { tabulkyDiagramy } from './tabulky-diagramy';
 import { uhly } from './uhly';
+import { uhlyRovnobezky } from './uhly-rovnobezky';
 import { vyrazy } from './vyrazy';
 import { zaokruhlovanie } from './zaokruhlovanie';
+import { zaporneCisla } from './zaporne-cisla';
 import { zavislosti } from './zavislosti';
 import { zlavaZdrazenie } from './zlava-zdrazenie';
 import { zlomky } from './zlomky';
@@ -64,4 +68,8 @@ export const MATH_TEMPLATES: MathTemplate[] = [
   desatinneOperacie,
   modusMedian,
   povrchKvadra,
+  uhlyRovnobezky,
+  stvoruholniky,
+  kruhUlohy,
+  zaporneCisla,
 ];

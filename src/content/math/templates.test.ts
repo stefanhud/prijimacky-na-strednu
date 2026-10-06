@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
 
 import { checkAnswer, parseFraction, parseNumber } from '../../engine/check';
-import { BAG_ITEMS, MONTHS, QUADRANTS, SPORTS, WEEKDAYS } from '../forms';
+import { BAG_ITEMS, MONTHS, POLYGONS_GEN, QUADRANTS, SPORTS, WEEKDAYS } from '../forms';
 import { findTopic } from '../topics';
 import type { Task, TaskType } from '../types';
 import { gcd, lcm } from './rng';
@@ -605,6 +605,73 @@ describe('second generators per topic – answers re-solved from the prompt', ()
         const [a, b, c] = n;
         const open = /nemá veko|dna a stien/.test(task.prompt);
         assert.ok(close(x, open ? a * b + 2 * (a * c + b * c) : 2 * (a * b + a * c + b * c)), `${task.id}: ${n} → ${x}`);
+      }
+    }
+  });
+});
+
+describe('second generators, batch 2 – answers re-solved from the prompt', () => {
+  /** Whole-degree angles in a prompt: "α = 63°". */
+  const degrees = (text: string) => [...text.matchAll(/(\d+)°/g)].map((m) => Number(m[1]));
+
+  test('uhly-rovnobezky', () => {
+    for (const task of allTasks(byId('uhly-rovnobezky'))) {
+      const a = degrees(task.prompt);
+      const x = value(task);
+      if (/striedavý\?$/.test(task.prompt)) assert.equal(x, a[0], task.id);
+      else if (/vedľajší k uhlu β\?$/.test(task.prompt)) assert.equal(x, 180 - a[0], task.id);
+      else if (/vonkajší uhol/.test(task.prompt)) assert.equal(x, a[0] + a[1], task.id);
+      else if (/Štvoruholník/.test(task.prompt)) assert.equal(x, 360 - a[0] - a[1] - a[2], task.id);
+      else {
+        const n = Number(Object.entries(POLYGONS_GEN).find(([, name]) => task.prompt.includes(name))![0]);
+        assert.equal(x, ((n - 2) * 180) / n, task.id);
+      }
+      assert.ok(Number.isInteger(x) && x > 0 && x < 180, task.id);
+    }
+  });
+
+  test('stvoruholniky', () => {
+    for (const task of allTasks(byId('stvoruholniky'))) {
+      const n = numbersIn(task.prompt.replace(/vₐ/g, ''));
+      const x = value(task);
+      if (/rovnobežníka/.test(task.prompt)) assert.equal(x, n[0] * n[1], task.id);
+      else if (/kosoštvorca/.test(task.prompt) || /Pravouhlý/.test(task.prompt)) assert.ok(close(x, (n[0] * n[1]) / 2), task.id);
+      else if (/druhá strana/.test(task.prompt)) assert.equal(x * n[1], n[0], task.id);
+      else {
+        const [a, c, b] = n;
+        assert.ok(c < a && 2 * b > a - c, `${task.id}: not a trapezoid`);
+        assert.equal(x, a + c + 2 * b, task.id);
+      }
+    }
+  });
+
+  test('kruh-ulohy', () => {
+    for (const task of allTasks(byId('kruh-ulohy'))) {
+      const n = numbersIn(task.prompt.replace('π = 3,14', ''));
+      const x = value(task);
+      if (/otočí/.test(task.prompt)) {
+        const [d, s] = n;
+        assert.ok(close(x * 3.14 * (d / 100), s), `${task.id}: ${d} cm, ${s} m → ${x}`);
+        assert.ok(Number.isInteger(x), task.id);
+      } else if (/polomer\?/.test(task.prompt)) assert.ok(close(2 * 3.14 * x, n[0]), task.id);
+      else if (/chodníka\?/.test(task.prompt)) {
+        const [r, w] = n;
+        assert.ok(close(x, 3.14 * ((r + w) ** 2 - r * r)), task.id);
+      } else assert.ok(close(x, (3.14 * (n[0] / 2) ** 2) / 2), task.id);
+      assert.ok(close(x * 100, Math.round(x * 100)), `${task.id}: more than 2 decimals`);
+    }
+  });
+
+  test('zaporne-cisla', () => {
+    for (const task of allTasks(byId('zaporne-cisla'))) {
+      const n = numbersIn(task.prompt);
+      const x = value(task);
+      if (/oteplilo/.test(task.prompt)) assert.equal(x, n[1] - n[0], task.id);
+      else if (/ráno\?$/.test(task.prompt)) assert.ok(x === n[0] - n[1] && x < 0, task.id);
+      else if (/potápačom/.test(task.prompt)) assert.equal(x, n[0] + n[1], task.id);
+      else {
+        assert.equal(x, Math.min(...n), task.id);
+        assert.equal(task.type, 'mc', task.id);
       }
     }
   });

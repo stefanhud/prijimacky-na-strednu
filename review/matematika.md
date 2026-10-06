@@ -187,6 +187,58 @@ A) Aspoň štyria žiaci dostali jednotku. · B) Aspoň traja žiaci dostali jed
 **Vysvetlenie:** „Najviac traja“ znamená 0, 1, 2 alebo 3 žiaci. Negácia sú všetky ostatné možnosti: 4, 5, 6 … žiakov, teda „aspoň štyria“.  
 **Typická chyba:** „Aspoň traja“ zahŕňa aj prípad troch žiakov, ktorý patrí k pôvodnému výroku. „Viac ako štyria“ zase vynecháva prípad štyroch žiakov.
 
+### `m-vyrok-8`
+
+uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: ťažká · stav: draft
+
+Ktoré tvrdenie je negáciou výroku „Peter má psa a mačku.“?
+
+A) Peter nemá psa alebo nemá mačku. · B) Peter nemá psa ani mačku. · C) Peter má psa, ale nemá mačku. · D) Peter má psa alebo mačku.
+
+**Správna odpoveď:** A) Peter nemá psa alebo nemá mačku.  
+**Vysvetlenie:** Pôvodný výrok platí len vtedy, keď má Peter obe zvieratá. Negácia musí platiť vo všetkých ostatných prípadoch – keď mu chýba aspoň jedno z nich. To vyjadruje „nemá psa alebo nemá mačku“.  
+**Typická chyba:** „Nemá psa ani mačku“ vynecháva prípady, keď má len jedno zviera. Aj vtedy je pôvodný výrok nepravdivý, takže ich negácia musí zahŕňať.
+
+### `m-vyrok-9`
+
+uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: ťažká · stav: draft
+
+Ktorý výrok platí pre každé prirodzené číslo n?
+
+A) Číslo n · (n + 1) je párne. · B) Číslo n² + 1 je nepárne. · C) Číslo 2 · n + 1 je prvočíslo. · D) Číslo n² je väčšie ako n.
+
+**Správna odpoveď:** A) Číslo n · (n + 1) je párne.  
+**Vysvetlenie:** Z dvoch po sebe idúcich čísel n a n + 1 je jedno vždy párne, preto je párny aj ich súčin. Ostatné výroky vyvráti protipríklad: pre n = 1 je n² + 1 = 2 párne a n² = 1 nie je väčšie ako 1; pre n = 4 je 2 · 4 + 1 = 9 = 3 · 3.  
+**Typická chyba:** Výrok o „každom“ čísle nestačí overiť na niekoľkých príkladoch – jediný protipríklad ho vyvráti. Skús vždy aj malé čísla ako 1.
+
+### `m-vyrok-10`
+
+otvorená · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: stredná · stav: draft
+
+Koľko z týchto šiestich výrokov je pravdivých?  
+(1) 0,1 · 0,1 = 0,01  
+(2) Číslo 91 je prvočíslo.  
+(3) 3/4 > 0,7  
+(4) (−2)² = −4  
+(5) Najmenší spoločný násobok čísel 4 a 6 je 24.  
+(6) √49 = 7
+
+**Správna odpoveď:** 3  
+**Vysvetlenie:** (1) pravda. (2) nepravda, 91 = 7 · 13. (3) pravda, 3/4 = 0,75. (4) nepravda, (−2)² = (−2) · (−2) = 4. (5) nepravda, NSN(4, 6) = 12 – číslo 24 je spoločný násobok, ale nie najmenší. (6) pravda. Pravdivé sú 3 výroky.  
+**Typická chyba:** 91 vyzerá ako prvočíslo, ale je deliteľné siedmimi. A druhá mocnina záporného čísla je kladná.
+
+### `m-vyrok-11`
+
+uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: ťažká · stav: draft
+
+Platí výrok: „Ak je číslo deliteľné číslom 10, je deliteľné aj číslom 5.“ Ktoré tvrdenie z neho určite vyplýva?
+
+A) Ak číslo nie je deliteľné číslom 5, nie je deliteľné ani číslom 10. · B) Ak je číslo deliteľné číslom 5, je deliteľné aj číslom 10. · C) Ak číslo nie je deliteľné číslom 10, nie je deliteľné ani číslom 5. · D) Žiadne číslo deliteľné číslom 5 nie je deliteľné číslom 10.
+
+**Správna odpoveď:** A) Ak číslo nie je deliteľné číslom 5, nie je deliteľné ani číslom 10.  
+**Vysvetlenie:** Keby bolo číslo deliteľné desiatimi, podľa výroku by bolo deliteľné aj piatimi. Ak teda piatimi deliteľné nie je, nemôže byť deliteľné ani desiatimi.  
+**Typická chyba:** Opačný výrok „ak 5, tak 10“ neplatí: číslo 15 je deliteľné piatimi, ale nie desiatimi. Rovnako 15 vyvráti aj tvrdenie „ak nie 10, tak nie 5“.
+
 ### `m-logika-1`
 
 uzavretá · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: stredná · stav: draft
@@ -272,6 +324,66 @@ V zásuvke je 6 červených a 4 modré ponožky. Koľko ponožiek najmenej treba
 **Správna odpoveď:** 8  
 **Vysvetlenie:** V najhoršom prípade najprv vytiahneš všetkých 6 červených. Ďalšie 2 ponožky už musia byť modré: 6 + 2 = 8.  
 **Typická chyba:** „Určite“ znamená aj pri najväčšej smole. Dve ponožky stačia len vtedy, keď máš šťastie.
+
+### `m-logika-8`
+
+otvorená · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: ťažká · stav: draft
+
+Otec je teraz trikrát starší ako Ján. Pred piatimi rokmi bol otec štyrikrát starší ako Ján. Koľko rokov má teraz Ján?
+
+**Správna odpoveď:** 15  
+**Vysvetlenie:** Ak má Ján teraz j rokov, otec má 3j. Pred piatimi rokmi: 3j − 5 = 4 · (j − 5), teda 3j − 5 = 4j − 20 a j = 15. Kontrola: otec má 45 rokov; pred piatimi rokmi mal 40 a Ján 10.  
+**Typická chyba:** Pred piatimi rokmi bol o päť rokov mladší každý z nich – treba odčítať 5 od veku otca aj Jána.
+
+### `m-logika-9`
+
+uzavretá · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: stredná · stav: draft
+
+Dnes je streda. Aký deň v týždni bude o 100 dní?
+
+A) piatok · B) štvrtok · C) sobota · D) pondelok
+
+**Správna odpoveď:** A) piatok  
+**Vysvetlenie:** Každých 7 dní sa deň v týždni opakuje. 100 = 14 · 7 + 2, teda o 98 dní bude opäť streda a o ďalšie 2 dni piatok.  
+**Typická chyba:** Stačí zvyšok po delení siedmimi. Celé týždne deň v týždni nezmenia.
+
+### `m-logika-10`
+
+uzavretá · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: stredná · stav: draft
+
+Adam, Boris a Cyril majú každý iné zviera: psa, mačku alebo škrečka. Adam nemá psa. Boris nemá ani mačku, ani psa. Kto má psa?
+
+A) Cyril · B) Adam · C) Boris · D) Nedá sa to určiť.
+
+**Správna odpoveď:** A) Cyril  
+**Vysvetlenie:** Boris nemá mačku ani psa, má teda škrečka. Psa nemá Adam ani Boris, takže ho má Cyril (a Adamovi zostala mačka).  
+**Typická chyba:** Začni od toho, o kom vieš najviac: Borisovi zostáva jediné zviera.
+
+### `m-logika-11`
+
+uzavretá · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: stredná · stav: draft
+
+Lucia počítala 15 % z 80 takto:  
+1. krok: 10 % z 80 je 8.  
+2. krok: 5 % z 80 je 4.  
+3. krok: 15 % z 80 je 8 · 4 = 32.  
+V ktorom kroku urobila chybu?
+
+A) v 3. kroku · B) v 1. kroku · C) v 2. kroku · D) Postup je správny.
+
+**Správna odpoveď:** A) v 3. kroku  
+**Vysvetlenie:** Prvé dva kroky sú správne. 15 % je 10 % a 5 % spolu, preto sa výsledky sčítajú: 8 + 4 = 12. Násobiť sa nemajú.  
+**Typická chyba:** Keď rozdelíš percentá na časti (15 % = 10 % + 5 %), časti výsledku treba sčítať.
+
+### `m-logika-12`
+
+otvorená · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: ťažká · stav: draft
+
+V triede je 30 žiakov. Aspoň koľko z nich má určite narodeniny v tom istom mesiaci?
+
+**Správna odpoveď:** 3  
+**Vysvetlenie:** Mesiacov je 12. Keby mali v každom mesiaci narodeniny najviac dvaja žiaci, bolo by ich najviac 24. Žiakov je však 30, preto aspoň v jednom mesiaci majú narodeniny aspoň traja.  
+**Typická chyba:** „Určite“ znamená v každom prípade, aj keď sú narodeniny rozložené čo najrovnomernejšie. Odpoveď 2 by nestačila – 30 je viac ako 2 · 12.
 
 ## Šablóny generátora
 
@@ -2775,3 +2887,329 @@ A) 264 m² · B) 270 m² · C) 444 m² · D) 222 m²
 **Správna odpoveď:** A) 264 m²  
 **Vysvetlenie:** Bez hornej steny: dno 18 · 10 = 180 m², dve dlhšie steny 2 · 18 · 1,5 = 54 m², dve kratšie steny 2 · 10 · 1,5 = 30 m². Spolu 264 m².  
 **Typická chyba:** Horná stena (veko alebo hladina) sa nepočíta. Celý povrch kvádra (444 m²) je o 180 m² väčší.
+
+### Uhly pri rovnobežkách, v štvoruholníku a mnohouholníku · `uhly-rovnobezky`
+
+- **Parametre:** striedavé a súhlasné uhly 25°–155° (nie 90°); vonkajší uhol trojuholníka (α, β 25°–100°, γ ≥ 15°); štvoruholník (tri uhly 40°–150°, štvrtý 30°–170°); pravidelný 5-, 6-, 8-, 9-, 10- a 12-uholník
+- **Obmedzenia:** všetky uhly sú celé stupne
+- **Nesprávne možnosti z typických chýb:** striedavé uhly počítané ako vedľajšie (180° − α); vonkajší uhol zamenený s vnútorným; súčet uhlov štvoruholníka 180° namiesto 360°; pri mnohouholníku súčet uhlov nevydelený počtom alebo stredový uhol 360° : n
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Rovnobežné priamky p a q pretína priamka r. Pri priamke p vznikol uhol α s veľkosťou {a}. Aký veľký je uhol β pri priamke q, ktorý je s uhlom α striedavý?
+2. Rovnobežné priamky p a q pretína priamka r. Uhol α pri priamke p má veľkosť {a}. Uhol β pri priamke q je s uhlom α súhlasný. Aký veľký je uhol γ, ktorý je vedľajší k uhlu β?
+3. V trojuholníku ABC má vnútorný uhol α veľkosť {a} a vnútorný uhol β veľkosť {b}. Aký veľký je vonkajší uhol pri vrchole C?
+4. Štvoruholník ABCD má vnútorné uhly α = {a}, β = {b} a γ = {c}. Aký veľký je uhol δ?
+5. Aký veľký je vnútorný uhol pravidelného {shape}?
+
+**Príklady úloh:**
+
+#### `uhly-rovnobezky:open:101`
+
+otvorená · Geometria a meranie – Uhly · náročnosť: ľahká · stav: draft
+
+Rovnobežné priamky p a q pretína priamka r. Pri priamke p vznikol uhol α s veľkosťou 125°. Aký veľký je uhol β pri priamke q, ktorý je s uhlom α striedavý?
+
+**Správna odpoveď:** 125°  
+**Vysvetlenie:** Striedavé uhly pri rovnobežkách sú zhodné, preto β = α = 125°.  
+**Typická chyba:** Súhlasné aj striedavé uhly pri rovnobežkách majú rovnakú veľkosť. Súčet 180° majú až vedľajšie uhly.
+
+#### `uhly-rovnobezky:open:202`
+
+otvorená · Geometria a meranie – Uhly · náročnosť: ľahká · stav: draft
+
+Rovnobežné priamky p a q pretína priamka r. Pri priamke p vznikol uhol α s veľkosťou 151°. Aký veľký je uhol β pri priamke q, ktorý je s uhlom α striedavý?
+
+**Správna odpoveď:** 151°  
+**Vysvetlenie:** Striedavé uhly pri rovnobežkách sú zhodné, preto β = α = 151°.  
+**Typická chyba:** Súhlasné aj striedavé uhly pri rovnobežkách majú rovnakú veľkosť. Súčet 180° majú až vedľajšie uhly.
+
+#### `uhly-rovnobezky:open:303`
+
+otvorená · Geometria a meranie – Uhly · náročnosť: ťažká · stav: draft
+
+Aký veľký je vnútorný uhol pravidelného desaťuholníka?
+
+**Správna odpoveď:** 144°  
+**Vysvetlenie:** Uhlopriečky z jedného vrcholu rozdelia mnohouholník na trojuholníky – je ich o 2 menej ako vrcholov, teda 8. Súčet vnútorných uhlov je preto 8 · 180° = 1440°. Pravidelný má všetky uhly rovnaké: 1440° : 10 = 144°.  
+**Typická chyba:** 1440° je súčet všetkých uhlov, ešte ho treba vydeliť počtom uhlov. 36° je stredový uhol, nie vnútorný.
+
+#### `uhly-rovnobezky:mc:404`
+
+uzavretá · Geometria a meranie – Uhly · náročnosť: stredná · stav: draft
+
+Rovnobežné priamky p a q pretína priamka r. Uhol α pri priamke p má veľkosť 142°. Uhol β pri priamke q je s uhlom α súhlasný. Aký veľký je uhol γ, ktorý je vedľajší k uhlu β?
+
+A) 38° · B) 142° · C) 52° · D) 218°
+
+**Správna odpoveď:** A) 38°  
+**Vysvetlenie:** Súhlasné uhly pri rovnobežkách sú zhodné: β = α = 142°. Vedľajšie uhly majú spolu 180°: γ = 180° − 142° = 38°.  
+**Typická chyba:** Súhlasné aj striedavé uhly pri rovnobežkách majú rovnakú veľkosť. Súčet 180° majú až vedľajšie uhly.
+
+#### `uhly-rovnobezky:mc:505`
+
+uzavretá · Geometria a meranie – Uhly · náročnosť: ľahká · stav: draft
+
+Rovnobežné priamky p a q pretína priamka r. Pri priamke p vznikol uhol α s veľkosťou 139°. Aký veľký je uhol β pri priamke q, ktorý je s uhlom α striedavý?
+
+A) 139° · B) 41° · C) 49° · D) 221°
+
+**Správna odpoveď:** A) 139°  
+**Vysvetlenie:** Striedavé uhly pri rovnobežkách sú zhodné, preto β = α = 139°.  
+**Typická chyba:** Súhlasné aj striedavé uhly pri rovnobežkách majú rovnakú veľkosť. Súčet 180° majú až vedľajšie uhly.
+
+#### `uhly-rovnobezky:mc:606`
+
+uzavretá · Geometria a meranie – Uhly · náročnosť: ťažká · stav: draft
+
+Aký veľký je vnútorný uhol pravidelného deväťuholníka?
+
+A) 140° · B) 40° · C) 150° · D) 180°
+
+**Správna odpoveď:** A) 140°  
+**Vysvetlenie:** Uhlopriečky z jedného vrcholu rozdelia mnohouholník na trojuholníky – je ich o 2 menej ako vrcholov, teda 7. Súčet vnútorných uhlov je preto 7 · 180° = 1260°. Pravidelný má všetky uhly rovnaké: 1260° : 9 = 140°.  
+**Typická chyba:** 1260° je súčet všetkých uhlov, ešte ho treba vydeliť počtom uhlov. 40° je stredový uhol, nie vnútorný.
+
+### Rovnobežník, kosoštvorec, pravouhlý trojuholník · `stvoruholniky`
+
+- **Parametre:** rovnobežník a 5–25 cm, vₐ 3–15 cm; kosoštvorec uhlopriečky 4–24 cm (párne, rôzne); pravouhlý trojuholník odvesny 3–20 cm; obdĺžnik obsah do 1 200 m², strany 8–60 m; lichobežník a 8–24 cm, c < a, ramená 4–15 cm
+- **Obmedzenia:** výsledok je celé číslo alebo má jedno desatinné miesto
+- **Nesprávne možnosti z typických chýb:** pri rovnobežníku delenie dvomi alebo súčin dvoch strán; pri kosoštvorci a pravouhlom trojuholníku zabudnuté delenie dvomi; strana z obsahu: odčítanie namiesto delenia; obvod lichobežníka s jedným ramenom alebo obsah namiesto obvodu
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Rovnobežník má stranu a = {a} a výšku na túto stranu vₐ = {v}. Vypočítaj obsah rovnobežníka.
+2. Kosoštvorec má uhlopriečky dlhé {e} a {f}. Vypočítaj obsah kosoštvorca.
+3. Pravouhlý trojuholník má odvesny dlhé {a} a {b}. Vypočítaj obsah trojuholníka.
+4. Pozemok tvaru obdĺžnika má obsah {s}. Jedna jeho strana je dlhá {a}. Aká dlhá je druhá strana?
+5. Rovnoramenný lichobežník má základne dlhé {a} a {c} a ramená dlhé {b}. Vypočítaj obvod lichobežníka.
+
+**Príklady úloh:**
+
+#### `stvoruholniky:open:101`
+
+otvorená · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: ľahká · stav: draft
+
+Rovnobežník má stranu a = 21 cm a výšku na túto stranu vₐ = 10 cm. Vypočítaj obsah rovnobežníka.
+
+**Správna odpoveď:** 210 cm²  
+**Vysvetlenie:** S = a · vₐ = 21 · 10 = 210 cm².  
+**Typická chyba:** Obsah rovnobežníka je strana krát výška na túto stranu – bez delenia dvomi (to patrí k trojuholníku).
+
+#### `stvoruholniky:open:202`
+
+otvorená · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: ľahká · stav: draft
+
+Rovnobežník má stranu a = 25 cm a výšku na túto stranu vₐ = 5 cm. Vypočítaj obsah rovnobežníka.
+
+**Správna odpoveď:** 125 cm²  
+**Vysvetlenie:** S = a · vₐ = 25 · 5 = 125 cm².  
+**Typická chyba:** Obsah rovnobežníka je strana krát výška na túto stranu – bez delenia dvomi (to patrí k trojuholníku).
+
+#### `stvoruholniky:open:303`
+
+otvorená · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: ľahká · stav: draft
+
+Rovnoramenný lichobežník má základne dlhé 21 cm a 9 cm a ramená dlhé 10 cm. Vypočítaj obvod lichobežníka.
+
+**Správna odpoveď:** 50 cm  
+**Vysvetlenie:** Obvod je súčet všetkých štyroch strán; rovnoramenný lichobežník má dve rovnaké ramená. o = 21 + 9 + 2 · 10 = 50 cm.  
+**Typická chyba:** Lichobežník má dve ramená – v rovnoramennom sú rovnako dlhé, ale treba ich započítať obe.
+
+#### `stvoruholniky:mc:404`
+
+uzavretá · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: stredná · stav: draft
+
+Kosoštvorec má uhlopriečky dlhé 22 cm a 6 cm. Vypočítaj obsah kosoštvorca.
+
+A) 66 cm² · B) 132 cm² · C) 28 cm² · D) 56 cm²
+
+**Správna odpoveď:** A) 66 cm²  
+**Vysvetlenie:** Uhlopriečky kosoštvorca sú na seba kolmé a delia ho na štyri pravouhlé trojuholníky. S = e · f : 2 = 22 · 6 : 2 = 66 cm².  
+**Typická chyba:** Súčin uhlopriečok (132 cm²) je obsah obdĺžnika okolo kosoštvorca – kosoštvorec má presne polovicu.
+
+#### `stvoruholniky:mc:505`
+
+uzavretá · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: ľahká · stav: draft
+
+Rovnobežník má stranu a = 23 cm a výšku na túto stranu vₐ = 9 cm. Vypočítaj obsah rovnobežníka.
+
+A) 207 cm² · B) 103,5 cm² · C) 64 cm² · D) 32 cm²
+
+**Správna odpoveď:** A) 207 cm²  
+**Vysvetlenie:** S = a · vₐ = 23 · 9 = 207 cm².  
+**Typická chyba:** Obsah rovnobežníka je strana krát výška na túto stranu – bez delenia dvomi (to patrí k trojuholníku).
+
+#### `stvoruholniky:mc:606`
+
+uzavretá · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: ľahká · stav: draft
+
+Rovnoramenný lichobežník má základne dlhé 15 cm a 7 cm a ramená dlhé 7 cm. Vypočítaj obvod lichobežníka.
+
+A) 36 cm · B) 29 cm · C) 44 cm · D) 77 cm
+
+**Správna odpoveď:** A) 36 cm  
+**Vysvetlenie:** Obvod je súčet všetkých štyroch strán; rovnoramenný lichobežník má dve rovnaké ramená. o = 15 + 7 + 2 · 7 = 36 cm.  
+**Typická chyba:** Lichobežník má dve ramená – v rovnoramennom sú rovnako dlhé, ale treba ich započítať obe.
+
+### Úlohy s kruhom: otáčky, polomer z obvodu, medzikružie, polkruh · `kruh-ulohy`
+
+- **Parametre:** otáčky: priemer kolesa 40–80 cm (po 10), 50–500 otáčok; polomer z obvodu: r 2–20 cm; medzikružie: bazén r 2–6 m, chodník 1–2 m; polkruh: priemer 60–160 cm (po 20); π = 3,14
+- **Obmedzenia:** dráha má najviac jedno desatinné miesto v metroch; počet otáčok je celé číslo; ostatné výsledky majú najviac 2 desatinné miesta
+- **Nesprávne možnosti z typických chýb:** otáčky: polomer namiesto priemeru, bez π; polomer z obvodu: priemer namiesto polomeru (o : π); medzikružie: obsah celého veľkého kruhu alebo π · šírka²; polkruh: obsah celého kruhu, priemer ako polomer
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Koleso má priemer {d}. Koľkokrát sa otočí, keď prejde dráhu {s}? Počítaj s π = 3,14.
+2. Obvod kruhu je {o}. Aký dlhý je jeho polomer? Počítaj s π = 3,14.
+3. Okolo kruhového bazéna s polomerom {r} vedie chodník široký {w}. Aký veľký je obsah chodníka? Počítaj s π = 3,14.
+4. Okno nad dverami má tvar polkruhu s priemerom {d}. Aký veľký je obsah okna? Počítaj s π = 3,14.
+
+**Príklady úloh:**
+
+#### `kruh-ulohy:open:101`
+
+otvorená · Geometria a meranie – Kruh a kružnica: obvod a obsah · náročnosť: ťažká · stav: draft
+
+Koleso má priemer 80 cm. Koľkokrát sa otočí, keď prejde dráhu 376,8 m? Počítaj s π = 3,14.
+
+**Správna odpoveď:** 150  
+**Vysvetlenie:** Pri jednom otočení prejde koleso dĺžku obvodu: o = π · d = 3,14 · 80 = 251,2 cm = 2,512 m. Počet otáčok: 376,8 : 2,512 = 150.  
+**Typická chyba:** Dráhu treba deliť obvodom kolesa (π · d), nie priemerom. A s polomerom by bol obvod 2 · π · r – nie π · r.
+
+#### `kruh-ulohy:open:202`
+
+otvorená · Geometria a meranie – Kruh a kružnica: obvod a obsah · náročnosť: ťažká · stav: draft
+
+Koleso má priemer 80 cm. Koľkokrát sa otočí, keď prejde dráhu 376,8 m? Počítaj s π = 3,14.
+
+**Správna odpoveď:** 150  
+**Vysvetlenie:** Pri jednom otočení prejde koleso dĺžku obvodu: o = π · d = 3,14 · 80 = 251,2 cm = 2,512 m. Počet otáčok: 376,8 : 2,512 = 150.  
+**Typická chyba:** Dráhu treba deliť obvodom kolesa (π · d), nie priemerom. A s polomerom by bol obvod 2 · π · r – nie π · r.
+
+#### `kruh-ulohy:open:303`
+
+otvorená · Geometria a meranie – Kruh a kružnica: obvod a obsah · náročnosť: stredná · stav: draft
+
+Okno nad dverami má tvar polkruhu s priemerom 140 cm. Aký veľký je obsah okna? Počítaj s π = 3,14.
+
+**Správna odpoveď:** 7 693 cm²  
+**Vysvetlenie:** Polomer r = 140 : 2 = 70 cm. Celý kruh: π · r² = 3,14 · 4 900 = 15 386 cm². Polkruh je polovica: 7 693 cm².  
+**Typická chyba:** 15 386 cm² je obsah celého kruhu – okno má len polovicu. A s priemerom namiesto polomeru by vyšiel štvornásobok.
+
+#### `kruh-ulohy:mc:404`
+
+uzavretá · Geometria a meranie – Kruh a kružnica: obvod a obsah · náročnosť: stredná · stav: draft
+
+Obvod kruhu je 119,32 cm. Aký dlhý je jeho polomer? Počítaj s π = 3,14.
+
+A) 19 cm · B) 38 cm · C) 59,66 cm · D) 20 cm
+
+**Správna odpoveď:** A) 19 cm  
+**Vysvetlenie:** o = 2 · π · r, preto r = o : (2 · π) = 119,32 : 6,28 = 19 cm.  
+**Typická chyba:** 119,32 : 3,14 = 38 je priemer, nie polomer. Polomer je jeho polovica.
+
+#### `kruh-ulohy:mc:505`
+
+uzavretá · Geometria a meranie – Kruh a kružnica: obvod a obsah · náročnosť: ťažká · stav: draft
+
+Koleso má priemer 40 cm. Koľkokrát sa otočí, keď prejde dráhu 565,2 m? Počítaj s π = 3,14.
+
+A) 450 · B) 900 · C) 225 · D) 1 413
+
+**Správna odpoveď:** A) 450  
+**Vysvetlenie:** Pri jednom otočení prejde koleso dĺžku obvodu: o = π · d = 3,14 · 40 = 125,6 cm = 1,256 m. Počet otáčok: 565,2 : 1,256 = 450.  
+**Typická chyba:** Dráhu treba deliť obvodom kolesa (π · d), nie priemerom. A s polomerom by bol obvod 2 · π · r – nie π · r.
+
+#### `kruh-ulohy:mc:606`
+
+uzavretá · Geometria a meranie – Kruh a kružnica: obvod a obsah · náročnosť: stredná · stav: draft
+
+Okno nad dverami má tvar polkruhu s priemerom 120 cm. Aký veľký je obsah okna? Počítaj s π = 3,14.
+
+A) 5 652 cm² · B) 11 304 cm² · C) 22 608 cm² · D) 188,4 cm²
+
+**Správna odpoveď:** A) 5 652 cm²  
+**Vysvetlenie:** Polomer r = 120 : 2 = 60 cm. Celý kruh: π · r² = 3,14 · 3 600 = 11 304 cm². Polkruh je polovica: 5 652 cm².  
+**Typická chyba:** 11 304 cm² je obsah celého kruhu – okno má len polovicu. A s priemerom namiesto polomeru by vyšiel štvornásobok.
+
+### Záporné čísla v praxi · `zaporne-cisla`
+
+- **Parametre:** oteplenie: ráno −12 až −1 °C, na obed 1–14 °C; ochladenie: večer −5 až 8 °C, pokles 3–15 °C (ráno pod nulou); výška: hĺbka 5–60 m, výška 80–600 m; najmenšie: 4 celé čísla od −20 do 20, aspoň dve záporné
+- **Obmedzenia:** pri ochladení je výsledok záporný; pri najmenšom čísle je najmenšie číslo jediné
+- **Nesprávne možnosti z typických chýb:** odčítanie absolútnych hodnôt (8 − 5 namiesto 8 − (−5)); pri ochladení pripočítanie; výška: rozdiel namiesto súčtu; najmenšie číslo: záporné číslo najbližšie k nule alebo číslo s najmenšou absolútnou hodnotou
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Ráno bola teplota {t1}, na obed {t2}. O koľko stupňov sa oteplilo?
+2. Večer bola teplota {t1}. Do rána klesla o {d}. Aká teplota bola ráno?
+3. Potápač je v hĺbke {h1} pod hladinou mora. Priamo nad ním letí vrtuľník vo výške {h2} nad hladinou mora. Aká je vzdialenosť medzi potápačom a vrtuľníkom v metroch?
+4. Ktoré z čísel {list} je najmenšie? _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `zaporne-cisla:open:101`
+
+otvorená · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: stredná · stav: draft
+
+Ráno bola teplota −3 °C, na obed 8 °C. O koľko stupňov sa oteplilo?
+
+**Správna odpoveď:** 11 °C  
+**Vysvetlenie:** Rozdiel teplôt: 8 − (−3) = 8 + 3 = 11 °C. Na teplomere: z −3 °C na 0 °C je rozdiel 3 °C, z 0 °C na 8 °C je rozdiel 8 °C, spolu 11 °C.  
+**Typická chyba:** Odčítať záporné číslo znamená pripočítať. 8 − 3 = 5 by platilo, keby bolo ráno 3 °C nad nulou.
+
+#### `zaporne-cisla:open:202`
+
+otvorená · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: stredná · stav: draft
+
+Ráno bola teplota −1 °C, na obed 4 °C. O koľko stupňov sa oteplilo?
+
+**Správna odpoveď:** 5 °C  
+**Vysvetlenie:** Rozdiel teplôt: 4 − (−1) = 4 + 1 = 5 °C. Na teplomere: z −1 °C na 0 °C je rozdiel 1 °C, z 0 °C na 4 °C je rozdiel 4 °C, spolu 5 °C.  
+**Typická chyba:** Odčítať záporné číslo znamená pripočítať. 4 − 1 = 3 by platilo, keby bolo ráno 1 °C nad nulou.
+
+#### `zaporne-cisla:open:303`
+
+otvorená · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: stredná · stav: draft
+
+Potápač je v hĺbke 50 m pod hladinou mora. Priamo nad ním letí vrtuľník vo výške 260 m nad hladinou mora. Aká je vzdialenosť medzi potápačom a vrtuľníkom v metroch?
+
+**Správna odpoveď:** 310 m  
+**Vysvetlenie:** Potápač je vo výške −50 m, vrtuľník vo výške 260 m. Vzdialenosť: 260 − (−50) = 260 + 50 = 310 m.  
+**Typická chyba:** Potápač je pod hladinou, teda v zápornej výške. Vzdialenosť je súčet 260 + 50, nie rozdiel.
+
+#### `zaporne-cisla:mc:404`
+
+uzavretá · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: stredná · stav: draft
+
+Večer bola teplota −3 °C. Do rána klesla o 9 °C. Aká teplota bola ráno?
+
+A) −12 °C · B) 6 °C · C) 12 °C · D) −6 °C
+
+**Správna odpoveď:** A) −12 °C  
+**Vysvetlenie:** (−3) − 9 = −12 °C.  
+**Typická chyba:** Pokles teploty znamená odčítanie. Na teplomere sa posúvaš nadol – pod nulou teploty ďalej klesajú do mínusu.
+
+#### `zaporne-cisla:mc:505`
+
+uzavretá · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: stredná · stav: draft
+
+Ráno bola teplota −2 °C, na obed 8 °C. O koľko stupňov sa oteplilo?
+
+A) 10 °C · B) 6 °C · C) 8 °C · D) −10 °C
+
+**Správna odpoveď:** A) 10 °C  
+**Vysvetlenie:** Rozdiel teplôt: 8 − (−2) = 8 + 2 = 10 °C. Na teplomere: z −2 °C na 0 °C je rozdiel 2 °C, z 0 °C na 8 °C je rozdiel 8 °C, spolu 10 °C.  
+**Typická chyba:** Odčítať záporné číslo znamená pripočítať. 8 − 2 = 6 by platilo, keby bolo ráno 2 °C nad nulou.
+
+#### `zaporne-cisla:mc:606`
+
+uzavretá · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: ľahká · stav: draft
+
+Ktoré z čísel −17, −3, −2 a −9 je najmenšie?
+
+A) −17 · B) −2 · C) −9 · D) −3
+
+**Správna odpoveď:** A) −17  
+**Vysvetlenie:** Na číselnej osi je najviac vľavo −17. Zo záporných čísel je najmenšie to, ktoré je najďalej od nuly.  
+**Typická chyba:** Pri záporných číslach platí opak ako pri kladných: −2 je väčšie ako −17, lebo je bližšie k nule.

@@ -49,6 +49,25 @@ D) Zajtra pôjde Jana autobusom.";"Dnes neprší.";"";"Keby pršalo, Jana by iš
 B) Aspoň traja žiaci dostali jednotku.
 C) Viac ako štyria žiaci dostali jednotku.
 D) Najviac traja žiaci nedostali jednotku.";"Aspoň štyria žiaci dostali jednotku.";"";"„Najviac traja“ znamená 0, 1, 2 alebo 3 žiaci. Negácia sú všetky ostatné možnosti: 4, 5, 6 … žiakov, teda „aspoň štyria“.";"„Aspoň traja“ zahŕňa aj prípad troch žiakov, ktorý patrí k pôvodnému výroku. „Viac ako štyria“ zase vynecháva prípad štyroch žiakov.";"draft"
+"m-vyrok-8";"Matematika";"Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov";"uzavretá";"ťažká";"";"Ktoré tvrdenie je negáciou výroku „Peter má psa a mačku.“?";"A) Peter nemá psa alebo nemá mačku.
+B) Peter nemá psa ani mačku.
+C) Peter má psa, ale nemá mačku.
+D) Peter má psa alebo mačku.";"Peter nemá psa alebo nemá mačku.";"";"Pôvodný výrok platí len vtedy, keď má Peter obe zvieratá. Negácia musí platiť vo všetkých ostatných prípadoch – keď mu chýba aspoň jedno z nich. To vyjadruje „nemá psa alebo nemá mačku“.";"„Nemá psa ani mačku“ vynecháva prípady, keď má len jedno zviera. Aj vtedy je pôvodný výrok nepravdivý, takže ich negácia musí zahŕňať.";"draft"
+"m-vyrok-9";"Matematika";"Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov";"uzavretá";"ťažká";"";"Ktorý výrok platí pre každé prirodzené číslo n?";"A) Číslo n · (n + 1) je párne.
+B) Číslo n² + 1 je nepárne.
+C) Číslo 2 · n + 1 je prvočíslo.
+D) Číslo n² je väčšie ako n.";"Číslo n · (n + 1) je párne.";"";"Z dvoch po sebe idúcich čísel n a n + 1 je jedno vždy párne, preto je párny aj ich súčin. Ostatné výroky vyvráti protipríklad: pre n = 1 je n² + 1 = 2 párne a n² = 1 nie je väčšie ako 1; pre n = 4 je 2 · 4 + 1 = 9 = 3 · 3.";"Výrok o „každom“ čísle nestačí overiť na niekoľkých príkladoch – jediný protipríklad ho vyvráti. Skús vždy aj malé čísla ako 1.";"draft"
+"m-vyrok-10";"Matematika";"Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov";"otvorená";"stredná";"";"Koľko z týchto šiestich výrokov je pravdivých?
+(1) 0,1 · 0,1 = 0,01
+(2) Číslo 91 je prvočíslo.
+(3) 3/4 > 0,7
+(4) (−2)² = −4
+(5) Najmenší spoločný násobok čísel 4 a 6 je 24.
+(6) √49 = 7";"";"3";"";"(1) pravda. (2) nepravda, 91 = 7 · 13. (3) pravda, 3/4 = 0,75. (4) nepravda, (−2)² = (−2) · (−2) = 4. (5) nepravda, NSN(4, 6) = 12 – číslo 24 je spoločný násobok, ale nie najmenší. (6) pravda. Pravdivé sú 3 výroky.";"91 vyzerá ako prvočíslo, ale je deliteľné siedmimi. A druhá mocnina záporného čísla je kladná.";"draft"
+"m-vyrok-11";"Matematika";"Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov";"uzavretá";"ťažká";"";"Platí výrok: „Ak je číslo deliteľné číslom 10, je deliteľné aj číslom 5.“ Ktoré tvrdenie z neho určite vyplýva?";"A) Ak číslo nie je deliteľné číslom 5, nie je deliteľné ani číslom 10.
+B) Ak je číslo deliteľné číslom 5, je deliteľné aj číslom 10.
+C) Ak číslo nie je deliteľné číslom 10, nie je deliteľné ani číslom 5.
+D) Žiadne číslo deliteľné číslom 5 nie je deliteľné číslom 10.";"Ak číslo nie je deliteľné číslom 5, nie je deliteľné ani číslom 10.";"";"Keby bolo číslo deliteľné desiatimi, podľa výroku by bolo deliteľné aj piatimi. Ak teda piatimi deliteľné nie je, nemôže byť deliteľné ani desiatimi.";"Opačný výrok „ak 5, tak 10“ neplatí: číslo 15 je deliteľné piatimi, ale nie desiatimi. Rovnako 15 vyvráti aj tvrdenie „ak nie 10, tak nie 5“.";"draft"
 "m-logika-1";"Matematika";"Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy";"uzavretá";"stredná";"";"Ivana riešila rovnicu 2 · (x − 3) = 10 takto:
 1. krok: 2x − 3 = 10
 2. krok: 2x = 13
@@ -76,6 +95,24 @@ C) Eva
 D) Hana";"Gabo";"";"Zoraď ich od najstaršieho: Hana, Eva, Fero, Gabo. Najmladší je Gabo.";"Pomôže, keď si každú vetu zapíšeš značkami (E > F, G < F, H > E) a mená postupne zoradíš na čiare.";"draft"
 "m-logika-6";"Matematika";"Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy";"otvorená";"stredná";"";"Myslím si dvojciferné číslo. Jeho ciferný súčet je 9 a cifra na mieste desiatok je o 5 väčšia ako cifra na mieste jednotiek. Ktoré číslo si myslím?";"";"72";"";"Cifry dávajú spolu 9 a líšia sa o 5. Desiatky: (9 + 5) : 2 = 7, jednotky: 9 − 7 = 2. Číslo je 72. Kontrola: 7 + 2 = 9 a 7 − 2 = 5.";"Číslo 27 má tiež ciferný súčet 9, ale väčšia cifra musí byť na mieste desiatok.";"draft"
 "m-logika-7";"Matematika";"Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy";"otvorená";"ťažká";"";"V zásuvke je 6 červených a 4 modré ponožky. Koľko ponožiek najmenej treba potme vytiahnuť, aby medzi nimi boli určite dve modré?";"";"8";"";"V najhoršom prípade najprv vytiahneš všetkých 6 červených. Ďalšie 2 ponožky už musia byť modré: 6 + 2 = 8.";"„Určite“ znamená aj pri najväčšej smole. Dve ponožky stačia len vtedy, keď máš šťastie.";"draft"
+"m-logika-8";"Matematika";"Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy";"otvorená";"ťažká";"";"Otec je teraz trikrát starší ako Ján. Pred piatimi rokmi bol otec štyrikrát starší ako Ján. Koľko rokov má teraz Ján?";"";"15";"";"Ak má Ján teraz j rokov, otec má 3j. Pred piatimi rokmi: 3j − 5 = 4 · (j − 5), teda 3j − 5 = 4j − 20 a j = 15. Kontrola: otec má 45 rokov; pred piatimi rokmi mal 40 a Ján 10.";"Pred piatimi rokmi bol o päť rokov mladší každý z nich – treba odčítať 5 od veku otca aj Jána.";"draft"
+"m-logika-9";"Matematika";"Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy";"uzavretá";"stredná";"";"Dnes je streda. Aký deň v týždni bude o 100 dní?";"A) piatok
+B) štvrtok
+C) sobota
+D) pondelok";"piatok";"";"Každých 7 dní sa deň v týždni opakuje. 100 = 14 · 7 + 2, teda o 98 dní bude opäť streda a o ďalšie 2 dni piatok.";"Stačí zvyšok po delení siedmimi. Celé týždne deň v týždni nezmenia.";"draft"
+"m-logika-10";"Matematika";"Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy";"uzavretá";"stredná";"";"Adam, Boris a Cyril majú každý iné zviera: psa, mačku alebo škrečka. Adam nemá psa. Boris nemá ani mačku, ani psa. Kto má psa?";"A) Cyril
+B) Adam
+C) Boris
+D) Nedá sa to určiť.";"Cyril";"";"Boris nemá mačku ani psa, má teda škrečka. Psa nemá Adam ani Boris, takže ho má Cyril (a Adamovi zostala mačka).";"Začni od toho, o kom vieš najviac: Borisovi zostáva jediné zviera.";"draft"
+"m-logika-11";"Matematika";"Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy";"uzavretá";"stredná";"";"Lucia počítala 15 % z 80 takto:
+1. krok: 10 % z 80 je 8.
+2. krok: 5 % z 80 je 4.
+3. krok: 15 % z 80 je 8 · 4 = 32.
+V ktorom kroku urobila chybu?";"A) v 3. kroku
+B) v 1. kroku
+C) v 2. kroku
+D) Postup je správny.";"v 3. kroku";"";"Prvé dva kroky sú správne. 15 % je 10 % a 5 % spolu, preto sa výsledky sčítajú: 8 + 4 = 12. Násobiť sa nemajú.";"Keď rozdelíš percentá na časti (15 % = 10 % + 5 %), časti výsledku treba sčítať.";"draft"
+"m-logika-12";"Matematika";"Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy";"otvorená";"ťažká";"";"V triede je 30 žiakov. Aspoň koľko z nich má určite narodeniny v tom istom mesiaci?";"";"3";"";"Mesiacov je 12. Keby mali v každom mesiaci narodeniny najviac dvaja žiaci, bolo by ich najviac 24. Žiakov je však 30, preto aspoň v jednom mesiaci majú narodeniny aspoň traja.";"„Určite“ znamená v každom prípade, aj keď sú narodeniny rozložené čo najrovnomernejšie. Odpoveď 2 by nestačila – 30 je viac ako 2 · 12.";"draft"
 "zlava-zdrazenie:open:101";"Matematika";"Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok";"otvorená";"stredná";"";"Stolová hra stála 58 €. Pred Vianocami ju zlacnili o 40 %. V januári jej novú cenu zvýšili o 15 %. Koľko eur stála stolová hra v januári?";"";"40,02 €";"";"Cena po zľave 40 %: 58 · 0,6 = 34,80 €. Cena po zdražení o 15 %: 34,80 · 1,15 = 40,02 €.";"Zdraženie sa počíta z novej, už zníženej ceny, nie z pôvodnej. Preto percentá nestačí odčítať: 58 · 0,75 = 43,50 € je nesprávne.";"draft"
 "zlava-zdrazenie:open:202";"Matematika";"Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok";"otvorená";"stredná";"";"Tenisky stáli 56 €. V máji ich zlacnili o 50 %. V júni ich novú cenu zvýšili o 5 %. Koľko eur stáli tenisky v júni?";"";"29,40 €";"";"Cena po zľave 50 %: 56 · 0,5 = 28,00 €. Cena po zdražení o 5 %: 28,00 · 1,05 = 29,40 €.";"Zdraženie sa počíta z novej, už zníženej ceny, nie z pôvodnej. Preto percentá nestačí odčítať: 56 · 0,55 = 30,80 € je nesprávne.";"draft"
 "zlava-zdrazenie:open:303";"Matematika";"Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok";"otvorená";"stredná";"";"Stolová hra stála 150 €. Pred Vianocami ju zlacnili o 35 %. V januári jej novú cenu zvýšili o 10 %. Koľko eur stála stolová hra v januári?";"";"107,25 €";"";"Cena po zľave 35 %: 150 · 0,65 = 97,50 €. Cena po zdražení o 10 %: 97,50 · 1,1 = 107,25 €.";"Zdraženie sa počíta z novej, už zníženej ceny, nie z pôvodnej. Preto percentá nestačí odčítať: 150 · 0,75 = 112,50 € je nesprávne.";"draft"
@@ -615,6 +652,66 @@ D) 448 cm²";"1 888 cm²";"";"Kváder má 3 dvojice rovnakých stien: S = 2 �
 B) 270 m²
 C) 444 m²
 D) 222 m²";"264 m²";"";"Bez hornej steny: dno 18 · 10 = 180 m², dve dlhšie steny 2 · 18 · 1,5 = 54 m², dve kratšie steny 2 · 10 · 1,5 = 30 m². Spolu 264 m².";"Horná stena (veko alebo hladina) sa nepočíta. Celý povrch kvádra (444 m²) je o 180 m² väčší.";"draft"
+"uhly-rovnobezky:open:101";"Matematika";"Geometria a meranie – Uhly";"otvorená";"ľahká";"";"Rovnobežné priamky p a q pretína priamka r. Pri priamke p vznikol uhol α s veľkosťou 125°. Aký veľký je uhol β pri priamke q, ktorý je s uhlom α striedavý?";"";"125°";"";"Striedavé uhly pri rovnobežkách sú zhodné, preto β = α = 125°.";"Súhlasné aj striedavé uhly pri rovnobežkách majú rovnakú veľkosť. Súčet 180° majú až vedľajšie uhly.";"draft"
+"uhly-rovnobezky:open:202";"Matematika";"Geometria a meranie – Uhly";"otvorená";"ľahká";"";"Rovnobežné priamky p a q pretína priamka r. Pri priamke p vznikol uhol α s veľkosťou 151°. Aký veľký je uhol β pri priamke q, ktorý je s uhlom α striedavý?";"";"151°";"";"Striedavé uhly pri rovnobežkách sú zhodné, preto β = α = 151°.";"Súhlasné aj striedavé uhly pri rovnobežkách majú rovnakú veľkosť. Súčet 180° majú až vedľajšie uhly.";"draft"
+"uhly-rovnobezky:open:303";"Matematika";"Geometria a meranie – Uhly";"otvorená";"ťažká";"";"Aký veľký je vnútorný uhol pravidelného desaťuholníka?";"";"144°";"";"Uhlopriečky z jedného vrcholu rozdelia mnohouholník na trojuholníky – je ich o 2 menej ako vrcholov, teda 8. Súčet vnútorných uhlov je preto 8 · 180° = 1440°. Pravidelný má všetky uhly rovnaké: 1440° : 10 = 144°.";"1440° je súčet všetkých uhlov, ešte ho treba vydeliť počtom uhlov. 36° je stredový uhol, nie vnútorný.";"draft"
+"uhly-rovnobezky:mc:404";"Matematika";"Geometria a meranie – Uhly";"uzavretá";"stredná";"";"Rovnobežné priamky p a q pretína priamka r. Uhol α pri priamke p má veľkosť 142°. Uhol β pri priamke q je s uhlom α súhlasný. Aký veľký je uhol γ, ktorý je vedľajší k uhlu β?";"A) 38°
+B) 142°
+C) 52°
+D) 218°";"38°";"";"Súhlasné uhly pri rovnobežkách sú zhodné: β = α = 142°. Vedľajšie uhly majú spolu 180°: γ = 180° − 142° = 38°.";"Súhlasné aj striedavé uhly pri rovnobežkách majú rovnakú veľkosť. Súčet 180° majú až vedľajšie uhly.";"draft"
+"uhly-rovnobezky:mc:505";"Matematika";"Geometria a meranie – Uhly";"uzavretá";"ľahká";"";"Rovnobežné priamky p a q pretína priamka r. Pri priamke p vznikol uhol α s veľkosťou 139°. Aký veľký je uhol β pri priamke q, ktorý je s uhlom α striedavý?";"A) 139°
+B) 41°
+C) 49°
+D) 221°";"139°";"";"Striedavé uhly pri rovnobežkách sú zhodné, preto β = α = 139°.";"Súhlasné aj striedavé uhly pri rovnobežkách majú rovnakú veľkosť. Súčet 180° majú až vedľajšie uhly.";"draft"
+"uhly-rovnobezky:mc:606";"Matematika";"Geometria a meranie – Uhly";"uzavretá";"ťažká";"";"Aký veľký je vnútorný uhol pravidelného deväťuholníka?";"A) 140°
+B) 40°
+C) 150°
+D) 180°";"140°";"";"Uhlopriečky z jedného vrcholu rozdelia mnohouholník na trojuholníky – je ich o 2 menej ako vrcholov, teda 7. Súčet vnútorných uhlov je preto 7 · 180° = 1260°. Pravidelný má všetky uhly rovnaké: 1260° : 9 = 140°.";"1260° je súčet všetkých uhlov, ešte ho treba vydeliť počtom uhlov. 40° je stredový uhol, nie vnútorný.";"draft"
+"stvoruholniky:open:101";"Matematika";"Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah";"otvorená";"ľahká";"";"Rovnobežník má stranu a = 21 cm a výšku na túto stranu vₐ = 10 cm. Vypočítaj obsah rovnobežníka.";"";"210 cm²";"";"S = a · vₐ = 21 · 10 = 210 cm².";"Obsah rovnobežníka je strana krát výška na túto stranu – bez delenia dvomi (to patrí k trojuholníku).";"draft"
+"stvoruholniky:open:202";"Matematika";"Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah";"otvorená";"ľahká";"";"Rovnobežník má stranu a = 25 cm a výšku na túto stranu vₐ = 5 cm. Vypočítaj obsah rovnobežníka.";"";"125 cm²";"";"S = a · vₐ = 25 · 5 = 125 cm².";"Obsah rovnobežníka je strana krát výška na túto stranu – bez delenia dvomi (to patrí k trojuholníku).";"draft"
+"stvoruholniky:open:303";"Matematika";"Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah";"otvorená";"ľahká";"";"Rovnoramenný lichobežník má základne dlhé 21 cm a 9 cm a ramená dlhé 10 cm. Vypočítaj obvod lichobežníka.";"";"50 cm";"";"Obvod je súčet všetkých štyroch strán; rovnoramenný lichobežník má dve rovnaké ramená. o = 21 + 9 + 2 · 10 = 50 cm.";"Lichobežník má dve ramená – v rovnoramennom sú rovnako dlhé, ale treba ich započítať obe.";"draft"
+"stvoruholniky:mc:404";"Matematika";"Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah";"uzavretá";"stredná";"";"Kosoštvorec má uhlopriečky dlhé 22 cm a 6 cm. Vypočítaj obsah kosoštvorca.";"A) 66 cm²
+B) 132 cm²
+C) 28 cm²
+D) 56 cm²";"66 cm²";"";"Uhlopriečky kosoštvorca sú na seba kolmé a delia ho na štyri pravouhlé trojuholníky. S = e · f : 2 = 22 · 6 : 2 = 66 cm².";"Súčin uhlopriečok (132 cm²) je obsah obdĺžnika okolo kosoštvorca – kosoštvorec má presne polovicu.";"draft"
+"stvoruholniky:mc:505";"Matematika";"Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah";"uzavretá";"ľahká";"";"Rovnobežník má stranu a = 23 cm a výšku na túto stranu vₐ = 9 cm. Vypočítaj obsah rovnobežníka.";"A) 207 cm²
+B) 103,5 cm²
+C) 64 cm²
+D) 32 cm²";"207 cm²";"";"S = a · vₐ = 23 · 9 = 207 cm².";"Obsah rovnobežníka je strana krát výška na túto stranu – bez delenia dvomi (to patrí k trojuholníku).";"draft"
+"stvoruholniky:mc:606";"Matematika";"Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah";"uzavretá";"ľahká";"";"Rovnoramenný lichobežník má základne dlhé 15 cm a 7 cm a ramená dlhé 7 cm. Vypočítaj obvod lichobežníka.";"A) 36 cm
+B) 29 cm
+C) 44 cm
+D) 77 cm";"36 cm";"";"Obvod je súčet všetkých štyroch strán; rovnoramenný lichobežník má dve rovnaké ramená. o = 15 + 7 + 2 · 7 = 36 cm.";"Lichobežník má dve ramená – v rovnoramennom sú rovnako dlhé, ale treba ich započítať obe.";"draft"
+"kruh-ulohy:open:101";"Matematika";"Geometria a meranie – Kruh a kružnica: obvod a obsah";"otvorená";"ťažká";"";"Koleso má priemer 80 cm. Koľkokrát sa otočí, keď prejde dráhu 376,8 m? Počítaj s π = 3,14.";"";"150";"";"Pri jednom otočení prejde koleso dĺžku obvodu: o = π · d = 3,14 · 80 = 251,2 cm = 2,512 m. Počet otáčok: 376,8 : 2,512 = 150.";"Dráhu treba deliť obvodom kolesa (π · d), nie priemerom. A s polomerom by bol obvod 2 · π · r – nie π · r.";"draft"
+"kruh-ulohy:open:202";"Matematika";"Geometria a meranie – Kruh a kružnica: obvod a obsah";"otvorená";"ťažká";"";"Koleso má priemer 80 cm. Koľkokrát sa otočí, keď prejde dráhu 376,8 m? Počítaj s π = 3,14.";"";"150";"";"Pri jednom otočení prejde koleso dĺžku obvodu: o = π · d = 3,14 · 80 = 251,2 cm = 2,512 m. Počet otáčok: 376,8 : 2,512 = 150.";"Dráhu treba deliť obvodom kolesa (π · d), nie priemerom. A s polomerom by bol obvod 2 · π · r – nie π · r.";"draft"
+"kruh-ulohy:open:303";"Matematika";"Geometria a meranie – Kruh a kružnica: obvod a obsah";"otvorená";"stredná";"";"Okno nad dverami má tvar polkruhu s priemerom 140 cm. Aký veľký je obsah okna? Počítaj s π = 3,14.";"";"7 693 cm²";"";"Polomer r = 140 : 2 = 70 cm. Celý kruh: π · r² = 3,14 · 4 900 = 15 386 cm². Polkruh je polovica: 7 693 cm².";"15 386 cm² je obsah celého kruhu – okno má len polovicu. A s priemerom namiesto polomeru by vyšiel štvornásobok.";"draft"
+"kruh-ulohy:mc:404";"Matematika";"Geometria a meranie – Kruh a kružnica: obvod a obsah";"uzavretá";"stredná";"";"Obvod kruhu je 119,32 cm. Aký dlhý je jeho polomer? Počítaj s π = 3,14.";"A) 19 cm
+B) 38 cm
+C) 59,66 cm
+D) 20 cm";"19 cm";"";"o = 2 · π · r, preto r = o : (2 · π) = 119,32 : 6,28 = 19 cm.";"119,32 : 3,14 = 38 je priemer, nie polomer. Polomer je jeho polovica.";"draft"
+"kruh-ulohy:mc:505";"Matematika";"Geometria a meranie – Kruh a kružnica: obvod a obsah";"uzavretá";"ťažká";"";"Koleso má priemer 40 cm. Koľkokrát sa otočí, keď prejde dráhu 565,2 m? Počítaj s π = 3,14.";"A) 450
+B) 900
+C) 225
+D) 1 413";"450";"";"Pri jednom otočení prejde koleso dĺžku obvodu: o = π · d = 3,14 · 40 = 125,6 cm = 1,256 m. Počet otáčok: 565,2 : 1,256 = 450.";"Dráhu treba deliť obvodom kolesa (π · d), nie priemerom. A s polomerom by bol obvod 2 · π · r – nie π · r.";"draft"
+"kruh-ulohy:mc:606";"Matematika";"Geometria a meranie – Kruh a kružnica: obvod a obsah";"uzavretá";"stredná";"";"Okno nad dverami má tvar polkruhu s priemerom 120 cm. Aký veľký je obsah okna? Počítaj s π = 3,14.";"A) 5 652 cm²
+B) 11 304 cm²
+C) 22 608 cm²
+D) 188,4 cm²";"5 652 cm²";"";"Polomer r = 120 : 2 = 60 cm. Celý kruh: π · r² = 3,14 · 3 600 = 11 304 cm². Polkruh je polovica: 5 652 cm².";"11 304 cm² je obsah celého kruhu – okno má len polovicu. A s priemerom namiesto polomeru by vyšiel štvornásobok.";"draft"
+"zaporne-cisla:open:101";"Matematika";"Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií";"otvorená";"stredná";"";"Ráno bola teplota −3 °C, na obed 8 °C. O koľko stupňov sa oteplilo?";"";"11 °C";"";"Rozdiel teplôt: 8 − (−3) = 8 + 3 = 11 °C. Na teplomere: z −3 °C na 0 °C je rozdiel 3 °C, z 0 °C na 8 °C je rozdiel 8 °C, spolu 11 °C.";"Odčítať záporné číslo znamená pripočítať. 8 − 3 = 5 by platilo, keby bolo ráno 3 °C nad nulou.";"draft"
+"zaporne-cisla:open:202";"Matematika";"Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií";"otvorená";"stredná";"";"Ráno bola teplota −1 °C, na obed 4 °C. O koľko stupňov sa oteplilo?";"";"5 °C";"";"Rozdiel teplôt: 4 − (−1) = 4 + 1 = 5 °C. Na teplomere: z −1 °C na 0 °C je rozdiel 1 °C, z 0 °C na 4 °C je rozdiel 4 °C, spolu 5 °C.";"Odčítať záporné číslo znamená pripočítať. 4 − 1 = 3 by platilo, keby bolo ráno 1 °C nad nulou.";"draft"
+"zaporne-cisla:open:303";"Matematika";"Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií";"otvorená";"stredná";"";"Potápač je v hĺbke 50 m pod hladinou mora. Priamo nad ním letí vrtuľník vo výške 260 m nad hladinou mora. Aká je vzdialenosť medzi potápačom a vrtuľníkom v metroch?";"";"310 m";"";"Potápač je vo výške −50 m, vrtuľník vo výške 260 m. Vzdialenosť: 260 − (−50) = 260 + 50 = 310 m.";"Potápač je pod hladinou, teda v zápornej výške. Vzdialenosť je súčet 260 + 50, nie rozdiel.";"draft"
+"zaporne-cisla:mc:404";"Matematika";"Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií";"uzavretá";"stredná";"";"Večer bola teplota −3 °C. Do rána klesla o 9 °C. Aká teplota bola ráno?";"A) −12 °C
+B) 6 °C
+C) 12 °C
+D) −6 °C";"−12 °C";"";"(−3) − 9 = −12 °C.";"Pokles teploty znamená odčítanie. Na teplomere sa posúvaš nadol – pod nulou teploty ďalej klesajú do mínusu.";"draft"
+"zaporne-cisla:mc:505";"Matematika";"Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií";"uzavretá";"stredná";"";"Ráno bola teplota −2 °C, na obed 8 °C. O koľko stupňov sa oteplilo?";"A) 10 °C
+B) 6 °C
+C) 8 °C
+D) −10 °C";"10 °C";"";"Rozdiel teplôt: 8 − (−2) = 8 + 2 = 10 °C. Na teplomere: z −2 °C na 0 °C je rozdiel 2 °C, z 0 °C na 8 °C je rozdiel 8 °C, spolu 10 °C.";"Odčítať záporné číslo znamená pripočítať. 8 − 2 = 6 by platilo, keby bolo ráno 2 °C nad nulou.";"draft"
+"zaporne-cisla:mc:606";"Matematika";"Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií";"uzavretá";"ľahká";"";"Ktoré z čísel −17, −3, −2 a −9 je najmenšie?";"A) −17
+B) −2
+C) −9
+D) −3";"−17";"";"Na číselnej osi je najviac vľavo −17. Zo záporných čísel je najmenšie to, ktoré je najďalej od nuly.";"Pri záporných číslach platí opak ako pri kladných: −2 je väčšie ako −17, lebo je bližšie k nule.";"draft"
 "sjl-vybrane-slova:open:101";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny";"otvorená";"ľahká";"";"Doplň i, í, y alebo ý: Cez okno fúkal studený v_etor.";"";"i";"vietor";"vietor: Vietor nie je vybrané slovo, píšeme i.";"Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.";"draft"
 "sjl-vybrane-slova:open:202";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny";"otvorená";"ľahká";"";"Doplň i, í, y alebo ý: Starý otec je úplne l_sý.";"";"y";"lysý";"lysý: Lysý je vybrané slovo po l.";"Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.";"draft"
 "sjl-vybrane-slova:open:303";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny";"otvorená";"ľahká";"";"Doplň i, í, y alebo ý: Ako sa naz_va tvoj pes?";"";"ý";"nazýva";"nazýva: Nazývať sa je vybrané slovo po z.";"Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.";"draft"

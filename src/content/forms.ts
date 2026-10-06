@@ -178,3 +178,13 @@ export const SPORTS: { nom: string; acc: string }[] = [
 /** Quadrants of the coordinate system: nominatív (answer options) and "v" + lokál. */
 export const QUADRANTS = ['I. kvadrant', 'II. kvadrant', 'III. kvadrant', 'IV. kvadrant'];
 export const QUADRANTS_IN = ['v I. kvadrante', 'v II. kvadrante', 'v III. kvadrante', 'v IV. kvadrante'];
+
+/** Regular polygons by number of sides: genitív ("vnútorný uhol pravidelného päťuholníka"). */
+export const POLYGONS_GEN: Record<number, string> = {
+  5: 'päťuholníka',
+  6: 'šesťuholníka',
+  8: 'osemuholníka',
+  9: 'deväťuholníka',
+  10: 'desaťuholníka',
+  12: 'dvanásťuholníka',
+};

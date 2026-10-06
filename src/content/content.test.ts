@@ -6,6 +6,7 @@ import { checkAnswer, parseNumber } from '../engine/check';
 import { MATH_LOGIC, MATH_SAMPLES, READING_TEXTS, SJL_TASKS, findTask, mockTestAvailable, topicsWithContent } from '.';
 import { countClass, NOUNS, withCount } from './forms';
 import { fmtMoney, fmtNum } from './format';
+import { lcm } from './math/rng';
 import { enumerate } from './math/templates/sucinove-pravidlo';
 import { MATH_TOPICS, SJL_TOPICS, topicArea } from './topics';
 import type { Task } from './types';
@@ -143,6 +144,62 @@ describe('logic tasks re-computed', () => {
       if (d + u === 9 && d - u === 5) fits.push(n);
     }
     assert.deepEqual(fits, [Number(answer('m-logika-6'))]);
+  });
+
+  test('výrok 9 – only n · (n + 1) is even for every n; the others have a counterexample', () => {
+    const ns = Array.from({ length: 200 }, (_, i) => i + 1);
+    const isPrime = (k: number) => k > 1 && Array.from({ length: k - 2 }, (_, i) => i + 2).every((d) => k % d !== 0);
+    assert.ok(ns.every((n) => (n * (n + 1)) % 2 === 0));
+    assert.ok(ns.some((n) => (n * n + 1) % 2 === 0));
+    assert.ok(ns.some((n) => !isPrime(2 * n + 1)));
+    assert.ok(ns.some((n) => !(n * n > n)));
+    assert.match(answer('m-vyrok-9').replace(/\s+/g, ' '), /n · \(n \+ 1\)/);
+  });
+
+  test('výrok 10 – count of true statements', () => {
+    const truths = [Math.abs(0.1 * 0.1 - 0.01) < 1e-12, Array.from({ length: 89 }, (_, i) => i + 2).every((d) => 91 % d !== 0), 3 / 4 > 0.7, (-2) ** 2 === -4, lcm(4, 6) === 24, Math.sqrt(49) === 7];
+    assert.equal(answer('m-vyrok-10'), String(truths.filter(Boolean).length));
+  });
+
+  test('výrok 11 – the contrapositive holds for every number, the other options have counterexamples', () => {
+    const ns = Array.from({ length: 1000 }, (_, i) => i + 1);
+    const by = (n: number, d: number) => n % d === 0;
+    assert.ok(ns.every((n) => !by(n, 10) || by(n, 5))); // the given statement
+    assert.ok(ns.every((n) => by(n, 5) || !by(n, 10))); // the answer
+    assert.ok(ns.some((n) => by(n, 5) && !by(n, 10))); // "if 5 then 10" fails
+    assert.ok(ns.some((n) => !by(n, 10) && by(n, 5))); // "if not 10 then not 5" fails
+    assert.ok(ns.some((n) => by(n, 5) && by(n, 10))); // "no multiple of 5 is a multiple of 10" fails
+    assert.match(answer('m-vyrok-11'), /^Ak číslo nie je deliteľné číslom 5/);
+  });
+
+  test('logika 8 – the only age that fits', () => {
+    const fits = [];
+    for (let j = 6; j <= 60; j++) if (3 * j - 5 === 4 * (j - 5)) fits.push(j);
+    assert.deepEqual(fits, [Number(answer('m-logika-8'))]);
+  });
+
+  test('logika 9 – weekday in 100 days', () => {
+    const days = ['pondelok', 'utorok', 'streda', 'štvrtok', 'piatok', 'sobota', 'nedeľa'];
+    assert.equal(answer('m-logika-9'), days[(days.indexOf('streda') + 100) % 7]);
+  });
+
+  test('logika 10 – the only assignment of pets', () => {
+    const fits = permutations(['pes', 'mačka', 'škrečok']).filter(([adam, boris]) => adam !== 'pes' && boris !== 'mačka' && boris !== 'pes');
+    assert.equal(fits.length, 1);
+    const owner = ['Adam', 'Boris', 'Cyril'][fits[0].indexOf('pes')];
+    assert.equal(answer('m-logika-10'), owner);
+  });
+
+  test('logika 11 – the mistake is in step 3', () => {
+    assert.equal(0.1 * 80, 8);
+    assert.equal(0.05 * 80, 4);
+    assert.equal(0.15 * 80, 8 + 4);
+    assert.notEqual(0.15 * 80, 8 * 4);
+    assert.equal(answer('m-logika-11'), 'v 3. kroku');
+  });
+
+  test('logika 12 – pigeonhole', () => {
+    assert.equal(answer('m-logika-12'), String(Math.ceil(30 / 12)));
   });
 
   test('logika 7 – worst case over every drawing order', () => {
