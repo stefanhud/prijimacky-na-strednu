@@ -1,5 +1,5 @@
 import { openBrowserAsync } from 'expo-web-browser';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Linking, Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
@@ -29,36 +29,58 @@ export default function About() {
   const insets = useSafeAreaInsets();
   const [progress, reload] = useProgress();
   const [name, setName] = useState('');
+  const [editing, setEditing] = useState(false);
+  const [saved, setSaved] = useState(false);
+  const nameInput = useRef<TextInput>(null);
   const version = versionLabel();
 
   useEffect(() => setName(progress.profile.nickname), [progress.profile.nickname]);
 
   const saveName = () => {
+    setEditing(false);
     const trimmed = name.trim().slice(0, 20);
-    if (trimmed !== progress.profile.nickname) saveProfile({ nickname: trimmed }).then(reload);
+    if (trimmed !== progress.profile.nickname) {
+      saveProfile({ nickname: trimmed }).then(reload);
+      setSaved(true);
+      setTimeout(() => setSaved(false), 2000);
+    }
+  };
+
+  /** The visible button: not everyone knows that tapping elsewhere closes the keyboard. */
+  const confirmName = () => {
+    tap();
+    nameInput.current?.blur(); // closes the keyboard; onBlur saves
   };
 
   return (
-    <Screen statusBarShade contentContainerStyle={{ paddingTop: insets.top + space.lg + TAB_BAR_TOP, gap: space.lg }}>
+    <Screen
+      statusBarShade
+      keyboardDismissMode="on-drag"
+      contentContainerStyle={{ paddingTop: insets.top + space.lg + TAB_BAR_TOP, gap: space.lg }}>
       <Txt variant="title">O aplikácii</Txt>
 
       <SectionTitle>Nastavenia</SectionTitle>
       <Card>
         <Txt variant="bodyStrong">Ako ťa máme oslovovať?</Txt>
-        <TextInput
-          value={name}
-          onChangeText={setName}
-          onBlur={saveName}
-          onSubmitEditing={saveName}
-          placeholder="Tvoje meno alebo prezývka (nepovinné)"
-          placeholderTextColor={c.textFaint}
-          maxLength={20}
-          returnKeyType="done"
-          autoCorrect={false}
-          style={[styles.input, { color: c.text, borderColor: c.border, backgroundColor: c.background }]}
-        />
-        <Txt variant="caption" muted>
-          Meno sa ukáže len v pozdrave a zostáva iba v tomto telefóne.
+        <Row style={{ gap: space.sm }}>
+          <TextInput
+            ref={nameInput}
+            value={name}
+            onChangeText={setName}
+            onFocus={() => setEditing(true)}
+            onBlur={saveName}
+            onSubmitEditing={saveName}
+            placeholder="Meno alebo prezývka"
+            placeholderTextColor={c.textFaint}
+            maxLength={20}
+            returnKeyType="done"
+            autoCorrect={false}
+            style={[styles.input, { flex: 1, color: c.text, borderColor: editing ? p.main : c.border, backgroundColor: c.background }]}
+          />
+          {editing && <Button title="Uložiť" fill={p.main} edge={p.edge} onPress={confirmName} />}
+        </Row>
+        <Txt variant="caption" color={saved ? c.successText : undefined} muted={!saved}>
+          {saved ? 'Uložené.' : 'Nepovinné. Meno sa ukáže len v pozdrave a zostáva iba v tomto telefóne.'}
         </Txt>
 
         <Txt variant="bodyStrong" style={{ marginTop: space.md }}>
