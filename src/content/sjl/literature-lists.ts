@@ -112,6 +112,14 @@ export const STROFY: { verses: string[]; scheme: RhymeScheme }[] = [
   { verses: ['Pri potoku stojí mlyn,', 'koleso sa v ňom točí,', 'mlynárovi žiaria oči,', 'keď mu pomáha jeho syn.'], scheme: 'ABBA' },
   { verses: ['Po nebi plávajú oblaky', 'biele ako vata,', 'slnko ich na večer', 'farbí do zlata.'], scheme: 'ABCB' },
   { verses: ['Pod oknom kvitne jabloň', 'biela ako mlieko,', 'včielky k nej letia z lúky,', 'aj keď je to ďaleko.'], scheme: 'ABCB' },
+  { verses: ['Medveď vyšiel z brlohu,', 'pozrel hore na oblohu,', 'zívol, pretrel si oči,', 'jar už lesom poskočí.'], scheme: 'AABB' },
+  { verses: ['Fúka vietor, padá lístie,', 'jeseň prišla, to je isté,', 'vtáky letia za more,', 'my sa hráme na dvore.'], scheme: 'AABB' },
+  { verses: ['Ráno sa zobúdza mesto,', 'po uliciach jazdí vlak,', 'pekár už vymiesil cesto,', 'na streche si sadol vták.'], scheme: 'ABAB' },
+  { verses: ['V zime je ticho v lese,', 'pod snehom spí každý strom,', 'len vietor správy nesie', 'o jari, čo príde potom.'], scheme: 'ABAB' },
+  { verses: ['Na kopci stojí hrad,', 'v ňom býva kráľ a kráľovná,', 'majú dcéru, čo je skromná', 'a pomáha ľuďom rád.'], scheme: 'ABBA' },
+  { verses: ['Keď sa večer stmieva,', 'hviezdy vyjdú nad lúkou,', 'mama ma pohladí rukou', 'a potichu mi spieva.'], scheme: 'ABBA' },
+  { verses: ['Na stole stojí váza,', 'v nej kytica ruží,', 'každá kvetinka v nej', 'po slniečku túži.'], scheme: 'ABCB' },
+  { verses: ['Ide vláčik cez tunel,', 'píska na celý kraj,', 'veziem sa k babke na dedinu,', 'čaká ma tam teplý čaj.'], scheme: 'ABCB' },
 ];
 
 // ── literárne druhy a žánre ─────────────────────────────────────────────────
@@ -150,8 +158,19 @@ export const UKAZKY_DRUHOV: { text: string; kind: LiteraryKind | 'vecny' }[] = [
   { text: 'Líška stretla v lese zajaca. „Kam sa tak ponáhľaš?“ spýtala sa ho. Zajac sa zastavil a povedal jej, že uteká pred poľovníkom.', kind: 'epika' },
   { text: 'MAMA (vojde do izby): Ešte stále nespíš? / LUCIA: Nemôžem zaspať, mami. Zajtra mám test. / MAMA (sadne si k nej na posteľ): Tak mi povedz, čo sa máš naučiť.', kind: 'drama' },
   { text: 'DEDKO: Kto mi zase vzal okuliare? / PETER (schováva sa za dvere): Ja nie! / DEDKO (smeje sa): Tak ich asi zjedla mačka.', kind: 'drama' },
+  { text: 'Tichá noc nad dedinou, / hviezdy svietia, mesiac spí, / v duši cítim túžbu inú, / čo sa nikdy nesplní.', kind: 'lyrika' },
+  { text: 'Keď ma smútok premôže, / idem k rieke na breh. / Šum vody mi pomôže / zabudnúť na celý svet.', kind: 'lyrika' },
+  { text: 'Rada sedím na lúke / a počúvam, ako tráva šumí. / Vtedy je mi v duši dobre / a smútok sa niekam stratí.', kind: 'lyrika' },
+  { text: 'Babka vytiahla z pece koláč a položila ho na okno. Vtom pribehol pes Dunčo, vyskočil na lavicu a koláč zmizol. Keď sa babka vrátila, na okne našla len omrvinky.', kind: 'epika' },
+  { text: 'Cestou zo školy našla Zuzka v tráve peňaženku. Zaniesla ju na policajnú stanicu. O týždeň jej prišiel ďakovný list od starého pána, ktorý peňaženku stratil.', kind: 'epika' },
+  { text: 'Za siedmimi horami žila chudobná vdova s dcérou. Jedného dňa zaklopal na ich dvere starček a prosil o kúsok chleba.', kind: 'epika' },
+  { text: 'UČITEĽKA: Kto mi povie, aké je hlavné mesto Francúzska? / MAREK (dvíha ruku): Paríž! / UČITEĽKA: Správne. A vieš aj, aká rieka ním preteká?', kind: 'drama' },
+  { text: 'KRÁĽ (zúfalo): Kto zachráni moju dcéru pred drakom? / JANKO (vystúpi z davu): Ja to skúsim, pane kráľu. / KRÁĽ: Ak sa ti to podarí, dostaneš polovicu kráľovstva.', kind: 'drama' },
+  { text: 'PREDAVAČKA: Čo si želáte? / EMA: Prosím si dva rožky a mlieko. / PREDAVAČKA (podáva jej tašku): Nech sa páči.', kind: 'drama' },
   { text: 'Knižnica je otvorená od pondelka do piatka od 9.00 do 17.00. Knihy si môžete požičať na štyri týždne.', kind: 'vecny' },
   { text: 'Zmes nalejeme do vymastenej formy a pečieme 30 minút pri teplote 180 °C.', kind: 'vecny' },
+  { text: 'Pred použitím fľašu dôkladne pretrepte. Uchovávajte mimo dosahu detí.', kind: 'vecny' },
+  { text: 'Autobus číslo 21 premáva v pracovné dni každých 15 minút.', kind: 'vecny' },
 ];
 
 /**
@@ -165,12 +184,16 @@ export const ZANRE: { name: string; kind: LiteraryKind | null; description: stri
   { name: 'poviedka', kind: 'epika', description: 'kratší epický útvar s jednoduchým dejom a malým počtom postáv' },
   { name: 'román', kind: 'epika', description: 'rozsiahly epický útvar s viacerými dejovými líniami a mnohými postavami' },
   { name: 'detektívka', kind: 'epika', description: 'epický útvar, v ktorom sa postupne odhaľuje záhada, najčastejšie zločin' },
+  { name: 'legenda', kind: 'epika', description: 'epický žáner, ktorý rozpráva o živote a zázrakoch svätca' },
+  { name: 'anekdota', kind: 'epika', description: 'krátky vtipný príbeh s prekvapivou pointou na konci' },
   { name: 'balada', kind: null, description: 'báseň s pochmúrnym, napínavým dejom, ktorý sa končí tragicky' },
   { name: 'óda', kind: 'lyrika', description: 'oslavná lyrická báseň' },
   { name: 'elégia', kind: 'lyrika', description: 'smútočná lyrická báseň, žalospev' },
   { name: 'ľudová pieseň', kind: 'lyrika', description: 'krátka lyrická báseň určená na spievanie, ktorej autora nepoznáme' },
+  { name: 'sonet', kind: 'lyrika', description: 'lyrická báseň so štrnástimi veršami, ktoré tvoria dve štvorveršia a dve trojveršia' },
   { name: 'komédia', kind: 'drama', description: 'veselá divadelná hra, ktorá zosmiešňuje ľudské chyby a končí sa dobre' },
   { name: 'tragédia', kind: 'drama', description: 'divadelná hra, v ktorej hlavný hrdina prehrá alebo zahynie' },
+  { name: 'rozhlasová hra', kind: 'drama', description: 'dramatické dielo určené na vysielanie v rozhlase – poslucháč vníma len hlasy postáv a zvuky' },
 ];
 
 // ── sloh: slohové postupy a jazykové štýly ──────────────────────────────────
@@ -197,6 +220,16 @@ export const UKAZKY_POSTUPOV: { text: string; method: Method }[] = [
   { text: 'Rastliny potrebujú svetlo, pretože pomocou neho vyrábajú živiny. Bez svetla by nemohli rásť.', method: 'vykladovy' },
   { text: 'Je dôležité mať veľa kamarátov? Myslím si, že nie. Lepšie je mať jedného skutočného priateľa, na ktorého sa môžem spoľahnúť.', method: 'uvahovy' },
   { text: 'Prečo vlastne čítame knihy? Podľa mňa preto, lebo nám ukážu svety, do ktorých by sme sa inak nikdy nedostali.', method: 'uvahovy' },
+  { text: 'Pozývame vás na vianočný koncert školského zboru, ktorý sa uskutoční v piatok 18. decembra o 17.00 v kultúrnom dome.', method: 'informacny' },
+  { text: 'Predám zachovalý detský bicykel, cena 40 €. Informácie získate na vrátnici školy.', method: 'informacny' },
+  { text: 'Minulú zimu sme so spolužiakmi stavali snehuliaka. Práve keď sme mu dávali nos z mrkvy, priletela snehová guľa a snehuliakovi spadla hlava. Za plotom sa smial môj brat.', method: 'rozpravaci' },
+  { text: 'V nedeľu ráno nás zobudil čudný zvuk. Vybehli sme na dvor a uvideli na streche zatúlaného papagája. Celé popoludnie sme ho lákali na jablko, až nakoniec zletel otcovi na plece.', method: 'rozpravaci' },
+  { text: 'Babkina kuchyňa je malá, ale útulná. Uprostred stojí drevený stôl s červeným obrusom, na parapete kvitnú muškáty a v rohu tikajú staré nástenné hodiny.', method: 'opisny' },
+  { text: 'Najprv nalejte do hrnca vodu a priveďte ju do varu. Potom do nej vsypte cestoviny a varte ich desať minút. Nakoniec ich sceďte.', method: 'opisny' },
+  { text: 'Ročné obdobia sa striedajú preto, lebo zemská os je naklonená. Počas roka preto na severnú pologuľu dopadá slnečné svetlo raz priamejšie, raz šikmejšie.', method: 'vykladovy' },
+  { text: 'Ľad pláva na vode, pretože má menšiu hustotu ako voda. Keď voda zamŕza, jej čiastočky sa usporiadajú tak, že zaberajú viac miesta.', method: 'vykladovy' },
+  { text: 'Majú mobilné telefóny miesto v škole? Na jednej strane nám pomáhajú vyhľadať informácie, na druhej strane nás často rozptyľujú. Myslím si, že cez vyučovanie by mali zostať v taške.', method: 'uvahovy' },
+  { text: 'Čo vlastne znamená byť dobrým kamarátom? Podľa mňa to nie je len spoločná zábava, ale aj ochota pomôcť, keď je niekomu zle.', method: 'uvahovy' },
 ];
 
 export type Style = 'hovorovy' | 'naucny' | 'publicisticky' | 'administrativny' | 'umelecky' | 'recnicky';
@@ -224,6 +257,13 @@ export const UKAZKY_STYLOV: { text: string; style: Style }[] = [
   { text: 'Vietor si pohvizdoval v komíne a staré hodiny v kuchyni pomaly odbíjali polnoc.', style: 'umelecky' },
   { text: 'Milí spolužiaci, vážení učitelia! Dnes sa lúčime so školou, ktorá nám bola deväť rokov druhým domovom.', style: 'recnicky' },
   { text: 'Vážení rodičia, dovoľte mi, aby som vás privítala na našej vianočnej besiedke.', style: 'recnicky' },
+  { text: '„Čau, nemáš nabíjačku? Mne sa vybil mobil.“ „Jasné, tu máš.“', style: 'hovorovy' },
+  { text: 'Fotosyntéza je proces, pri ktorom zelené rastliny pomocou svetla vytvárajú z oxidu uhličitého a vody cukry a uvoľňujú kyslík.', style: 'naucny' },
+  { text: 'Prídavné mená vyjadrujú vlastnosti podstatných mien. Delíme ich na akostné, vzťahové a privlastňovacie.', style: 'naucny' },
+  { text: 'Slovenskí hokejisti včera večer zdolali Fínsko 3:2 a postúpili do semifinále. Víťazný gól strelili dve minúty pred koncom zápasu.', style: 'publicisticky' },
+  { text: 'Dolupodpísaná Mária Kováčová žiadam o vydanie odpisu vysvedčenia, ktoré som stratila.', style: 'administrativny' },
+  { text: 'Rieka sa leskla v mesačnom svetle ako striebristá stužka a niekde v diaľke zaštekal pes.', style: 'umelecky' },
+  { text: 'Milí hostia, dovoľte, aby som otvoril dnešný športový deň a zaželal všetkým súťažiacim veľa síl!', style: 'recnicky' },
 ];
 
 // ── fakt a názor ────────────────────────────────────────────────────────────
@@ -254,4 +294,12 @@ export const FAKTY_NAZORY: { text: string; kind: 'fakt' | 'nazor'; note?: string
   { text: 'Nové ihrisko pri škole je krásne.', kind: 'nazor' },
   { text: 'Bratislava je najkrajšie mesto na Slovensku.', kind: 'nazor', note: 'Či je mesto najkrajšie, sa nedá zmerať ani overiť – každý to môže vidieť inak.' },
   { text: 'Cestovať vlakom je lepšie ako cestovať autom.', kind: 'nazor' },
+  { text: 'Kocka má šesť stien.', kind: 'fakt' },
+  { text: 'Slovensko susedí s Maďarskom.', kind: 'fakt' },
+  { text: 'Vianoce sú v decembri.', kind: 'fakt' },
+  { text: 'Zem obieha okolo Slnka.', kind: 'fakt' },
+  { text: 'Najlepšia hudba je rock.', kind: 'nazor' },
+  { text: 'Zimné prázdniny sú príliš krátke.', kind: 'nazor' },
+  { text: 'Matematika je ťažšia ako slovenčina.', kind: 'nazor' },
+  { text: 'Najzaujímavejšie zviera je delfín.', kind: 'nazor' },
 ];

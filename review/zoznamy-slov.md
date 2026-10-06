@@ -74,6 +74,17 @@ Z týchto zoznamov aplikácia skladá úlohy. Každý riadok, tvar a vysvetlenie
 18. Cudz**í** ľudia sa pýtali na cestu. – _Prídavné meno podľa vzoru cudzí má koncovku -í._
 19. Ráno nás zobudil vtáč**í** spev. – _Vtáčí – vzor páví. Má dlhé -í aj po dlhej slabike (výnimka z rytmického krátenia)._
 20. T**í** chlapci sú moji spolužiaci. – _Ukazovacie zámeno pri životnom podstatnom mene mužského rodu v nominatíve množného čísla: tí chlapci._
+21. Na stene viseli staré obraz**y**. – _Obrazy – vzor dub (neživotné podstatné meno mužského rodu). V nominatíve množného čísla má koncovku -y._
+22. Na koberc**i** spala mačka. – _Koberec – vzor stroj. V lokáli jednotného čísla má koncovku -i: na koberci._
+23. Pred školou čakali mam**y** s kočíkmi. – _Mamy – vzor žena. V nominatíve množného čísla má koncovku -y._
+24. V kuchyn**i** voňal čerstvý koláč. – _Kuchyňa – vzor ulica. V lokáli jednotného čísla má koncovku -i: v kuchyni._
+25. Na dlan**i** mal malý škrabanec. – _Dlaň – vzor dlaň. V lokáli jednotného čísla má koncovku -i: na dlani._
+26. V polievke plávali rybie kost**i**. – _Kosti – vzor kosť. V nominatíve množného čísla má koncovku -i._
+27. Robotníc**i** opravovali cestu pred domom. – _Robotníci – vzor chlap. V nominatíve množného čísla má koncovku -i._
+28. Cez víkend sme grilovali so susedm**i**. – _Susedmi – v inštrumentáli množného čísla majú podstatné mená koncovku -mi alebo -ami, vždy s i._
+29. Futbalist**i** vybehli na ihrisko. – _Futbalisti – vzor hrdina. Podstatné mená na -ista majú v nominatíve množného čísla koncovku -i._
+30. Prišiel s nov**ý**m kamarátom. – _Prídavné meno podľa vzoru pekný má v inštrumentáli jednotného čísla koncovku -ým: s novým._
+31. Z cudz**í**ch krajín priniesol veľa fotiek. – _Prídavné meno podľa vzoru cudzí má v genitíve množného čísla koncovku -ích: z cudzích._
 
 ## Spodobovanie a rytmické krátenie
 
@@ -155,29 +166,50 @@ Z týchto zoznamov aplikácia skladá úlohy. Každý riadok, tvar a vysvetlenie
 | teplý | adj | – | studený | áno |
 | zdravý | adj | – | chorý | áno |
 | ťažký | adj | – | ľahký, jednoduchý | nie |
+| čistý | adj | – | špinavý | áno |
+| mokrý | adj | – | suchý | áno |
+| plný | adj | – | prázdny | áno |
+| ostrý | adj | – | tupý | áno |
+| tvrdý | adj | – | mäkký | áno |
+| štedrý | adj | veľkorysý | lakomý, skúpy | nie |
 | začiatok | noun | úvod | koniec | áno |
 | priateľ | noun | kamarát | nepriateľ | áno |
 | pravda | noun | – | lož, nepravda | áno |
 | víťazstvo | noun | – | prehra, porážka | áno |
 | robota | noun | práca | – | nie |
+| radosť | noun | potešenie | smútok, žiaľ | nie |
+| odvaha | noun | statočnosť | strach, zbabelosť | nie |
+| chyba | noun | omyl | – | nie |
+| deň | noun | – | noc | áno |
+| mier | noun | – | vojna | áno |
+| zisk | noun | – | strata | áno |
 | hovoriť | verb | rozprávať | mlčať | nie |
 | kúpiť | verb | – | predať | áno |
 | otvoriť | verb | – | zatvoriť | áno |
 | prísť | verb | – | odísť | áno |
 | smiať sa | verb | – | plakať | áno |
 | začať | verb | – | skončiť, ukončiť | áno |
+| stratiť | verb | – | nájsť | áno |
+| zapnúť | verb | – | vypnúť | áno |
+| dovoliť | verb | povoliť | zakázať | áno |
+| bežať | verb | utekať | – | nie |
 | hneď | adv | ihneď | – | nie |
 | rýchlo | adv | – | pomaly | áno |
 | obyčajne | adv | zvyčajne | – | nie |
 | často | adv | – | zriedka, zriedkavo, málokedy | áno |
+| vždy | adv | – | nikdy | áno |
+| hore | adv | – | dole, dolu | áno |
+| blízko | adv | – | ďaleko | áno |
+| vpredu | adv | – | vzadu | áno |
+| potichu | adv | ticho | nahlas | nie |
 
 ## Tvorenie slov
 
-**Zložené slová (skladanie):** vodopád (voda + padať); zemepis (zem + písať); pravopis (pravý + písať); rýchlovlak (rýchly + vlak); veľkomesto (veľký + mesto); kolotoč (kolo + točiť); vodovod (voda + viesť); drevorubač (drevo + rubať); zverolekár (zver + lekár); samoobsluha (sám + obsluha); čiernobiely (čierny + biely)
+**Zložené slová (skladanie):** vodopád (voda + padať); zemepis (zem + písať); pravopis (pravý + písať); rýchlovlak (rýchly + vlak); veľkomesto (veľký + mesto); kolotoč (kolo + točiť); vodovod (voda + viesť); drevorubač (drevo + rubať); zverolekár (zver + lekár); samoobsluha (sám + obsluha); čiernobiely (čierny + biely); zemeguľa (zem + guľa); bledomodrý (bledý + modrý); zlatovlasý (zlatý + vlasy); ľadoborec (ľad + boriť); kamenolom (kameň + lámať); rybolov (ryba + loviť); vodomer (voda + merať)
 
-**Odvodené slová (odvodzovanie):** učiteľ (zo slova učiť príponou -teľ); čitateľ (zo slova čítať príponou -teľ); domček (zo slova dom príponou -ček); stolík (zo slova stôl príponou -ík); lesník (zo slova les príponou -ník); rybár (zo slova ryba príponou -ár); kamarátka (zo slova kamarát príponou -ka); detstvo (zo slova dieťa príponou -stvo); nepravda (zo slova pravda predponou ne-); prepísať (zo slova písať predponou pre-); vybehnúť (zo slova behnúť predponou vy-)
+**Odvodené slová (odvodzovanie):** učiteľ (zo slova učiť príponou -teľ); čitateľ (zo slova čítať príponou -teľ); domček (zo slova dom príponou -ček); stolík (zo slova stôl príponou -ík); lesník (zo slova les príponou -ník); rybár (zo slova ryba príponou -ár); kamarátka (zo slova kamarát príponou -ka); detstvo (zo slova dieťa príponou -stvo); nepravda (zo slova pravda predponou ne-); prepísať (zo slova písať predponou pre-); vybehnúť (zo slova behnúť predponou vy-); snehuliak (zo slova sneh príponou -uliak); horár (zo slova hora príponou -ár); záhradník (zo slova záhrada príponou -ník); mačiatko (zo slova mačka príponou -iatko); nešťastie (zo slova šťastie predponou ne-); odísť (zo slova ísť predponou od-); zjesť (zo slova jesť predponou z-)
 
-**Skratky:** SR = Slovenská republika; EÚ = Európska únia; ZŠ = základná škola; MHD = mestská hromadná doprava; napr. = napríklad; atď. = a tak ďalej; tzv. = takzvaný; a pod. = a podobne; km = kilometer; kg = kilogram
+**Skratky:** SR = Slovenská republika; EÚ = Európska únia; ZŠ = základná škola; MHD = mestská hromadná doprava; napr. = napríklad; atď. = a tak ďalej; tzv. = takzvaný; a pod. = a podobne; km = kilometer; kg = kilogram; OSN = Organizácia Spojených národov; MŠ = materská škola; resp. = respektíve; hod. = hodina; cm = centimeter; ml = mililiter; č. = číslo
 
 ## Vety so slovnými druhmi a vetnými členmi
 
@@ -779,6 +811,14 @@ Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo 
 6. Pri potoku stojí mlyn, / koleso sa v ňom točí, / mlynárovi žiaria oči, / keď mu pomáha jeho syn. – **obkročný (ABBA)**
 7. Po nebi plávajú oblaky / biele ako vata, / slnko ich na večer / farbí do zlata. – **prerývaný (ABCB)**
 8. Pod oknom kvitne jabloň / biela ako mlieko, / včielky k nej letia z lúky, / aj keď je to ďaleko. – **prerývaný (ABCB)**
+9. Medveď vyšiel z brlohu, / pozrel hore na oblohu, / zívol, pretrel si oči, / jar už lesom poskočí. – **združený (AABB)**
+10. Fúka vietor, padá lístie, / jeseň prišla, to je isté, / vtáky letia za more, / my sa hráme na dvore. – **združený (AABB)**
+11. Ráno sa zobúdza mesto, / po uliciach jazdí vlak, / pekár už vymiesil cesto, / na streche si sadol vták. – **striedavý (ABAB)**
+12. V zime je ticho v lese, / pod snehom spí každý strom, / len vietor správy nesie / o jari, čo príde potom. – **striedavý (ABAB)**
+13. Na kopci stojí hrad, / v ňom býva kráľ a kráľovná, / majú dcéru, čo je skromná / a pomáha ľuďom rád. – **obkročný (ABBA)**
+14. Keď sa večer stmieva, / hviezdy vyjdú nad lúkou, / mama ma pohladí rukou / a potichu mi spieva. – **obkročný (ABBA)**
+15. Na stole stojí váza, / v nej kytica ruží, / každá kvetinka v nej / po slniečku túži. – **prerývaný (ABCB)**
+16. Ide vláčik cez tunel, / píska na celý kraj, / veziem sa k babke na dedinu, / čaká ma tam teplý čaj. – **prerývaný (ABCB)**
 
 ## Literárne druhy – ukážky
 
@@ -790,8 +830,19 @@ Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo 
 6. Líška stretla v lese zajaca. „Kam sa tak ponáhľaš?“ spýtala sa ho. Zajac sa zastavil a povedal jej, že uteká pred poľovníkom. – **epika**
 7. MAMA (vojde do izby): Ešte stále nespíš? / LUCIA: Nemôžem zaspať, mami. Zajtra mám test. / MAMA (sadne si k nej na posteľ): Tak mi povedz, čo sa máš naučiť. – **dráma**
 8. DEDKO: Kto mi zase vzal okuliare? / PETER (schováva sa za dvere): Ja nie! / DEDKO (smeje sa): Tak ich asi zjedla mačka. – **dráma**
-9. Knižnica je otvorená od pondelka do piatka od 9.00 do 17.00. Knihy si môžete požičať na štyri týždne. – **vecný text (len nesprávna možnosť)**
-10. Zmes nalejeme do vymastenej formy a pečieme 30 minút pri teplote 180 °C. – **vecný text (len nesprávna možnosť)**
+9. Tichá noc nad dedinou, / hviezdy svietia, mesiac spí, / v duši cítim túžbu inú, / čo sa nikdy nesplní. – **lyrika**
+10. Keď ma smútok premôže, / idem k rieke na breh. / Šum vody mi pomôže / zabudnúť na celý svet. – **lyrika**
+11. Rada sedím na lúke / a počúvam, ako tráva šumí. / Vtedy je mi v duši dobre / a smútok sa niekam stratí. – **lyrika**
+12. Babka vytiahla z pece koláč a položila ho na okno. Vtom pribehol pes Dunčo, vyskočil na lavicu a koláč zmizol. Keď sa babka vrátila, na okne našla len omrvinky. – **epika**
+13. Cestou zo školy našla Zuzka v tráve peňaženku. Zaniesla ju na policajnú stanicu. O týždeň jej prišiel ďakovný list od starého pána, ktorý peňaženku stratil. – **epika**
+14. Za siedmimi horami žila chudobná vdova s dcérou. Jedného dňa zaklopal na ich dvere starček a prosil o kúsok chleba. – **epika**
+15. UČITEĽKA: Kto mi povie, aké je hlavné mesto Francúzska? / MAREK (dvíha ruku): Paríž! / UČITEĽKA: Správne. A vieš aj, aká rieka ním preteká? – **dráma**
+16. KRÁĽ (zúfalo): Kto zachráni moju dcéru pred drakom? / JANKO (vystúpi z davu): Ja to skúsim, pane kráľu. / KRÁĽ: Ak sa ti to podarí, dostaneš polovicu kráľovstva. – **dráma**
+17. PREDAVAČKA: Čo si želáte? / EMA: Prosím si dva rožky a mlieko. / PREDAVAČKA (podáva jej tašku): Nech sa páči. – **dráma**
+18. Knižnica je otvorená od pondelka do piatka od 9.00 do 17.00. Knihy si môžete požičať na štyri týždne. – **vecný text (len nesprávna možnosť)**
+19. Zmes nalejeme do vymastenej formy a pečieme 30 minút pri teplote 180 °C. – **vecný text (len nesprávna možnosť)**
+20. Pred použitím fľašu dôkladne pretrepte. Uchovávajte mimo dosahu detí. – **vecný text (len nesprávna možnosť)**
+21. Autobus číslo 21 premáva v pracovné dni každých 15 minút. – **vecný text (len nesprávna možnosť)**
 
 ## Literárne žánre
 
@@ -803,12 +854,16 @@ Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo 
 | poviedka | epika | kratší epický útvar s jednoduchým dejom a malým počtom postáv |
 | román | epika | rozsiahly epický útvar s viacerými dejovými líniami a mnohými postavami |
 | detektívka | epika | epický útvar, v ktorom sa postupne odhaľuje záhada, najčastejšie zločin |
+| legenda | epika | epický žáner, ktorý rozpráva o živote a zázrakoch svätca |
+| anekdota | epika | krátky vtipný príbeh s prekvapivou pointou na konci |
 | balada | – (nepýtame sa) | báseň s pochmúrnym, napínavým dejom, ktorý sa končí tragicky |
 | óda | lyrika | oslavná lyrická báseň |
 | elégia | lyrika | smútočná lyrická báseň, žalospev |
 | ľudová pieseň | lyrika | krátka lyrická báseň určená na spievanie, ktorej autora nepoznáme |
+| sonet | lyrika | lyrická báseň so štrnástimi veršami, ktoré tvoria dve štvorveršia a dve trojveršia |
 | komédia | dráma | veselá divadelná hra, ktorá zosmiešňuje ľudské chyby a končí sa dobre |
 | tragédia | dráma | divadelná hra, v ktorej hlavný hrdina prehrá alebo zahynie |
+| rozhlasová hra | dráma | dramatické dielo určené na vysielanie v rozhlase – poslucháč vníma len hlasy postáv a zvuky |
 
 ## Slohové postupy
 
@@ -828,6 +883,16 @@ Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo 
 8. Rastliny potrebujú svetlo, pretože pomocou neho vyrábajú živiny. Bez svetla by nemohli rásť. – **výkladový**
 9. Je dôležité mať veľa kamarátov? Myslím si, že nie. Lepšie je mať jedného skutočného priateľa, na ktorého sa môžem spoľahnúť. – **úvahový**
 10. Prečo vlastne čítame knihy? Podľa mňa preto, lebo nám ukážu svety, do ktorých by sme sa inak nikdy nedostali. – **úvahový**
+11. Pozývame vás na vianočný koncert školského zboru, ktorý sa uskutoční v piatok 18. decembra o 17.00 v kultúrnom dome. – **informačný**
+12. Predám zachovalý detský bicykel, cena 40 €. Informácie získate na vrátnici školy. – **informačný**
+13. Minulú zimu sme so spolužiakmi stavali snehuliaka. Práve keď sme mu dávali nos z mrkvy, priletela snehová guľa a snehuliakovi spadla hlava. Za plotom sa smial môj brat. – **rozprávací**
+14. V nedeľu ráno nás zobudil čudný zvuk. Vybehli sme na dvor a uvideli na streche zatúlaného papagája. Celé popoludnie sme ho lákali na jablko, až nakoniec zletel otcovi na plece. – **rozprávací**
+15. Babkina kuchyňa je malá, ale útulná. Uprostred stojí drevený stôl s červeným obrusom, na parapete kvitnú muškáty a v rohu tikajú staré nástenné hodiny. – **opisný**
+16. Najprv nalejte do hrnca vodu a priveďte ju do varu. Potom do nej vsypte cestoviny a varte ich desať minút. Nakoniec ich sceďte. – **opisný**
+17. Ročné obdobia sa striedajú preto, lebo zemská os je naklonená. Počas roka preto na severnú pologuľu dopadá slnečné svetlo raz priamejšie, raz šikmejšie. – **výkladový**
+18. Ľad pláva na vode, pretože má menšiu hustotu ako voda. Keď voda zamŕza, jej čiastočky sa usporiadajú tak, že zaberajú viac miesta. – **výkladový**
+19. Majú mobilné telefóny miesto v škole? Na jednej strane nám pomáhajú vyhľadať informácie, na druhej strane nás často rozptyľujú. Myslím si, že cez vyučovanie by mali zostať v taške. – **úvahový**
+20. Čo vlastne znamená byť dobrým kamarátom? Podľa mňa to nie je len spoločná zábava, ale aj ochota pomôcť, keď je niekomu zle. – **úvahový**
 
 ## Jazykové štýly
 
@@ -850,6 +915,13 @@ Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo 
 10. Vietor si pohvizdoval v komíne a staré hodiny v kuchyni pomaly odbíjali polnoc. – **umelecký**
 11. Milí spolužiaci, vážení učitelia! Dnes sa lúčime so školou, ktorá nám bola deväť rokov druhým domovom. – **rečnícky**
 12. Vážení rodičia, dovoľte mi, aby som vás privítala na našej vianočnej besiedke. – **rečnícky**
+13. „Čau, nemáš nabíjačku? Mne sa vybil mobil.“ „Jasné, tu máš.“ – **hovorový**
+14. Fotosyntéza je proces, pri ktorom zelené rastliny pomocou svetla vytvárajú z oxidu uhličitého a vody cukry a uvoľňujú kyslík. – **náučný**
+15. Prídavné mená vyjadrujú vlastnosti podstatných mien. Delíme ich na akostné, vzťahové a privlastňovacie. – **náučný**
+16. Slovenskí hokejisti včera večer zdolali Fínsko 3:2 a postúpili do semifinále. Víťazný gól strelili dve minúty pred koncom zápasu. – **publicistický**
+17. Dolupodpísaná Mária Kováčová žiadam o vydanie odpisu vysvedčenia, ktoré som stratila. – **administratívny**
+18. Rieka sa leskla v mesačnom svetle ako striebristá stužka a niekde v diaľke zaštekal pes. – **umelecký**
+19. Milí hostia, dovoľte, aby som otvoril dnešný športový deň a zaželal všetkým súťažiacim veľa síl! – **rečnícky**
 
 ## Fakt a názor
 
@@ -877,3 +949,11 @@ Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo 
 22. Nové ihrisko pri škole je krásne. – **názor**
 23. Bratislava je najkrajšie mesto na Slovensku. – **názor** _(Či je mesto najkrajšie, sa nedá zmerať ani overiť – každý to môže vidieť inak.)_
 24. Cestovať vlakom je lepšie ako cestovať autom. – **názor**
+25. Kocka má šesť stien. – **fakt**
+26. Slovensko susedí s Maďarskom. – **fakt**
+27. Vianoce sú v decembri. – **fakt**
+28. Zem obieha okolo Slnka. – **fakt**
+29. Najlepšia hudba je rock. – **názor**
+30. Zimné prázdniny sú príliš krátke. – **názor**
+31. Matematika je ťažšia ako slovenčina. – **názor**
+32. Najzaujímavejšie zviera je delfín. – **názor**

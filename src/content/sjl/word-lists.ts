@@ -94,6 +94,17 @@ export const KONCOVKY: IySentence[] = [
   { text: 'Cudz[í] ľudia sa pýtali na cestu.', why: 'Prídavné meno podľa vzoru cudzí má koncovku -í.' },
   { text: 'Ráno nás zobudil vtáč[í] spev.', why: 'Vtáčí – vzor páví. Má dlhé -í aj po dlhej slabike (výnimka z rytmického krátenia).' },
   { text: 'T[í] chlapci sú moji spolužiaci.', why: 'Ukazovacie zámeno pri životnom podstatnom mene mužského rodu v nominatíve množného čísla: tí chlapci.' },
+  { text: 'Na stene viseli staré obraz[y].', why: 'Obrazy – vzor dub (neživotné podstatné meno mužského rodu). V nominatíve množného čísla má koncovku -y.' },
+  { text: 'Na koberc[i] spala mačka.', why: 'Koberec – vzor stroj. V lokáli jednotného čísla má koncovku -i: na koberci.' },
+  { text: 'Pred školou čakali mam[y] s kočíkmi.', why: 'Mamy – vzor žena. V nominatíve množného čísla má koncovku -y.' },
+  { text: 'V kuchyn[i] voňal čerstvý koláč.', why: 'Kuchyňa – vzor ulica. V lokáli jednotného čísla má koncovku -i: v kuchyni.' },
+  { text: 'Na dlan[i] mal malý škrabanec.', why: 'Dlaň – vzor dlaň. V lokáli jednotného čísla má koncovku -i: na dlani.' },
+  { text: 'V polievke plávali rybie kost[i].', why: 'Kosti – vzor kosť. V nominatíve množného čísla má koncovku -i.' },
+  { text: 'Robotníc[i] opravovali cestu pred domom.', why: 'Robotníci – vzor chlap. V nominatíve množného čísla má koncovku -i.' },
+  { text: 'Cez víkend sme grilovali so susedm[i].', why: 'Susedmi – v inštrumentáli množného čísla majú podstatné mená koncovku -mi alebo -ami, vždy s i.' },
+  { text: 'Futbalist[i] vybehli na ihrisko.', why: 'Futbalisti – vzor hrdina. Podstatné mená na -ista majú v nominatíve množného čísla koncovku -i.' },
+  { text: 'Prišiel s nov[ý]m kamarátom.', why: 'Prídavné meno podľa vzoru pekný má v inštrumentáli jednotného čísla koncovku -ým: s novým.' },
+  { text: 'Z cudz[í]ch krajín priniesol veľa fotiek.', why: 'Prídavné meno podľa vzoru cudzí má v genitíve množného čísla koncovku -ích: z cudzích.' },
 ];
 
 /** Spodobovanie and rytmické krátenie: a correct spelling, a typical wrong spelling and why. */
@@ -205,21 +216,42 @@ export const VYZNAM_SLOV: MeaningEntry[] = [
   { word: 'teplý', pos: 'adj', synonyms: [], antonyms: ['studený'], openAntonyms: true },
   { word: 'zdravý', pos: 'adj', synonyms: [], antonyms: ['chorý'], openAntonyms: true },
   { word: 'ťažký', pos: 'adj', synonyms: [], antonyms: ['ľahký', 'jednoduchý'] },
+  { word: 'čistý', pos: 'adj', synonyms: [], antonyms: ['špinavý'], openAntonyms: true },
+  { word: 'mokrý', pos: 'adj', synonyms: [], antonyms: ['suchý'], openAntonyms: true },
+  { word: 'plný', pos: 'adj', synonyms: [], antonyms: ['prázdny'], openAntonyms: true },
+  { word: 'ostrý', pos: 'adj', synonyms: [], antonyms: ['tupý'], openAntonyms: true },
+  { word: 'tvrdý', pos: 'adj', synonyms: [], antonyms: ['mäkký'], openAntonyms: true },
+  { word: 'štedrý', pos: 'adj', synonyms: ['veľkorysý'], antonyms: ['lakomý', 'skúpy'] },
   { word: 'začiatok', pos: 'noun', synonyms: ['úvod'], antonyms: ['koniec'], openAntonyms: true },
   { word: 'priateľ', pos: 'noun', synonyms: ['kamarát'], antonyms: ['nepriateľ'], openAntonyms: true },
   { word: 'pravda', pos: 'noun', synonyms: [], antonyms: ['lož', 'nepravda'], openAntonyms: true },
   { word: 'víťazstvo', pos: 'noun', synonyms: [], antonyms: ['prehra', 'porážka'], openAntonyms: true },
   { word: 'robota', pos: 'noun', synonyms: ['práca'], antonyms: [] },
+  { word: 'radosť', pos: 'noun', synonyms: ['potešenie'], antonyms: ['smútok', 'žiaľ'] },
+  { word: 'odvaha', pos: 'noun', synonyms: ['statočnosť'], antonyms: ['strach', 'zbabelosť'] },
+  { word: 'chyba', pos: 'noun', synonyms: ['omyl'], antonyms: [] },
+  { word: 'deň', pos: 'noun', synonyms: [], antonyms: ['noc'], openAntonyms: true },
+  { word: 'mier', pos: 'noun', synonyms: [], antonyms: ['vojna'], openAntonyms: true },
+  { word: 'zisk', pos: 'noun', synonyms: [], antonyms: ['strata'], openAntonyms: true },
   { word: 'hovoriť', pos: 'verb', synonyms: ['rozprávať'], antonyms: ['mlčať'] },
   { word: 'kúpiť', pos: 'verb', synonyms: [], antonyms: ['predať'], openAntonyms: true },
   { word: 'otvoriť', pos: 'verb', synonyms: [], antonyms: ['zatvoriť'], openAntonyms: true },
   { word: 'prísť', pos: 'verb', synonyms: [], antonyms: ['odísť'], openAntonyms: true },
   { word: 'smiať sa', pos: 'verb', synonyms: [], antonyms: ['plakať'], openAntonyms: true },
   { word: 'začať', pos: 'verb', synonyms: [], antonyms: ['skončiť', 'ukončiť'], openAntonyms: true },
+  { word: 'stratiť', pos: 'verb', synonyms: [], antonyms: ['nájsť'], openAntonyms: true },
+  { word: 'zapnúť', pos: 'verb', synonyms: [], antonyms: ['vypnúť'], openAntonyms: true },
+  { word: 'dovoliť', pos: 'verb', synonyms: ['povoliť'], antonyms: ['zakázať'], openAntonyms: true },
+  { word: 'bežať', pos: 'verb', synonyms: ['utekať'], antonyms: [] },
   { word: 'hneď', pos: 'adv', synonyms: ['ihneď'], antonyms: [] },
   { word: 'rýchlo', pos: 'adv', synonyms: [], antonyms: ['pomaly'], openAntonyms: true },
   { word: 'obyčajne', pos: 'adv', synonyms: ['zvyčajne'], antonyms: [] },
   { word: 'často', pos: 'adv', synonyms: [], antonyms: ['zriedka', 'zriedkavo', 'málokedy'], openAntonyms: true },
+  { word: 'vždy', pos: 'adv', synonyms: [], antonyms: ['nikdy'], openAntonyms: true },
+  { word: 'hore', pos: 'adv', synonyms: [], antonyms: ['dole', 'dolu'], openAntonyms: true },
+  { word: 'blízko', pos: 'adv', synonyms: [], antonyms: ['ďaleko'], openAntonyms: true },
+  { word: 'vpredu', pos: 'adv', synonyms: [], antonyms: ['vzadu'], openAntonyms: true },
+  { word: 'potichu', pos: 'adv', synonyms: ['ticho'], antonyms: ['nahlas'] },
 ];
 
 /** Word formation. */
@@ -235,6 +267,13 @@ export const ZLOZENE_SLOVA: { word: string; parts: string }[] = [
   { word: 'zverolekár', parts: 'zver + lekár' },
   { word: 'samoobsluha', parts: 'sám + obsluha' },
   { word: 'čiernobiely', parts: 'čierny + biely' },
+  { word: 'zemeguľa', parts: 'zem + guľa' },
+  { word: 'bledomodrý', parts: 'bledý + modrý' },
+  { word: 'zlatovlasý', parts: 'zlatý + vlasy' },
+  { word: 'ľadoborec', parts: 'ľad + boriť' },
+  { word: 'kamenolom', parts: 'kameň + lámať' },
+  { word: 'rybolov', parts: 'ryba + loviť' },
+  { word: 'vodomer', parts: 'voda + merať' },
 ];
 
 export const ODVODENE_SLOVA: { word: string; how: string }[] = [
@@ -249,6 +288,13 @@ export const ODVODENE_SLOVA: { word: string; how: string }[] = [
   { word: 'nepravda', how: 'zo slova pravda predponou ne-' },
   { word: 'prepísať', how: 'zo slova písať predponou pre-' },
   { word: 'vybehnúť', how: 'zo slova behnúť predponou vy-' },
+  { word: 'snehuliak', how: 'zo slova sneh príponou -uliak' },
+  { word: 'horár', how: 'zo slova hora príponou -ár' },
+  { word: 'záhradník', how: 'zo slova záhrada príponou -ník' },
+  { word: 'mačiatko', how: 'zo slova mačka príponou -iatko' },
+  { word: 'nešťastie', how: 'zo slova šťastie predponou ne-' },
+  { word: 'odísť', how: 'zo slova ísť predponou od-' },
+  { word: 'zjesť', how: 'zo slova jesť predponou z-' },
 ];
 
 export const SKRATKY: { abbr: string; full: string }[] = [
@@ -262,6 +308,13 @@ export const SKRATKY: { abbr: string; full: string }[] = [
   { abbr: 'a pod.', full: 'a podobne' },
   { abbr: 'km', full: 'kilometer' },
   { abbr: 'kg', full: 'kilogram' },
+  { abbr: 'OSN', full: 'Organizácia Spojených národov' },
+  { abbr: 'MŠ', full: 'materská škola' },
+  { abbr: 'resp.', full: 'respektíve' },
+  { abbr: 'hod.', full: 'hodina' },
+  { abbr: 'cm', full: 'centimeter' },
+  { abbr: 'ml', full: 'mililiter' },
+  { abbr: 'č.', full: 'číslo' },
 ];
 
 /**
