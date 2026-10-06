@@ -854,24 +854,24 @@ Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo 
 
 ## Literárne žánre
 
-| žáner | druh | opis |
-|---|---|---|
-| rozprávka | epika | epický žáner s čarovnými bytosťami a predmetmi, v ktorom dobro víťazí nad zlom |
-| povesť | epika | epický žáner, ktorý sa viaže na skutočné miesto, osobu alebo udalosť a často vysvetľuje vznik názvu |
-| bájka | epika | krátky epický žáner, v ktorom zvieratá konajú a hovoria ako ľudia a ktorý sa končí ponaučením |
-| poviedka | epika | kratší epický útvar s jednoduchým dejom a malým počtom postáv |
-| román | epika | rozsiahly epický útvar s viacerými dejovými líniami a mnohými postavami |
-| detektívka | epika | epický útvar, v ktorom sa postupne odhaľuje záhada, najčastejšie zločin |
-| legenda | epika | epický žáner, ktorý rozpráva o živote a zázrakoch svätca |
-| anekdota | epika | krátky vtipný príbeh s prekvapivou pointou na konci |
-| balada | – (nepýtame sa) | báseň s pochmúrnym, napínavým dejom, ktorý sa končí tragicky |
-| óda | lyrika | oslavná lyrická báseň |
-| elégia | lyrika | smútočná lyrická báseň, žalospev |
-| ľudová pieseň | lyrika | krátka lyrická báseň určená na spievanie, ktorej autora nepoznáme |
-| sonet | lyrika | lyrická báseň so štrnástimi veršami, ktoré tvoria dve štvorveršia a dve trojveršia |
-| komédia | dráma | veselá divadelná hra, ktorá zosmiešňuje ľudské chyby a končí sa dobre |
-| tragédia | dráma | divadelná hra, v ktorej hlavný hrdina prehrá alebo zahynie |
-| rozhlasová hra | dráma | dramatické dielo určené na vysielanie v rozhlase – poslucháč vníma len hlasy postáv a zvuky |
+| žáner | druh | opis | rada po chybe |
+|---|---|---|---|
+| rozprávka | epika | epický žáner s čarovnými bytosťami a predmetmi, v ktorom dobro víťazí nad zlom | Rozprávka je vymyslený príbeh s čarami, ktorý sa neviaže na skutočné miesto. Povesť sa viaže na skutočné miesto, osobu alebo udalosť. |
+| povesť | epika | epický žáner, ktorý sa viaže na skutočné miesto, osobu alebo udalosť a často vysvetľuje vznik názvu | Povesť poznáš podľa skutočného miesta, osoby alebo udalosti, na ktoré sa viaže. Rozprávka je celá vymyslená a legenda rozpráva o svätcovi. |
+| bájka | epika | krátky epický žáner, v ktorom zvieratá konajú a hovoria ako ľudia a ktorý sa končí ponaučením | Bájku poznáš podľa zvierat, ktoré konajú ako ľudia, a podľa ponaučenia na konci. Je kratšia ako rozprávka a nemá čarovné bytosti. |
+| poviedka | epika | kratší epický útvar s jednoduchým dejom a malým počtom postáv | Poviedka je kratšia a má jednoduchý dej a málo postáv. Román je rozsiahly, má viac dejových línií a veľa postáv. |
+| román | epika | rozsiahly epický útvar s viacerými dejovými líniami a mnohými postavami | Román je najrozsiahlejší epický útvar: viac dejových línií a veľa postáv. Poviedka je kratšia a má jednoduchý dej. |
+| detektívka | epika | epický útvar, v ktorom sa postupne odhaľuje záhada, najčastejšie zločin | V detektívke niekto postupne vyšetruje záhadu, najčastejšie zločin, a na konci ju objasní. |
+| legenda | epika | epický žáner, ktorý rozpráva o živote a zázrakoch svätca | Legenda rozpráva o svätcovi a jeho zázrakoch. Povesť sa viaže na skutočné miesto, osobu alebo udalosť a často vysvetľuje vznik názvu. |
+| anekdota | epika | krátky vtipný príbeh s prekvapivou pointou na konci | Anekdota je veľmi krátka a vtipná a všetko v nej smeruje k pointe na konci. Poviedka je dlhšia a nemusí byť vtipná. |
+| balada | – (nepýtame sa) | báseň s pochmúrnym, napínavým dejom, ktorý sa končí tragicky | Balada je báseň s dejom, ktorý sa končí tragicky. Elégia je tiež smutná, ale nemá dej – vyjadruje žiaľ. |
+| óda | lyrika | oslavná lyrická báseň | Óda oslavuje (človeka, krajinu, udalosť), elégia smúti. Obe sú lyrické básne bez deja. |
+| elégia | lyrika | smútočná lyrická báseň, žalospev | Elégia je smútočná báseň, žalospev. Óda je jej opak – oslavuje. |
+| ľudová pieseň | lyrika | krátka lyrická báseň určená na spievanie, ktorej autora nepoznáme | Ľudová pieseň je určená na spievanie a jej autora nepoznáme – ľudia si ju odovzdávali ústne. |
+| sonet | lyrika | lyrická báseň so štrnástimi veršami, ktoré tvoria dve štvorveršia a dve trojveršia | Sonet poznáš podľa počtu veršov: má ich 14 v strofách 4 + 4 + 3 + 3. |
+| komédia | dráma | veselá divadelná hra, ktorá zosmiešňuje ľudské chyby a končí sa dobre | Komédia je veselá, zosmiešňuje ľudské chyby a končí sa dobre. Tragédia sa končí prehrou alebo smrťou hlavného hrdinu. |
+| tragédia | dráma | divadelná hra, v ktorej hlavný hrdina prehrá alebo zahynie | Tragédia sa končí prehrou alebo smrťou hlavného hrdinu. Komédia je jej opak – je veselá a končí sa dobre. |
+| rozhlasová hra | dráma | dramatické dielo určené na vysielanie v rozhlase – poslucháč vníma len hlasy postáv a zvuky | Rozhlasová hra je určená na počúvanie: poslucháč nič nevidí, dej poznáva len z hlasov postáv a zo zvukov. |
 
 ## Slohové postupy
 

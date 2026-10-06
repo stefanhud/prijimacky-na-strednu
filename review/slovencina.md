@@ -254,7 +254,7 @@ A) Už jeseň klope na okná · B) spievali vtáci, šumel les · C) už voda v 
 
 uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Koniec leta
 
-Čo vyjadruje lyrický subjekt posledným veršom prvej strofy?
+Čo vyjadruje posledný verš prvej strofy?
 
 A) Pýta sa niekoho na cestu. · B) Teší sa, že sa začína jeseň. · C) Nevie si spomenúť, aký je deň. · D) Smúti, že leto sa skončilo.
 
@@ -453,7 +453,7 @@ A) múka · B) mlynár · C) mlátiť · D) malina
 
 otvorená · Literatúra – Literárne žánre · náročnosť: ľahká · stav: draft · ukážka: O mlynárovi a severnom vetre
 
-Vypíš z prvej vety ustálené spojenie, ktorým sa začínajú mnohé rozprávky.
+Vypíš z prvej vety ustálené spojenie, ktorým sa ukážka začína.
 
 **Správna odpoveď:** Kde bolo, tam bolo  
 **Uznať aj:** kde bolo tam bolo, kde bolo, tam bolo, za siedmimi horami, kde bolo tam bolo za siedmimi horami  
@@ -469,7 +469,7 @@ Na akom hudobnom nástroji sľúbil mlynár hrať vetru?
 **Uznať aj:** píšťalka, píšťalke  
 **Vysvetlenie:** Mlynár sľúbil: „Ak budeš znova fúkať, každý večer ti zahrám na píšťalke.“  
 
-## Ukážka: Stratený kľúč (úryvok z divadelnej hry) · `kluc`
+## Ukážka: Stratený kľúč (úryvok) · `kluc`
 
 _Zdroj: vlastný text_
 
@@ -504,7 +504,7 @@ _Zdroj: vlastný text_
 
 ### Úloha 1 · `sjl-kluc-1`
 
-uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: ľahká · stav: draft · ukážka: Stratený kľúč (úryvok z divadelnej hry)
+uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: ľahká · stav: draft · ukážka: Stratený kľúč (úryvok)
 
 Do ktorého literárneho druhu patrí ukážka?
 
@@ -515,7 +515,7 @@ A) epika · B) lyrika · C) dráma · D) vecná literatúra
 
 ### Úloha 2 · `sjl-kluc-2`
 
-uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Stratený kľúč (úryvok z divadelnej hry)
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Stratený kľúč (úryvok)
 
 Ako sa nazývajú časti textu v zátvorkách, napríklad (Zohne sa pod stôl.)?
 
@@ -526,7 +526,7 @@ A) repliky · B) scénické poznámky · C) monológy · D) dejstvá
 
 ### Úloha 3 · `sjl-kluc-3`
 
-uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Stratený kľúč (úryvok z divadelnej hry)
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Stratený kľúč (úryvok)
 
 Kde našla babka kľúč?
 
@@ -538,7 +538,7 @@ A) v košíku · B) pod stolom · C) v ríbezľovom kríku v záhrade · D) vo v
 
 ### Úloha 4 · `sjl-kluc-4`
 
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Stratený kľúč (úryvok z divadelnej hry)
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Stratený kľúč (úryvok)
 
 Ktorý umelecký prostriedok je vo vete „Vyzerá to tu ako po zemetrasení.“?
 
@@ -549,7 +549,7 @@ A) prirovnanie · B) metafora · C) personifikácia · D) anafora
 
 ### Úloha 5 · `sjl-kluc-5`
 
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Stratený kľúč (úryvok z divadelnej hry)
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Stratený kľúč (úryvok)
 
 Prečo sa Tomáš tak ponáhľa?
 
@@ -560,7 +560,7 @@ A) Nechce jesť raňajky. · B) Nechce, aby mama zistila, že stratil kľúč. �
 
 ### Úloha 6 · `sjl-kluc-6`
 
-otvorená · Významová rovina – Tvorenie slov · náročnosť: ľahká · stav: draft · ukážka: Stratený kľúč (úryvok z divadelnej hry)
+otvorená · Významová rovina – Tvorenie slov · náročnosť: ľahká · stav: draft · ukážka: Stratený kľúč (úryvok)
 
 Vypíš z úryvku zdrobneninu od slova „kľúč“.
 
@@ -569,7 +569,7 @@ Vypíš z úryvku zdrobneninu od slova „kľúč“.
 
 ### Úloha 7 · `sjl-kluc-7`
 
-otvorená · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Stratený kľúč (úryvok z divadelnej hry)
+otvorená · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Stratený kľúč (úryvok)
 
 Koľko postáv vystupuje v úryvku? Odpoveď napíš číslom.
 
@@ -1098,7 +1098,7 @@ A) kožuch · B) ježko · C) jazyk · D) poľovník
 
 uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Líška a ježko
 
-Ktorá časť bájky obsahuje ponaučenie?
+Ktorá časť ukážky obsahuje ponaučenie?
 
 A) prvá veta · B) posledná veta · C) rozhovor líšky s ježkom · D) opis poľovačky
 
@@ -1686,7 +1686,7 @@ V ktorý deň v týždni zhaslo sídlisko?
 **Uznať aj:** v utorok, v utorok večer, utorok večer  
 **Vysvetlenie:** Ukážka začína vetou: „V utorok večer o pol deviatej zhaslo celé sídlisko naraz.“  
 
-## Ukážka: Povesť o Zlatej studničke · `studnicka`
+## Ukážka: Prameň nad Hôrkou · `studnicka`
 
 _Zdroj: vlastný text_
 
@@ -1703,7 +1703,7 @@ _Zdroj: vlastný text_
 
 ### Úloha 1 · `sjl-studnicka-1`
 
-uzavretá · Literatúra – Literárne žánre · náročnosť: stredná · stav: draft · ukážka: Povesť o Zlatej studničke
+uzavretá · Literatúra – Literárne žánre · náročnosť: stredná · stav: draft · ukážka: Prameň nad Hôrkou
 
 Do ktorého literárneho žánru patrí ukážka?
 
@@ -1715,7 +1715,7 @@ A) povesť · B) bájka · C) balada · D) poviedka
 
 ### Úloha 2 · `sjl-studnicka-2`
 
-uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Povesť o Zlatej studničke
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Prameň nad Hôrkou
 
 Čo urobila Marta pre starčeka?
 
@@ -1726,9 +1726,9 @@ A) Dala mu napiť a dala mu aj posledný kúsok chleba. · B) Zobrala ho na noc 
 
 ### Úloha 3 · `sjl-studnicka-3`
 
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Povesť o Zlatej studničke
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Prameň nad Hôrkou
 
-Ktorá myšlienka najlepšie vystihuje povesť?
+Ktorá myšlienka najlepšie vystihuje ukážku?
 
 A) Dobrota sa odmení, chamtivosť sa nevypláca. · B) Kto veľa pracuje, ten zbohatne. · C) Cudzím ľuďom netreba pomáhať. · D) Zlato sa najlepšie hľadá v prameňoch.
 
@@ -1737,9 +1737,9 @@ A) Dobrota sa odmení, chamtivosť sa nevypláca. · B) Kto veľa pracuje, ten z
 
 ### Úloha 4 · `sjl-studnicka-4`
 
-uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Povesť o Zlatej studničke
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Prameň nad Hôrkou
 
-Ktorá postava je v povesti zápornou postavou?
+Ktorá postava je v ukážke zápornou postavou?
 
 A) pán Žigmund · B) pradlena Marta · C) starček · D) Martine deti
 
@@ -1748,7 +1748,7 @@ A) pán Žigmund · B) pradlena Marta · C) starček · D) Martine deti
 
 ### Úloha 5 · `sjl-studnicka-5`
 
-uzavretá · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: stredná · stav: draft · ukážka: Povesť o Zlatej studničke
+uzavretá · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: stredná · stav: draft · ukážka: Prameň nad Hôrkou
 
 Čo znamená slovo „odnepamäti“?
 
@@ -1759,16 +1759,16 @@ A) odjakživa, od veľmi dávnych čias · B) odnedávna · C) bez toho, aby si 
 
 ### Úloha 6 · `sjl-studnicka-6`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Povesť o Zlatej studničke
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Prameň nad Hôrkou
 
-Ako sa volá prameň, o ktorom povesť rozpráva?
+Ako sa volá prameň, o ktorom ukážka rozpráva?
 
 **Správna odpoveď:** Zlatá studnička  
 **Vysvetlenie:** Názov prameňa je v prvej vete aj v poslednej vete povesti: Zlatá studnička.  
 
 ### Úloha 7 · `sjl-studnicka-7`
 
-otvorená · Významová rovina – Tvorenie slov · náročnosť: stredná · stav: draft · ukážka: Povesť o Zlatej studničke
+otvorená · Významová rovina – Tvorenie slov · náročnosť: stredná · stav: draft · ukážka: Prameň nad Hôrkou
 
 Vypíš z druhého odseku podstatné meno, ktoré pomenúva ženu, ktorá perie.
 
@@ -3727,7 +3727,7 @@ A) celé dni presedela na konári · B) zbierala orechy · C) stavala si hniezdo
 
 uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Veverička a vrana
 
-Ktorá veta je ponaučením bájky?
+Ktorá veta obsahuje ponaučenie?
 
 A) Kto si v dobrých časoch neodloží, v zlých sa načaká. · B) „Prečo sa tak namáhaš?“ · C) Prišla zima a les zapadol hlbokým snehom. · D) Veverička sa nad ňou zľutovala a podelila sa s ňou.
 
@@ -3823,7 +3823,7 @@ A) Soľ považoval za bezcennú vec, a tak si myslel, že ho Maruška ľúbi má
 
 uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Soľ nad zlato (úryvok)
 
-Ktorý znak ľudovej rozprávky sa v ukážke výrazne prejavuje?
+Ktorý znak typický pre tento žáner sa v ukážke výrazne prejavuje?
 
 A) číslo tri – tri dcéry a tri odpovede · B) rozprávanie v prvej osobe · C) presný dátum a miesto deja · D) rýmované verše
 
@@ -6555,9 +6555,9 @@ A) príbeh podáva rozprávač · B) je určená na predvádzanie na javisku · 
 
 ### Literárne žánre · `sjl-literarne-zanre`
 
-- **Z čoho:** 16 žánrov s vlastným opisom a literárnym druhom
+- **Z čoho:** 16 žánrov s vlastným opisom, literárnym druhom a radou, s čím sa žáner najčastejšie zamieňa
 - **Obmedzenia:** baladu sa aplikácia nepýta pri literárnom druhu (učebnice ju zaraďujú rôzne); pri názve žánru sú nesprávne možnosti najprv žánre toho istého druhu
-- **Nesprávne možnosti:** zámena rozprávky a povesti, bájky a rozprávky, ódy a elégie, komédie a tragédie
+- **Nesprávne možnosti:** zámena rozprávky a povesti, povesti a legendy, bájky a rozprávky, ódy a elégie, poviedky a románu, komédie a tragédie
 
 **Znenia zadaní:**
 
@@ -6575,7 +6575,7 @@ Ako sa nazýva lyrická báseň so štrnástimi veršami, ktoré tvoria dve štv
 
 **Správna odpoveď:** sonet  
 **Vysvetlenie:** Je to sonet – lyrická báseň so štrnástimi veršami, ktoré tvoria dve štvorveršia a dve trojveršia.  
-**Typická chyba:** O literárnom druhu nerozhodujú verše ani rým: aj báseň môže rozprávať príbeh (epika) a aj rozprávanie môže mať veľa priamej reči. Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
+**Typická chyba:** Sonet poznáš podľa počtu veršov: má ich 14 v strofách 4 + 4 + 3 + 3.
 
 #### `sjl-literarne-zanre:open:202`
 
@@ -6585,7 +6585,7 @@ Ako sa nazýva dramatické dielo určené na vysielanie v rozhlase – posluchá
 
 **Správna odpoveď:** rozhlasová hra  
 **Vysvetlenie:** Je to rozhlasová hra – dramatické dielo určené na vysielanie v rozhlase – poslucháč vníma len hlasy postáv a zvuky.  
-**Typická chyba:** O literárnom druhu nerozhodujú verše ani rým: aj báseň môže rozprávať príbeh (epika) a aj rozprávanie môže mať veľa priamej reči. Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
+**Typická chyba:** Rozhlasová hra je určená na počúvanie: poslucháč nič nevidí, dej poznáva len z hlasov postáv a zo zvukov.
 
 #### `sjl-literarne-zanre:open:303`
 
@@ -6595,7 +6595,7 @@ Ako sa nazýva lyrická báseň so štrnástimi veršami, ktoré tvoria dve štv
 
 **Správna odpoveď:** sonet  
 **Vysvetlenie:** Je to sonet – lyrická báseň so štrnástimi veršami, ktoré tvoria dve štvorveršia a dve trojveršia.  
-**Typická chyba:** O literárnom druhu nerozhodujú verše ani rým: aj báseň môže rozprávať príbeh (epika) a aj rozprávanie môže mať veľa priamej reči. Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
+**Typická chyba:** Sonet poznáš podľa počtu veršov: má ich 14 v strofách 4 + 4 + 3 + 3.
 
 #### `sjl-literarne-zanre:mc:404`
 
@@ -6607,7 +6607,7 @@ A) tragédia · B) rozhlasová hra · C) komédia · D) elégia
 
 **Správna odpoveď:** A) tragédia  
 **Vysvetlenie:** Je to tragédia – divadelná hra, v ktorej hlavný hrdina prehrá alebo zahynie.  
-**Typická chyba:** Rozprávka je vymyslená a čarovná, povesť sa viaže na skutočné miesto alebo osobu, bájka má zvieratá a ponaučenie.
+**Typická chyba:** Tragédia sa končí prehrou alebo smrťou hlavného hrdinu. Komédia je jej opak – je veselá a končí sa dobre.
 
 #### `sjl-literarne-zanre:mc:505`
 
@@ -6619,7 +6619,7 @@ A) komédia · B) tragédia · C) rozhlasová hra · D) legenda
 
 **Správna odpoveď:** A) komédia  
 **Vysvetlenie:** Je to komédia – veselá divadelná hra, ktorá zosmiešňuje ľudské chyby a končí sa dobre.  
-**Typická chyba:** Rozprávka je vymyslená a čarovná, povesť sa viaže na skutočné miesto alebo osobu, bájka má zvieratá a ponaučenie.
+**Typická chyba:** Komédia je veselá, zosmiešňuje ľudské chyby a končí sa dobre. Tragédia sa končí prehrou alebo smrťou hlavného hrdinu.
 
 #### `sjl-literarne-zanre:mc:606`
 
@@ -6631,7 +6631,7 @@ A) óda · B) bájka · C) detektívka · D) rozhlasová hra
 
 **Správna odpoveď:** A) óda  
 **Vysvetlenie:** Je to óda – oslavná lyrická báseň. Patrí do lyriky: vyjadruje pocity, nálady a myšlienky a nemá dej; hovorí v nej lyrický subjekt.  
-**Typická chyba:** O literárnom druhu nerozhodujú verše ani rým: aj báseň môže rozprávať príbeh (epika) a aj rozprávanie môže mať veľa priamej reči. Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
+**Typická chyba:** Do lyriky patria óda, elégia, ľudová pieseň a sonet; do epiky rozprávka, povesť, bájka, poviedka, román, detektívka, legenda a anekdota; do drámy komédia, tragédia a rozhlasová hra.
 
 ### Rým v strofe · `sjl-metrika`
 

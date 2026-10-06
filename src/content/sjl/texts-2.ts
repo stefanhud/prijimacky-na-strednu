@@ -61,7 +61,7 @@ export const TEXTS_2: ReadingText[] = [
   {
     // Own legend (povesť) explaining the name of a spring in a made-up village.
     id: 'studnicka',
-    title: 'Povesť o Zlatej studničke',
+    title: 'Prameň nad Hôrkou',
     genre: 'umelecky',
     source: { kind: 'own' },
     body: [

@@ -89,7 +89,7 @@ export const READING_TEXTS: ReadingText[] = [
   {
     // Own drama scene: repliky and scénické poznámky.
     id: 'kluc',
-    title: 'Stratený kľúč (úryvok z divadelnej hry)',
+    title: 'Stratený kľúč (úryvok)',
     genre: 'umelecky',
     source: { kind: 'own' },
     body: [

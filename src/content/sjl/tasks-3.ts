@@ -974,7 +974,7 @@ export const TASKS_3: Task[] = [
     textId: 'veverica',
     type: 'mc',
     difficulty: 2,
-    prompt: "Ktorá veta je ponaučením bájky?",
+    prompt: "Ktorá veta obsahuje ponaučenie?",
     options: ["Kto si v dobrých časoch neodloží, v zlých sa načaká.", "„Prečo sa tak namáhaš?“", "Prišla zima a les zapadol hlbokým snehom.", "Veverička sa nad ňou zľutovala a podelila sa s ňou."],
     correct: "Kto si v dobrých časoch neodloží, v zlých sa načaká.",
     explanation: "Ponaučenie stojí v bájke zvyčajne na konci a platí všeobecne, nielen pre postavy príbehu.",

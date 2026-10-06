@@ -36,6 +36,8 @@ interface TaskBase {
   reviewStatus: ReviewStatus;
   /** Set on generated tasks: the template that produced the task. */
   templateId?: string;
+  /** Set on generated tasks built from a list entry (a snippet, a genre): the entry. */
+  item?: string;
 }
 
 export interface McTask extends TaskBase {

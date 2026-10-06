@@ -29,6 +29,8 @@ export interface Generated {
   table?: TextTable;
   chart?: TextChart;
   grid?: GridFigure;
+  /** The list entry the task is built from (a snippet, a genre). A drill uses each entry only once. */
+  item?: string;
 }
 
 /** A task generator. Used for math (number templates) and SJL (word-list generators). */
@@ -95,6 +97,7 @@ export function generateTask(template: MathTemplate, type: TaskType, seed: numbe
     commonMistake: g.commonMistake,
     reviewStatus: 'draft' as const,
     templateId: template.id,
+    ...(g.item ? { item: g.item } : null),
     ...(g.table ? { table: g.table } : null),
     ...(g.chart ? { chart: g.chart } : null),
     ...(g.grid ? { grid: g.grid } : null),

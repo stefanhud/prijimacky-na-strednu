@@ -186,6 +186,8 @@ function Summary({
   const today = after ? answeredToday(after) : 0;
   const goal = after?.profile.dailyGoal ?? 10;
   const achieved = before && after ? celebrations(before, after) : [];
+  // Text tasks of different texts often share a prompt („Do ktorého žánru patrí ukážka?“) – the title tells them apart.
+  const showTitles = new Set(items.map((i) => i.task.textId).filter(Boolean)).size > 1;
 
   return (
     <View style={{ flex: 1 }}>
@@ -235,9 +237,16 @@ function Summary({
           {items.map((item, i) => (
             <Row key={item.task.id} style={{ alignItems: 'flex-start' }}>
               <Icon name={results[i]?.correct ? 'check' : 'close'} color={results[i]?.correct ? c.success : c.danger} size={18} />
-              <Txt variant="small" numberOfLines={2} style={{ flex: 1 }}>
-                {item.task.prompt}
-              </Txt>
+              <View style={{ flex: 1 }}>
+                <Txt variant="small" numberOfLines={2}>
+                  {item.task.prompt}
+                </Txt>
+                {showTitles && item.task.textId && (
+                  <Txt variant="caption" muted numberOfLines={1}>
+                    {findText(item.task.textId)?.title}
+                  </Txt>
+                )}
+              </View>
             </Row>
           ))}
         </View>

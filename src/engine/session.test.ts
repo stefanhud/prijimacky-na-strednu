@@ -119,6 +119,25 @@ describe('drills', () => {
     }
   });
 
+  test('a drill never asks the same question twice (wording or list entry)', () => {
+    let repeats = 0;
+    for (const subject of ['math', 'sjl'] as const) {
+      for (const { topic } of topicsWithContent(subject)) {
+        for (let seed = 1; seed <= 40; seed++) {
+          const tasks = topicDrill(subject, topic.id, seeded(seed)).map((i) => i.task);
+          const prompts = tasks.map((t) => `${t.textId ?? ''}:${t.prompt}`);
+          const items = tasks.filter((t) => t.item).map((t) => `${t.templateId}:${t.item}`);
+          repeats += prompts.length - new Set(prompts).size + items.length - new Set(items).size;
+          if (subject === 'sjl' && topic.id === 'literarne-zanre') {
+            assert.equal(new Set(prompts).size, prompts.length, `${topic.id} seed ${seed}: ${prompts.join(' | ')}`);
+            assert.equal(new Set(items).size, items.length, `${topic.id} seed ${seed}: ${items.join(' | ')}`);
+          }
+        }
+      }
+    }
+    assert.equal(repeats, 0, 'repeated questions in some drill');
+  });
+
   test('text drill keeps the order of the tasks', () => {
     const items = textDrill('rano-pod-tatrami', seeded(1));
     assert.deepEqual(

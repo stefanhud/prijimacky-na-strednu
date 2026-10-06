@@ -54,7 +54,7 @@ export const PUBLIC_DOMAIN_TASKS: Task[] = [
     textId: 'sol-nad-zlato',
     type: 'mc',
     difficulty: 2,
-    prompt: "Ktorý znak ľudovej rozprávky sa v ukážke výrazne prejavuje?",
+    prompt: "Ktorý znak typický pre tento žáner sa v ukážke výrazne prejavuje?",
     options: ["číslo tri – tri dcéry a tri odpovede", "rozprávanie v prvej osobe", "presný dátum a miesto deja", "rýmované verše"],
     correct: "číslo tri – tri dcéry a tri odpovede",
     explanation: "Kráľ má tri dcéry a postupne sa pýta všetkých troch. Opakovanie a číslo tri sú typické pre ľudové rozprávky.",

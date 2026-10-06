@@ -45,20 +45,41 @@ export function toItem(task: Task, random: Random = Math.random): SessionItem {
 
 const newSeed = (random: Random) => Math.floor(random() * 1_000_000);
 
-/** Generates `count` tasks from the templates, alternating open/MC from a random start. */
-function generated(templates: MathTemplate[], count: number, random: Random, types?: TaskType[]): Task[] {
+/**
+ * What a task must not share with another task of the same drill: its wording (with the reading
+ * text, since every text has its own „Do ktorého žánru patrí ukážka?“) and the list entry it is
+ * built from, so a genre or a snippet is not asked twice in other words.
+ */
+const repeatKeys = (t: Task) => [`${t.textId ?? ''}:${t.prompt}`, ...(t.item ? [`${t.templateId}:${t.item}`] : [])];
+
+/** New seeds tried per type before a drill accepts a repeat (only for very small lists). */
+const FRESH_TRIES = 20;
+
+/**
+ * Generates `count` tasks from the templates, alternating open/MC from a random start, none of
+ * them a repeat of a task in `used` or of each other (when the lists allow it).
+ */
+function generated(templates: MathTemplate[], count: number, random: Random, used = new Set<string>()): Task[] {
   const tasks: Task[] = [];
   const firstOpen = random() < 0.5;
+  const isNew = (t: Task) => repeatKeys(t).every((k) => !used.has(k));
   for (let i = 0; i < count; i++) {
     const template = templates[i % templates.length];
-    const wanted = types?.[i] ?? ((i % 2 === 0) === firstOpen ? 'open' : 'mc');
-    const type = !template.types || template.types.includes(wanted) ? wanted : template.types[0];
-    tasks.push(generateTask(template, type, newSeed(random)));
+    const wanted: TaskType = (i % 2 === 0) === firstOpen ? 'open' : 'mc';
+    // If one type has run out of new tasks (e.g. only two MC wordings), the other type is tried.
+    const types = template.types ?? [wanted, wanted === 'open' ? 'mc' : 'open'];
+    const ordered = types.includes(wanted) ? [wanted, ...types.filter((t) => t !== wanted)] : types;
+    let task: Task | undefined;
+    for (const type of ordered) {
+      for (let tries = 0; tries < FRESH_TRIES && !(task && isNew(task)); tries++) task = generateTask(template, type, newSeed(random));
+      if (isNew(task!)) break;
+    }
+    repeatKeys(task!).forEach((k) => used.add(k));
+    tasks.push(task!);
   }
   return tasks;
 }
 
-/** Topic drill: the hand-written tasks of the topic plus generated ones, up to 10 in total. */
 /**
  * At most this many hand-written tasks in a drill of a topic that also has a generator. The reading
  * texts keep adding hand-written tasks to topics like literárne druhy; without a limit a drill would
@@ -66,6 +87,7 @@ function generated(templates: MathTemplate[], count: number, random: Random, typ
  */
 export const MAX_FIXED_IN_DRILL = 3;
 
+/** Topic drill: up to 10 tasks – hand-written ones of the topic and generated ones, no question twice. */
 export function topicDrill(subject: Subject, topicId: string, random: Random = Math.random): SessionItem[] {
   const fixed = shuffle(
     staticTasks(subject).filter((t) => t.topic === topicId),
@@ -73,7 +95,8 @@ export function topicDrill(subject: Subject, topicId: string, random: Random = M
   );
   const templates = templatesForTopic(topicId);
   const chosen = fixed.slice(0, templates.length ? MAX_FIXED_IN_DRILL : DRILL_LENGTH);
-  const fill = templates.length ? generated(shuffle(templates, random), DRILL_LENGTH - chosen.length, random) : [];
+  const used = new Set(chosen.flatMap(repeatKeys));
+  const fill = templates.length ? generated(shuffle(templates, random), DRILL_LENGTH - chosen.length, random, used) : [];
   return shuffle([...chosen, ...fill], random).map((t) => toItem(t, random));
 }
 

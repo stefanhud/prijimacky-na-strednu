@@ -521,6 +521,8 @@ describe('literature lists', () => {
     assert.ok(UKAZKY_DRUHOV.filter((u) => u.kind === 'epika' && u.text.includes(' / ')).length >= 2, 'epika vo veršoch');
     assert.ok(UKAZKY_DRUHOV.filter((u) => u.kind === 'epika' && (u.text.match(/„/g) ?? []).length >= 2).length >= 2, 'epika s priamou rečou');
     assert.equal(new Set(ZANRE.map((z) => z.name)).size, ZANRE.length);
+    // Every genre tip names the genre it is about.
+    for (const z of ZANRE) assert.ok(z.tip.toLowerCase().includes(z.name.slice(0, 4)), z.name);
     for (const k of Object.keys(LITERARY_KINDS)) assert.ok(ZANRE.filter((z) => z.kind === k).length >= 2, k);
     for (const m of Object.keys(METHODS)) assert.ok(UKAZKY_POSTUPOV.filter((u) => u.method === m).length >= 2, m);
     for (const st of Object.keys(STYLES)) assert.ok(UKAZKY_STYLOV.filter((u) => u.style === st).length >= 2, st);
@@ -649,7 +651,14 @@ describe('generated SJL tasks: grammar and literature generators', () => {
       if (task.prompt.startsWith('Ktorý žáner')) {
         assert.ok(g.kind && task.prompt.includes(LITERARY_KINDS[g.kind].into), task.id);
         for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.notEqual(ZANRE.find((x) => x.name === o)!.kind, g.kind, o);
-      } else assert.ok(task.prompt.includes(g.description), task.id);
+        // The tip lists the genres of every kind.
+        for (const z of ZANRE.filter((x) => x.kind)) assert.ok(task.commonMistake!.includes(z.name), `${task.id}: ${z.name}`);
+      } else {
+        assert.ok(task.prompt.includes(g.description), task.id);
+        assert.equal(task.commonMistake, g.tip, task.id);
+      }
+      // A genre tip, never the tip of literárne druhy.
+      assert.ok(!task.commonMistake!.includes('literárnom druhu'), task.id);
     }
     for (const task of allTasks('sjl-slohove-postupy')) {
       const u = UKAZKY_POSTUPOV.find((x) => task.prompt.includes(x.text));

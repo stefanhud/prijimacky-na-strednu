@@ -2,6 +2,7 @@
  * SJL generators for literature, sloh and fakt/názor. Like the language generators, they only
  * combine the hand-written lists in literature-lists.ts.
  */
+import { joinList } from '../format';
 import { variantsFor, type MathTemplate, type Variant } from '../math/template';
 import {
   DEVICE_OVERLAP,
@@ -66,6 +67,7 @@ export const umeleckeProstriedky: MathTemplate = {
         explanation: explainDevice(e),
         commonMistake: DEVICE_TIP,
         difficulty: 2,
+        item: e.text,
       };
     }
     if (variant.id === 'napis') {
@@ -79,6 +81,7 @@ export const umeleckeProstriedky: MathTemplate = {
         difficulty: 2,
         answerKind: 'text',
         acceptedAnswers: DEVICES[e.device].also,
+        item: e.text,
       };
     }
     const e = rng.pick(PROSTRIEDKY);
@@ -89,6 +92,7 @@ export const umeleckeProstriedky: MathTemplate = {
       explanation: explainDevice(e),
       commonMistake: DEVICE_TIP,
       difficulty: 2,
+      item: e.text,
     };
   },
 };
@@ -140,6 +144,7 @@ export const metrika: MathTemplate = {
         explanation: explainStanza(s),
         commonMistake: RHYME_TIP,
         difficulty: 2,
+        item: showStanza(s.verses),
       };
     }
     const s = rng.pick(STROFY);
@@ -154,6 +159,7 @@ export const metrika: MathTemplate = {
         difficulty: 2,
         answerKind: 'text',
         acceptedAnswers: [`${RHYMES[s.scheme].label} rým`, s.scheme],
+        item: showStanza(s.verses),
       };
     }
     return {
@@ -163,6 +169,7 @@ export const metrika: MathTemplate = {
       explanation: explainStanza(s),
       commonMistake: RHYME_TIP,
       difficulty: 2,
+      item: showStanza(s.verses),
     };
   },
 };
@@ -219,6 +226,7 @@ export const literarneDruhy: MathTemplate = {
         explanation: explainSnippet(u),
         commonMistake: KIND_TIP,
         difficulty: 2,
+        item: u.text,
       };
     }
     if (variant.id === 'preco') {
@@ -241,6 +249,7 @@ export const literarneDruhy: MathTemplate = {
         explanation: explainSnippet(u),
         commonMistake: KIND_TIP,
         difficulty: 3,
+        item: u.text,
       };
     }
     return {
@@ -251,6 +260,7 @@ export const literarneDruhy: MathTemplate = {
       commonMistake: KIND_TIP,
       difficulty: 2,
       answerKind: 'text',
+      item: u.text,
     };
   },
 };
@@ -265,14 +275,20 @@ const GENRE_VARIANTS: Variant[] = [
 
 const explainGenre = (g: (typeof ZANRE)[number]) => `Je to ${g.name} – ${g.description}.`;
 
+/** „Do lyriky patria óda, elégia… ; do epiky …; do drámy …“ – for „Ktorý žáner patrí do …?“. */
+const GENRES_BY_KIND = `${ALL_KINDS.map((k, i) => {
+  const names = joinList(ZANRE.filter((g) => g.kind === k).map((g) => g.name));
+  return i === 0 ? `${LITERARY_KINDS[k].into[0].toUpperCase()}${LITERARY_KINDS[k].into.slice(1)} patria ${names}` : `${LITERARY_KINDS[k].into} ${names}`;
+}).join('; ')}.`;
+
 export const literarneZanre: MathTemplate = {
   id: 'sjl-literarne-zanre',
   title: 'Literárne žánre',
   subject: 'sjl',
   topic: 'literarne-zanre',
-  params: `${ZANRE.length} žánrov s vlastným opisom a literárnym druhom`,
+  params: `${ZANRE.length} žánrov s vlastným opisom, literárnym druhom a radou, s čím sa žáner najčastejšie zamieňa`,
   constraints: 'baladu sa aplikácia nepýta pri literárnom druhu (učebnice ju zaraďujú rôzne); pri názve žánru sú nesprávne možnosti najprv žánre toho istého druhu',
-  mistakes: 'zámena rozprávky a povesti, bájky a rozprávky, ódy a elégie, komédie a tragédie',
+  mistakes: 'zámena rozprávky a povesti, povesti a legendy, bájky a rozprávky, ódy a elégie, poviedky a románu, komédie a tragédie',
   variants: GENRE_VARIANTS,
   generate(rng, type) {
     const variant = rng.pick(variantsFor(GENRE_VARIANTS, type));
@@ -283,14 +299,15 @@ export const literarneZanre: MathTemplate = {
         correct: g.name,
         distractors: rng.shuffle(ZANRE.filter((x) => x.kind && x.kind !== g.kind)).map((x) => x.name),
         explanation: `${explainGenre(g)} ${explainKind(g.kind!)}`,
-        commonMistake: KIND_TIP,
+        commonMistake: GENRES_BY_KIND,
         difficulty: 1,
+        item: g.name,
       };
     }
     const g = rng.pick(ZANRE);
     const prompt = variant.text.replace('{description}', g.description);
     if (variant.id === 'napis') {
-      return { prompt, correct: g.name, distractors: [], explanation: explainGenre(g), commonMistake: KIND_TIP, difficulty: 2, answerKind: 'text' };
+      return { prompt, correct: g.name, distractors: [], explanation: explainGenre(g), commonMistake: g.tip, difficulty: 2, answerKind: 'text', item: g.name };
     }
     const sameKind = ZANRE.filter((x) => x !== g && x.kind === g.kind);
     const rest = ZANRE.filter((x) => x !== g && x.kind !== g.kind);
@@ -299,8 +316,9 @@ export const literarneZanre: MathTemplate = {
       correct: g.name,
       distractors: [...rng.shuffle(sameKind), ...rng.shuffle(rest)].map((x) => x.name),
       explanation: explainGenre(g),
-      commonMistake: 'Rozprávka je vymyslená a čarovná, povesť sa viaže na skutočné miesto alebo osobu, bájka má zvieratá a ponaučenie.',
+      commonMistake: g.tip,
       difficulty: 1,
+      item: g.name,
     };
   },
 };
@@ -347,6 +365,7 @@ export const slohovePostupy: MathTemplate = {
       explanation: `V ukážke prevláda ${m.label} slohový postup. ${m.why}`,
       commonMistake: METHOD_TIP,
       difficulty: 2 as const,
+      item: u.text,
     };
     if (variant.id === 'napis') {
       return { ...base, correct: m.label, distractors: [], answerKind: 'text', acceptedAnswers: [`${m.label} slohový postup`, `${m.label} postup`] };
@@ -397,6 +416,7 @@ export const jazykoveStyly: MathTemplate = {
       explanation: `Ukážka patrí do ${st.of} štýlu. ${st.why}`,
       commonMistake: STYLE_TIP,
       difficulty: 2 as const,
+      item: u.text,
     };
     if (variant.id === 'napis') {
       return { ...base, correct: st.label, distractors: [], answerKind: 'text', acceptedAnswers: [`${st.label} štýl`, ...(st.also ?? [])] };
@@ -441,6 +461,7 @@ export const faktNazor: MathTemplate = {
         commonMistake: 'Fakt sa dá overiť, názor nie. Slovo najvyšší ešte neznamená názor – výšku možno zmerať.',
         difficulty: f.note ? 3 : 1,
         answerKind: 'text',
+        item: f.text,
       };
     }
     const wanted = variant.id === 'nazor' ? 'nazor' : 'fakt';
@@ -452,6 +473,7 @@ export const faktNazor: MathTemplate = {
       explanation: explainFact(f),
       commonMistake: 'Fakt sa dá overiť, názor nie. Slovo najvyšší ešte neznamená názor – výšku možno zmerať.',
       difficulty: 2,
+      item: f.text,
     };
   },
 };

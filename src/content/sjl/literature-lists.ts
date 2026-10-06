@@ -189,23 +189,104 @@ export const UKAZKY_DRUHOV: { text: string; kind: LiteraryKind | 'vecny'; note?:
  * Genres. `description` completes "Ako sa nazýva …?". `kind`: null for balada, which some
  * textbooks call epická and others lyricko-epická – it is never asked with a literárny druh.
  */
-export const ZANRE: { name: string; kind: LiteraryKind | null; description: string }[] = [
-  { name: 'rozprávka', kind: 'epika', description: 'epický žáner s čarovnými bytosťami a predmetmi, v ktorom dobro víťazí nad zlom' },
-  { name: 'povesť', kind: 'epika', description: 'epický žáner, ktorý sa viaže na skutočné miesto, osobu alebo udalosť a často vysvetľuje vznik názvu' },
-  { name: 'bájka', kind: 'epika', description: 'krátky epický žáner, v ktorom zvieratá konajú a hovoria ako ľudia a ktorý sa končí ponaučením' },
-  { name: 'poviedka', kind: 'epika', description: 'kratší epický útvar s jednoduchým dejom a malým počtom postáv' },
-  { name: 'román', kind: 'epika', description: 'rozsiahly epický útvar s viacerými dejovými líniami a mnohými postavami' },
-  { name: 'detektívka', kind: 'epika', description: 'epický útvar, v ktorom sa postupne odhaľuje záhada, najčastejšie zločin' },
-  { name: 'legenda', kind: 'epika', description: 'epický žáner, ktorý rozpráva o živote a zázrakoch svätca' },
-  { name: 'anekdota', kind: 'epika', description: 'krátky vtipný príbeh s prekvapivou pointou na konci' },
-  { name: 'balada', kind: null, description: 'báseň s pochmúrnym, napínavým dejom, ktorý sa končí tragicky' },
-  { name: 'óda', kind: 'lyrika', description: 'oslavná lyrická báseň' },
-  { name: 'elégia', kind: 'lyrika', description: 'smútočná lyrická báseň, žalospev' },
-  { name: 'ľudová pieseň', kind: 'lyrika', description: 'krátka lyrická báseň určená na spievanie, ktorej autora nepoznáme' },
-  { name: 'sonet', kind: 'lyrika', description: 'lyrická báseň so štrnástimi veršami, ktoré tvoria dve štvorveršia a dve trojveršia' },
-  { name: 'komédia', kind: 'drama', description: 'veselá divadelná hra, ktorá zosmiešňuje ľudské chyby a končí sa dobre' },
-  { name: 'tragédia', kind: 'drama', description: 'divadelná hra, v ktorej hlavný hrdina prehrá alebo zahynie' },
-  { name: 'rozhlasová hra', kind: 'drama', description: 'dramatické dielo určené na vysielanie v rozhlase – poslucháč vníma len hlasy postáv a zvuky' },
+/** `tip`: the genre it is most often confused with and how to tell them apart (shown after a wrong answer). */
+export const ZANRE: { name: string; kind: LiteraryKind | null; description: string; tip: string }[] = [
+  {
+    name: 'rozprávka',
+    kind: 'epika',
+    description: 'epický žáner s čarovnými bytosťami a predmetmi, v ktorom dobro víťazí nad zlom',
+    tip: 'Rozprávka je vymyslený príbeh s čarami, ktorý sa neviaže na skutočné miesto. Povesť sa viaže na skutočné miesto, osobu alebo udalosť.',
+  },
+  {
+    name: 'povesť',
+    kind: 'epika',
+    description: 'epický žáner, ktorý sa viaže na skutočné miesto, osobu alebo udalosť a často vysvetľuje vznik názvu',
+    tip: 'Povesť poznáš podľa skutočného miesta, osoby alebo udalosti, na ktoré sa viaže. Rozprávka je celá vymyslená a legenda rozpráva o svätcovi.',
+  },
+  {
+    name: 'bájka',
+    kind: 'epika',
+    description: 'krátky epický žáner, v ktorom zvieratá konajú a hovoria ako ľudia a ktorý sa končí ponaučením',
+    tip: 'Bájku poznáš podľa zvierat, ktoré konajú ako ľudia, a podľa ponaučenia na konci. Je kratšia ako rozprávka a nemá čarovné bytosti.',
+  },
+  {
+    name: 'poviedka',
+    kind: 'epika',
+    description: 'kratší epický útvar s jednoduchým dejom a malým počtom postáv',
+    tip: 'Poviedka je kratšia a má jednoduchý dej a málo postáv. Román je rozsiahly, má viac dejových línií a veľa postáv.',
+  },
+  {
+    name: 'román',
+    kind: 'epika',
+    description: 'rozsiahly epický útvar s viacerými dejovými líniami a mnohými postavami',
+    tip: 'Román je najrozsiahlejší epický útvar: viac dejových línií a veľa postáv. Poviedka je kratšia a má jednoduchý dej.',
+  },
+  {
+    name: 'detektívka',
+    kind: 'epika',
+    description: 'epický útvar, v ktorom sa postupne odhaľuje záhada, najčastejšie zločin',
+    tip: 'V detektívke niekto postupne vyšetruje záhadu, najčastejšie zločin, a na konci ju objasní.',
+  },
+  {
+    name: 'legenda',
+    kind: 'epika',
+    description: 'epický žáner, ktorý rozpráva o živote a zázrakoch svätca',
+    tip: 'Legenda rozpráva o svätcovi a jeho zázrakoch. Povesť sa viaže na skutočné miesto, osobu alebo udalosť a často vysvetľuje vznik názvu.',
+  },
+  {
+    name: 'anekdota',
+    kind: 'epika',
+    description: 'krátky vtipný príbeh s prekvapivou pointou na konci',
+    tip: 'Anekdota je veľmi krátka a vtipná a všetko v nej smeruje k pointe na konci. Poviedka je dlhšia a nemusí byť vtipná.',
+  },
+  {
+    name: 'balada',
+    kind: null,
+    description: 'báseň s pochmúrnym, napínavým dejom, ktorý sa končí tragicky',
+    tip: 'Balada je báseň s dejom, ktorý sa končí tragicky. Elégia je tiež smutná, ale nemá dej – vyjadruje žiaľ.',
+  },
+  {
+    name: 'óda',
+    kind: 'lyrika',
+    description: 'oslavná lyrická báseň',
+    tip: 'Óda oslavuje (človeka, krajinu, udalosť), elégia smúti. Obe sú lyrické básne bez deja.',
+  },
+  {
+    name: 'elégia',
+    kind: 'lyrika',
+    description: 'smútočná lyrická báseň, žalospev',
+    tip: 'Elégia je smútočná báseň, žalospev. Óda je jej opak – oslavuje.',
+  },
+  {
+    name: 'ľudová pieseň',
+    kind: 'lyrika',
+    description: 'krátka lyrická báseň určená na spievanie, ktorej autora nepoznáme',
+    tip: 'Ľudová pieseň je určená na spievanie a jej autora nepoznáme – ľudia si ju odovzdávali ústne.',
+  },
+  {
+    name: 'sonet',
+    kind: 'lyrika',
+    description: 'lyrická báseň so štrnástimi veršami, ktoré tvoria dve štvorveršia a dve trojveršia',
+    tip: 'Sonet poznáš podľa počtu veršov: má ich 14 v strofách 4 + 4 + 3 + 3.',
+  },
+  {
+    name: 'komédia',
+    kind: 'drama',
+    description: 'veselá divadelná hra, ktorá zosmiešňuje ľudské chyby a končí sa dobre',
+    tip: 'Komédia je veselá, zosmiešňuje ľudské chyby a končí sa dobre. Tragédia sa končí prehrou alebo smrťou hlavného hrdinu.',
+  },
+  {
+    name: 'tragédia',
+    kind: 'drama',
+    description: 'divadelná hra, v ktorej hlavný hrdina prehrá alebo zahynie',
+    tip: 'Tragédia sa končí prehrou alebo smrťou hlavného hrdinu. Komédia je jej opak – je veselá a končí sa dobre.',
+  },
+  {
+    name: 'rozhlasová hra',
+    kind: 'drama',
+    description: 'dramatické dielo určené na vysielanie v rozhlase – poslucháč vníma len hlasy postáv a zvuky',
+    tip: 'Rozhlasová hra je určená na počúvanie: poslucháč nič nevidí, dej poznáva len z hlasov postáv a zo zvukov.',
+  },
 ];
 
 /** The reason a text belongs to a literary kind – the answer to „Prečo patrí ukážka do …?“. */
