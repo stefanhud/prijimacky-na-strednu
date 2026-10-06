@@ -59,27 +59,29 @@ Android build config, store graphics and texts are prepared. You create the acco
 
 **Short description** (max 80, this one has 78): Cvičenia a cvičné testy z matematiky a slovenčiny na Testovanie 9 a prijímačky
 
-**Full description:**
+**Full description** (copy the text inside the box; Google shows it as plain text, line breaks and • bullets stay):
 
-> Prijímačky na strednú ti pomôžu pripraviť sa na Testovanie 9 a prijímacie skúšky na strednú školu z matematiky a zo slovenského jazyka a literatúry.
->
-> Je to neoficiálna cvičná aplikácia – nie je spojená s NIVaM a neobsahuje úlohy z jeho testov. Všetky úlohy a vlastné texty sú pôvodné.
->
-> ČO V APLIKÁCII NÁJDEŠ
-> • Cvičenia podľa tém s okamžitou kontrolou a vysvetlením riešenia
-> • Cvičné testy v rozsahu skutočného testu: 30 úloh, časomiera a výsledok podľa tém
-> • Matematiku v 26 témach – od zlomkov a percent cez rovnice a geometriu po pravdepodobnosť a logiku; úlohy sa generujú stále nové
-> • Slovenčinu v 26 témach – pravopis, gramatika, sloh, literatúra a čítanie s porozumením na 49 ukážkach vrátane úryvkov z diel Dobšinského, Podjavorinskej, Bottu, Chalupku, Hviezdoslava, Kukučína, Timravy, Jesenského a Tajovského
-> • Prehľad vzorcov a teórie literatúry a jazyka
-> • Moje chyby – zopakuj si úlohy, ktoré ti nevyšli
-> • Cestu k testu: hviezdy za témy, pripravenosť na test a odpočítavanie dní
-> • Sériu, denný cieľ a odznaky za pravidelné učenie
-> • Nepovinnú pripomienku raz denne
->
-> BEZ ÚČTU A BEZ REKLÁM
-> Aplikácia nevyžaduje registráciu, neobsahuje reklamy ani nákupy. Tvoj pokrok sa ukladá iba v tvojom telefóne.
->
-> Testy z minulých rokov nájdeš na webe NIVaM (nucem.sk).
+```text
+Prijímačky na strednú ti pomôžu pripraviť sa na Testovanie 9 a prijímacie skúšky na strednú školu z matematiky a zo slovenského jazyka a literatúry.
+
+Je to neoficiálna cvičná aplikácia – nie je spojená s NIVaM a neobsahuje úlohy z jeho testov. Všetky úlohy a vlastné texty sú pôvodné.
+
+ČO V APLIKÁCII NÁJDEŠ
+• Cvičenia podľa tém s okamžitou kontrolou a vysvetlením riešenia
+• Cvičné testy v rozsahu skutočného testu: 30 úloh, časomiera a výsledok podľa tém
+• Matematiku v 26 témach – od zlomkov a percent cez rovnice a geometriu po pravdepodobnosť a logiku; úlohy sa generujú stále nové
+• Slovenčinu v 26 témach – pravopis, gramatika, sloh, literatúra a čítanie s porozumením na 49 ukážkach vrátane úryvkov z diel Dobšinského, Podjavorinskej, Bottu, Chalupku, Hviezdoslava, Kukučína, Timravy, Jesenského a Tajovského
+• Prehľad vzorcov a teórie literatúry a jazyka
+• Moje chyby – zopakuj si úlohy, ktoré ti nevyšli
+• Cestu k testu: hviezdy za témy, pripravenosť na test a odpočítavanie dní
+• Sériu, denný cieľ a odznaky za pravidelné učenie
+• Nepovinnú pripomienku raz denne
+
+BEZ ÚČTU A BEZ REKLÁM
+Aplikácia nevyžaduje registráciu, neobsahuje reklamy ani nákupy. Tvoj pokrok sa ukladá iba v tvojom telefóne.
+
+Testy z minulých rokov nájdeš na webe NIVaM (nucem.sk).
+```
 
 - **App icon:** `store/google-play/icon-512.png`
 - **Feature graphic:** `store/google-play/feature-graphic.png`
@@ -114,3 +116,13 @@ Same facts as the App Privacy label in App Store Connect (`docs/testflight.md`):
 > 3. Nechaj ju nainštalovanú aspoň 14 dní a z času na čas si vyrieš pár úloh.
 >
 > Ak nájdeš chybu, ťukni pod úlohou na „Nahlásiť chybu“. Ďakujem!
+
+## Before 1.0: free version + full version for 4,99 €
+
+Version 1.0 will be free with a one-time in-app purchase „Plná verzia“ (4,99 €). The test builds stay fully free, so the answers above are correct for them. Before 1.0:
+
+- Keep the app **„Zadarmo“** in Play Console – a free app can never be changed to paid; the full version is an in-app product (Monetizácia → Produkty → Produkty v aplikácii).
+- **Content rating:** answer „Áno“ to buying digital goods; the listing then shows „Nákupy v aplikácii“.
+- **Data safety / App Privacy:** with Google Play Billing and StoreKit only, the stores process the purchase; with a service like RevenueCat, also declare „História nákupov“ (Purchase history) for App functionality. Update the privacy page (`website/site/ochrana-sukromia/`) to match.
+- **Technical:** in-app purchases need a native module → `version` 1.0.0 and new builds (not an EAS update). Decide whether purchases are verified on the device or by a server (the app has no backend so far). Add „Obnoviť nákup“ (restore purchases) – Apple requires it.
+- **Minors:** parental approval is handled by Family Link / Ask to Buy; show the price clearly and use no pressure tactics (no countdowns, no nagging).

@@ -104,6 +104,7 @@ export default function About() {
           napodobňujú formát testu a témy, ktoré sa v ňom objavujú. Ukážky z diel klasikov (napríklad Dobšinského či
           Kukučína) pochádzajú zo starých vydaní, ktoré sú voľným dielom.
         </Txt>
+        <Txt>Úlohy a vlastné texty pripravujeme s pomocou umelej inteligencie a sú kontrolované učiteľkami.</Txt>
       </Card>
 
       <SectionTitle>Testy z minulých rokov</SectionTitle>
