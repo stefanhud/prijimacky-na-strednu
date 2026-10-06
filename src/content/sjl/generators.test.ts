@@ -53,6 +53,8 @@ import { lastWord } from './literature-generators';
 import {
   DEVICES,
   FAKTY_NAZORY,
+  FORM_REASONS,
+  KIND_REASONS,
   LITERARY_KINDS,
   METHODS,
   PROSTRIEDKY,
@@ -515,6 +517,9 @@ describe('literature lists', () => {
   });
   test('druhy, žánre, postupy, štýly, fakty: enough examples, no duplicates', () => {
     for (const k of Object.keys(LITERARY_KINDS)) assert.ok(UKAZKY_DRUHOV.filter((u) => u.kind === k).length >= 2, k);
+    // Form must not give the kind away: epika also in verse and in dialogue.
+    assert.ok(UKAZKY_DRUHOV.filter((u) => u.kind === 'epika' && u.text.includes(' / ')).length >= 2, 'epika vo veršoch');
+    assert.ok(UKAZKY_DRUHOV.filter((u) => u.kind === 'epika' && (u.text.match(/„/g) ?? []).length >= 2).length >= 2, 'epika s priamou rečou');
     assert.equal(new Set(ZANRE.map((z) => z.name)).size, ZANRE.length);
     for (const k of Object.keys(LITERARY_KINDS)) assert.ok(ZANRE.filter((z) => z.kind === k).length >= 2, k);
     for (const m of Object.keys(METHODS)) assert.ok(UKAZKY_POSTUPOV.filter((u) => u.method === m).length >= 2, m);
@@ -622,6 +627,15 @@ describe('generated SJL tasks: grammar and literature generators', () => {
         const u = UKAZKY_DRUHOV.find((x) => x.text === task.correct)!;
         assert.ok(u.kind !== 'vecny' && task.prompt.includes(LITERARY_KINDS[u.kind].into), task.id);
         for (const o of optionsOf(task).filter((o) => o !== task.correct)) assert.notEqual(UKAZKY_DRUHOV.find((x) => x.text === o)!.kind, u.kind, o);
+      } else if (task.prompt.startsWith('Prečo patrí')) {
+        const u = UKAZKY_DRUHOV.find((x) => task.prompt.includes(x.text))!;
+        const kind = u.kind as keyof typeof LITERARY_KINDS;
+        assert.ok(task.prompt.includes(LITERARY_KINDS[kind].into), task.id);
+        assert.equal(task.correct, KIND_REASONS[kind], task.id);
+        for (const o of optionsOf(task).filter((o) => o !== task.correct)) {
+          const form = FORM_REASONS.find((r) => r.text === o);
+          assert.ok(form ? !form.not.includes(kind) : Object.values(KIND_REASONS).includes(o), `${task.id}: ${o}`);
+        }
       } else if (task.prompt.startsWith('Ktorý znak')) {
         const kind = (Object.keys(LITERARY_KINDS) as (keyof typeof LITERARY_KINDS)[]).find((k) => task.prompt.includes(LITERARY_KINDS[k].to))!;
         assert.ok(LITERARY_KINDS[kind].features.includes(task.correct), task.id);

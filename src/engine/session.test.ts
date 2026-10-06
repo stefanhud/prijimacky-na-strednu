@@ -3,7 +3,7 @@ import { describe, test } from 'node:test';
 
 import { READING_TEXTS, SJL_STANDALONE_MIX, topicsWithContent } from '../content';
 import { createRng } from '../content/math/rng';
-import { DRILL_LENGTH, dropMissingMistakes, MOCK_AREAS, MOCK_FORMAT, mathMockTest, mistakesDrill, sjlMockTest, textDrill, topicDrill } from './session';
+import { DRILL_LENGTH, dropMissingMistakes, MAX_FIXED_IN_DRILL, MOCK_AREAS, MOCK_FORMAT, mathMockTest, mistakesDrill, sjlMockTest, textDrill, topicDrill } from './session';
 import {
   answeredToday,
   applyAnswers,
@@ -106,6 +106,19 @@ describe('drills', () => {
       assert.ok(items.every((i) => i.task.topic === topic.id && i.task.subject === 'sjl'), topic.id);
     }
   });
+  test('a topic with a generator: at most 3 hand-written tasks, the rest generated, so drills differ', () => {
+    for (const subject of ['math', 'sjl'] as const) {
+      for (const { topic, generated } of topicsWithContent(subject).filter((t) => t.generated)) {
+        const a = topicDrill(subject, topic.id, seeded(1));
+        const b = topicDrill(subject, topic.id, seeded(2));
+        assert.ok(a.filter((i) => !i.task.templateId).length <= MAX_FIXED_IN_DRILL, topic.id);
+        assert.ok(generated && a.filter((i) => i.task.templateId).length >= DRILL_LENGTH - MAX_FIXED_IN_DRILL, topic.id);
+        const shared = a.filter((i) => b.some((j) => j.task.id === i.task.id)).length;
+        assert.ok(shared <= MAX_FIXED_IN_DRILL, `${topic.id}: ${shared} tasks in both drills`);
+      }
+    }
+  });
+
   test('text drill keeps the order of the tasks', () => {
     const items = textDrill('rano-pod-tatrami', seeded(1));
     assert.deepEqual(

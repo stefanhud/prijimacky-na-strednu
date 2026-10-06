@@ -839,10 +839,18 @@ Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo 
 15. UČITEĽKA: Kto mi povie, aké je hlavné mesto Francúzska? / MAREK (dvíha ruku): Paríž! / UČITEĽKA: Správne. A vieš aj, aká rieka ním preteká? – **dráma**
 16. KRÁĽ (zúfalo): Kto zachráni moju dcéru pred drakom? / JANKO (vystúpi z davu): Ja to skúsim, pane kráľu. / KRÁĽ: Ak sa ti to podarí, dostaneš polovicu kráľovstva. – **dráma**
 17. PREDAVAČKA: Čo si želáte? / EMA: Prosím si dva rožky a mlieko. / PREDAVAČKA (podáva jej tašku): Nech sa páči. – **dráma**
-18. Knižnica je otvorená od pondelka do piatka od 9.00 do 17.00. Knihy si môžete požičať na štyri týždne. – **vecný text (len nesprávna možnosť)**
-19. Zmes nalejeme do vymastenej formy a pečieme 30 minút pri teplote 180 °C. – **vecný text (len nesprávna možnosť)**
-20. Pred použitím fľašu dôkladne pretrepte. Uchovávajte mimo dosahu detí. – **vecný text (len nesprávna možnosť)**
-21. Autobus číslo 21 premáva v pracovné dni každých 15 minút. – **vecný text (len nesprávna možnosť)**
+18. Keď sa Jano vracal z jarmoku, / stretol na moste starú ženu. / Prosila ho o groš na chlieb. / Jano jej dal posledný, čo mal, / a doma našiel v kapse zlatku. – **epika**
+19. Pod horou žila vdova s dcérou, / dcéra chodila každý deň k studni. / Raz sa pri studni zjavil jazdec, / napojil koňa a prehovoril: / „Pôjdeš so mnou na môj hrad?“ – **epika**
+20. Starý rybár vyplával na jazero, / čakal, kým sa zotmie nad vodou. / Ryby nebrali, sieť bola prázdna. / Až keď vyšiel mesiac, zachytil / v sieti kľúčik od neznámych dverí. – **epika**
+21. Ticho. / Len dážď na okne / a vo mne smútok, / ktorý nemá meno. – **lyrika**
+22. Mám rád to ráno, / keď ešte všetci spia / a svet je len môj / ako čistý papier. – **lyrika**
+23. „Kam ideš?“ spýtala sa mama. „K Tomášovi, pomôžem mu s matikou,“ odpovedal Peter a už bol pri dverách. „Do siedmej buď doma!“ zavolala za ním. Peter prikývol a zabuchol dvere. – **epika**
+24. „Počuješ to?“ zašepkala Zuzka. Brat sa zastavil a načúval. Z pivnice sa ozývalo tiché škrabanie. „To bude len mačka,“ povedal Marek, ale baterku si radšej zažal. – **epika**
+25. Babka: Kde sa túlaš tak neskoro? / Jurko (zadýchaný): Hľadal som Dunča, ušiel mi z dvora. / Babka (podáva mu lampáš): Tak poď, pohľadáme ho spolu. – **dráma**
+26. Knižnica je otvorená od pondelka do piatka od 9.00 do 17.00. Knihy si môžete požičať na štyri týždne. – **vecný text (len nesprávna možnosť)**
+27. Zmes nalejeme do vymastenej formy a pečieme 30 minút pri teplote 180 °C. – **vecný text (len nesprávna možnosť)**
+28. Pred použitím fľašu dôkladne pretrepte. Uchovávajte mimo dosahu detí. – **vecný text (len nesprávna možnosť)**
+29. Autobus číslo 21 premáva v pracovné dni každých 15 minút. – **vecný text (len nesprávna možnosť)**
 
 ## Literárne žánre
 

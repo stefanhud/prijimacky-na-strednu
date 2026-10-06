@@ -59,13 +59,22 @@ function generated(templates: MathTemplate[], count: number, random: Random, typ
 }
 
 /** Topic drill: the hand-written tasks of the topic plus generated ones, up to 10 in total. */
+/**
+ * At most this many hand-written tasks in a drill of a topic that also has a generator. The reading
+ * texts keep adding hand-written tasks to topics like literárne druhy; without a limit a drill would
+ * be the same tasks every time ("zakaždým nové" would not be true).
+ */
+export const MAX_FIXED_IN_DRILL = 3;
+
 export function topicDrill(subject: Subject, topicId: string, random: Random = Math.random): SessionItem[] {
-  const fixed = staticTasks(subject).filter((t) => t.topic === topicId);
+  const fixed = shuffle(
+    staticTasks(subject).filter((t) => t.topic === topicId),
+    random,
+  );
   const templates = templatesForTopic(topicId);
-  const fill = templates.length ? generated(shuffle(templates, random), DRILL_LENGTH - fixed.length, random) : [];
-  return shuffle([...fixed, ...fill], random)
-    .slice(0, DRILL_LENGTH)
-    .map((t) => toItem(t, random));
+  const chosen = fixed.slice(0, templates.length ? MAX_FIXED_IN_DRILL : DRILL_LENGTH);
+  const fill = templates.length ? generated(shuffle(templates, random), DRILL_LENGTH - chosen.length, random) : [];
+  return shuffle([...chosen, ...fill], random).map((t) => toItem(t, random));
 }
 
 /** All tasks of one reading text, in their order. */

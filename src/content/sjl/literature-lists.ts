@@ -148,8 +148,12 @@ export const LITERARY_KINDS: Record<LiteraryKind, { label: string; into: string;
   },
 };
 
-/** Own short snippets. `vecny` = not literature at all; used only as a wrong option. */
-export const UKAZKY_DRUHOV: { text: string; kind: LiteraryKind | 'vecny' }[] = [
+/**
+ * Own short snippets. `vecny` = not literature at all; used only as a wrong option.
+ * Form is deliberately not a clue: there is epika in verse and in dialogue, lyrika without rhyme,
+ * drama with names in normal case. `note` explains a snippet whose form could mislead.
+ */
+export const UKAZKY_DRUHOV: { text: string; kind: LiteraryKind | 'vecny'; note?: string }[] = [
   { text: 'Keď večer sadá na polia / a hmla sa dvíha z dolín, / v mojom srdci tíško znie / pieseň, čo nik nepozná.', kind: 'lyrika' },
   { text: 'Ach, more, more modré, / prečo si tak ďaleko? / Za tebou sa túžba nesie / ako vták ponad rieku.', kind: 'lyrika' },
   { text: 'Mám rada ranné ticho, / keď svet ešte spí / a len vietor potichu / na okno mi zvoní.', kind: 'lyrika' },
@@ -167,6 +171,14 @@ export const UKAZKY_DRUHOV: { text: string; kind: LiteraryKind | 'vecny' }[] = [
   { text: 'UČITEĽKA: Kto mi povie, aké je hlavné mesto Francúzska? / MAREK (dvíha ruku): Paríž! / UČITEĽKA: Správne. A vieš aj, aká rieka ním preteká?', kind: 'drama' },
   { text: 'KRÁĽ (zúfalo): Kto zachráni moju dcéru pred drakom? / JANKO (vystúpi z davu): Ja to skúsim, pane kráľu. / KRÁĽ: Ak sa ti to podarí, dostaneš polovicu kráľovstva.', kind: 'drama' },
   { text: 'PREDAVAČKA: Čo si želáte? / EMA: Prosím si dva rožky a mlieko. / PREDAVAČKA (podáva jej tašku): Nech sa páči.', kind: 'drama' },
+  { text: 'Keď sa Jano vracal z jarmoku, / stretol na moste starú ženu. / Prosila ho o groš na chlieb. / Jano jej dal posledný, čo mal, / a doma našiel v kapse zlatku.', kind: 'epika', note: 'Je napísaná vo veršoch, ale rozpráva príbeh s dejom a postavami.' },
+  { text: 'Pod horou žila vdova s dcérou, / dcéra chodila každý deň k studni. / Raz sa pri studni zjavil jazdec, / napojil koňa a prehovoril: / „Pôjdeš so mnou na môj hrad?“', kind: 'epika', note: 'Je napísaná vo veršoch, ale rozpráva príbeh s dejom a postavami.' },
+  { text: 'Starý rybár vyplával na jazero, / čakal, kým sa zotmie nad vodou. / Ryby nebrali, sieť bola prázdna. / Až keď vyšiel mesiac, zachytil / v sieti kľúčik od neznámych dverí.', kind: 'epika', note: 'Je napísaná vo veršoch, ale rozpráva príbeh – niečo sa v ňom stane.' },
+  { text: 'Ticho. / Len dážď na okne / a vo mne smútok, / ktorý nemá meno.', kind: 'lyrika', note: 'Verše sa nerýmujú, ale vyjadrujú pocit a nemajú dej.' },
+  { text: 'Mám rád to ráno, / keď ešte všetci spia / a svet je len môj / ako čistý papier.', kind: 'lyrika', note: 'Verše sa nerýmujú, ale vyjadrujú náladu a nemajú dej.' },
+  { text: '„Kam ideš?“ spýtala sa mama. „K Tomášovi, pomôžem mu s matikou,“ odpovedal Peter a už bol pri dverách. „Do siedmej buď doma!“ zavolala za ním. Peter prikývol a zabuchol dvere.', kind: 'epika', note: 'Postavy v nej hovoria, ale ich slová uvádza rozprávač („spýtala sa mama“) – je to priama reč v rozprávaní, nie repliky drámy.' },
+  { text: '„Počuješ to?“ zašepkala Zuzka. Brat sa zastavil a načúval. Z pivnice sa ozývalo tiché škrabanie. „To bude len mačka,“ povedal Marek, ale baterku si radšej zažal.', kind: 'epika', note: 'Postavy v nej hovoria, ale príbeh podáva rozprávač – je to priama reč v rozprávaní, nie repliky drámy.' },
+  { text: 'Babka: Kde sa túlaš tak neskoro? / Jurko (zadýchaný): Hľadal som Dunča, ušiel mi z dvora. / Babka (podáva mu lampáš): Tak poď, pohľadáme ho spolu.', kind: 'drama', note: 'Skladá sa z replík postáv so scénickými poznámkami v zátvorkách – rozprávač v nej nie je.' },
   { text: 'Knižnica je otvorená od pondelka do piatka od 9.00 do 17.00. Knihy si môžete požičať na štyri týždne.', kind: 'vecny' },
   { text: 'Zmes nalejeme do vymastenej formy a pečieme 30 minút pri teplote 180 °C.', kind: 'vecny' },
   { text: 'Pred použitím fľašu dôkladne pretrepte. Uchovávajte mimo dosahu detí.', kind: 'vecny' },
@@ -194,6 +206,24 @@ export const ZANRE: { name: string; kind: LiteraryKind | null; description: stri
   { name: 'komédia', kind: 'drama', description: 'veselá divadelná hra, ktorá zosmiešňuje ľudské chyby a končí sa dobre' },
   { name: 'tragédia', kind: 'drama', description: 'divadelná hra, v ktorej hlavný hrdina prehrá alebo zahynie' },
   { name: 'rozhlasová hra', kind: 'drama', description: 'dramatické dielo určené na vysielanie v rozhlase – poslucháč vníma len hlasy postáv a zvuky' },
+];
+
+/** The reason a text belongs to a literary kind – the answer to „Prečo patrí ukážka do …?“. */
+export const KIND_REASONS: Record<LiteraryKind, string> = {
+  lyrika: 'Vyjadruje pocity a nálady a nemá dej.',
+  epika: 'Rozpráva príbeh, ktorý má dej a postavy.',
+  drama: 'Skladá sa z replík postáv a scénických poznámok a je určená na javisko.',
+};
+
+/**
+ * Tempting but wrong reasons: they describe the form, not the literary kind. `not`: kinds for
+ * which the reason would be (partly) right, so it is never offered there.
+ */
+export const FORM_REASONS: { text: string; not: LiteraryKind[] }[] = [
+  { text: 'Je napísaná vo veršoch.', not: [] },
+  { text: 'Verše sa v nej rýmujú.', not: [] },
+  { text: 'Je napísaná v próze, nie vo veršoch.', not: [] },
+  { text: 'Postavy v nej spolu hovoria.', not: ['drama'] },
 ];
 
 // ── sloh: slohové postupy a jazykové štýly ──────────────────────────────────

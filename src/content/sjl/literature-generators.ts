@@ -7,6 +7,8 @@ import {
   DEVICE_OVERLAP,
   DEVICES,
   FAKTY_NAZORY,
+  FORM_REASONS,
+  KIND_REASONS,
   LITERARY_KINDS,
   METHODS,
   PROSTRIEDKY,
@@ -174,11 +176,16 @@ const explainKind = (kind: LiteraryKind) => `Patrí ${LITERARY_KINDS[kind].into}
 
 const KIND_VARIANTS: Variant[] = [
   { id: 'ktora', text: 'Ktorá ukážka patrí {into}?', types: ['mc'] },
+  { id: 'preco', text: 'Prečo patrí táto ukážka {into}? {text}', types: ['mc'] },
   { id: 'znak', text: 'Ktorý znak patrí {to}?', types: ['mc'] },
   { id: 'napis', text: 'Do ktorého literárneho druhu patrí ukážka? {text} Napíš jedno slovo.', types: ['open'] },
 ];
 
-const KIND_TIP = 'Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.';
+const KIND_TIP =
+  'O literárnom druhu nerozhodujú verše ani rým: aj báseň môže rozprávať príbeh (epika) a aj rozprávanie môže mať veľa priamej reči. Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.';
+
+/** The kind's features, plus why this particular snippet's form must not mislead. */
+const explainSnippet = (u: { kind: LiteraryKind; note?: string }) => `${explainKind(u.kind)}${u.note ? ` ${u.note}` : ''}`;
 
 export const literarneDruhy: MathTemplate = {
   id: 'sjl-literarne-druhy',
@@ -187,7 +194,8 @@ export const literarneDruhy: MathTemplate = {
   topic: 'literarne-druhy',
   params: `${literary.length} vlastných krátkych ukážok lyriky, epiky a drámy, ${UKAZKY_DRUHOV.length - literary.length} vecné texty ako nesprávne možnosti a znaky každého druhu`,
   constraints: 'vecné texty sú len nesprávne možnosti, nikdy správna odpoveď',
-  mistakes: 'epika s dialógom považovaná za drámu; lyrika vo veršoch zamenená s epikou',
+  mistakes:
+    'druh určený podľa formy: verše = lyrika, priama reč = dráma; nesprávne dôvody pri otázke „Prečo patrí…?“ opisujú formu (verše, rým, próza, rozhovor), nie druh',
   variants: KIND_VARIANTS,
   generate(rng, type) {
     const variant = rng.pick(variantsFor(KIND_VARIANTS, type));
@@ -208,16 +216,38 @@ export const literarneDruhy: MathTemplate = {
         prompt: variant.text.replace('{into}', LITERARY_KINDS[u.kind].into),
         correct: u.text,
         distractors: rng.shuffle(UKAZKY_DRUHOV.filter((o) => o.kind !== u.kind)).map((o) => o.text),
-        explanation: explainKind(u.kind),
+        explanation: explainSnippet(u),
         commonMistake: KIND_TIP,
         difficulty: 2,
+      };
+    }
+    if (variant.id === 'preco') {
+      // The most tempting wrong reasons are true for this snippet (it is in verse, the characters talk)
+      // but do not decide the kind – they come first.
+      const inVerse = u.kind !== 'drama' && u.text.includes(' / '); // in drama, " / " separates the lines
+      const talking = u.kind !== 'drama' && u.text.includes('„');
+      const fits = (r: string) =>
+        (r === 'Je napísaná vo veršoch.' && inVerse) ||
+        (r === 'Je napísaná v próze, nie vo veršoch.' && !inVerse && u.kind !== 'drama') ||
+        (r === 'Postavy v nej spolu hovoria.' && talking);
+      const forms = FORM_REASONS.filter((r) => !r.not.includes(u.kind)).map((r) => r.text);
+      const wrongForms = [...rng.shuffle(forms.filter(fits)), ...rng.shuffle(forms.filter((r) => !fits(r)))];
+      const otherKinds = rng.shuffle(ALL_KINDS.filter((k) => k !== u.kind).map((k) => KIND_REASONS[k]));
+      return {
+        prompt: variant.text.replace('{into}', LITERARY_KINDS[u.kind].into).replace('{text}', u.text),
+        correct: KIND_REASONS[u.kind],
+        // Two form reasons (the typical mistake) and one reason of another kind.
+        distractors: [...wrongForms.slice(0, 2), otherKinds[0], ...wrongForms.slice(2), ...otherKinds.slice(1)],
+        explanation: explainSnippet(u),
+        commonMistake: KIND_TIP,
+        difficulty: 3,
       };
     }
     return {
       prompt: variant.text.replace('{text}', u.text),
       correct: LITERARY_KINDS[u.kind].label,
       distractors: [],
-      explanation: explainKind(u.kind),
+      explanation: explainSnippet(u),
       commonMistake: KIND_TIP,
       difficulty: 2,
       answerKind: 'text',

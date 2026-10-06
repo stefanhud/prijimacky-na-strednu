@@ -6474,15 +6474,16 @@ A) objednávka · B) reportáž · C) báseň · D) prejav
 
 ### Literárne druhy: lyrika, epika, dráma · `sjl-literarne-druhy`
 
-- **Z čoho:** 17 vlastných krátkych ukážok lyriky, epiky a drámy, 4 vecné texty ako nesprávne možnosti a znaky každého druhu
+- **Z čoho:** 25 vlastných krátkych ukážok lyriky, epiky a drámy, 4 vecné texty ako nesprávne možnosti a znaky každého druhu
 - **Obmedzenia:** vecné texty sú len nesprávne možnosti, nikdy správna odpoveď
-- **Nesprávne možnosti:** epika s dialógom považovaná za drámu; lyrika vo veršoch zamenená s epikou
+- **Nesprávne možnosti:** druh určený podľa formy: verše = lyrika, priama reč = dráma; nesprávne dôvody pri otázke „Prečo patrí…?“ opisujú formu (verše, rým, próza, rozhovor), nie druh
 
 **Znenia zadaní:**
 
 1. Ktorá ukážka patrí {into}? _(len uzavretá)_
-2. Ktorý znak patrí {to}? _(len uzavretá)_
-3. Do ktorého literárneho druhu patrí ukážka? {text} Napíš jedno slovo. _(len otvorená)_
+2. Prečo patrí táto ukážka {into}? {text} _(len uzavretá)_
+3. Ktorý znak patrí {to}? _(len uzavretá)_
+4. Do ktorého literárneho druhu patrí ukážka? {text} Napíš jedno slovo. _(len otvorená)_
 
 **Príklady úloh:**
 
@@ -6490,55 +6491,55 @@ A) objednávka · B) reportáž · C) báseň · D) prejav
 
 otvorená · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: stredná · stav: draft
 
-Do ktorého literárneho druhu patrí ukážka? Za siedmimi horami žila chudobná vdova s dcérou. Jedného dňa zaklopal na ich dvere starček a prosil o kúsok chleba. Napíš jedno slovo.
+Do ktorého literárneho druhu patrí ukážka? Starý rybár vyplával na jazero, / čakal, kým sa zotmie nad vodou. / Ryby nebrali, sieť bola prázdna. / Až keď vyšiel mesiac, zachytil / v sieti kľúčik od neznámych dverí. Napíš jedno slovo.
 
 **Správna odpoveď:** epika  
-**Vysvetlenie:** Patrí do epiky: rozpráva príbeh, ktorý má dej a postavy; príbeh podáva rozprávač.  
-**Typická chyba:** Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
+**Vysvetlenie:** Patrí do epiky: rozpráva príbeh, ktorý má dej a postavy; príbeh podáva rozprávač. Je napísaná vo veršoch, ale rozpráva príbeh – niečo sa v ňom stane.  
+**Typická chyba:** O literárnom druhu nerozhodujú verše ani rým: aj báseň môže rozprávať príbeh (epika) a aj rozprávanie môže mať veľa priamej reči. Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
 
 #### `sjl-literarne-druhy:open:202`
 
 otvorená · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: stredná · stav: draft
 
-Do ktorého literárneho druhu patrí ukážka? PREDAVAČKA: Čo si želáte? / EMA: Prosím si dva rožky a mlieko. / PREDAVAČKA (podáva jej tašku): Nech sa páči. Napíš jedno slovo.
+Do ktorého literárneho druhu patrí ukážka? Babka: Kde sa túlaš tak neskoro? / Jurko (zadýchaný): Hľadal som Dunča, ušiel mi z dvora. / Babka (podáva mu lampáš): Tak poď, pohľadáme ho spolu. Napíš jedno slovo.
 
 **Správna odpoveď:** dráma  
-**Vysvetlenie:** Patrí do drámy: je určená na predvádzanie na javisku; tvoria ju repliky postáv a scénické poznámky.  
-**Typická chyba:** Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
+**Vysvetlenie:** Patrí do drámy: je určená na predvádzanie na javisku; tvoria ju repliky postáv a scénické poznámky. Skladá sa z replík postáv so scénickými poznámkami v zátvorkách – rozprávač v nej nie je.  
+**Typická chyba:** O literárnom druhu nerozhodujú verše ani rým: aj báseň môže rozprávať príbeh (epika) a aj rozprávanie môže mať veľa priamej reči. Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
 
 #### `sjl-literarne-druhy:open:303`
 
 otvorená · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: stredná · stav: draft
 
-Do ktorého literárneho druhu patrí ukážka? Za siedmimi horami žila chudobná vdova s dcérou. Jedného dňa zaklopal na ich dvere starček a prosil o kúsok chleba. Napíš jedno slovo.
+Do ktorého literárneho druhu patrí ukážka? Ticho. / Len dážď na okne / a vo mne smútok, / ktorý nemá meno. Napíš jedno slovo.
 
-**Správna odpoveď:** epika  
-**Vysvetlenie:** Patrí do epiky: rozpráva príbeh, ktorý má dej a postavy; príbeh podáva rozprávač.  
-**Typická chyba:** Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
+**Správna odpoveď:** lyrika  
+**Vysvetlenie:** Patrí do lyriky: vyjadruje pocity, nálady a myšlienky a nemá dej; hovorí v nej lyrický subjekt. Verše sa nerýmujú, ale vyjadrujú pocit a nemajú dej.  
+**Typická chyba:** O literárnom druhu nerozhodujú verše ani rým: aj báseň môže rozprávať príbeh (epika) a aj rozprávanie môže mať veľa priamej reči. Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
 
 #### `sjl-literarne-druhy:mc:404`
 
-uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: stredná · stav: draft
+uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: ťažká · stav: draft
 
-Ktorá ukážka patrí do drámy?
+Prečo patrí táto ukážka do epiky? „Kam ideš?“ spýtala sa mama. „K Tomášovi, pomôžem mu s matikou,“ odpovedal Peter a už bol pri dverách. „Do siedmej buď doma!“ zavolala za ním. Peter prikývol a zabuchol dvere.
 
-A) KRÁĽ (zúfalo): Kto zachráni moju dcéru pred drakom? / JANKO (vystúpi z davu): Ja to skúsim, pane kráľu. / KRÁĽ: Ak sa ti to podarí, dostaneš polovicu kráľovstva. · B) Zmes nalejeme do vymastenej formy a pečieme 30 minút pri teplote 180 °C. · C) Cestou zo školy našla Zuzka v tráve peňaženku. Zaniesla ju na policajnú stanicu. O týždeň jej prišiel ďakovný list od starého pána, ktorý peňaženku stratil. · D) Za siedmimi horami žila chudobná vdova s dcérou. Jedného dňa zaklopal na ich dvere starček a prosil o kúsok chleba.
+A) Rozpráva príbeh, ktorý má dej a postavy. · B) Postavy v nej spolu hovoria. · C) Je napísaná v próze, nie vo veršoch. · D) Skladá sa z replík postáv a scénických poznámok a je určená na javisko.
 
-**Správna odpoveď:** A) KRÁĽ (zúfalo): Kto zachráni moju dcéru pred drakom? / JANKO (vystúpi z davu): Ja to skúsim, pane kráľu. / KRÁĽ: Ak sa ti to podarí, dostaneš polovicu kráľovstva.  
-**Vysvetlenie:** Patrí do drámy: je určená na predvádzanie na javisku; tvoria ju repliky postáv a scénické poznámky.  
-**Typická chyba:** Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
+**Správna odpoveď:** A) Rozpráva príbeh, ktorý má dej a postavy.  
+**Vysvetlenie:** Patrí do epiky: rozpráva príbeh, ktorý má dej a postavy; príbeh podáva rozprávač. Postavy v nej hovoria, ale ich slová uvádza rozprávač („spýtala sa mama“) – je to priama reč v rozprávaní, nie repliky drámy.  
+**Typická chyba:** O literárnom druhu nerozhodujú verše ani rým: aj báseň môže rozprávať príbeh (epika) a aj rozprávanie môže mať veľa priamej reči. Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
 
 #### `sjl-literarne-druhy:mc:505`
 
 uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: stredná · stav: draft
 
-Ktorá ukážka patrí do drámy?
+Ktorá ukážka patrí do lyriky?
 
-A) UČITEĽKA: Kto mi povie, aké je hlavné mesto Francúzska? / MAREK (dvíha ruku): Paríž! / UČITEĽKA: Správne. A vieš aj, aká rieka ním preteká? · B) Mám rada ranné ticho, / keď svet ešte spí / a len vietor potichu / na okno mi zvoní. · C) Keď ma smútok premôže, / idem k rieke na breh. / Šum vody mi pomôže / zabudnúť na celý svet. · D) Autobus číslo 21 premáva v pracovné dni každých 15 minút.
+A) Mám rád to ráno, / keď ešte všetci spia / a svet je len môj / ako čistý papier. · B) Pod horou žila vdova s dcérou, / dcéra chodila každý deň k studni. / Raz sa pri studni zjavil jazdec, / napojil koňa a prehovoril: / „Pôjdeš so mnou na môj hrad?“ · C) Za siedmimi horami žila chudobná vdova s dcérou. Jedného dňa zaklopal na ich dvere starček a prosil o kúsok chleba. · D) MAMA (vojde do izby): Ešte stále nespíš? / LUCIA: Nemôžem zaspať, mami. Zajtra mám test. / MAMA (sadne si k nej na posteľ): Tak mi povedz, čo sa máš naučiť.
 
-**Správna odpoveď:** A) UČITEĽKA: Kto mi povie, aké je hlavné mesto Francúzska? / MAREK (dvíha ruku): Paríž! / UČITEĽKA: Správne. A vieš aj, aká rieka ním preteká?  
-**Vysvetlenie:** Patrí do drámy: je určená na predvádzanie na javisku; tvoria ju repliky postáv a scénické poznámky.  
-**Typická chyba:** Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
+**Správna odpoveď:** A) Mám rád to ráno, / keď ešte všetci spia / a svet je len môj / ako čistý papier.  
+**Vysvetlenie:** Patrí do lyriky: vyjadruje pocity, nálady a myšlienky a nemá dej; hovorí v nej lyrický subjekt. Verše sa nerýmujú, ale vyjadrujú náladu a nemajú dej.  
+**Typická chyba:** O literárnom druhu nerozhodujú verše ani rým: aj báseň môže rozprávať príbeh (epika) a aj rozprávanie môže mať veľa priamej reči. Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
 
 #### `sjl-literarne-druhy:mc:606`
 
@@ -6550,7 +6551,7 @@ A) príbeh podáva rozprávač · B) je určená na predvádzanie na javisku · 
 
 **Správna odpoveď:** A) príbeh podáva rozprávač  
 **Vysvetlenie:** Patrí do epiky: rozpráva príbeh, ktorý má dej a postavy; príbeh podáva rozprávač.  
-**Typická chyba:** Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
+**Typická chyba:** O literárnom druhu nerozhodujú verše ani rým: aj báseň môže rozprávať príbeh (epika) a aj rozprávanie môže mať veľa priamej reči. Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
 
 ### Literárne žánre · `sjl-literarne-zanre`
 
@@ -6574,7 +6575,7 @@ Ako sa nazýva lyrická báseň so štrnástimi veršami, ktoré tvoria dve štv
 
 **Správna odpoveď:** sonet  
 **Vysvetlenie:** Je to sonet – lyrická báseň so štrnástimi veršami, ktoré tvoria dve štvorveršia a dve trojveršia.  
-**Typická chyba:** Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
+**Typická chyba:** O literárnom druhu nerozhodujú verše ani rým: aj báseň môže rozprávať príbeh (epika) a aj rozprávanie môže mať veľa priamej reči. Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
 
 #### `sjl-literarne-zanre:open:202`
 
@@ -6584,7 +6585,7 @@ Ako sa nazýva dramatické dielo určené na vysielanie v rozhlase – posluchá
 
 **Správna odpoveď:** rozhlasová hra  
 **Vysvetlenie:** Je to rozhlasová hra – dramatické dielo určené na vysielanie v rozhlase – poslucháč vníma len hlasy postáv a zvuky.  
-**Typická chyba:** Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
+**Typická chyba:** O literárnom druhu nerozhodujú verše ani rým: aj báseň môže rozprávať príbeh (epika) a aj rozprávanie môže mať veľa priamej reči. Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
 
 #### `sjl-literarne-zanre:open:303`
 
@@ -6594,7 +6595,7 @@ Ako sa nazýva lyrická báseň so štrnástimi veršami, ktoré tvoria dve štv
 
 **Správna odpoveď:** sonet  
 **Vysvetlenie:** Je to sonet – lyrická báseň so štrnástimi veršami, ktoré tvoria dve štvorveršia a dve trojveršia.  
-**Typická chyba:** Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
+**Typická chyba:** O literárnom druhu nerozhodujú verše ani rým: aj báseň môže rozprávať príbeh (epika) a aj rozprávanie môže mať veľa priamej reči. Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
 
 #### `sjl-literarne-zanre:mc:404`
 
@@ -6630,7 +6631,7 @@ A) óda · B) bájka · C) detektívka · D) rozhlasová hra
 
 **Správna odpoveď:** A) óda  
 **Vysvetlenie:** Je to óda – oslavná lyrická báseň. Patrí do lyriky: vyjadruje pocity, nálady a myšlienky a nemá dej; hovorí v nej lyrický subjekt.  
-**Typická chyba:** Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
+**Typická chyba:** O literárnom druhu nerozhodujú verše ani rým: aj báseň môže rozprávať príbeh (epika) a aj rozprávanie môže mať veľa priamej reči. Lyrika vyjadruje pocity a nemá dej, epika rozpráva príbeh, dráma sa skladá z replík postáv a je určená na javisko.
 
 ### Rým v strofe · `sjl-metrika`
 
