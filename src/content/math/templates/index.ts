@@ -3,6 +3,7 @@ import { kruh } from './kruh';
 import { kruhUlohy } from './kruh-ulohy';
 import { desatinneOperacie } from './desatinne-operacie';
 import { kvaderLitre } from './kvader-litre';
+import { mierka } from './mierka';
 import { mocniny } from './mocniny';
 import { modusMedian } from './modus-median';
 import { nepriamaUmernost } from './nepriama-umernost';
@@ -10,9 +11,11 @@ import { nsd } from './nsd';
 import { obvodObsah } from './obvod-obsah';
 import { percentaZaklad } from './percenta-zaklad';
 import { pomer } from './pomer';
+import { pohyb } from './pohyb';
 import { poradieOperacii } from './poradie-operacii';
 import { povrchKvadra } from './povrch-kvadra';
 import { pravdepodobnost } from './pravdepodobnost';
+import { priamaUmernost } from './priama-umernost';
 import { premenaJednotiek } from './premena-jednotiek';
 import { priemer } from './priemer';
 import { pytagorovaVeta } from './pytagorova-veta';
@@ -31,6 +34,7 @@ import { zaokruhlovanie } from './zaokruhlovanie';
 import { zaporneCisla } from './zaporne-cisla';
 import { zavislosti } from './zavislosti';
 import { zlavaZdrazenie } from './zlava-zdrazenie';
+import { vzorec } from './vzorec';
 import { zlomky } from './zlomky';
 
 /**
@@ -72,4 +76,8 @@ export const MATH_TEMPLATES: MathTemplate[] = [
   stvoruholniky,
   kruhUlohy,
   zaporneCisla,
+  mierka,
+  priamaUmernost,
+  pohyb,
+  vzorec,
 ];

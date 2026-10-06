@@ -9,7 +9,7 @@ import { checkAnswer, parseFraction, parseNumber } from '../../engine/check';
 import { BAG_ITEMS, MONTHS, POLYGONS_GEN, QUADRANTS, SPORTS, WEEKDAYS } from '../forms';
 import { findTopic } from '../topics';
 import type { Task, TaskType } from '../types';
-import { gcd, lcm } from './rng';
+import { createRng, gcd, lcm } from './rng';
 import { generateTask, type MathTemplate } from './template';
 import { MATH_TEMPLATES } from './templates';
 import { enumerate, explainCount, type CountRules } from './templates/sucinove-pravidlo';
@@ -61,7 +61,7 @@ describe('all templates', () => {
         }
         // Distractors must not have the same value as the answer (e.g. 45 l vs 45,0 l, 2/4 vs 1/2).
         // Expressions like "4x − 7" and points like "[3; −2]" are not numbers; they are compared as text above.
-        if (task.type === 'mc' && !/x|\[/.test(task.correct)) {
+        if (task.type === 'mc' && !/x|\[|=/.test(task.correct)) {
           const v = task.correct.includes('/') ? fractionValue(task.correct) : parseNumber(task.correct);
           for (const o of task.options.filter((o) => o !== task.correct)) {
             const ov = o.includes('/') ? fractionValue(o) : parseNumber(o);
@@ -673,6 +673,102 @@ describe('second generators, batch 2 – answers re-solved from the prompt', () 
         assert.equal(x, Math.min(...n), task.id);
         assert.equal(task.type, 'mc', task.id);
       }
+    }
+  });
+});
+
+describe('batch 5 – answers re-solved from the prompt', () => {
+  test('mierka', () => {
+    for (const task of allTasks(byId('mierka'))) {
+      const scaleMatch = /1 : ([\d\s\u00a0]+)/.exec(task.prompt)!;
+      const m = parseNumber(scaleMatch[1])!;
+      const rest = task.prompt.replace(scaleMatch[0], '');
+      const n = numbersIn(rest);
+      const x = value(task);
+      if (/skutočná vzdialenosť obcí/.test(task.prompt)) assert.ok(close(x, (n[0] * m) / 100_000), task.id);
+      else if (/Koľko centimetrov/.test(task.prompt)) assert.ok(close(x, (n[0] * 100_000) / m), task.id);
+      else if (/obývačka/.test(task.prompt)) assert.ok(close(x, (n[0] * m) / 100), task.id);
+      else {
+        const [d, v] = n;
+        assert.ok(close(x, (d * m) / 100_000 / v), `${task.id}: ${d} cm, ${v} km/h → ${x}`);
+        assert.ok(close(x * 2, Math.round(x * 2)), task.id);
+      }
+    }
+  });
+
+  test('priama-umernost', () => {
+    for (const task of allTasks(byId('priama-umernost'))) {
+      const [a1, b1, a2] = numbersIn(task.prompt);
+      assert.notEqual(a1, a2, task.id);
+      // Printer: "15 strán za 3 min … za 11 min" – the known pair is written the other way round.
+      const expected = /Tlačiareň/.test(task.prompt) ? (a1 * a2) / b1 : (b1 * a2) / a1;
+      assert.ok(close(value(task), expected), `${task.id}: ${a1}, ${b1}, ${a2} → ${task.correct}`);
+    }
+  });
+
+  test('pohyb', () => {
+    /** "2 hodiny 30 minút" / "45 minút" in a prompt → minutes. */
+    const minutesIn = (text: string) => {
+      const h = /(\d+)[\s\u00a0]hod/.exec(text);
+      const m = /(\d+)[\s\u00a0]min/.exec(text);
+      return (h ? Number(h[1]) * 60 : 0) + (m ? Number(m[1]) : 0);
+    };
+    for (const task of allTasks(byId('pohyb'))) {
+      const x = value(task);
+      if (/Cyklista išiel/.test(task.prompt)) {
+        const v = numbersIn(task.prompt.split('rýchlosťou')[1])[0];
+        assert.ok(close(x, (v * minutesIn(task.prompt)) / 60), task.id);
+      } else if (/Vlak/.test(task.prompt)) {
+        const [s, v] = numbersIn(task.prompt);
+        assert.ok(close(x, (s / v) * 60) && Number.isInteger(x), task.id);
+      } else if (/Bežkyňa/.test(task.prompt)) {
+        const s = numbersIn(task.prompt)[0];
+        assert.ok(close(x, s / (minutesIn(task.prompt.split(' za ')[1]) / 60)), task.id);
+      } else {
+        const [s, v1, v2] = numbersIn(task.prompt);
+        assert.ok(close(x, (s / (v1 + v2)) * 60) && Number.isInteger(x), task.id);
+      }
+    }
+  });
+
+  test('vzorec: every option checked by substituting numbers', async () => {
+    const { FORMULAS } = await import('./templates/vzorec');
+    const js = (expr: string) => expr.replace(/:/g, '/').replace(/·/g, '*').replace(/−/g, '-');
+    const letters = (s: string) => [...new Set(s.match(/[A-Za-z]/g) ?? [])];
+    /** Does "t = s : v" make "v = s : t" true for these values of the other letters? */
+    const satisfies = (formula: string, option: string, vals: Record<string, number>) => {
+      const [target, rhs] = option.split(' = ');
+      const names = Object.keys(vals);
+      const all = { ...vals, [target]: new Function(...names, `return ${js(rhs)};`)(...names.map((n) => vals[n])) };
+      const [l, r] = formula.split(' = ');
+      const keys = Object.keys(all);
+      const f = (e: string) => new Function(...keys, `return ${js(e)};`)(...keys.map((k) => all[k]));
+      return Math.abs(f(l) - f(r)) < 1e-9;
+    };
+    const rng = createRng(7);
+    for (const f of FORMULAS) {
+      const others = letters(f.formula).filter((l) => l !== f.target);
+      const trials = Array.from({ length: 40 }, () => Object.fromEntries(others.map((l) => [l, rng.int(1, 30)])));
+      assert.ok(trials.every((v) => satisfies(f.formula, f.correct, v)), `${f.formula}: ${f.correct} is wrong`);
+      for (const w of f.wrong) assert.ok(trials.some((v) => !satisfies(f.formula, w, v)), `${f.formula}: ${w} is never wrong`);
+      for (let i = 0; i < 100; i++) {
+        const vals = f.values(rng);
+        if (!vals) continue;
+        const [l, r] = f.formula.split(' = ');
+        const keys = Object.keys(vals);
+        const ev = (e: string) => new Function(...keys, `return ${js(e)};`)(...keys.map((k) => vals[k]));
+        assert.ok(Math.abs(ev(l) - ev(r)) < 1e-9 && Number.isInteger(vals[f.target]), `${f.formula}: ${JSON.stringify(vals)}`);
+      }
+    }
+    for (const task of allTasks(byId('vzorec')).filter((t) => t.type === 'open')) {
+      const f = FORMULAS.find((x) => task.prompt.replace(/ /g, ' ').includes(x.formula))!;
+      const given = Object.fromEntries([...task.prompt.replace(/ /g, ' ').matchAll(/([A-Za-z]) = (−?\d+)/g)].filter((m) => m[1] !== f.formula.split(' = ')[0] || !f.formula.startsWith(`${m[1]} = ${m[2]}`)).map((m) => [m[1], parseNumber(m[2])!]));
+      delete given[f.target];
+      for (const l of letters(f.formula)) if (l !== f.target) assert.ok(l in given, `${task.id}: ${l} missing`);
+      const rhs = f.correct.split(' = ')[1];
+      const names = Object.keys(given);
+      const expected = new Function(...names, `return ${js(rhs)};`)(...names.map((n) => given[n]));
+      assert.ok(close(value(task), expected), `${task.id}: ${task.correct} ≠ ${expected}`);
     }
   });
 });

@@ -712,6 +712,66 @@ D) −10 °C";"10 °C";"";"Rozdiel teplôt: 8 − (−2) = 8 + 2 = 10 °C. Na 
 B) −2
 C) −9
 D) −3";"−17";"";"Na číselnej osi je najviac vľavo −17. Zo záporných čísel je najmenšie to, ktoré je najďalej od nuly.";"Pri záporných číslach platí opak ako pri kladných: −2 je väčšie ako −17, lebo je bližšie k nule.";"draft"
+"mierka:open:101";"Matematika";"Čísla a počtové výkony – Pomer, mierka mapy";"otvorená";"stredná";"";"Na mape s mierkou 1 : 100 000 je vzdialenosť medzi dvoma obcami 11,5 cm. Aká je skutočná vzdialenosť obcí v kilometroch?";"";"11,5 km";"";"1 cm na mape je v skutočnosti 100 000 cm. 11,5 cm na mape je 11,5 · 100 000 = 1 150 000 cm = 11,5 km.";"1 km = 1 000 m = 100 000 cm. Pri premene centimetrov na kilometre treba deliť číslom 100 000 – pozor, aby si neposunul desatinnú čiarku o jedno miesto.";"draft"
+"mierka:open:202";"Matematika";"Čísla a počtové výkony – Pomer, mierka mapy";"otvorená";"stredná";"";"Na mape s mierkou 1 : 200 000 je vzdialenosť medzi dvoma obcami 5 cm. Aká je skutočná vzdialenosť obcí v kilometroch?";"";"10 km";"";"1 cm na mape je v skutočnosti 200 000 cm. 5 cm na mape je 5 · 200 000 = 1 000 000 cm = 10 km.";"1 km = 1 000 m = 100 000 cm. Pri premene centimetrov na kilometre treba deliť číslom 100 000 – pozor, aby si neposunul desatinnú čiarku o jedno miesto.";"draft"
+"mierka:open:303";"Matematika";"Čísla a počtové výkony – Pomer, mierka mapy";"otvorená";"ťažká";"";"Turistická trasa má na mape s mierkou 1 : 100 000 dĺžku 16 cm. Za koľko hodín ju turista prejde, ak ide priemernou rýchlosťou 4 km/h?";"";"4 h";"";"Skutočná dĺžka trasy: 16 · 100 000 = 1 600 000 cm = 16 km. Čas: 16 : 4 = 4 h.";"16 km je dĺžka trasy, nie čas. Čas dostaneš, keď dráhu vydelíš rýchlosťou.";"draft"
+"mierka:mc:404";"Matematika";"Čísla a počtové výkony – Pomer, mierka mapy";"uzavretá";"stredná";"";"Skutočná vzdialenosť medzi rozhľadňou a chatou je 6 km. Koľko centimetrov bude táto vzdialenosť na mape s mierkou 1 : 200 000?";"A) 3 cm
+B) 30 cm
+C) 0,3 cm
+D) 12 cm";"3 cm";"";"6 km = 600 000 cm. Na mape je každá vzdialenosť 200 000-krát menšia: 600 000 : 200 000 = 3 cm.";"Na mape sú vzdialenosti menšie ako v skutočnosti – skutočnú vzdialenosť treba mierkou deliť, nie násobiť. A najprv ju premeň na centimetre.";"draft"
+"mierka:mc:505";"Matematika";"Čísla a počtové výkony – Pomer, mierka mapy";"uzavretá";"stredná";"";"Na mape s mierkou 1 : 200 000 je vzdialenosť medzi dvoma obcami 11 cm. Aká je skutočná vzdialenosť obcí v kilometroch?";"A) 22 km
+B) 220 km
+C) 2,2 km
+D) 2 200 km";"22 km";"";"1 cm na mape je v skutočnosti 200 000 cm. 11 cm na mape je 11 · 200 000 = 2 200 000 cm = 22 km.";"1 km = 1 000 m = 100 000 cm. Pri premene centimetrov na kilometre treba deliť číslom 100 000 – pozor, aby si neposunul desatinnú čiarku o jedno miesto.";"draft"
+"mierka:mc:606";"Matematika";"Čísla a počtové výkony – Pomer, mierka mapy";"uzavretá";"ťažká";"";"Turistická trasa má na mape s mierkou 1 : 50 000 dĺžku 12 cm. Za koľko hodín ju turista prejde, ak ide priemernou rýchlosťou 3 km/h?";"A) 2 h
+B) 6 h
+C) 18 h
+D) 20 h";"2 h";"";"Skutočná dĺžka trasy: 12 · 50 000 = 600 000 cm = 6 km. Čas: 6 : 3 = 2 h.";"6 km je dĺžka trasy, nie čas. Čas dostaneš, keď dráhu vydelíš rýchlosťou.";"draft"
+"priama-umernost:open:101";"Matematika";"Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť";"otvorená";"ľahká";"";"Za 4 kg jabĺk zaplatíš 8,80 €. Koľko eur zaplatíš za 9 kg jabĺk?";"";"19,80 €";"";"1 kg stojí 8,80 : 4 = 2,20 €. 9 kg stojí 9 · 2,20 = 19,80 €.";"Pri priamej úmernosti sa obe veličiny zväčšujú (alebo zmenšujú) rovnako veľa krát: dvakrát viac kilogramov – dvakrát vyššia cena. Pri nepriamej úmernosti je to naopak.";"draft"
+"priama-umernost:open:202";"Matematika";"Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť";"otvorená";"ľahká";"";"Za 3 kg jabĺk zaplatíš 7,50 €. Koľko eur zaplatíš za 7 kg jabĺk?";"";"17,50 €";"";"1 kg stojí 7,50 : 3 = 2,50 €. 7 kg stojí 7 · 2,50 = 17,50 €.";"Pri priamej úmernosti sa obe veličiny zväčšujú (alebo zmenšujú) rovnako veľa krát: dvakrát viac kilogramov – dvakrát vyššia cena. Pri nepriamej úmernosti je to naopak.";"draft"
+"priama-umernost:open:303";"Matematika";"Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť";"otvorená";"ľahká";"";"Tlačiareň vytlačí 35 strán za 5 min. Koľko strán vytlačí za 9 min, ak tlačí rovnako rýchlo?";"";"63";"";"Za 1 minútu vytlačí 35 : 5 = 7 strán, za 9 min 7 · 9 = 63 strán.";"Pri priamej úmernosti sa obe veličiny zväčšujú (alebo zmenšujú) rovnako veľa krát: dvakrát viac kilogramov – dvakrát vyššia cena. Pri nepriamej úmernosti je to naopak.";"draft"
+"priama-umernost:mc:404";"Matematika";"Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť";"uzavretá";"stredná";"";"Na 20 palaciniek treba 250 ml mlieka. Koľko mililitrov mlieka treba na 6 palaciniek?";"A) 75 ml
+B) 833 ml
+C) 236 ml
+D) 1 500 ml";"75 ml";"";"Na jednu palacinku treba 250 : 20 = 12,5 ml mlieka, na 6 palaciniek 6 · 12,5 = 75 ml. (Alebo: 6 : 20 = 0,3-krát viac palaciniek, teda aj 0,3-krát viac mlieka.)";"Pri priamej úmernosti sa obe veličiny zväčšujú (alebo zmenšujú) rovnako veľa krát: dvakrát viac kilogramov – dvakrát vyššia cena. Pri nepriamej úmernosti je to naopak.";"draft"
+"priama-umernost:mc:505";"Matematika";"Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť";"uzavretá";"ľahká";"";"Za 3 kg jabĺk zaplatíš 6,90 €. Koľko eur zaplatíš za 8 kg jabĺk?";"A) 18,40 €
+B) 2,30 €
+C) 11,90 €
+D) 2,59 €";"18,40 €";"";"1 kg stojí 6,90 : 3 = 2,30 €. 8 kg stojí 8 · 2,30 = 18,40 €.";"Pri priamej úmernosti sa obe veličiny zväčšujú (alebo zmenšujú) rovnako veľa krát: dvakrát viac kilogramov – dvakrát vyššia cena. Pri nepriamej úmernosti je to naopak.";"draft"
+"priama-umernost:mc:606";"Matematika";"Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť";"uzavretá";"ľahká";"";"Tlačiareň vytlačí 48 strán za 4 min. Koľko strán vytlačí za 3 min, ak tlačí rovnako rýchlo?";"A) 36
+B) 64
+C) 47
+D) 12";"36";"";"Za 1 minútu vytlačí 48 : 4 = 12 strán, za 3 min 12 · 3 = 36 strán.";"Pri priamej úmernosti sa obe veličiny zväčšujú (alebo zmenšujú) rovnako veľa krát: dvakrát viac kilogramov – dvakrát vyššia cena. Pri nepriamej úmernosti je to naopak.";"draft"
+"pohyb:open:101";"Matematika";"Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky";"otvorená";"stredná";"";"Cyklista išiel 2 hodiny 45 minút priemernou rýchlosťou 26 km/h. Akú dráhu prešiel?";"";"71,5 km";"";"2 hodiny 45 minút = 2,75 h. Dráha s = v · t = 26 · 2,75 = 71,5 km.";"45 min nie je 0,45 h. Hodina má 60 minút, preto 45 min = 45 : 60 = 0,75 h.";"draft"
+"pohyb:open:202";"Matematika";"Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky";"otvorená";"stredná";"";"Cyklista išiel 1 hodinu 30 minút priemernou rýchlosťou 30 km/h. Akú dráhu prešiel?";"";"45 km";"";"1 hodinu 30 minút = 1,5 h. Dráha s = v · t = 30 · 1,5 = 45 km.";"30 min nie je 0,3 h. Hodina má 60 minút, preto 30 min = 30 : 60 = 0,5 h.";"draft"
+"pohyb:open:303";"Matematika";"Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky";"otvorená";"ťažká";"";"Z dvoch obcí vzdialených 26 km vyrazili v rovnakom čase oproti sebe dvaja cyklisti. Prvý ide rýchlosťou 17 km/h, druhý rýchlosťou 23 km/h. Za koľko minút sa stretnú?";"";"39 min";"";"Cyklisti idú oproti sebe, takže sa za hodinu priblížia o 17 + 23 = 40 km. Čas t = 26 : 40 = 0,65 h = 39 min.";"Keď idú dvaja oproti sebe, ich rýchlosti sa sčítajú. Rozdiel rýchlostí sa počíta, keď jeden dobieha druhého.";"draft"
+"pohyb:mc:404";"Matematika";"Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky";"uzavretá";"stredná";"";"Vlak prešiel 230 km priemernou rýchlosťou 100 km/h. Koľko minút trvala jeho cesta?";"A) 138 min
+B) 2,3 min
+C) 26,09 min
+D) 23 000 min";"138 min";"";"Čas t = s : v = 230 : 100 = 2,3 h = 2,3 · 60 = 138 min.";"2,3 je čas v hodinách. Otázka sa pýta na minúty, preto ho treba vynásobiť šesťdesiatimi.";"draft"
+"pohyb:mc:505";"Matematika";"Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky";"uzavretá";"stredná";"";"Cyklista išiel 2 hodiny 30 minút priemernou rýchlosťou 28 km/h. Akú dráhu prešiel?";"A) 70 km
+B) 64,4 km
+C) 56 km
+D) 4 200 km";"70 km";"";"2 hodiny 30 minút = 2,5 h. Dráha s = v · t = 28 · 2,5 = 70 km.";"30 min nie je 0,3 h. Hodina má 60 minút, preto 30 min = 30 : 60 = 0,5 h.";"draft"
+"pohyb:mc:606";"Matematika";"Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky";"uzavretá";"ťažká";"";"Z dvoch obcí vzdialených 22 km vyrazili v rovnakom čase oproti sebe dvaja cyklisti. Prvý ide rýchlosťou 19 km/h, druhý rýchlosťou 14 km/h. Za koľko minút sa stretnú?";"A) 40 min
+B) 264 min
+C) 69,5 min
+D) 0,7 min";"40 min";"";"Cyklisti idú oproti sebe, takže sa za hodinu priblížia o 19 + 14 = 33 km. Čas t = 22 : 33 = 0,666666667 h = 40 min.";"Keď idú dvaja oproti sebe, ich rýchlosti sa sčítajú. Rozdiel rýchlostí sa počíta, keď jeden dobieha druhého.";"draft"
+"vzorec:open:101";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"otvorená";"stredná";"";"Platí p = z · s : 100. Vypočítaj z, ak p = 115 a s = 25.";"";"460";"";"Vyjadríme z: z = 100 · p : s. Dosadíme: z = 100 · 115 : 25 = 460.";"Najprv vyjadri z zo vzorca, až potom dosaď čísla. Výsledok over dosadením do pôvodného vzorca.";"draft"
+"vzorec:open:202";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"otvorená";"stredná";"";"Platí y = 3 · x − 5. Vypočítaj x, ak y = −11.";"";"−2";"";"Vyjadríme x: x = (y + 5) : 3. Dosadíme: x = ((−11) + 5) : 3 = −2.";"Najprv vyjadri x zo vzorca, až potom dosaď čísla. Výsledok over dosadením do pôvodného vzorca.";"draft"
+"vzorec:open:303";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"otvorená";"stredná";"";"Zo vzorca p = z · s : 100 vypočítaj z pre p = 60 a s = 20.";"";"300";"";"Vyjadríme z: z = 100 · p : s. Dosadíme: z = 100 · 60 : 20 = 300.";"Najprv vyjadri z zo vzorca, až potom dosaď čísla. Výsledok over dosadením do pôvodného vzorca.";"draft"
+"vzorec:mc:404";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"uzavretá";"stredná";"";"Ktorý vzťah dostaneš, keď zo vzorca y = 3 · x − 5 vyjadríš x?";"A) x = (y + 5) : 3
+B) x = (y − 5) : 3
+C) x = y : 3 + 5
+D) x = 3 · y + 5";"x = (y + 5) : 3";"";"Vzorec y = 3 · x − 5: x a y sú čísla. Vyjadriť x znamená upraviť vzorec tak, aby x zostalo samo na jednej strane – rovnakými krokmi ako pri rovnici: x = (y + 5) : 3.";"Over si zápis dosadením: vymysli si čísla, pre ktoré vzorec platí, a skontroluj, či z tvojho zápisu vyjde správna hodnota.";"draft"
+"vzorec:mc:505";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"uzavretá";"stredná";"";"Ktorý vzťah dostaneš, keď zo vzorca y = 3 · x − 5 vyjadríš x?";"A) x = (y + 5) : 3
+B) x = (y − 5) : 3
+C) x = y : 3 + 5
+D) x = 3 · y + 5";"x = (y + 5) : 3";"";"Vzorec y = 3 · x − 5: x a y sú čísla. Vyjadriť x znamená upraviť vzorec tak, aby x zostalo samo na jednej strane – rovnakými krokmi ako pri rovnici: x = (y + 5) : 3.";"Over si zápis dosadením: vymysli si čísla, pre ktoré vzorec platí, a skontroluj, či z tvojho zápisu vyjde správna hodnota.";"draft"
+"vzorec:mc:606";"Matematika";"Čísla a počtové výkony – Lineárne rovnice";"uzavretá";"stredná";"";"Zo vzorca V = a · b · c treba vyjadriť c. Ktorý zápis je správny?";"A) c = V : (a · b)
+B) c = V : a · b
+C) c = V − a · b
+D) c = a · b : V";"c = V : (a · b)";"";"Vzorec V = a · b · c: V je objem kvádra, a, b a c sú dĺžky jeho hrán. Vyjadriť c znamená upraviť vzorec tak, aby c zostalo samo na jednej strane – rovnakými krokmi ako pri rovnici: c = V : (a · b).";"Over si zápis dosadením: vymysli si čísla, pre ktoré vzorec platí, a skontroluj, či z tvojho zápisu vyjde správna hodnota.";"draft"
 "sjl-vybrane-slova:open:101";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny";"otvorená";"ľahká";"";"Doplň i, í, y alebo ý: Cez okno fúkal studený v_etor.";"";"i";"vietor";"vietor: Vietor nie je vybrané slovo, píšeme i.";"Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.";"draft"
 "sjl-vybrane-slova:open:202";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny";"otvorená";"ľahká";"";"Doplň i, í, y alebo ý: Starý otec je úplne l_sý.";"";"y";"lysý";"lysý: Lysý je vybrané slovo po l.";"Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.";"draft"
 "sjl-vybrane-slova:open:303";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny";"otvorená";"ľahká";"";"Doplň i, í, y alebo ý: Ako sa naz_va tvoj pes?";"";"ý";"nazýva";"nazýva: Nazývať sa je vybrané slovo po z.";"Rozlišuj aj dĺžku: i a í, y a ý sú rôzne písmená.";"draft"

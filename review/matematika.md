@@ -3213,3 +3213,327 @@ A) −17 · B) −2 · C) −9 · D) −3
 **Správna odpoveď:** A) −17  
 **Vysvetlenie:** Na číselnej osi je najviac vľavo −17. Zo záporných čísel je najmenšie to, ktoré je najďalej od nuly.  
 **Typická chyba:** Pri záporných číslach platí opak ako pri kladných: −2 je väčšie ako −17, lebo je bližšie k nule.
+
+### Mierka mapy a plánu · `mierka`
+
+- **Parametre:** mapy 1 : 10 000 až 1 : 200 000, vzdialenosť na mape 1–20 cm (po 0,5); skutočná vzdialenosť 1–40 km; plán 1 : 50 až 1 : 200, dĺžka 2–14 cm (po 0,5); turista 3–5 km/h
+- **Obmedzenia:** výsledky majú najviac 2 desatinné miesta; čas turistu vychádza na celé hodiny alebo pol hodiny
+- **Nesprávne možnosti z typických chýb:** chybná premena cm na km (posun desatinnej čiarky o jedno miesto); delenie namiesto násobenia mierkou; pri turistovi dráha namiesto času alebo násobenie rýchlosťou
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Na mape s mierkou 1 : {m} je vzdialenosť medzi dvoma obcami {d}. Aká je skutočná vzdialenosť obcí v kilometroch?
+2. Skutočná vzdialenosť medzi rozhľadňou a chatou je {km}. Koľko centimetrov bude táto vzdialenosť na mape s mierkou 1 : {m}?
+3. Na pláne bytu v mierke 1 : {m} je obývačka dlhá {d}. Aká dlhá je obývačka v skutočnosti v metroch?
+4. Turistická trasa má na mape s mierkou 1 : {m} dĺžku {d}. Za koľko hodín ju turista prejde, ak ide priemernou rýchlosťou {v}?
+
+**Príklady úloh:**
+
+#### `mierka:open:101`
+
+otvorená · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: stredná · stav: draft
+
+Na mape s mierkou 1 : 100 000 je vzdialenosť medzi dvoma obcami 11,5 cm. Aká je skutočná vzdialenosť obcí v kilometroch?
+
+**Správna odpoveď:** 11,5 km  
+**Vysvetlenie:** 1 cm na mape je v skutočnosti 100 000 cm. 11,5 cm na mape je 11,5 · 100 000 = 1 150 000 cm = 11,5 km.  
+**Typická chyba:** 1 km = 1 000 m = 100 000 cm. Pri premene centimetrov na kilometre treba deliť číslom 100 000 – pozor, aby si neposunul desatinnú čiarku o jedno miesto.
+
+#### `mierka:open:202`
+
+otvorená · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: stredná · stav: draft
+
+Na mape s mierkou 1 : 200 000 je vzdialenosť medzi dvoma obcami 5 cm. Aká je skutočná vzdialenosť obcí v kilometroch?
+
+**Správna odpoveď:** 10 km  
+**Vysvetlenie:** 1 cm na mape je v skutočnosti 200 000 cm. 5 cm na mape je 5 · 200 000 = 1 000 000 cm = 10 km.  
+**Typická chyba:** 1 km = 1 000 m = 100 000 cm. Pri premene centimetrov na kilometre treba deliť číslom 100 000 – pozor, aby si neposunul desatinnú čiarku o jedno miesto.
+
+#### `mierka:open:303`
+
+otvorená · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: ťažká · stav: draft
+
+Turistická trasa má na mape s mierkou 1 : 100 000 dĺžku 16 cm. Za koľko hodín ju turista prejde, ak ide priemernou rýchlosťou 4 km/h?
+
+**Správna odpoveď:** 4 h  
+**Vysvetlenie:** Skutočná dĺžka trasy: 16 · 100 000 = 1 600 000 cm = 16 km. Čas: 16 : 4 = 4 h.  
+**Typická chyba:** 16 km je dĺžka trasy, nie čas. Čas dostaneš, keď dráhu vydelíš rýchlosťou.
+
+#### `mierka:mc:404`
+
+uzavretá · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: stredná · stav: draft
+
+Skutočná vzdialenosť medzi rozhľadňou a chatou je 6 km. Koľko centimetrov bude táto vzdialenosť na mape s mierkou 1 : 200 000?
+
+A) 3 cm · B) 30 cm · C) 0,3 cm · D) 12 cm
+
+**Správna odpoveď:** A) 3 cm  
+**Vysvetlenie:** 6 km = 600 000 cm. Na mape je každá vzdialenosť 200 000-krát menšia: 600 000 : 200 000 = 3 cm.  
+**Typická chyba:** Na mape sú vzdialenosti menšie ako v skutočnosti – skutočnú vzdialenosť treba mierkou deliť, nie násobiť. A najprv ju premeň na centimetre.
+
+#### `mierka:mc:505`
+
+uzavretá · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: stredná · stav: draft
+
+Na mape s mierkou 1 : 200 000 je vzdialenosť medzi dvoma obcami 11 cm. Aká je skutočná vzdialenosť obcí v kilometroch?
+
+A) 22 km · B) 220 km · C) 2,2 km · D) 2 200 km
+
+**Správna odpoveď:** A) 22 km  
+**Vysvetlenie:** 1 cm na mape je v skutočnosti 200 000 cm. 11 cm na mape je 11 · 200 000 = 2 200 000 cm = 22 km.  
+**Typická chyba:** 1 km = 1 000 m = 100 000 cm. Pri premene centimetrov na kilometre treba deliť číslom 100 000 – pozor, aby si neposunul desatinnú čiarku o jedno miesto.
+
+#### `mierka:mc:606`
+
+uzavretá · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: ťažká · stav: draft
+
+Turistická trasa má na mape s mierkou 1 : 50 000 dĺžku 12 cm. Za koľko hodín ju turista prejde, ak ide priemernou rýchlosťou 3 km/h?
+
+A) 2 h · B) 6 h · C) 18 h · D) 20 h
+
+**Správna odpoveď:** A) 2 h  
+**Vysvetlenie:** Skutočná dĺžka trasy: 12 · 50 000 = 600 000 cm = 6 km. Čas: 6 : 3 = 2 h.  
+**Typická chyba:** 6 km je dĺžka trasy, nie čas. Čas dostaneš, keď dráhu vydelíš rýchlosťou.
+
+### Priama úmernosť · `priama-umernost`
+
+- **Parametre:** jablká 2–6 kg za 0,90–2,50 € za kg, nové množstvo 3–12 kg; palacinky 8–30 kusov, mlieko po 50 ml; auto 100–300 km, spotreba 5–8 l na 100 km; tlačiareň 10–40 strán za 2–5 min
+- **Obmedzenia:** pôvodné a nové množstvo sú rôzne; všetky výsledky vychádzajú presne (ceny na centy, ostatné na celé čísla alebo jedno desatinné miesto)
+- **Nesprávne možnosti z typických chýb:** počítané ako nepriama úmernosť; pripočítaný rozdiel namiesto násobenia; cena za 1 kg namiesto ceny nákupu
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Za {a} kg jabĺk zaplatíš {p}. Koľko eur zaplatíš za {b} kg jabĺk?
+2. Na {n1} palaciniek treba {m1} mlieka. Koľko mililitrov mlieka treba na {n2} palaciniek?
+3. Auto spotrebuje na {d1} jazdy {l1} benzínu. Koľko litrov benzínu spotrebuje na {d2}, ak jazdí rovnako?
+4. Tlačiareň vytlačí {n1} strán za {t1} min. Koľko strán vytlačí za {t2} min, ak tlačí rovnako rýchlo?
+
+**Príklady úloh:**
+
+#### `priama-umernost:open:101`
+
+otvorená · Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť · náročnosť: ľahká · stav: draft
+
+Za 4 kg jabĺk zaplatíš 8,80 €. Koľko eur zaplatíš za 9 kg jabĺk?
+
+**Správna odpoveď:** 19,80 €  
+**Vysvetlenie:** 1 kg stojí 8,80 : 4 = 2,20 €. 9 kg stojí 9 · 2,20 = 19,80 €.  
+**Typická chyba:** Pri priamej úmernosti sa obe veličiny zväčšujú (alebo zmenšujú) rovnako veľa krát: dvakrát viac kilogramov – dvakrát vyššia cena. Pri nepriamej úmernosti je to naopak.
+
+#### `priama-umernost:open:202`
+
+otvorená · Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť · náročnosť: ľahká · stav: draft
+
+Za 3 kg jabĺk zaplatíš 7,50 €. Koľko eur zaplatíš za 7 kg jabĺk?
+
+**Správna odpoveď:** 17,50 €  
+**Vysvetlenie:** 1 kg stojí 7,50 : 3 = 2,50 €. 7 kg stojí 7 · 2,50 = 17,50 €.  
+**Typická chyba:** Pri priamej úmernosti sa obe veličiny zväčšujú (alebo zmenšujú) rovnako veľa krát: dvakrát viac kilogramov – dvakrát vyššia cena. Pri nepriamej úmernosti je to naopak.
+
+#### `priama-umernost:open:303`
+
+otvorená · Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť · náročnosť: ľahká · stav: draft
+
+Tlačiareň vytlačí 35 strán za 5 min. Koľko strán vytlačí za 9 min, ak tlačí rovnako rýchlo?
+
+**Správna odpoveď:** 63  
+**Vysvetlenie:** Za 1 minútu vytlačí 35 : 5 = 7 strán, za 9 min 7 · 9 = 63 strán.  
+**Typická chyba:** Pri priamej úmernosti sa obe veličiny zväčšujú (alebo zmenšujú) rovnako veľa krát: dvakrát viac kilogramov – dvakrát vyššia cena. Pri nepriamej úmernosti je to naopak.
+
+#### `priama-umernost:mc:404`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť · náročnosť: stredná · stav: draft
+
+Na 20 palaciniek treba 250 ml mlieka. Koľko mililitrov mlieka treba na 6 palaciniek?
+
+A) 75 ml · B) 833 ml · C) 236 ml · D) 1 500 ml
+
+**Správna odpoveď:** A) 75 ml  
+**Vysvetlenie:** Na jednu palacinku treba 250 : 20 = 12,5 ml mlieka, na 6 palaciniek 6 · 12,5 = 75 ml. (Alebo: 6 : 20 = 0,3-krát viac palaciniek, teda aj 0,3-krát viac mlieka.)  
+**Typická chyba:** Pri priamej úmernosti sa obe veličiny zväčšujú (alebo zmenšujú) rovnako veľa krát: dvakrát viac kilogramov – dvakrát vyššia cena. Pri nepriamej úmernosti je to naopak.
+
+#### `priama-umernost:mc:505`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť · náročnosť: ľahká · stav: draft
+
+Za 3 kg jabĺk zaplatíš 6,90 €. Koľko eur zaplatíš za 8 kg jabĺk?
+
+A) 18,40 € · B) 2,30 € · C) 11,90 € · D) 2,59 €
+
+**Správna odpoveď:** A) 18,40 €  
+**Vysvetlenie:** 1 kg stojí 6,90 : 3 = 2,30 €. 8 kg stojí 8 · 2,30 = 18,40 €.  
+**Typická chyba:** Pri priamej úmernosti sa obe veličiny zväčšujú (alebo zmenšujú) rovnako veľa krát: dvakrát viac kilogramov – dvakrát vyššia cena. Pri nepriamej úmernosti je to naopak.
+
+#### `priama-umernost:mc:606`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť · náročnosť: ľahká · stav: draft
+
+Tlačiareň vytlačí 48 strán za 4 min. Koľko strán vytlačí za 3 min, ak tlačí rovnako rýchlo?
+
+A) 36 · B) 64 · C) 47 · D) 12
+
+**Správna odpoveď:** A) 36  
+**Vysvetlenie:** Za 1 minútu vytlačí 48 : 4 = 12 strán, za 3 min 12 · 3 = 36 strán.  
+**Typická chyba:** Pri priamej úmernosti sa obe veličiny zväčšujú (alebo zmenšujú) rovnako veľa krát: dvakrát viac kilogramov – dvakrát vyššia cena. Pri nepriamej úmernosti je to naopak.
+
+### Rýchlosť, čas a dráha · `pohyb`
+
+- **Parametre:** cyklista 12–30 km/h počas 1–4 h (po 15 min); vlak 60–120 km/h, 30–300 km; bežkyňa 5–21 km za 25–150 min; dvaja cyklisti 10–30 km/h, vzdialenosť 10–60 km
+- **Obmedzenia:** dráha a čas v hodinách majú najviac 2 desatinné miesta, čas v celých minútach, rýchlosť najviac s 1 desatinným miestom
+- **Nesprávne možnosti z typických chýb:** minúty počítané ako desatinná časť hodiny (1 h 30 min = 1,3 h); čas v hodinách namiesto minút; násobenie namiesto delenia; pri stretnutí rozdiel rýchlostí alebo len jedna rýchlosť
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Cyklista išiel {time} priemernou rýchlosťou {v}. Akú dráhu prešiel?
+2. Vlak prešiel {s} priemernou rýchlosťou {v}. Koľko minút trvala jeho cesta?
+3. Bežkyňa prebehla {s} za {time}. Aká bola jej priemerná rýchlosť v km/h?
+4. Z dvoch obcí vzdialených {s} vyrazili v rovnakom čase oproti sebe dvaja cyklisti. Prvý ide rýchlosťou {v1}, druhý rýchlosťou {v2}. Za koľko minút sa stretnú?
+
+**Príklady úloh:**
+
+#### `pohyb:open:101`
+
+otvorená · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: stredná · stav: draft
+
+Cyklista išiel 2 hodiny 45 minút priemernou rýchlosťou 26 km/h. Akú dráhu prešiel?
+
+**Správna odpoveď:** 71,5 km  
+**Vysvetlenie:** 2 hodiny 45 minút = 2,75 h. Dráha s = v · t = 26 · 2,75 = 71,5 km.  
+**Typická chyba:** 45 min nie je 0,45 h. Hodina má 60 minút, preto 45 min = 45 : 60 = 0,75 h.
+
+#### `pohyb:open:202`
+
+otvorená · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: stredná · stav: draft
+
+Cyklista išiel 1 hodinu 30 minút priemernou rýchlosťou 30 km/h. Akú dráhu prešiel?
+
+**Správna odpoveď:** 45 km  
+**Vysvetlenie:** 1 hodinu 30 minút = 1,5 h. Dráha s = v · t = 30 · 1,5 = 45 km.  
+**Typická chyba:** 30 min nie je 0,3 h. Hodina má 60 minút, preto 30 min = 30 : 60 = 0,5 h.
+
+#### `pohyb:open:303`
+
+otvorená · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: ťažká · stav: draft
+
+Z dvoch obcí vzdialených 26 km vyrazili v rovnakom čase oproti sebe dvaja cyklisti. Prvý ide rýchlosťou 17 km/h, druhý rýchlosťou 23 km/h. Za koľko minút sa stretnú?
+
+**Správna odpoveď:** 39 min  
+**Vysvetlenie:** Cyklisti idú oproti sebe, takže sa za hodinu priblížia o 17 + 23 = 40 km. Čas t = 26 : 40 = 0,65 h = 39 min.  
+**Typická chyba:** Keď idú dvaja oproti sebe, ich rýchlosti sa sčítajú. Rozdiel rýchlostí sa počíta, keď jeden dobieha druhého.
+
+#### `pohyb:mc:404`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: stredná · stav: draft
+
+Vlak prešiel 230 km priemernou rýchlosťou 100 km/h. Koľko minút trvala jeho cesta?
+
+A) 138 min · B) 2,3 min · C) 26,09 min · D) 23 000 min
+
+**Správna odpoveď:** A) 138 min  
+**Vysvetlenie:** Čas t = s : v = 230 : 100 = 2,3 h = 2,3 · 60 = 138 min.  
+**Typická chyba:** 2,3 je čas v hodinách. Otázka sa pýta na minúty, preto ho treba vynásobiť šesťdesiatimi.
+
+#### `pohyb:mc:505`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: stredná · stav: draft
+
+Cyklista išiel 2 hodiny 30 minút priemernou rýchlosťou 28 km/h. Akú dráhu prešiel?
+
+A) 70 km · B) 64,4 km · C) 56 km · D) 4 200 km
+
+**Správna odpoveď:** A) 70 km  
+**Vysvetlenie:** 2 hodiny 30 minút = 2,5 h. Dráha s = v · t = 28 · 2,5 = 70 km.  
+**Typická chyba:** 30 min nie je 0,3 h. Hodina má 60 minút, preto 30 min = 30 : 60 = 0,5 h.
+
+#### `pohyb:mc:606`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: ťažká · stav: draft
+
+Z dvoch obcí vzdialených 22 km vyrazili v rovnakom čase oproti sebe dvaja cyklisti. Prvý ide rýchlosťou 19 km/h, druhý rýchlosťou 14 km/h. Za koľko minút sa stretnú?
+
+A) 40 min · B) 264 min · C) 69,5 min · D) 0,7 min
+
+**Správna odpoveď:** A) 40 min  
+**Vysvetlenie:** Cyklisti idú oproti sebe, takže sa za hodinu priblížia o 19 + 14 = 33 km. Čas t = 22 : 33 = 0,666666667 h = 40 min.  
+**Typická chyba:** Keď idú dvaja oproti sebe, ich rýchlosti sa sčítajú. Rozdiel rýchlostí sa počíta, keď jeden dobieha druhého.
+
+### Vyjadrenie neznámej zo vzorca · `vzorec`
+
+- **Parametre:** 7 vzorcov (rýchlosť, obsah a obvod obdĺžnika, obsah trojuholníka, objem kvádra, percentá, lineárny vzťah); hodnoty celé čísla
+- **Obmedzenia:** hodnoty sa vyberajú tak, aby vzorec platil a hľadaná veličina bola celé číslo; každá možnosť je v testoch overená dosadením čísel
+- **Nesprávne možnosti z typických chýb:** obrátené delenie; násobenie namiesto delenia; odčítanie namiesto delenia; pri zložitejších vzorcoch zlé poradie krokov (zátvorky)
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Ktorý vzťah dostaneš, keď zo vzorca {formula} vyjadríš {target}? _(len uzavretá)_
+2. Zo vzorca {formula} treba vyjadriť {target}. Ktorý zápis je správny? _(len uzavretá)_
+3. Platí {formula}. Vypočítaj {target}, ak {given}. _(len otvorená)_
+4. Zo vzorca {formula} vypočítaj {target} pre {given}. _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `vzorec:open:101`
+
+otvorená · Čísla a počtové výkony – Lineárne rovnice · náročnosť: stredná · stav: draft
+
+Platí p = z · s : 100. Vypočítaj z, ak p = 115 a s = 25.
+
+**Správna odpoveď:** 460  
+**Vysvetlenie:** Vyjadríme z: z = 100 · p : s. Dosadíme: z = 100 · 115 : 25 = 460.  
+**Typická chyba:** Najprv vyjadri z zo vzorca, až potom dosaď čísla. Výsledok over dosadením do pôvodného vzorca.
+
+#### `vzorec:open:202`
+
+otvorená · Čísla a počtové výkony – Lineárne rovnice · náročnosť: stredná · stav: draft
+
+Platí y = 3 · x − 5. Vypočítaj x, ak y = −11.
+
+**Správna odpoveď:** −2  
+**Vysvetlenie:** Vyjadríme x: x = (y + 5) : 3. Dosadíme: x = ((−11) + 5) : 3 = −2.  
+**Typická chyba:** Najprv vyjadri x zo vzorca, až potom dosaď čísla. Výsledok over dosadením do pôvodného vzorca.
+
+#### `vzorec:open:303`
+
+otvorená · Čísla a počtové výkony – Lineárne rovnice · náročnosť: stredná · stav: draft
+
+Zo vzorca p = z · s : 100 vypočítaj z pre p = 60 a s = 20.
+
+**Správna odpoveď:** 300  
+**Vysvetlenie:** Vyjadríme z: z = 100 · p : s. Dosadíme: z = 100 · 60 : 20 = 300.  
+**Typická chyba:** Najprv vyjadri z zo vzorca, až potom dosaď čísla. Výsledok over dosadením do pôvodného vzorca.
+
+#### `vzorec:mc:404`
+
+uzavretá · Čísla a počtové výkony – Lineárne rovnice · náročnosť: stredná · stav: draft
+
+Ktorý vzťah dostaneš, keď zo vzorca y = 3 · x − 5 vyjadríš x?
+
+A) x = (y + 5) : 3 · B) x = (y − 5) : 3 · C) x = y : 3 + 5 · D) x = 3 · y + 5
+
+**Správna odpoveď:** A) x = (y + 5) : 3  
+**Vysvetlenie:** Vzorec y = 3 · x − 5: x a y sú čísla. Vyjadriť x znamená upraviť vzorec tak, aby x zostalo samo na jednej strane – rovnakými krokmi ako pri rovnici: x = (y + 5) : 3.  
+**Typická chyba:** Over si zápis dosadením: vymysli si čísla, pre ktoré vzorec platí, a skontroluj, či z tvojho zápisu vyjde správna hodnota.
+
+#### `vzorec:mc:505`
+
+uzavretá · Čísla a počtové výkony – Lineárne rovnice · náročnosť: stredná · stav: draft
+
+Ktorý vzťah dostaneš, keď zo vzorca y = 3 · x − 5 vyjadríš x?
+
+A) x = (y + 5) : 3 · B) x = (y − 5) : 3 · C) x = y : 3 + 5 · D) x = 3 · y + 5
+
+**Správna odpoveď:** A) x = (y + 5) : 3  
+**Vysvetlenie:** Vzorec y = 3 · x − 5: x a y sú čísla. Vyjadriť x znamená upraviť vzorec tak, aby x zostalo samo na jednej strane – rovnakými krokmi ako pri rovnici: x = (y + 5) : 3.  
+**Typická chyba:** Over si zápis dosadením: vymysli si čísla, pre ktoré vzorec platí, a skontroluj, či z tvojho zápisu vyjde správna hodnota.
+
+#### `vzorec:mc:606`
+
+uzavretá · Čísla a počtové výkony – Lineárne rovnice · náročnosť: stredná · stav: draft
+
+Zo vzorca V = a · b · c treba vyjadriť c. Ktorý zápis je správny?
+
+A) c = V : (a · b) · B) c = V : a · b · C) c = V − a · b · D) c = a · b : V
+
+**Správna odpoveď:** A) c = V : (a · b)  
+**Vysvetlenie:** Vzorec V = a · b · c: V je objem kvádra, a, b a c sú dĺžky jeho hrán. Vyjadriť c znamená upraviť vzorec tak, aby c zostalo samo na jednej strane – rovnakými krokmi ako pri rovnici: c = V : (a · b).  
+**Typická chyba:** Over si zápis dosadením: vymysli si čísla, pre ktoré vzorec platí, a skontroluj, či z tvojho zápisu vyjde správna hodnota.
