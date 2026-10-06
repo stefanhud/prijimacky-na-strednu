@@ -6,8 +6,9 @@ const ids = (prefix: string) => Array.from({ length: 7 }, (_, i) => `sjl-${prefi
  * Public-domain excerpts (authors died 1955 or earlier), taken from old printed editions scanned in
  * the Digitálna knižnica SNK (dikda.snk.sk) and proofread against the page images – never from
  * modern editions, whose editors' changes may have their own rights. We adjust only spelling that
- * has changed since (boly → boli, sobrala → zobrala, jich → ich) and, in prose, commas before
- * „a“ and „ako“; old words stay and are explained in the notes. Each `edition` says what changed.
+ * has changed since (boly → boli, sobrala → zobrala, jich → ich) – including s/z by today's rules:
+ * z for „from“ (s Tatry → z Tatry) and for „about“ (so tri razy → zo tri razy), s only for „with“ –
+ * and, in prose, commas before „a“ and „ako“; old words stay and are explained in the notes. Each `edition` says what changed.
  */
 export const PUBLIC_DOMAIN_TEXTS: ReadingText[] = [
   {
@@ -109,7 +110,7 @@ export const PUBLIC_DOMAIN_TEXTS: ReadingText[] = [
       yearOfDeath: 1928,
       work: 'Keď báčik z Chochoľova umre…',
       edition:
-        'Sobrané spisy Martina Kukučina. Z teplého hniezda – Neprebudený – Tichá voda – Keď báčik z Chochoľova umre… – Slepá kura a zrno. V Turčianskom Sv. Martine: Kníhtlačiarsky účastinársky spolok, 1910, s. 169 – 171 (Digitálna knižnica SNK, uuid:904e44b6-056f-43de-a9e4-009475f57540). Upravené: úvodzovky »…« → „…“, zkadesi → skadesi, zkade → skade, s grúňa → z grúňa, soskočiť → zoskočiť, na slepo → naslepo, na veľa → naveľa, sezony → sezóny, čiarky pred „a“, „alebo“, „ani“ a „ako“, pomlčky; vynechaná časť je označená […].',
+        'Sobrané spisy Martina Kukučina. Z teplého hniezda – Neprebudený – Tichá voda – Keď báčik z Chochoľova umre… – Slepá kura a zrno. V Turčianskom Sv. Martine: Kníhtlačiarsky účastinársky spolok, 1910, s. 169 – 171 (Digitálna knižnica SNK, uuid:904e44b6-056f-43de-a9e4-009475f57540). Upravené: úvodzovky »…« → „…“, zkadesi → skadesi, zkade → skade, s grúňa → z grúňa, s pol centa → zo pol centa, soskočiť → zoskočiť, na slepo → naslepo, na veľa → naveľa, sezony → sezóny, čiarky pred „a“, „alebo“, „ani“ a „ako“, pomlčky; vynechaná časť je označená […].',
     },
     body: [
       'Ondrej Tráva, gazda v Kameňanoch, zavesil gazdovanie na klinec a oddal sa na špekuláciu. Gazdovstvo viedol jeho syn a on zaoberal sa kupectvom. Čím vlastne kupčil, ťažko zejmena povedať. Ako mešťan mení dľa sezóny a módy obleky, tak Ondrej Tráva mení dľa okolností články svojho obchodu. Niet azda plodiny ani výrobku, ktoré by nebol za čas svojho pôsobenia dovážal na trh. A čo je zvláštne a svedčí o jeho nadaní: vždy vedel, kedy treba tento článok opustiť a tamten miesto neho pochytiť, aby z toho povstal úžitok a nie škoda.',
@@ -123,7 +124,7 @@ export const PUBLIC_DOMAIN_TEXTS: ReadingText[] = [
       '„Ľaľa! Bodajže ťa i s hlavou!“ A pľasol sa širokou dlaňou po čele. „Pravdaže, Mišo, teraz mi huplo do hlavy.“',
       '„To sa vám plietol náš bača – to je Ďuro.“',
       '„To-to-to – teraz už viem, už viem.“',
-      '„A neprídete po vlnu? Zas jej máme s pol centa. Popri mytošinskom salaši sa vozievate, vídavam vás z grúňa. Len zoskočiť, horou dvadsať-tridsať krokov, a ste tam. Príďte!“',
+      '„A neprídete po vlnu? Zas jej máme zo pol centa. Popri mytošinskom salaši sa vozievate, vídavam vás z grúňa. Len zoskočiť, horou dvadsať-tridsať krokov, a ste tam. Príďte!“',
       '„Ak ma nepretiahnete, lebo vy ste…“',
       '„Čosi spustíme my, čosi zas vy pridáte – nuž veď sa azda len nepobijeme.“',
       '„Veď by to i bolo, aby sme sa rozišli! Prídem niekedy. Len pozdravuj, Mišíčko, baču!“',
@@ -134,7 +135,7 @@ export const PUBLIC_DOMAIN_TEXTS: ReadingText[] = [
       'zejmena – menovite, presne; dľa – podľa; články obchodu – druhy tovaru; vychytení – vychýrení, známi',
       'znal – poznal; jaký – aký; vynašiel sa – zorientoval sa; skadesi – odniekiaľ; byť s niekým na slove – rozprávať sa, jednať',
       'Pán Boh ušlyš – odpoveď na pozdrav; od zalanska – od predminulého roka; nesňali sme sa – nestretli sme sa; huplo mi do hlavy – napadlo mi',
-      's pol centa – asi päťdesiat kilogramov; grúň – horská pastvina; nepretiahnuť – neoklamať pri cene; spustiť – znížiť cenu',
+      'zo pol centa – asi päťdesiat kilogramov; grúň – horská pastvina; nepretiahnuť – neoklamať pri cene; spustiť – znížiť cenu',
       'naveľa – po dlhom prehováraní; hodno – oplatí sa',
     ],
     taskIds: ids('bacik-z-chocholova'),
@@ -202,13 +203,13 @@ export const PUBLIC_DOMAIN_TEXTS: ReadingText[] = [
       yearOfDeath: 1883,
       work: 'Mor ho!',
       edition:
-        'Spevy Sama Chalupku. V Turčianskom Sv. Martine: Nákladom Kníhtlačiarskeho účastinárskeho spolku, 1912, s. 8 a 11 (Digitálna knižnica SNK, uuid:1d2ca787-fb87-4efe-8019-b2874cb34837). Upravené: úvodzovky »…« → „…“, zahraly → zahrali, vydaly → vydali, pomlčky; vynechaná časť je označená […]. Ostatné tvary (čez, té, okol, s Tatry) a interpunkcia veršov sú pôvodné.',
+        'Spevy Sama Chalupku. V Turčianskom Sv. Martine: Nákladom Kníhtlačiarskeho účastinárskeho spolku, 1912, s. 8 a 11 (Digitálna knižnica SNK, uuid:1d2ca787-fb87-4efe-8019-b2874cb34837). Upravené: úvodzovky »…« → „…“, Sleteli → Zleteli, s Tatry → z Tatry, so stolca → zo stolca, zahraly → zahrali, vydaly → vydali, pomlčky; vynechaná časť je označená […]. Ostatné tvary (čez, té, okol) a interpunkcia veršov sú pôvodné.',
     },
     body: [
-      'Sleteli orli s Tatry, tiahnu na podolia,\nPonad vysoké hory, ponad rovné polia;\nPreleteli čez Dunaj, čez tú šíru vodu,\nSadli tam za pomedzím slovenského rodu.',
+      'Zleteli orli z Tatry, tiahnu na podolia,\nPonad vysoké hory, ponad rovné polia;\nPreleteli čez Dunaj, čez tú šíru vodu,\nSadli tam za pomedzím slovenského rodu.',
       'Duní Dunaj a luna za lunou sa valí:\nNad ním svieti pevný hrad na vysokom bralí.\nPod tým hradom riman-cár zastal si táborom:\nBelia sa rady šiatrov ďalekým priestorom.\nPokraj táboru sedí cár na zlatom stolci,\nOkol neho cárska stráž, tuhí to paholci,\nA pred cárom družina neveliká stojí:\nSú to cudzí víťazi, každý v jasnej zbroji.',
       '[…]',
-      'Hriema pyšný cár, hriema so stolca zlatého,\nLenže Slovan nejde sa ľakať pýchy jeho.\nHoj, rozovrela tá krv slovanská divoko,\nA junák ti cárovi pozrel okom v oko;\nA z oka ti mu božia zablysla sa strela,\nRuka sa napružila a na zbroj udrela;\nA jedným veľkým citom srdcia im zahrali\nA jeden strašný ohlas ústa im vydali:\n„Mor ho!“ kríkla družina slovanská odrazu\nA meč zasvietil v pästi každému víťazu:\n„Mor ho!“ kríkla a razom na cára sa metá:\nTo ti na rímsku pýchu slovanská odveta.',
+      'Hriema pyšný cár, hriema zo stolca zlatého,\nLenže Slovan nejde sa ľakať pýchy jeho.\nHoj, rozovrela tá krv slovanská divoko,\nA junák ti cárovi pozrel okom v oko;\nA z oka ti mu božia zablysla sa strela,\nRuka sa napružila a na zbroj udrela;\nA jedným veľkým citom srdcia im zahrali\nA jeden strašný ohlas ústa im vydali:\n„Mor ho!“ kríkla družina slovanská odrazu\nA meč zasvietil v pästi každému víťazu:\n„Mor ho!“ kríkla a razom na cára sa metá:\nTo ti na rímsku pýchu slovanská odveta.',
     ],
     notes: [
       'podolia – nížiny, údolia; čez – cez; pomedzie – hranica; luna – vlna',
@@ -228,7 +229,7 @@ export const PUBLIC_DOMAIN_TEXTS: ReadingText[] = [
       yearOfDeath: 1945,
       work: 'Slnečný kúpeľ (Malomestské rozprávky)',
       edition:
-        'Malomestské rozprávky. Ružomberok: Ján Párička, 1913, s. 15 – 18 (Digitálna knižnica SNK, uuid:9f0a8a96-fa14-4073-a1fc-b6e4822444a6). Upravené: So dňa → Zo dňa, s tymito → s týmito, s hústými → s hustými, zelenaly → zelenali, s kvitnúcich → z kvitnúcich, soschnutého → zoschnutého, mrvily → mrvili, zkúsiť → skúsiť, boly → boli, rozzelenaly → rozzelenali, poezia → poézia, opravené tlačové chyby (bežpečnejšie → bezpečnejšie, chýbajúce znamienko za „brehy“), pomlčky; vynechaná časť je označená […].',
+        'Malomestské rozprávky. Ružomberok: Ján Párička, 1913, s. 15 – 18 (Digitálna knižnica SNK, uuid:9f0a8a96-fa14-4073-a1fc-b6e4822444a6). Upravené: So dňa → Zo dňa, s tymito → s týmito, s hústými → s hustými, zelenaly → zelenali, s kvitnúcich → z kvitnúcich, soschnutého → zoschnutého, mrvily → mrvili, zkúsiť → skúsiť, boly → boli, rozzelenaly → rozzelenali, poezia → poézia, so tri razy → zo tri razy, opravené tlačové chyby (bežpečnejšie → bezpečnejšie, chýbajúce znamienko za „brehy“), pomlčky; vynechaná časť je označená […].',
     },
     body: [
       'Mestský notár Škorec, s chudou umučenou tvárou, na ktorej kožka len tak visela, si už zúfal. Zo dňa na deň mu bolo ťažšie prejsť cez veľký mestský rýnok. Akýsi neurčitý pocit strachu sa ho zmocňoval, keď prechádzal cez jeho holý, žabicou vydláždený priestor. Zdalo sa mu, že sa v samom prostriedku rynku potočí, zakrúti, nebude sa môcť na nič podopreť a odpadne. Druhí mávajú ten istý pocit, keď musia prejsť ponad potok cez úzku lavičku.',
@@ -243,14 +244,14 @@ export const PUBLIC_DOMAIN_TEXTS: ReadingText[] = [
       '– Filozofia alebo poézia je, čo vravíš.',
       '– Čoby. Zdravoveda… Vieš, čo? V júni začneme spolu slnečné kúpele, aby ti nebolo samému smutno. Pribereme k sebe aj zverolekára Papsta. To je tiež taký nervózny pán. Vždy sa chytá za hlavu a tancuje ešte aj vtedy, keď sedí pri pive.',
       '[…]',
-      'Leto bolo krásne, horúce, bez vetrov, a tak sa naši páni každé popoludnie kúpali. Ohoreli od slnca od hlavy do päty. Notár sa už-už zotavoval a bez strachu prešiel so tri razy cez rýnok.',
+      'Leto bolo krásne, horúce, bez vetrov, a tak sa naši páni každé popoludnie kúpali. Ohoreli od slnca od hlavy do päty. Notár sa už-už zotavoval a bez strachu prešiel zo tri razy cez rýnok.',
     ],
     notes: [
       'rýnok – námestie; žabica – dlažobné kamene; potočí sa – zatočí sa; na vidomoči mnohých – pred očami mnohých ľudí',
       'bakombardy – bokombrady, fúzy na bokoch tváre; zachytil ho prejsť sa – vytiahol ho na prechádzku',
       'ródle – sánky; ski – lyže; menovite – najmä; temno – zachmúrene, ponuro',
       'slnce – slnko; svrchník – kabát; ozimina – obilie zasiate na jeseň; ľaľa – hľa, pozri',
-      'čoby – ale kdeže; zdravoveda – náuka o zdraví; so tri razy – asi trikrát',
+      'čoby – ale kdeže; zdravoveda – náuka o zdraví; zo tri razy – asi trikrát',
     ],
     taskIds: ids('slnecny-kupel'),
   },

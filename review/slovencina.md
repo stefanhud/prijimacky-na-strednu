@@ -4065,7 +4065,7 @@ Ktoré slovo z prvej strofy úryvku sa rýmuje so slovom „ľudia“? Vypíš h
 
 ## Ukážka: Keď báčik z Chochoľova umre… (úryvok) · `bacik-z-chocholova`
 
-_Zdroj: Martin Kukučín (rok úmrtia 1928), Keď báčik z Chochoľova umre…. Vydanie: Sobrané spisy Martina Kukučina. Z teplého hniezda – Neprebudený – Tichá voda – Keď báčik z Chochoľova umre… – Slepá kura a zrno. V Turčianskom Sv. Martine: Kníhtlačiarsky účastinársky spolok, 1910, s. 169 – 171 (Digitálna knižnica SNK, uuid:904e44b6-056f-43de-a9e4-009475f57540). Upravené: úvodzovky »…« → „…“, zkadesi → skadesi, zkade → skade, s grúňa → z grúňa, soskočiť → zoskočiť, na slepo → naslepo, na veľa → naveľa, sezony → sezóny, čiarky pred „a“, „alebo“, „ani“ a „ako“, pomlčky; vynechaná časť je označená […]._
+_Zdroj: Martin Kukučín (rok úmrtia 1928), Keď báčik z Chochoľova umre…. Vydanie: Sobrané spisy Martina Kukučina. Z teplého hniezda – Neprebudený – Tichá voda – Keď báčik z Chochoľova umre… – Slepá kura a zrno. V Turčianskom Sv. Martine: Kníhtlačiarsky účastinársky spolok, 1910, s. 169 – 171 (Digitálna knižnica SNK, uuid:904e44b6-056f-43de-a9e4-009475f57540). Upravené: úvodzovky »…« → „…“, zkadesi → skadesi, zkade → skade, s grúňa → z grúňa, s pol centa → zo pol centa, soskočiť → zoskočiť, na slepo → naslepo, na veľa → naveľa, sezony → sezóny, čiarky pred „a“, „alebo“, „ani“ a „ako“, pomlčky; vynechaná časť je označená […]._
 
 > Ondrej Tráva, gazda v Kameňanoch, zavesil gazdovanie na klinec a oddal sa na špekuláciu. Gazdovstvo viedol jeho syn a on zaoberal sa kupectvom. Čím vlastne kupčil, ťažko zejmena povedať. Ako mešťan mení dľa sezóny a módy obleky, tak Ondrej Tráva mení dľa okolností články svojho obchodu. Niet azda plodiny ani výrobku, ktoré by nebol za čas svojho pôsobenia dovážal na trh. A čo je zvláštne a svedčí o jeho nadaní: vždy vedel, kedy treba tento článok opustiť a tamten miesto neho pochytiť, aby z toho povstal úžitok a nie škoda.
 >
@@ -4089,7 +4089,7 @@ _Zdroj: Martin Kukučín (rok úmrtia 1928), Keď báčik z Chochoľova umre….
 >
 > „To-to-to – teraz už viem, už viem.“
 >
-> „A neprídete po vlnu? Zas jej máme s pol centa. Popri mytošinskom salaši sa vozievate, vídavam vás z grúňa. Len zoskočiť, horou dvadsať-tridsať krokov, a ste tam. Príďte!“
+> „A neprídete po vlnu? Zas jej máme zo pol centa. Popri mytošinskom salaši sa vozievate, vídavam vás z grúňa. Len zoskočiť, horou dvadsať-tridsať krokov, a ste tam. Príďte!“
 >
 > „Ak ma nepretiahnete, lebo vy ste…“
 >
@@ -4105,7 +4105,7 @@ _Zdroj: Martin Kukučín (rok úmrtia 1928), Keď báčik z Chochoľova umre….
 _* zejmena – menovite, presne; dľa – podľa; články obchodu – druhy tovaru; vychytení – vychýrení, známi_  
 _* znal – poznal; jaký – aký; vynašiel sa – zorientoval sa; skadesi – odniekiaľ; byť s niekým na slove – rozprávať sa, jednať_  
 _* Pán Boh ušlyš – odpoveď na pozdrav; od zalanska – od predminulého roka; nesňali sme sa – nestretli sme sa; huplo mi do hlavy – napadlo mi_  
-_* s pol centa – asi päťdesiat kilogramov; grúň – horská pastvina; nepretiahnuť – neoklamať pri cene; spustiť – znížiť cenu_  
+_* zo pol centa – asi päťdesiat kilogramov; grúň – horská pastvina; nepretiahnuť – neoklamať pri cene; spustiť – znížiť cenu_  
 _* naveľa – po dlhom prehováraní; hodno – oplatí sa_  
 
 ### Úloha 1 · `sjl-bacik-z-chocholova-1`
@@ -4182,7 +4182,7 @@ otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 **Správna odpoveď:** vlnu  
 **Uznať aj:** vlna  
-**Vysvetlenie:** „A neprídete po vlnu? Zas jej máme s pol centa.“  
+**Vysvetlenie:** „A neprídete po vlnu? Zas jej máme zo pol centa.“  
 
 ## Ukážka: Jej budúci (úryvok) · `jej-buduci`
 
@@ -4330,9 +4330,9 @@ Vypíš priezvisko postavy, ktorá je Ellin otec.
 
 ## Ukážka: Mor ho! (úryvky) · `mor-ho`
 
-_Zdroj: Samo Chalupka (rok úmrtia 1883), Mor ho!. Vydanie: Spevy Sama Chalupku. V Turčianskom Sv. Martine: Nákladom Kníhtlačiarskeho účastinárskeho spolku, 1912, s. 8 a 11 (Digitálna knižnica SNK, uuid:1d2ca787-fb87-4efe-8019-b2874cb34837). Upravené: úvodzovky »…« → „…“, zahraly → zahrali, vydaly → vydali, pomlčky; vynechaná časť je označená […]. Ostatné tvary (čez, té, okol, s Tatry) a interpunkcia veršov sú pôvodné._
+_Zdroj: Samo Chalupka (rok úmrtia 1883), Mor ho!. Vydanie: Spevy Sama Chalupku. V Turčianskom Sv. Martine: Nákladom Kníhtlačiarskeho účastinárskeho spolku, 1912, s. 8 a 11 (Digitálna knižnica SNK, uuid:1d2ca787-fb87-4efe-8019-b2874cb34837). Upravené: úvodzovky »…« → „…“, Sleteli → Zleteli, s Tatry → z Tatry, so stolca → zo stolca, zahraly → zahrali, vydaly → vydali, pomlčky; vynechaná časť je označená […]. Ostatné tvary (čez, té, okol) a interpunkcia veršov sú pôvodné._
 
-> Sleteli orli s Tatry, tiahnu na podolia,  
+> Zleteli orli z Tatry, tiahnu na podolia,  
 > Ponad vysoké hory, ponad rovné polia;  
 > Preleteli čez Dunaj, čez tú šíru vodu,  
 > Sadli tam za pomedzím slovenského rodu.
@@ -4348,7 +4348,7 @@ _Zdroj: Samo Chalupka (rok úmrtia 1883), Mor ho!. Vydanie: Spevy Sama Chalupku.
 >
 > […]
 >
-> Hriema pyšný cár, hriema so stolca zlatého,  
+> Hriema pyšný cár, hriema zo stolca zlatého,  
 > Lenže Slovan nejde sa ľakať pýchy jeho.  
 > Hoj, rozovrela tá krv slovanská divoko,  
 > A junák ti cárovi pozrel okom v oko;  
@@ -4382,7 +4382,7 @@ A) Rozpráva príbeh, ktorý má dej a postavy. · B) Vyjadruje len pocity básn
 
 uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ťažká · stav: draft · ukážka: Mor ho! (úryvky)
 
-Koho v básni predstavujú orli, ktorí „sleteli s Tatry“?
+Koho v básni predstavujú orli, ktorí „zleteli z Tatry“?
 
 A) slovenských poslov – odvážnych mužov spod Tatier · B) skutočné vtáky, ktoré lovia pri Dunaji · C) rímskych vojakov z cárskej stráže · D) cára a jeho družinu
 
@@ -4445,7 +4445,7 @@ Vypíš zvolanie, ktoré kríkla slovanská družina.
 
 ## Ukážka: Slnečný kúpeľ (úryvok) · `slnecny-kupel`
 
-_Zdroj: Janko Jesenský (rok úmrtia 1945), Slnečný kúpeľ (Malomestské rozprávky). Vydanie: Malomestské rozprávky. Ružomberok: Ján Párička, 1913, s. 15 – 18 (Digitálna knižnica SNK, uuid:9f0a8a96-fa14-4073-a1fc-b6e4822444a6). Upravené: So dňa → Zo dňa, s tymito → s týmito, s hústými → s hustými, zelenaly → zelenali, s kvitnúcich → z kvitnúcich, soschnutého → zoschnutého, mrvily → mrvili, zkúsiť → skúsiť, boly → boli, rozzelenaly → rozzelenali, poezia → poézia, opravené tlačové chyby (bežpečnejšie → bezpečnejšie, chýbajúce znamienko za „brehy“), pomlčky; vynechaná časť je označená […]._
+_Zdroj: Janko Jesenský (rok úmrtia 1945), Slnečný kúpeľ (Malomestské rozprávky). Vydanie: Malomestské rozprávky. Ružomberok: Ján Párička, 1913, s. 15 – 18 (Digitálna knižnica SNK, uuid:9f0a8a96-fa14-4073-a1fc-b6e4822444a6). Upravené: So dňa → Zo dňa, s tymito → s týmito, s hústými → s hustými, zelenaly → zelenali, s kvitnúcich → z kvitnúcich, soschnutého → zoschnutého, mrvily → mrvili, zkúsiť → skúsiť, boly → boli, rozzelenaly → rozzelenali, poezia → poézia, so tri razy → zo tri razy, opravené tlačové chyby (bežpečnejšie → bezpečnejšie, chýbajúce znamienko za „brehy“), pomlčky; vynechaná časť je označená […]._
 
 > Mestský notár Škorec, s chudou umučenou tvárou, na ktorej kožka len tak visela, si už zúfal. Zo dňa na deň mu bolo ťažšie prejsť cez veľký mestský rýnok. Akýsi neurčitý pocit strachu sa ho zmocňoval, keď prechádzal cez jeho holý, žabicou vydláždený priestor. Zdalo sa mu, že sa v samom prostriedku rynku potočí, zakrúti, nebude sa môcť na nič podopreť a odpadne. Druhí mávajú ten istý pocit, keď musia prejsť ponad potok cez úzku lavičku.
 >
@@ -4471,14 +4471,14 @@ _Zdroj: Janko Jesenský (rok úmrtia 1945), Slnečný kúpeľ (Malomestské rozp
 >
 > […]
 >
-> Leto bolo krásne, horúce, bez vetrov, a tak sa naši páni každé popoludnie kúpali. Ohoreli od slnca od hlavy do päty. Notár sa už-už zotavoval a bez strachu prešiel so tri razy cez rýnok.
+> Leto bolo krásne, horúce, bez vetrov, a tak sa naši páni každé popoludnie kúpali. Ohoreli od slnca od hlavy do päty. Notár sa už-už zotavoval a bez strachu prešiel zo tri razy cez rýnok.
 >
 
 _* rýnok – námestie; žabica – dlažobné kamene; potočí sa – zatočí sa; na vidomoči mnohých – pred očami mnohých ľudí_  
 _* bakombardy – bokombrady, fúzy na bokoch tváre; zachytil ho prejsť sa – vytiahol ho na prechádzku_  
 _* ródle – sánky; ski – lyže; menovite – najmä; temno – zachmúrene, ponuro_  
 _* slnce – slnko; svrchník – kabát; ozimina – obilie zasiate na jeseň; ľaľa – hľa, pozri_  
-_* čoby – ale kdeže; zdravoveda – náuka o zdraví; so tri razy – asi trikrát_  
+_* čoby – ale kdeže; zdravoveda – náuka o zdraví; zo tri razy – asi trikrát_  
 
 ### Úloha 1 · `sjl-slnecny-kupel-1`
 
@@ -4553,8 +4553,8 @@ otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informác
 Koľkokrát prešiel notár na konci úryvku bez strachu cez rýnok?
 
 **Správna odpoveď:** trikrát  
-**Uznať aj:** 3, tri, asi trikrát, asi 3, tri razy, so tri razy, 3-krát, 3 krát, 3x  
-**Vysvetlenie:** „Notár sa už-už zotavoval a bez strachu prešiel so tri razy cez rýnok.“ So tri razy znamená asi trikrát.  
+**Uznať aj:** 3, tri, asi trikrát, asi 3, tri razy, zo tri razy, 3-krát, 3 krát, 3x  
+**Vysvetlenie:** „Notár sa už-už zotavoval a bez strachu prešiel zo tri razy cez rýnok.“ Zo tri razy znamená asi trikrát.  
 
 ## Ukážka: Ťažké položenie (úryvok) · `tazke-polozenie`
 

@@ -401,7 +401,7 @@ export const PUBLIC_DOMAIN_TASKS: Task[] = [
     prompt: "Čo chcel valach Ondrejovi predať? Odpovedz jedným slovom.",
     correct: "vlnu",
     acceptedAnswers: ["vlna"],
-    explanation: "„A neprídete po vlnu? Zas jej máme s pol centa.“",
+    explanation: "„A neprídete po vlnu? Zas jej máme zo pol centa.“",
     reviewStatus: 'draft',
   },
   // ── jej-buduci ──
@@ -526,7 +526,7 @@ export const PUBLIC_DOMAIN_TASKS: Task[] = [
     textId: 'mor-ho',
     type: 'mc',
     difficulty: 3,
-    prompt: "Koho v básni predstavujú orli, ktorí „sleteli s Tatry“?",
+    prompt: "Koho v básni predstavujú orli, ktorí „zleteli z Tatry“?",
     options: ["slovenských poslov – odvážnych mužov spod Tatier", "skutočné vtáky, ktoré lovia pri Dunaji", "rímskych vojakov z cárskej stráže", "cára a jeho družinu"],
     correct: "slovenských poslov – odvážnych mužov spod Tatier",
     explanation: "Orli sú metafora: básnik tak nazýva slovenských junákov, ktorí prišli z Tatier k cárovi. Orol je obraz odvahy, sily a slobody.",
@@ -703,8 +703,8 @@ export const PUBLIC_DOMAIN_TASKS: Task[] = [
     difficulty: 1,
     prompt: "Koľkokrát prešiel notár na konci úryvku bez strachu cez rýnok?",
     correct: "trikrát",
-    acceptedAnswers: ["3", "tri", "asi trikrát", "asi 3", "tri razy", "so tri razy", "3-krát", "3 krát", "3x"],
-    explanation: "„Notár sa už-už zotavoval a bez strachu prešiel so tri razy cez rýnok.“ So tri razy znamená asi trikrát.",
+    acceptedAnswers: ["3", "tri", "asi trikrát", "asi 3", "tri razy", "zo tri razy", "3-krát", "3 krát", "3x"],
+    explanation: "„Notár sa už-už zotavoval a bez strachu prešiel zo tri razy cez rýnok.“ Zo tri razy znamená asi trikrát.",
     reviewStatus: 'draft',
   },
   // ── tazke-polozenie ──
