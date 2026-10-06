@@ -1,5 +1,6 @@
 import type { ReadingText } from '../types';
 import { TEXTS_2 } from './texts-2';
+import { TEXTS_3 } from './texts-3';
 import { PUBLIC_DOMAIN_TEXTS } from './texts-pd';
 
 /**
@@ -255,5 +256,6 @@ export const READING_TEXTS: ReadingText[] = [
     taskIds: ['sjl-palacinky-1', 'sjl-palacinky-2', 'sjl-palacinky-3', 'sjl-palacinky-4', 'sjl-palacinky-5', 'sjl-palacinky-6', 'sjl-palacinky-7'],
   },
   ...TEXTS_2,
+  ...TEXTS_3,
   ...PUBLIC_DOMAIN_TEXTS,
 ];

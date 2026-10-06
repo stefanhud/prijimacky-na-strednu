@@ -22,7 +22,7 @@ const SHOTS = [
   { file: '01-domov.png', colors: PURPLE, caption: ['Príprava na Testovanie 9', 'z matematiky a slovenčiny'] },
   { file: '02-uloha.png', colors: PURPLE, caption: ['Okamžitá kontrola', 's vysvetlením riešenia'] },
   { file: '03-cesta.png', colors: PURPLE, caption: ['Cesta k testu:', 'zbieraj hviezdy v každej téme'] },
-  { file: '05-ukazka.png', colors: CORAL, caption: ['35 ukážok na čítanie', 'vrátane slovenských klasikov'] },
+  { file: '05-ukazka.png', colors: CORAL, caption: ['45 ukážok na čítanie', 'vrátane slovenských klasikov'] },
   { file: '07-oslava.png', colors: CORAL, caption: ['Denný cieľ, séria', 'a nové hviezdy'] },
   { file: '04-pripravenost.png', colors: PURPLE, caption: ['Pripravenosť na test', 'a plán do marca'] },
   { file: '08-odznaky.png', colors: PURPLE, caption: ['Odznaky', 'za pravidelné učenie'] },

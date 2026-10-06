@@ -69,7 +69,7 @@ Android build config, store graphics and texts are prepared. You create the acco
 > • Cvičenia podľa tém s okamžitou kontrolou a vysvetlením riešenia
 > • Cvičné testy v rozsahu skutočného testu: 30 úloh, časomiera a výsledok podľa tém
 > • Matematiku v 26 témach – od zlomkov a percent cez rovnice a geometriu po pravdepodobnosť a logiku; úlohy sa generujú stále nové
-> • Slovenčinu v 26 témach – pravopis, gramatika, sloh, literatúra a čítanie s porozumením na 35 ukážkach vrátane úryvkov z diel Dobšinského, Podjavorinskej, Bottu, Kukučína a Tajovského
+> • Slovenčinu v 26 témach – pravopis, gramatika, sloh, literatúra a čítanie s porozumením na 45 ukážkach vrátane úryvkov z diel Dobšinského, Podjavorinskej, Bottu, Kukučína a Tajovského
 > • Prehľad vzorcov a teórie literatúry a jazyka
 > • Moje chyby – zopakuj si úlohy, ktoré ti nevyšli
 > • Cestu k testu: hviezdy za témy, pripravenosť na test a odpočítavanie dní

@@ -2838,6 +2838,922 @@ otvorená · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnos
 **Uznať aj:** výlet, idú na výlet, idú na celodenný výlet  
 **Vysvetlenie:** Nad tabuľkou je uvedené: „V sobotu je celodenný výlet, v nedeľu odchod domov.“  
 
+## Ukážka: Cestovný poriadok: Lipovo – Bystrica · `vlak`
+
+_Zdroj: vlastný text_
+
+> Osobné vlaky (Os) zastavujú na všetkých staniciach, rýchliky (R) len v Lipove, Hôrke a Bystrici. Cestovný poriadok platí od 13. decembra 2026.
+>
+
+| Vlak | Odchod z Lipova | Príchod do Bystrice | Premáva |
+| --- | --- | --- | --- |
+| Os 4401 | 5.42 | 6.38 | v pracovné dni |
+| R 611 | 6.15 | 6.52 | denne |
+| Os 4403 | 7.10 | 8.06 | denne |
+| Os 4405 | 9.40 | 10.36 | v pracovné dni |
+| R 613 | 12.15 | 12.52 | denne |
+| Os 4407 | 15.20 | 16.16 | v sobotu a v nedeľu |
+
+_* V Hôrke majú všetky vlaky prestup na autobus do Zlatej doliny._  
+_* Cestovný lístok si kúp pred cestou v pokladnici alebo v aplikácii. Vo vlaku stojí lístok o 1 € viac._  
+
+### Úloha 1 · `sjl-vlak-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Cestovný poriadok: Lipovo – Bystrica
+
+Ktorým vlakom prídeš do Bystrice najskôr, ak cestuješ z Lipova v pracovný deň?
+
+A) Os 4401 · B) R 611 · C) Os 4403 · D) R 613
+
+**Správna odpoveď:** A) Os 4401  
+**Vysvetlenie:** Os 4401 premáva v pracovné dni a do Bystrice prichádza už o 6.38 – skôr ako všetky ostatné vlaky.  
+
+### Úloha 2 · `sjl-vlak-2`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: stredná · stav: draft · ukážka: Cestovný poriadok: Lipovo – Bystrica
+
+Lucia potrebuje byť v sobotu v Bystrici do 7.00. Ktorým vlakom môže ísť?
+
+A) R 611 · B) Os 4401 · C) Os 4403 · D) Os 4407
+
+**Správna odpoveď:** A) R 611  
+**Vysvetlenie:** Os 4401 by prišiel skôr, ale premáva len v pracovné dni. R 611 premáva denne a do Bystrice prichádza o 6.52.  
+**Typická chyba:** Pozri sa aj do stĺpca Premáva – nie každý vlak premáva cez víkend.
+
+### Úloha 3 · `sjl-vlak-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Cestovný poriadok: Lipovo – Bystrica
+
+Prečo trvá cesta rýchlikom kratšie ako cesta osobným vlakom?
+
+A) Rýchlik nezastavuje na všetkých staniciach. · B) Rýchlik ide inou traťou. · C) Rýchlik má menej vozňov. · D) Rýchlik jazdí len ráno.
+
+**Správna odpoveď:** A) Rýchlik nezastavuje na všetkých staniciach.  
+**Vysvetlenie:** Nad tabuľkou je uvedené, že osobné vlaky zastavujú na všetkých staniciach, rýchliky len v Lipove, Hôrke a Bystrici. Menej zastávok znamená kratšiu cestu.  
+
+### Úloha 4 · `sjl-vlak-4`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Cestovný poriadok: Lipovo – Bystrica
+
+Kde môže cestujúci prestúpiť na autobus do Zlatej doliny?
+
+A) v Hôrke · B) v Lipove · C) v Bystrici · D) v Zlatej doline
+
+**Správna odpoveď:** A) v Hôrke  
+**Vysvetlenie:** V poznámke pod tabuľkou je uvedené: „V Hôrke majú všetky vlaky prestup na autobus do Zlatej doliny.“  
+
+### Úloha 5 · `sjl-vlak-5`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Cestovný poriadok: Lipovo – Bystrica
+
+Čo platí, ak si cestujúci kúpi lístok až vo vlaku?
+
+A) Zaplatí o 1 € viac. · B) Musí vystúpiť na najbližšej stanici. · C) Nemôže ísť rýchlikom. · D) Zaplatí rovnako ako v pokladnici.
+
+**Správna odpoveď:** A) Zaplatí o 1 € viac.  
+**Vysvetlenie:** V poznámke je uvedené: „Vo vlaku stojí lístok o 1 € viac.“  
+
+### Úloha 6 · `sjl-vlak-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: stredná · stav: draft · ukážka: Cestovný poriadok: Lipovo – Bystrica
+
+Koľko minút trvá cesta rýchlikom R 611 z Lipova do Bystrice? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 37  
+**Vysvetlenie:** R 611 odchádza z Lipova o 6.15 a do Bystrice prichádza o 6.52. Cesta trvá 37 minút.  
+
+### Úloha 7 · `sjl-vlak-7`
+
+otvorená · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Cestovný poriadok: Lipovo – Bystrica
+
+Ktorý vlak premáva len cez víkend? Napíš jeho označenie z tabuľky.
+
+**Správna odpoveď:** Os 4407  
+**Uznať aj:** 4407, Os4407  
+**Vysvetlenie:** Pri vlaku Os 4407 je v stĺpci Premáva uvedené „v sobotu a v nedeľu“.  
+
+## Ukážka: Výpožičky v školskej knižnici · `kniznica`
+
+_Zdroj: vlastný text_
+
+> Školská knižnica ZŠ Lipová sleduje, koľko kníh si žiaci požičali v jednotlivých mesiacoch prvého polroka.
+>
+
+**Graf: Počet požičaných kníh**
+
+| | počet |
+| --- | --- |
+| september | 64 |
+| október | 92 |
+| november | 118 |
+| december | 47 |
+| január | 85 |
+
+_* V decembri bola knižnica od 18. decembra zatvorená pre vianočné prázdniny._  
+_* V novembri sa v škole konal Týždeň čítania s besedou so spisovateľkou._  
+
+### Úloha 1 · `sjl-kniznica-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Výpožičky v školskej knižnici
+
+V ktorom mesiaci si žiaci požičali najviac kníh?
+
+A) v novembri · B) v októbri · C) v januári · D) v septembri
+
+**Správna odpoveď:** A) v novembri  
+**Vysvetlenie:** Najvyšší stĺpec v grafe patrí novembru – 118 kníh.  
+
+### Úloha 2 · `sjl-kniznica-2`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Výpožičky v školskej knižnici
+
+Prečo si žiaci v decembri požičali najmenej kníh?
+
+A) Knižnica bola časť mesiaca zatvorená. · B) Žiaci už nemali čo čítať. · C) V decembri sa konal Týždeň čítania. · D) Knižnica mala v decembri menej kníh.
+
+**Správna odpoveď:** A) Knižnica bola časť mesiaca zatvorená.  
+**Vysvetlenie:** V poznámke je uvedené, že knižnica bola od 18. decembra zatvorená pre vianočné prázdniny – žiaci si teda mohli požičiavať len časť mesiaca.  
+
+### Úloha 3 · `sjl-kniznica-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Výpožičky v školskej knižnici
+
+Čo mohlo prispieť k tomu, že v novembri si žiaci požičali najviac kníh?
+
+A) V škole sa konal Týždeň čítania s besedou so spisovateľkou. · B) Knižnica bola otvorená aj cez víkendy. · C) V novembri boli prázdniny. · D) Knižnica dostala nové počítače.
+
+**Správna odpoveď:** A) V škole sa konal Týždeň čítania s besedou so spisovateľkou.  
+**Vysvetlenie:** V poznámke sa píše, že v novembri sa konal Týždeň čítania s besedou so spisovateľkou. Ostatné možnosti v texte nie sú.  
+
+### Úloha 4 · `sjl-kniznica-4`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: stredná · stav: draft · ukážka: Výpožičky v školskej knižnici
+
+O koľko kníh si žiaci v januári požičali viac ako v decembri?
+
+A) o 38 · B) o 47 · C) o 85 · D) o 33
+
+**Správna odpoveď:** A) o 38  
+**Vysvetlenie:** V januári 85 kníh, v decembri 47 kníh: 85 − 47 = 38.  
+
+### Úloha 5 · `sjl-kniznica-5`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: stredná · stav: draft · ukážka: Výpožičky v školskej knižnici
+
+Ktoré tvrdenie vyplýva z grafu?
+
+A) V októbri si žiaci požičali viac kníh ako v septembri. · B) Žiaci čítajú radšej v zime ako v lete. · C) V januári si každý žiak požičal aspoň jednu knihu. · D) Najobľúbenejšie sú dobrodružné knihy.
+
+**Správna odpoveď:** A) V októbri si žiaci požičali viac kníh ako v septembri.  
+**Vysvetlenie:** V októbri 92 kníh, v septembri 64 kníh. O lete, o počte žiakov ani o druhoch kníh graf nič nehovorí.  
+**Typická chyba:** Z grafu vyplýva len to, čo sa dá vyčítať z hodnôt stĺpcov. Ostatné tvrdenia môžu znieť rozumne, ale graf ich nepotvrdzuje.
+
+### Úloha 6 · `sjl-kniznica-6`
+
+otvorená · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Výpožičky v školskej knižnici
+
+Koľko kníh si žiaci požičali spolu v septembri a v októbri? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 156  
+**Vysvetlenie:** September 64 kníh, október 92 kníh: 64 + 92 = 156.  
+
+### Úloha 7 · `sjl-kniznica-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Výpožičky v školskej knižnici
+
+Pre aké prázdniny bola knižnica v decembri zatvorená? Napíš jedno slovo.
+
+**Správna odpoveď:** vianočné  
+**Uznať aj:** vianočné prázdniny, Vianoce, na Vianoce  
+**Vysvetlenie:** V poznámke je uvedené, že knižnica bola zatvorená „pre vianočné prázdniny“.  
+
+## Ukážka: Jedálny lístok – školská jedáleň · `jedalen`
+
+_Zdroj: vlastný text_
+
+> Týždeň od 9. novembra. Obedy sa vydávajú od 11.30 do 14.00. Obed môžeš odhlásiť najneskôr do 14.00 predchádzajúceho dňa na webovej stránke jedálne.
+>
+
+| Deň | Polievka | Hlavné jedlo |
+| --- | --- | --- |
+| pondelok | hrachová | kurací rezeň, zemiaková kaša |
+| utorok | paradajková | špagety s bolonskou omáčkou |
+| streda | zeleninová | šošovica na kyslo, vajce, chlieb |
+| štvrtok | slepačí vývar | bravčové mäso, ryža |
+| piatok | fazuľová | buchty s lekvárom |
+
+_* Cena obeda pre žiakov 2. stupňa: 2,30 €._  
+_* K obedu sa každý deň podáva čaj alebo voda._  
+_* Zmena jedálneho lístka vyhradená._  
+
+### Úloha 1 · `sjl-jedalen-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Jedálny lístok – školská jedáleň
+
+Aká polievka bude vo štvrtok?
+
+A) slepačí vývar · B) fazuľová · C) hrachová · D) zeleninová
+
+**Správna odpoveď:** A) slepačí vývar  
+**Vysvetlenie:** V riadku štvrtok je v stĺpci Polievka uvedený slepačí vývar.  
+
+### Úloha 2 · `sjl-jedalen-2`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Jedálny lístok – školská jedáleň
+
+Martin nejí mäso. V ktorý z týchto dní si môže dať hlavné jedlo?
+
+A) v stredu · B) v pondelok · C) v utorok · D) vo štvrtok
+
+**Správna odpoveď:** A) v stredu  
+**Vysvetlenie:** V stredu je šošovica na kyslo s vajcom a chlebom – bez mäsa. V pondelok je kurací rezeň, v utorok špagety s bolonskou (mäsovou) omáčkou, vo štvrtok bravčové mäso.  
+**Typická chyba:** Bolonská omáčka sa robí z mletého mäsa – aj keď slovo mäso v názve jedla nie je.
+
+### Úloha 3 · `sjl-jedalen-3`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: stredná · stav: draft · ukážka: Jedálny lístok – školská jedáleň
+
+Dokedy si musí žiak odhlásiť obed na piatok?
+
+A) do štvrtka do 14.00 · B) do piatka do 11.30 · C) do piatka do 14.00 · D) do pondelka do 14.00
+
+**Správna odpoveď:** A) do štvrtka do 14.00  
+**Vysvetlenie:** Obed sa odhlasuje „najneskôr do 14.00 predchádzajúceho dňa“ – pre piatok je to štvrtok do 14.00.  
+
+### Úloha 4 · `sjl-jedalen-4`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Jedálny lístok – školská jedáleň
+
+Čo znamená poznámka „Zmena jedálneho lístka vyhradená“?
+
+A) Jedáleň môže niektoré jedlo vymeniť za iné. · B) Žiaci si môžu jedlo vybrať sami. · C) Jedálny lístok platí aj budúci týždeň. · D) V niektorý deň sa obedy nebudú vydávať.
+
+**Správna odpoveď:** A) Jedáleň môže niektoré jedlo vymeniť za iné.  
+**Vysvetlenie:** Jedáleň si vyhradzuje (ponecháva) právo jedálny lístok zmeniť – napríklad keď nedostane niektorú surovinu.  
+
+### Úloha 5 · `sjl-jedalen-5`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: ľahká · stav: draft · ukážka: Jedálny lístok – školská jedáleň
+
+Ktorým slovným druhom je slovo „hrachová“ v spojení „hrachová polievka“?
+
+A) prídavné meno · B) podstatné meno · C) príslovka · D) zámeno
+
+**Správna odpoveď:** A) prídavné meno  
+**Vysvetlenie:** Slovo hrachová vyjadruje vlastnosť polievky (aká polievka?) – je to prídavné meno.  
+
+### Úloha 6 · `sjl-jedalen-6`
+
+otvorená · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: stredná · stav: draft · ukážka: Jedálny lístok – školská jedáleň
+
+Koľko eur zaplatí žiak 2. stupňa za obedy na celý týždeň (5 dní)? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 11,50  
+**Vysvetlenie:** Jeden obed stojí 2,30 €, päť obedov 5 · 2,30 = 11,50 €.  
+
+### Úloha 7 · `sjl-jedalen-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Jedálny lístok – školská jedáleň
+
+Do koľkej sa vydávajú obedy? Napíš čas.
+
+**Správna odpoveď:** 14.00  
+**Uznať aj:** 14:00, 14, do 14.00, do 14:00, 14 h, 14 hod, do 14  
+**Vysvetlenie:** Obedy sa vydávajú „od 11.30 do 14.00“.  
+
+## Ukážka: Leták: Veľký zber papiera · `zber`
+
+_Zdroj: vlastný text_
+
+> Žiacka rada ZŠ Lipová vyhlasuje
+>
+> VEĽKÝ ZBER PAPIERA
+>
+> Kedy: od pondelka 16. novembra do piatka 20. novembra, vždy od 7.15 do 7.50  
+> Kde: kontajner pri zadnom vchode do školy
+>
+> Čo zbierame: noviny, časopisy, kartón, staré zošity  
+> Čo nezbierame: papierové vreckovky, mastný papier od pizze, nápojové kartóny
+>
+> Papier prines zviazaný špagátom alebo v papierovej krabici. Každý balík pri kontajneri odvážime a zapíšeme ho triede.
+>
+> Trieda, ktorá nazbiera najviac kilogramov papiera, vyhrá výlet do zábavného parku. Peniaze za papier pôjdu na nové lavičky na školský dvor.
+>
+
+### Úloha 1 · `sjl-zber-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Leták: Veľký zber papiera
+
+Kam treba papier priniesť?
+
+A) ku kontajneru pri zadnom vchode do školy · B) do triedy k triednej učiteľke · C) do zberného dvora v meste · D) k hlavnému vchodu do školy
+
+**Správna odpoveď:** A) ku kontajneru pri zadnom vchode do školy  
+**Vysvetlenie:** Na letáku je uvedené: „Kde: kontajner pri zadnom vchode do školy“.  
+
+### Úloha 2 · `sjl-zber-2`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Leták: Veľký zber papiera
+
+Ktorú z týchto vecí do zberu priniesť nemôžeš?
+
+A) nápojový kartón od mlieka · B) starý časopis · C) krabicu od topánok · D) popísaný zošit
+
+**Správna odpoveď:** A) nápojový kartón od mlieka  
+**Vysvetlenie:** Nápojové kartóny sú v časti „Čo nezbierame“. Časopisy, kartón (krabica od topánok) a staré zošity sa zbierajú.  
+
+### Úloha 3 · `sjl-zber-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Leták: Veľký zber papiera
+
+Prečo sa každý balík pri kontajneri odváži a zapíše triede?
+
+A) aby sa vedelo, ktorá trieda nazbierala najviac · B) aby nikto nepriniesol príliš ťažký balík · C) aby sa zistilo, či je papier suchý · D) aby si žiaci mohli balík zobrať späť
+
+**Správna odpoveď:** A) aby sa vedelo, ktorá trieda nazbierala najviac  
+**Vysvetlenie:** Výlet vyhrá trieda, ktorá nazbiera najviac kilogramov – preto sa musí vážiť a zapisovať, čo ktorá trieda priniesla.  
+
+### Úloha 4 · `sjl-zber-4`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: stredná · stav: draft · ukážka: Leták: Veľký zber papiera
+
+Na čo pôjdu peniaze za papier?
+
+A) na nové lavičky na školský dvor · B) na výlet do zábavného parku · C) na nové knihy do knižnice · D) na odmenu pre žiacku radu
+
+**Správna odpoveď:** A) na nové lavičky na školský dvor  
+**Vysvetlenie:** „Peniaze za papier pôjdu na nové lavičky na školský dvor.“ Výlet je odmena pre víťaznú triedu.  
+**Typická chyba:** Výlet a peniaze za papier sú dve rôzne veci: výlet vyhrá najlepšia trieda, peniaze dostane škola na lavičky.
+
+### Úloha 5 · `sjl-zber-5`
+
+uzavretá · Sloh – Slohové postupy a útvary · náročnosť: stredná · stav: draft · ukážka: Leták: Veľký zber papiera
+
+Ku ktorému slohovému postupu patrí leták?
+
+A) informačný · B) rozprávací · C) opisný · D) výkladový
+
+**Správna odpoveď:** A) informačný  
+**Vysvetlenie:** Leták stručne a presne informuje, čo sa bude diať, kde, kedy a za akých podmienok – patrí k informačnému slohovému postupu.  
+
+### Úloha 6 · `sjl-zber-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Leták: Veľký zber papiera
+
+V ktorý deň v týždni sa zber papiera končí?
+
+**Správna odpoveď:** piatok  
+**Uznať aj:** v piatok, piatok 20. novembra  
+**Vysvetlenie:** Zber trvá „od pondelka 16. novembra do piatka 20. novembra“.  
+
+### Úloha 7 · `sjl-zber-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Leták: Veľký zber papiera
+
+Čím treba papier zviazať? Napíš jedno slovo.
+
+**Správna odpoveď:** špagátom  
+**Uznať aj:** špagát  
+**Vysvetlenie:** „Papier prines zviazaný špagátom alebo v papierovej krabici.“  
+
+## Ukážka: Naši robotici sú druhí v kraji · `robotici`
+
+_Zdroj: vlastný text_
+
+> V sobotu 7. novembra sa v Bystrici konalo krajské kolo súťaže Robobludisko. Zo 14 tímov sa naše družstvo – Tomáš Hraško, Nina Šefčíková a Adam Lukáč z 9. B – umiestnilo na druhom mieste.
+>
+> Úlohou tímov bolo postaviť a naprogramovať robota, ktorý za tri minúty prejde bludiskom a cestou zozbiera čo najviac farebných kociek. Robot z našej školy zozbieral jedenásť kociek, víťazný tím z Hôrky o jednu viac.
+>
+> „Najťažšie bolo naučiť robota, aby sa nezasekol v rohu bludiska,“ povedal Tomáš. „Dva týždne sme to skúšali každý deň po vyučovaní.“ Tím viedla pani učiteľka informatiky Eva Mrázová.
+>
+> Myslím si, že naši robotici predviedli skvelý výkon a zaslúžia si veľkú pochvalu. Vďaka druhému miestu postupujú do celoslovenského finále, ktoré bude v marci v Žiline. Budeme im držať palce!
+>
+> Lea Kováčová, 8. A
+>
+
+### Úloha 1 · `sjl-robotici-1`
+
+uzavretá · Sloh – Jazykové štýly · náročnosť: ľahká · stav: draft · ukážka: Naši robotici sú druhí v kraji
+
+Do ktorého jazykového štýlu patrí text?
+
+A) publicistický · B) administratívny · C) náučný · D) umelecký
+
+**Správna odpoveď:** A) publicistický  
+**Vysvetlenie:** Článok zo školského časopisu informuje o aktuálnej udalosti, cituje účastníkov a na konci pridáva názor autorky – patrí do publicistického štýlu.  
+
+### Úloha 2 · `sjl-robotici-2`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Naši robotici sú druhí v kraji
+
+Koľko kociek zozbieral robot víťazného tímu?
+
+A) dvanásť · B) jedenásť · C) štrnásť · D) desať
+
+**Správna odpoveď:** A) dvanásť  
+**Vysvetlenie:** Robot našej školy zozbieral jedenásť kociek, víťazný tím „o jednu viac“, teda dvanásť.  
+
+### Úloha 3 · `sjl-robotici-3`
+
+uzavretá · Čítanie s porozumením – Fakt a názor, porovnanie textov · náročnosť: stredná · stav: draft · ukážka: Naši robotici sú druhí v kraji
+
+Ktorá veta z textu vyjadruje názor, nie fakt?
+
+A) Myslím si, že naši robotici predviedli skvelý výkon a zaslúžia si veľkú pochvalu. · B) Zo 14 tímov sa naše družstvo umiestnilo na druhom mieste. · C) Tím viedla pani učiteľka informatiky Eva Mrázová. · D) Úlohou tímov bolo postaviť a naprogramovať robota.
+
+**Správna odpoveď:** A) Myslím si, že naši robotici predviedli skvelý výkon a zaslúžia si veľkú pochvalu.  
+**Vysvetlenie:** Slová „myslím si“ a hodnotenie „skvelý výkon“ vyjadrujú názor autorky. Ostatné vety sa dajú overiť – sú to fakty.  
+
+### Úloha 4 · `sjl-robotici-4`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Naši robotici sú druhí v kraji
+
+Čo bolo pre tím podľa Tomáša najťažšie?
+
+A) naučiť robota, aby sa nezasekol v rohu bludiska · B) postaviť robota za tri minúty · C) nájsť v bludisku farebné kocky · D) cestovať na súťaž do Bystrice
+
+**Správna odpoveď:** A) naučiť robota, aby sa nezasekol v rohu bludiska  
+**Vysvetlenie:** Tomáš povedal: „Najťažšie bolo naučiť robota, aby sa nezasekol v rohu bludiska.“  
+
+### Úloha 5 · `sjl-robotici-5`
+
+uzavretá · Pravopis a zvuková rovina – Interpunkcia, priama reč · náročnosť: ľahká · stav: draft · ukážka: Naši robotici sú druhí v kraji
+
+Prečo sú slová „Najťažšie bolo naučiť robota, aby sa nezasekol v rohu bludiska“ v úvodzovkách?
+
+A) Je to priama reč – presné slová Tomáša. · B) Je to názov súťaže. · C) Je to nadpis článku. · D) Je to citát z knihy.
+
+**Správna odpoveď:** A) Je to priama reč – presné slová Tomáša.  
+**Vysvetlenie:** Úvodzovky ohraničujú priamu reč – doslovné slová postavy. Za nimi nasleduje uvádzacia veta „povedal Tomáš“.  
+
+### Úloha 6 · `sjl-robotici-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Naši robotici sú druhí v kraji
+
+Koľko tímov súťažilo v krajskom kole? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 14  
+**Vysvetlenie:** „Zo 14 tímov sa naše družstvo… umiestnilo na druhom mieste.“  
+
+### Úloha 7 · `sjl-robotici-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Naši robotici sú druhí v kraji
+
+V ktorom meste bude celoslovenské finále?
+
+**Správna odpoveď:** v Žiline  
+**Uznať aj:** Žilina, Žiline  
+**Vysvetlenie:** Finále bude „v marci v Žiline“.  
+
+## Ukážka: Recenzia: Leto, keď zmizol pes · `recenzia`
+
+_Zdroj: vlastný text_
+
+> Kniha Leto, keď zmizol pes od autorky Hany Lesnej rozpráva o dvanásťročnom Matúšovi, ktorý trávi prázdniny u starých rodičov v malej dedine. Na tretí deň mu zmizne pes Bobík a Matúš ho s novými kamarátmi hľadá po celom okolí.
+>
+> Kniha má 168 strán a je rozdelená do dvanástich kapitol. Na konci každej kapitoly je kresba ilustrátora Juraja Kuba.
+>
+> Podľa mňa je najsilnejšou stránkou knihy humor. Pri Matúšových nápadoch, ako chytiť zlodeja psov, som sa nahlas smiala. Trochu ma sklamal koniec, ktorý som uhádla už v polovici knihy.
+>
+> Napriek tomu knihu odporúčam každému, kto má rád dobrodružné príbehy s veselými postavami. Prečítate ju za dva večery.
+>
+> Sofia, 9. A
+>
+
+### Úloha 1 · `sjl-recenzia-1`
+
+uzavretá · Čítanie s porozumením – Fakt a názor, porovnanie textov · náročnosť: ľahká · stav: draft · ukážka: Recenzia: Leto, keď zmizol pes
+
+Ktorá veta z recenzie vyjadruje fakt?
+
+A) Kniha má 168 strán a je rozdelená do dvanástich kapitol. · B) Podľa mňa je najsilnejšou stránkou knihy humor. · C) Trochu ma sklamal koniec. · D) Knihu odporúčam každému, kto má rád dobrodružné príbehy.
+
+**Správna odpoveď:** A) Kniha má 168 strán a je rozdelená do dvanástich kapitol.  
+**Vysvetlenie:** Počet strán a kapitol sa dá overiť – je to fakt. Ostatné vety vyjadrujú pocity a hodnotenie autorky recenzie.  
+
+### Úloha 2 · `sjl-recenzia-2`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Recenzia: Leto, keď zmizol pes
+
+Prečo autorku recenzie sklamal koniec knihy?
+
+A) Bol pre ňu predvídateľný – uhádla ho už v polovici knihy. · B) Bol príliš smutný. · C) Príbeh sa skončil bez rozuzlenia. · D) Na konci chýbala kresba.
+
+**Správna odpoveď:** A) Bol pre ňu predvídateľný – uhádla ho už v polovici knihy.  
+**Vysvetlenie:** Autorka píše, že koniec „uhádla už v polovici knihy“ – nebol pre ňu prekvapením.  
+
+### Úloha 3 · `sjl-recenzia-3`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Recenzia: Leto, keď zmizol pes
+
+Kde trávi Matúš prázdniny?
+
+A) u starých rodičov v malej dedine · B) v letnom tábore · C) u kamaráta v meste · D) pri mori
+
+**Správna odpoveď:** A) u starých rodičov v malej dedine  
+**Vysvetlenie:** Matúš „trávi prázdniny u starých rodičov v malej dedine“.  
+
+### Úloha 4 · `sjl-recenzia-4`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Recenzia: Leto, keď zmizol pes
+
+Komu autorka recenzie knihu odporúča?
+
+A) tým, ktorí majú radi dobrodružné príbehy s veselými postavami · B) len dospelým čitateľom · C) tým, ktorí majú radi smutné príbehy · D) tým, ktorí majú doma psa
+
+**Správna odpoveď:** A) tým, ktorí majú radi dobrodružné príbehy s veselými postavami  
+**Vysvetlenie:** „Knihu odporúčam každému, kto má rád dobrodružné príbehy s veselými postavami.“  
+
+### Úloha 5 · `sjl-recenzia-5`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Recenzia: Leto, keď zmizol pes
+
+Aký je hlavný cieľ recenzie?
+
+A) zhodnotiť knihu a poradiť čitateľom, či si ju majú prečítať · B) vysvetliť, ako vzniká kniha · C) rozprávať zážitok z prázdnin · D) pozvať čitateľov na besedu s autorkou
+
+**Správna odpoveď:** A) zhodnotiť knihu a poradiť čitateľom, či si ju majú prečítať  
+**Vysvetlenie:** Recenzia stručne predstaví knihu, zhodnotí jej silné a slabé stránky a nakoniec ju odporučí (alebo neodporučí).  
+
+### Úloha 6 · `sjl-recenzia-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Recenzia: Leto, keď zmizol pes
+
+Ako sa volá pes, ktorý v knihe zmizne?
+
+**Správna odpoveď:** Bobík  
+**Uznať aj:** pes Bobík  
+**Vysvetlenie:** „Na tretí deň mu zmizne pes Bobík…“  
+
+### Úloha 7 · `sjl-recenzia-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Recenzia: Leto, keď zmizol pes
+
+Do koľkých kapitol je kniha rozdelená? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 12  
+**Vysvetlenie:** Kniha „je rozdelená do dvanástich kapitol“.  
+
+## Ukážka: Ako vyrobiť vtáčiu búdku · `budka`
+
+_Zdroj: vlastný text_
+
+> Búdku pre sýkorky zvládneš vyrobiť za jedno popoludnie. Potrebuješ neohobľovanú dosku hrubú 2 cm, klince, kladivo, pílku, vŕtačku a pásik gumy. Pri pílení a vŕtaní ti musí pomáhať dospelý.
+>
+> 1. Z dosky vyrež šesť dielov: prednú a zadnú stenu, dve bočné steny, dno a strechu.  
+> 2. Do prednej steny vyvŕtaj otvor s priemerom 3 cm. Väčší otvor nerob – dnu by sa dostali väčšie vtáky alebo kuny.  
+> 3. Steny a dno spoj klincami. Na dne vyvŕtaj dva malé otvory, aby mohla odtiecť voda.  
+> 4. Strechu pripevni pásikom gumy ako pántom, aby sa dala na jeseň otvoriť a búdka vyčistiť.  
+> 5. Búdku zaves na strom do výšky 2 až 4 metrov otvorom na východ alebo juhovýchod.
+>
+> Búdku nenatieraj farbou ani lakom – vtákom by mohol vadiť ich zápach. Vyvesiť ju je najlepšie na jeseň alebo v zime, aby si ju vtáky do jari stihli všimnúť.
+>
+
+### Úloha 1 · `sjl-budka-1`
+
+uzavretá · Sloh – Slohové postupy a útvary · náročnosť: stredná · stav: draft · ukážka: Ako vyrobiť vtáčiu búdku
+
+Ku ktorému slohovému postupu patrí návod?
+
+A) opisný · B) rozprávací · C) úvahový · D) informačný
+
+**Správna odpoveď:** A) opisný  
+**Vysvetlenie:** Návod opisuje pracovný postup krok za krokom – patrí k opisnému slohovému postupu.  
+
+### Úloha 2 · `sjl-budka-2`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ako vyrobiť vtáčiu búdku
+
+Prečo nemá byť otvor búdky väčší ako 3 cm?
+
+A) Dnu by sa dostali väčšie vtáky alebo kuny. · B) Do búdky by pršalo. · C) Sýkorky by z nej nevedeli vyletieť. · D) Búdka by sa ťažšie čistila.
+
+**Správna odpoveď:** A) Dnu by sa dostali väčšie vtáky alebo kuny.  
+**Vysvetlenie:** V druhom kroku je uvedené: „Väčší otvor nerob – dnu by sa dostali väčšie vtáky alebo kuny.“  
+
+### Úloha 3 · `sjl-budka-3`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ako vyrobiť vtáčiu búdku
+
+Na čo slúžia dva malé otvory na dne búdky?
+
+A) aby mohla odtiecť voda · B) aby sa búdka dala zavesiť · C) aby do búdky prúdil vzduch · D) aby sa dala otvoriť strecha
+
+**Správna odpoveď:** A) aby mohla odtiecť voda  
+**Vysvetlenie:** „Na dne vyvŕtaj dva malé otvory, aby mohla odtiecť voda.“  
+
+### Úloha 4 · `sjl-budka-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: ľahká · stav: draft · ukážka: Ako vyrobiť vtáčiu búdku
+
+Prečo musí pri pílení a vŕtaní pomáhať dospelý?
+
+A) Práca s pílkou a vŕtačkou môže byť nebezpečná. · B) Dospelý vie lepšie kresliť. · C) Deti nesmú kupovať klince. · D) Búdku musí podpísať dospelý.
+
+**Správna odpoveď:** A) Práca s pílkou a vŕtačkou môže byť nebezpečná.  
+**Vysvetlenie:** Pílka a vŕtačka sú nástroje, pri ktorých sa dá ľahko zraniť – preto pri nich má byť dospelý.  
+
+### Úloha 5 · `sjl-budka-5`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft · ukážka: Ako vyrobiť vtáčiu búdku
+
+V akom slovesnom spôsobe sú slovesá v číslovaných krokoch návodu (vyrež, vyvŕtaj, spoj)?
+
+A) v rozkazovacom · B) v oznamovacom · C) v podmieňovacom · D) v minulom čase
+
+**Správna odpoveď:** A) v rozkazovacom  
+**Vysvetlenie:** Slovesá vyrež, vyvŕtaj, spoj, pripevni, zaves vyjadrujú príkaz alebo pokyn – sú v rozkazovacom spôsobe.  
+**Typická chyba:** Minulý čas nie je slovesný spôsob – slovesné spôsoby sú oznamovací, rozkazovací a podmieňovací.
+
+### Úloha 6 · `sjl-budka-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ako vyrobiť vtáčiu búdku
+
+Z koľkých dielov sa búdka skladá? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 6  
+**Vysvetlenie:** „Z dosky vyrež šesť dielov: prednú a zadnú stenu, dve bočné steny, dno a strechu.“  
+
+### Úloha 7 · `sjl-budka-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ako vyrobiť vtáčiu búdku
+
+Pre ktoré vtáky je búdka určená? Napíš jedno slovo.
+
+**Správna odpoveď:** sýkorky  
+**Uznať aj:** sýkorka, sýkory, pre sýkorky  
+**Vysvetlenie:** Hneď na začiatku je uvedené: „Búdku pre sýkorky…“  
+
+## Ukážka: Jesenný večer · `jesenny-vecer`
+
+_Zdroj: vlastný text_
+
+> Jeseň prišla potichu,  
+> zaklopala na okno,  
+> vietor fúka po strechách  
+> a v izbe je útulno.
+>
+> Lístie ako zlaté mince  
+> padá ticho do trávy,  
+> starý gaštan pri studničke  
+> spieva pieseň únavy.
+>
+> Na lúke je hmla biela,  
+> mäkká ako perina,  
+> slnko skrýva tvár za mrakom,  
+> noc sa skoro začína.
+>
+
+### Úloha 1 · `sjl-jesenny-vecer-1`
+
+uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: ľahká · stav: draft · ukážka: Jesenný večer
+
+Do ktorého literárneho druhu patrí text?
+
+A) lyrika · B) epika · C) dráma · D) publicistika
+
+**Správna odpoveď:** A) lyrika  
+**Vysvetlenie:** Báseň vyjadruje nálady a pocity jesenného večera a nemá dej – patrí do lyriky.  
+
+### Úloha 2 · `sjl-jesenny-vecer-2`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Jesenný večer
+
+Ktorý umelecký prostriedok je vo verši „Lístie ako zlaté mince“?
+
+A) prirovnanie · B) metafora · C) hyperbola · D) anafora
+
+**Správna odpoveď:** A) prirovnanie  
+**Vysvetlenie:** Lístie je porovnané so zlatými mincami pomocou slova ako – je to prirovnanie.  
+**Typická chyba:** Metafora prenáša pomenovanie bez slova ako. Keď je v spojení ako, sťa alebo akoby, ide o prirovnanie.
+
+### Úloha 3 · `sjl-jesenny-vecer-3`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Jesenný večer
+
+Prečo sú verše „Jeseň prišla potichu, / zaklopala na okno“ personifikáciou?
+
+A) Jeseň robí to, čo robí človek – klope na okno. · B) Jeseň je porovnaná s človekom pomocou slova ako. · C) Autor zveličuje, aká je jeseň tichá. · D) Na začiatku veršov sa opakuje to isté slovo.
+
+**Správna odpoveď:** A) Jeseň robí to, čo robí človek – klope na okno.  
+**Vysvetlenie:** Jeseň nemôže naozaj klopať – autor jej prisudzuje ľudskú činnosť. To je personifikácia (zosobnenie).  
+
+### Úloha 4 · `sjl-jesenny-vecer-4`
+
+uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Jesenný večer
+
+Ktoré verše sa v prvej strofe rýmujú?
+
+A) druhý a štvrtý · B) prvý a druhý · C) prvý a tretí · D) tretí a štvrtý
+
+**Správna odpoveď:** A) druhý a štvrtý  
+**Vysvetlenie:** Rýmujú sa slová okno – útulno, teda druhý a štvrtý verš. Je to prerývaný rým (ABCB).  
+
+### Úloha 5 · `sjl-jesenny-vecer-5`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Jesenný večer
+
+Čo vyjadruje verš „a v izbe je útulno“?
+
+A) V izbe je teplo a príjemne, kým vonku fúka vietor. · B) V izbe je zima ako vonku. · C) Izba je prázdna a tichá. · D) V izbe je veľa ľudí a hluku.
+
+**Správna odpoveď:** A) V izbe je teplo a príjemne, kým vonku fúka vietor.  
+**Vysvetlenie:** Útulno znamená teplo, príjemne, pohodlne. Verš stavia útulnú izbu do protikladu k vetru vonku.  
+
+### Úloha 6 · `sjl-jesenny-vecer-6`
+
+otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft · ukážka: Jesenný večer
+
+Koľko veršov má jedna strofa básne? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 4  
+**Vysvetlenie:** Každá strofa má štyri verše – sú to štvorveršia.  
+
+### Úloha 7 · `sjl-jesenny-vecer-7`
+
+otvorená · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Jesenný večer
+
+Vypíš z tretej strofy slovo, s ktorým autor prirovnáva hmlu.
+
+**Správna odpoveď:** perina  
+**Uznať aj:** ako perina, perinou  
+**Vysvetlenie:** „Na lúke je hmla biela, / mäkká ako perina“ – hmla je prirovnaná k perine.  
+
+## Ukážka: Deň pred testom · `pred-testom`
+
+_Zdroj: vlastný text_
+
+> Večer pred testom som nemohla zaspať. Ležala som v posteli a v hlave mi skákali vzorce ako žabky v potoku. Čo ak zabudnem, ako sa počíta obsah kruhu? Čo ak sa mi v polovici testu minie pero?
+>
+> Okolo jedenástej som potichu vyšla do kuchyne. Pri stole sedel otec a lúštil krížovku. „Aj ty nespíš?“ usmial sa. Povedala som mu, že sa bojím. Otec odložil ceruzku a dlho mlčal.
+>
+> „Vieš, čo mi kedysi povedal dedko?“ ozval sa napokon. „Že strach je ako tieň. Keď sa k nemu otočíš, vždy je menší, ako si myslíš.“ Potom mi uvaril kakao a do zošita s poznámkami, ktorý som mala na stole, napísal: Zvládneš to.
+>
+> Ráno som si zošit vložila do tašky, hoci som vedela, že ho v teste nebudem môcť otvoriť. Stačilo mi vedieť, že tam je.
+>
+
+### Úloha 1 · `sjl-pred-testom-1`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Deň pred testom
+
+Kto rozpráva príbeh?
+
+A) dievča, ktoré ide na test – rozpráva v prvej osobe · B) otec dievčaťa · C) rozprávač, ktorý nie je postavou príbehu · D) dedko
+
+**Správna odpoveď:** A) dievča, ktoré ide na test – rozpráva v prvej osobe  
+**Vysvetlenie:** Rozprávač je zároveň hlavnou postavou a rozpráva v prvej osobe („nemohla som zaspať“, „povedala som“) – je to ja-rozprávanie.  
+
+### Úloha 2 · `sjl-pred-testom-2`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Deň pred testom
+
+Ktorý umelecký prostriedok je v spojení „v hlave mi skákali vzorce ako žabky v potoku“?
+
+A) prirovnanie · B) metafora · C) zvukomaľba · D) anafora
+
+**Správna odpoveď:** A) prirovnanie  
+**Vysvetlenie:** Vzorce sú porovnané so žabkami pomocou slova ako – je to prirovnanie.  
+
+### Úloha 3 · `sjl-pred-testom-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Deň pred testom
+
+Čo chcel otec povedať dedkovým výrokom o tieni?
+
+A) Strach je zvyčajne menší, keď sa mu postavíš. · B) Tma je nebezpečná. · C) V noci treba spať, nie sa učiť. · D) Strachu sa treba vždy vyhnúť.
+
+**Správna odpoveď:** A) Strach je zvyčajne menší, keď sa mu postavíš.  
+**Vysvetlenie:** Tieň vyzerá veľký, kým sa naň nepozrieš. Podobne strach – keď sa mu človek postaví, zistí, že nie je taký veľký.  
+
+### Úloha 4 · `sjl-pred-testom-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Deň pred testom
+
+Prečo si dievča ráno vložilo zošit do tašky, hoci ho v teste nemohlo otvoriť?
+
+A) Odkaz od otca jej dodával odvahu. · B) Chcela si v teste potajomky pozrieť vzorce. · C) Zabudla ho vybrať. · D) Musela ho odovzdať učiteľke.
+
+**Správna odpoveď:** A) Odkaz od otca jej dodával odvahu.  
+**Vysvetlenie:** V zošite bol otcov odkaz „Zvládneš to“. „Stačilo mi vedieť, že tam je“ – zošit jej dodával odvahu.  
+
+### Úloha 5 · `sjl-pred-testom-5`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: ľahká · stav: draft · ukážka: Deň pred testom
+
+Ktorým slovným druhom je slovo „potichu“ vo vete „Okolo jedenástej som potichu vyšla do kuchyne“?
+
+A) príslovka · B) prídavné meno · C) predložka · D) sloveso
+
+**Správna odpoveď:** A) príslovka  
+**Vysvetlenie:** Slovo potichu vyjadruje, ako (akým spôsobom) vyšla – je to príslovka spôsobu.  
+
+### Úloha 6 · `sjl-pred-testom-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Deň pred testom
+
+Čo uvaril otec dievčaťu? Napíš jedno slovo.
+
+**Správna odpoveď:** kakao  
+**Vysvetlenie:** „Potom mi uvaril kakao…“  
+
+### Úloha 7 · `sjl-pred-testom-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Deň pred testom
+
+Aké dve slová napísal otec do zošita?
+
+**Správna odpoveď:** Zvládneš to  
+**Uznať aj:** Zvládneš to.  
+**Vysvetlenie:** Otec do zošita napísal: „Zvládneš to.“  
+
+## Ukážka: Veverička a vrana · `veverica`
+
+_Zdroj: vlastný text_
+
+> Na jeseň zbierala veverička orechy od rána do večera. Vrana, ktorá celé dni presedela na konári, sa jej vysmievala: „Prečo sa tak namáhaš? Les je plný jedla, vždy si niečo nájdeš.“
+>
+> Prišla zima a les zapadol hlbokým snehom. Veverička si v teple dutiny pochutnávala na orechoch. Hladná vrana zaklopala zobákom na jej strom a prosila o kúsok potravy.
+>
+> Veverička sa nad ňou zľutovala a podelila sa s ňou. „Nabudúce však mysli aj na zimu,“ povedala jej.
+>
+> Kto si v dobrých časoch neodloží, v zlých sa načaká.
+>
+
+### Úloha 1 · `sjl-veverica-1`
+
+uzavretá · Literatúra – Literárne žánre · náročnosť: ľahká · stav: draft · ukážka: Veverička a vrana
+
+Ktorý literárny žáner je text?
+
+A) bájka · B) povesť · C) rozprávka · D) legenda
+
+**Správna odpoveď:** A) bájka  
+**Vysvetlenie:** Zvieratá konajú a hovoria ako ľudia a text sa končí ponaučením – je to bájka.  
+
+### Úloha 2 · `sjl-veverica-2`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Veverička a vrana
+
+Aké ponaučenie vyplýva z textu?
+
+A) Treba myslieť dopredu a pripraviť sa na horšie časy. · B) Kto sa smeje posledný, ten sa smeje najlepšie. · C) Nikdy nepomáhaj tomu, kto sa ti vysmieval. · D) V zime je lepšie spať ako jesť.
+
+**Správna odpoveď:** A) Treba myslieť dopredu a pripraviť sa na horšie časy.  
+**Vysvetlenie:** Posledná veta „Kto si v dobrých časoch neodloží, v zlých sa načaká“ hovorí, že na horšie časy sa treba pripraviť vopred.  
+
+### Úloha 3 · `sjl-veverica-3`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Veverička a vrana
+
+Prečo je v texte personifikácia?
+
+A) Zvieratá hovoria a správajú sa ako ľudia. · B) Autor zveličuje množstvo snehu. · C) Veverička je porovnaná s vranou pomocou slova ako. · D) Text sa končí otázkou.
+
+**Správna odpoveď:** A) Zvieratá hovoria a správajú sa ako ľudia.  
+**Vysvetlenie:** Veverička a vrana sa rozprávajú, vysmievajú a prosia – prisudzujú sa im ľudské vlastnosti a činnosti.  
+
+### Úloha 4 · `sjl-veverica-4`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Veverička a vrana
+
+Čo robila vrana na jeseň?
+
+A) celé dni presedela na konári · B) zbierala orechy · C) stavala si hniezdo · D) odletela do teplých krajín
+
+**Správna odpoveď:** A) celé dni presedela na konári  
+**Vysvetlenie:** „Vrana, ktorá celé dni presedela na konári, sa jej vysmievala…“  
+
+### Úloha 5 · `sjl-veverica-5`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Veverička a vrana
+
+Ktorá veta je ponaučením bájky?
+
+A) Kto si v dobrých časoch neodloží, v zlých sa načaká. · B) „Prečo sa tak namáhaš?“ · C) Prišla zima a les zapadol hlbokým snehom. · D) Veverička sa nad ňou zľutovala a podelila sa s ňou.
+
+**Správna odpoveď:** A) Kto si v dobrých časoch neodloží, v zlých sa načaká.  
+**Vysvetlenie:** Ponaučenie stojí v bájke zvyčajne na konci a platí všeobecne, nielen pre postavy príbehu.  
+
+### Úloha 6 · `sjl-veverica-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Veverička a vrana
+
+Čo zbierala veverička na jeseň? Napíš jedno slovo.
+
+**Správna odpoveď:** orechy  
+**Uznať aj:** oriešky  
+**Vysvetlenie:** „Na jeseň zbierala veverička orechy od rána do večera.“  
+
+### Úloha 7 · `sjl-veverica-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Veverička a vrana
+
+Ktoré zviera sa veveričke vysmievalo? Napíš jedno slovo.
+
+**Správna odpoveď:** vrana  
+**Uznať aj:** vranka  
+**Vysvetlenie:** „Vrana, ktorá celé dni presedela na konári, sa jej vysmievala.“  
+
 ## Ukážka: Soľ nad zlato (úryvok) · `sol-nad-zlato`
 
 _Zdroj: Pavol Dobšinský (rok úmrtia 1885), Soľ nad zlato (Prostonárodné slovenské povesti). Vydanie: Prostonárodné slovenské povesti. Usporiadal Pavol Dobšinský. Tretie vydanie, zošit 3. Turčiansky Sv. Martin: Kníhtlačiarsky účastinársky spolok, 1910, s. 22 – 24 (Digitálna knižnica SNK, uuid:8070d718-269d-42dd-b43e-cffea461494d). Upravené: boly → boli, slably → slabli, rozkríkly → rozkríkli, sobrala → zobrala, s očú → z očú, čiarky pred „a“ a „ako“, pomlčky._
