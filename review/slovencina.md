@@ -6989,10 +6989,10 @@ A) Pes zahrabal na dvore dve kosty a potom sa vyvaľoval v tráve pod jabloňami
 
 otvorená · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: ťažká · stav: draft
 
-Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Z vrcholu _umbiera v _ízkych Tatrách vidno za pekného počasia aj __soké Tatry.
+Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Z vrcholu _umbiera v _ízkych Tatrách vidno za pekného počasia aj _ysoké Tatry.
 
 **Správna odpoveď:** Ďumbiera, Nízkych, Vysoké  
-**Vysvetlenie:** Správne: Z vrcholu Ďumbiera v Nízkych Tatrách vidno za pekného počasia aj Vysoké Tatry. Ďumbier – názov vrchu je vlastné meno. Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Vysoké Tatry – názov pohoria. Vysoké – príbuzné s vybraným slovom vysoký. Vysoké Tatry – v názve pohoria píšeme veľké písmeno v každom slove.  
+**Vysvetlenie:** Správne: Z vrcholu Ďumbiera v Nízkych Tatrách vidno za pekného počasia aj Vysoké Tatry. Ďumbier – názov vrchu je vlastné meno. Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Vysoké Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Vysoké Tatry – v názve pohoria píšeme veľké písmeno v každom slove.  
 **Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
 
 #### `sjl-pravopis-vety-velke:open:202`
@@ -7009,10 +7009,10 @@ Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Môj 
 
 otvorená · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: ťažká · stav: draft
 
-Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Z vrcholu _umbiera v Nízkych Tatrách vidno za pekného počasia aj __soké _atry.
+Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Z vrcholu _umbiera v Nízkych Tatrách vidno za pekného počasia aj _ysoké _atry.
 
 **Správna odpoveď:** Ďumbiera, Vysoké, Tatry  
-**Vysvetlenie:** Správne: Z vrcholu Ďumbiera v Nízkych Tatrách vidno za pekného počasia aj Vysoké Tatry. Ďumbier – názov vrchu je vlastné meno. Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Vysoké Tatry – názov pohoria. Vysoké – príbuzné s vybraným slovom vysoký. Vysoké Tatry – v názve pohoria píšeme veľké písmeno v každom slove.  
+**Vysvetlenie:** Správne: Z vrcholu Ďumbiera v Nízkych Tatrách vidno za pekného počasia aj Vysoké Tatry. Ďumbier – názov vrchu je vlastné meno. Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Vysoké Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Vysoké Tatry – v názve pohoria píšeme veľké písmeno v každom slove.  
 **Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
 
 #### `sjl-pravopis-vety-velke:mc:404`

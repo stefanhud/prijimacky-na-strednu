@@ -33,9 +33,9 @@ export const PRAVOPIS_VETY: GapSentence[] = [
     why: ['pyšne – príbuzné s vybraným slovom pýcha', 'sivé – sivý nie je vybrané slovo, píšeme i', 'zízalo – zízať nie je vybrané slovo, píšeme í', 'obilím – obilie nie je vybrané slovo, píšeme i'],
   },
   {
-    text: 'Vo {V}[y]sokých Tatrách sme v[i]deli kamzíka a počuli p[í]skanie sv[i]šťa.',
+    text: 'Vo V[y]sokých Tatrách sme v[i]deli kamzíka a počuli p[í]skanie sv[i]šťa.',
     topic: 'vybrane-slova',
-    why: ['Vysoké Tatry – názov pohoria, obe slová s veľkým písmenom', 'Vysokých – príbuzné s vybraným slovom vysoký', 'videli – vidieť nie je vybrané slovo, píšeme i', 'pískanie – pískať nie je vybrané slovo, píšeme í', 'svišťa – svišť nie je vybrané slovo, píšeme i'],
+    why: ['Vysokých – príbuzné s vybraným slovom vysoký', 'videli – vidieť nie je vybrané slovo, píšeme i', 'pískanie – pískať nie je vybrané slovo, píšeme í', 'svišťa – svišť nie je vybrané slovo, píšeme i'],
   },
   {
     text: 'Na hodine f[y]ziky sme merali r[ý]chlosť autíčok na š[i]kmej doske a v[ý]sledk[y] sme zapísali do tabuľky.',
@@ -118,9 +118,9 @@ export const PRAVOPIS_VETY: GapSentence[] = [
     why: ['zahraniční – prídavné meno pri mužskom životnom podstatnom mene má v nominatíve množného čísla -í', 'turisti – vzor hrdina, nominatív množného čísla -i', 'hrady – vzor dub, akuzatív množného čísla -y', 'zrúcaninami – inštrumentál množného čísla -ami, vždy s i'],
   },
   {
-    text: 'Na {V}eľkú noc sme cestovali z {B}anskej {B}[y]strice do {S}tarého Smokovca.',
+    text: 'Na {V}eľkú noc sme cestovali z {B}anskej {B}ystrice do {S}tarého Smokovca.',
     topic: 'velke-pismena',
-    why: ['Veľká noc – názov sviatku, veľké písmeno len v prvom slove', 'Banská Bystrica – v názve mesta píšeme veľké písmeno v každom slove', 'Banská Bystrica – v názve mesta píšeme veľké písmeno v každom slove', 'Bystrice – príbuzné s vybraným slovom bystrý', 'Starý Smokovec – v názve obce píšeme veľké písmeno v každom slove'],
+    why: ['Veľká noc – názov sviatku, veľké písmeno len v prvom slove', 'Banská Bystrica – v názve mesta píšeme veľké písmeno v každom slove', 'Banská Bystrica – v názve mesta píšeme veľké písmeno v každom slove', 'Starý Smokovec – v názve obce píšeme veľké písmeno v každom slove'],
   },
   {
     text: 'Leteli sme nad {A}tlantickým {o}ceánom do {S}pojených {š}tátov amerických.',
@@ -138,9 +138,9 @@ export const PRAVOPIS_VETY: GapSentence[] = [
     why: ['Vianoce – názov sviatku', 'Malý princ – v názve knihy je veľké písmeno len na začiatku', 'princ – ďalšie slová názvu knihy píšeme malým', 'Človeče, nehnevaj sa – názov hry začína veľkým písmenom'],
   },
   {
-    text: 'Z vrcholu {Ď}umbiera v {N}ízkych {T}atrách vidno za pekného počasia aj {V}[y]soké {T}atry.',
+    text: 'Z vrcholu {Ď}umbiera v {N}ízkych {T}atrách vidno za pekného počasia aj {V}ysoké {T}atry.',
     topic: 'velke-pismena',
-    why: ['Ďumbier – názov vrchu je vlastné meno', 'Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove', 'Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove', 'Vysoké Tatry – názov pohoria', 'Vysoké – príbuzné s vybraným slovom vysoký', 'Vysoké Tatry – v názve pohoria píšeme veľké písmeno v každom slove'],
+    why: ['Ďumbier – názov vrchu je vlastné meno', 'Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove', 'Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove', 'Vysoké Tatry – v názve pohoria píšeme veľké písmeno v každom slove', 'Vysoké Tatry – v názve pohoria píšeme veľké písmeno v každom slove'],
   },
   {
     text: 'Môj ujo pracuje v {n}emeckej firme v {B}ratislave a domov sa vracia každý {p}iatok.',

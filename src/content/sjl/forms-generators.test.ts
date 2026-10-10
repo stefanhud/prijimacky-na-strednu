@@ -13,6 +13,8 @@ describe('form lists', () => {
       assert.ok(g.length >= 3, s.text);
       assert.equal(s.why.length, g.length, s.text);
       assert.doesNotMatch(correctText(s), /[[\]{}_]/, s.text);
+      // Two gaps next to each other („__strice“) look like one blank – every gap stands alone.
+      assert.doesNotMatch(s.text, /[\]}][[{]/, s.text);
       if (s.topic === 'velke-pismena') assert.ok(g.some((x) => x.kind === 'case'), s.text);
       else assert.ok(g.filter((x) => x.kind === 'iy').length >= 3, s.text);
     }
