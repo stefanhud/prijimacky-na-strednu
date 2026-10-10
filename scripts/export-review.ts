@@ -17,6 +17,7 @@ import * as LISTS from '../src/content/sjl/word-lists';
 import * as LIT from '../src/content/sjl/literature-lists';
 import * as FORMS from '../src/content/sjl/forms-lists';
 import * as GRAM from '../src/content/sjl/grammar-lists';
+import * as SNIP from '../src/content/sjl/snippet-lists';
 import { MATH_REFERENCE } from '../src/content/reference/math';
 import { SJL_REFERENCE } from '../src/content/reference/sjl';
 import type { RefSection } from '../src/content/reference/types';
@@ -504,6 +505,32 @@ function wordListsMarkdown(): string {
     `Istota: ${GRAM.CASTICE.istota.join(', ')}. Pochybnosť: ${GRAM.CASTICE.pochybnost.join(', ')}. Vety (hodí sa do nich každá z častíc):`,
     '',
     ...GRAM.CASTICE_VETY.map((v) => `- ${v}`),
+    '',
+    '## Literárne žánre – ukážky',
+    '',
+    'Žiak určuje žáner podľa ukážky (nie podľa definície). Ukážka nikdy neobsahuje názov svojho žánru.',
+    '',
+    ...(Object.keys(SNIP.GENRES) as SNIP.GenreKey[]).flatMap((k) => [
+      `**${SNIP.GENRES[k].name}** – _${SNIP.GENRES[k].feature}_`,
+      '',
+      ...SNIP.UKAZKY_ZANROV.filter((u) => u.genre === k).map((u) => `- ${u.text}`),
+      '',
+    ]),
+    '## Bájky a príslovia (ponaučenie)',
+    '',
+    ...SNIP.BAJKY.map((b) => `- ${b.text} – **${b.proverb}**${b.alsoFits ? ` _(hodia sa aj: ${b.alsoFits.join(' · ')} – nikdy nie sú nesprávnou možnosťou)_` : ''}`),
+    '',
+    '## Rozprávač – ich-forma a er-forma',
+    '',
+    '| ukážka | forma | časť, podľa ktorej to poznáš | nesprávne možnosti |',
+    '|---|---|---|---|',
+    ...SNIP.ROZPRAVAC_UKAZKY.map((u) => `| ${u.text} | ${u.form}-forma | ${u.clue} | ${u.others.join(' · ')} |`),
+    '',
+    '## Synonymá, antonymá a význam slov vo vete',
+    '',
+    '| veta | úloha | odpoveď | nahradenie (synonymum) | nesprávne náhrady |',
+    '|---|---|---|---|---|',
+    ...SNIP.SLOVA_VO_VETE.map((w) => `| ${w.sentence} | ${w.kind}: ${w.of} | **${[w.answer, ...(w.accepted ?? [])].join(' / ')}** | ${w.replace ?? ''} | ${(w.wrong ?? []).join(', ')} |`),
     '',
   );
   return out.join('\n');

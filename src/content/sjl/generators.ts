@@ -9,6 +9,7 @@ import type { Rng } from '../math/rng';
 import { retry, variantsFor, type MathTemplate, type Variant } from '../math/template';
 import { FORM_GENERATORS } from './forms-generators';
 import { GRAMMAR_GENERATORS } from './grammar-generators';
+import { SNIPPET_GENERATORS } from './snippet-generators';
 import { LITERATURE_GENERATORS } from './literature-generators';
 import {
   ADJ_KINDS,
@@ -1411,6 +1412,7 @@ export const SJL_GENERATORS: MathTemplate[] = [
   druhyViet,
   ...FORM_GENERATORS,
   ...GRAMMAR_GENERATORS,
+  ...SNIPPET_GENERATORS,
   ...LITERATURE_GENERATORS,
 ];
 

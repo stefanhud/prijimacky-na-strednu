@@ -7833,6 +7833,332 @@ A) naozaj · B) zvládneme · C) problémov · D) Test
 **Vysvetlenie:** naozaj – Častice vyjadrujú postoj hovoriaceho k tomu, čo hovorí: istotu (určite, iste, samozrejme, naozaj) alebo pochybnosť (možno, azda, hádam).  
 **Typická chyba:** Častica nepomenúva nič vo vete, len vyjadruje postoj hovoriaceho. Keď ju vynecháš, veta ostane úplná.
 
+### Literárny žáner podľa ukážky · `sjl-zanre-ukazky`
+
+- **Z čoho:** 40 vlastných krátkych ukážok 20 žánrov – aj báj, legenda, aforizmus, pranostika, porekadlo, detektívka, vedecko-fantastická a vedecko-populárna literatúra, životopis, cestopis, denník
+- **Obmedzenia:** ukážka nikdy neobsahuje názov svojho žánru; nesprávne možnosti sú najprv žánre, ktoré sa zamieňajú (rozprávka – povesť – legenda – báj, príslovie – porekadlo – pranostika)
+- **Nesprávne možnosti:** zámena povesti a legendy, bájky a báje, príslovia a porekadla, aforizmu a príslovia, ódy a elégie, cestopisu a denníka
+
+**Znenia zadaní:**
+
+1. Do ktorého literárneho žánru patrí ukážka? {text} _(len uzavretá)_
+2. Ktorá ukážka je {name}? _(len uzavretá)_
+3. Podľa čoho poznáš, že ukážka je {name}? {text} _(len uzavretá)_
+4. Do ktorého literárneho žánru patrí ukážka? {text} Napíš názov žánru. _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-zanre-ukazky:open:101`
+
+otvorená · Literatúra – Literárne žánre · náročnosť: ťažká · stav: draft
+
+Do ktorého literárneho žánru patrí ukážka? Pondelok 3. marca. Dnes sme písali test z matiky. Asi som ho pokazila, lebo som nestihla poslednú úlohu. Večer mi mama povedala, že sa nič nedeje. Uvidíme zajtra. Napíš názov žánru.
+
+**Správna odpoveď:** denník  
+**Vysvetlenie:** Je to denník. Sú to osobné záznamy pisateľa, zoradené podľa dní a označené dátumom.  
+**Typická chyba:** Pýtaj sa: O kom ukážka rozpráva (bohovia, svätec, zvieratá, skutočné miesto)? Má pointu, ponaučenie, dátum? Je oslavná alebo smutná?
+
+#### `sjl-zanre-ukazky:open:202`
+
+otvorená · Literatúra – Literárne žánre · náročnosť: ťažká · stav: draft
+
+Do ktorého literárneho žánru patrí ukážka? Už nepočuť tvoj smiech v tichej izbe, / tvoja stolička prázdna pri okne stojí, / len fotka na stene mi ešte zostala / a smútok, čo sa v srdci nikdy nezahojí. Napíš názov žánru.
+
+**Správna odpoveď:** elégia  
+**Vysvetlenie:** Je to elégia. Je to smútočná báseň, žalospev.  
+**Typická chyba:** Pýtaj sa: O kom ukážka rozpráva (bohovia, svätec, zvieratá, skutočné miesto)? Má pointu, ponaučenie, dátum? Je oslavná alebo smutná?
+
+#### `sjl-zanre-ukazky:open:303`
+
+otvorená · Literatúra – Literárne žánre · náročnosť: ťažká · stav: draft
+
+Do ktorého literárneho žánru patrí ukážka? Išla Anča po vodu / k hlbokému jazeru, / volal ju hlas spod vody, / nevrátila sa k večeru. / Matka plače pri bráne, / čaká dcéru do rána, / jazero je tiché, / Anča zakliata. Napíš názov žánru.
+
+**Správna odpoveď:** balada  
+**Vysvetlenie:** Je to balada. Je to báseň s pochmúrnym dejom, ktorý sa končí tragicky.  
+**Typická chyba:** Pýtaj sa: O kom ukážka rozpráva (bohovia, svätec, zvieratá, skutočné miesto)? Má pointu, ponaučenie, dátum? Je oslavná alebo smutná?
+
+#### `sjl-zanre-ukazky:mc:404`
+
+uzavretá · Literatúra – Literárne žánre · náročnosť: stredná · stav: draft
+
+Ktorá ukážka je ľudová pieseň?
+
+A) Kopala studienku, pozerala do nej, / či je tak hlboká ako láska moja. · B) Ó, Tatry vysoké, vy štíty strmé, / vy pýcha kraja nášho, slávne a večné! / Vám skladám verše, vám vzdávam chválu, / kým srdce bude biť mi v hrudi vďačné. · C) Kam odišli tie dni, keď sme sa smiali, / keď leto voňalo a bolo bez konca? / Teraz len vietor lístie zo stromov žene / a mne je smutno bez tepla a slnca. · D) Rybár sa v búrke plavil / na more za úlovkom, / žena naňho čakala / s lampášom pod oblokom. / Ráno more utíchlo, / loďka prázdna pri skale, / a žena tam s lampášom / čaká dodnes neustále.
+
+**Správna odpoveď:** A) Kopala studienku, pozerala do nej, / či je tak hlboká ako láska moja.  
+**Vysvetlenie:** Je to ľudová pieseň. Je to krátka báseň na spievanie s opakovaním, ktorej autora nepoznáme.  
+**Typická chyba:** Pýtaj sa: O kom ukážka rozpráva (bohovia, svätec, zvieratá, skutočné miesto)? Má pointu, ponaučenie, dátum? Je oslavná alebo smutná?
+
+#### `sjl-zanre-ukazky:mc:505`
+
+uzavretá · Literatúra – Literárne žánre · náročnosť: stredná · stav: draft
+
+Do ktorého literárneho žánru patrí ukážka? Tancuj, tancuj, vykrúcaj, vykrúcaj, / len mi piecku nezvaľ, nezvaľ, / dobrá piecka na zimu, na zimu, / nemá každý perinu, perinu.
+
+A) ľudová pieseň · B) elégia · C) balada · D) óda
+
+**Správna odpoveď:** A) ľudová pieseň  
+**Vysvetlenie:** Je to ľudová pieseň. Je to krátka báseň na spievanie s opakovaním, ktorej autora nepoznáme.  
+**Typická chyba:** Pýtaj sa: O kom ukážka rozpráva (bohovia, svätec, zvieratá, skutočné miesto)? Má pointu, ponaučenie, dátum? Je oslavná alebo smutná?
+
+#### `sjl-zanre-ukazky:mc:606`
+
+uzavretá · Literatúra – Literárne žánre · náročnosť: ťažká · stav: draft
+
+Podľa čoho poznáš, že ukážka je vedecko-fantastická literatúra? Lena si nasadila neurálnu prilbu a o sekundu stála na palube medzihviezdnej lode. Cestovať rýchlosťou svetla bolo v roku 3000 také bežné ako kedysi jazdiť autobusom.
+
+A) Dej sa odohráva v budúcnosti alebo vo vesmíre a vystupuje v ňom vymyslená technika. · B) Rozpráva o živote skutočnej osobnosti s dátumami a faktami. · C) Autor opisuje svoje zážitky a dojmy z cesty po neznámych miestach. · D) Zrozumiteľne vysvetľuje vedecké poznatky ľuďom, ktorí nie sú odborníci.
+
+**Správna odpoveď:** A) Dej sa odohráva v budúcnosti alebo vo vesmíre a vystupuje v ňom vymyslená technika.  
+**Vysvetlenie:** Je to vedecko-fantastická literatúra. Dej sa odohráva v budúcnosti alebo vo vesmíre a vystupuje v ňom vymyslená technika.  
+**Typická chyba:** Pýtaj sa: O kom ukážka rozpráva (bohovia, svätec, zvieratá, skutočné miesto)? Má pointu, ponaučenie, dátum? Je oslavná alebo smutná?
+
+### Ponaučenie z bájky a príslovie · `sjl-bajky-prislovia`
+
+- **Z čoho:** 7 vlastných krátkych bájok (motívy ľudových a Ezopových bájok), ku každej príslovie zo zoznamu
+- **Obmedzenia:** nesprávne možnosti sú príslovia, ktoré k bájke nepasujú – príslovia s podobným významom (pole alsoFits a skupina príslovia) sa nikdy neponúkajú
+- **Nesprávne možnosti:** príslovie vybrané podľa jedného slova z bájky (jama, med), nie podľa ponaučenia
+
+**Znenia zadaní:**
+
+1. Ktoré príslovie najlepšie vystihuje ponaučenie z bájky? {text} _(len uzavretá)_
+2. Ktoré príslovie by sa hodilo ako ponaučenie na koniec bájky? {text} _(len uzavretá)_
+3. Ponaučenie z bájky vystihuje príslovie. Doplň do neho chýbajúce slovo. {text} Príslovie: „{gap}“ _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-bajky-prislovia:open:101`
+
+otvorená · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
+
+Ponaučenie z bájky vystihuje príslovie. Doplň do neho chýbajúce slovo. Smädná vrana našla džbán, v ktorom bolo len trochu vody na dne. Zobákom na ňu nedočiahla. Začala do džbánu hádzať kamienky, jeden po druhom. Trvalo to dlho, ale voda napokon vystúpila až k okraju a vrana sa napila. Príslovie: „Trpezlivosť ruže ___.“
+
+**Správna odpoveď:** prináša  
+**Vysvetlenie:** Príslovie „Trpezlivosť ruže prináša.“ znamená: Kto vie trpezlivo čakať, dočká sa dobrého výsledku.  
+**Typická chyba:** Najprv si povedz vlastnými slovami, čo sa postava naučila, a potom hľadaj príslovie s rovnakým významom.
+
+#### `sjl-bajky-prislovia:open:202`
+
+otvorená · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
+
+Ponaučenie z bájky vystihuje príslovie. Doplň do neho chýbajúce slovo. Vrabec v tuhej zime prosil holuba, ktorý mal plnú sýpku, o jedno zrnko. Holub sa mu vysmial: „Načo toľko narieka? Zrnko predsa nájde kdekoľvek.“ Sám mal plné hrdlo a nevedel si ani predstaviť, aký je vrabec hladný. Príslovie: „Sýty hladnému ___.“
+
+**Správna odpoveď:** neverí  
+**Vysvetlenie:** Príslovie „Sýty hladnému neverí.“ znamená: Kto nemá starosti, nechápe toho, kto ich má.  
+**Typická chyba:** Najprv si povedz vlastnými slovami, čo sa postava naučila, a potom hľadaj príslovie s rovnakým významom.
+
+#### `sjl-bajky-prislovia:open:303`
+
+otvorená · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
+
+Ponaučenie z bájky vystihuje príslovie. Doplň do neho chýbajúce slovo. Smädná vrana našla džbán, v ktorom bolo len trochu vody na dne. Zobákom na ňu nedočiahla. Začala do džbánu hádzať kamienky, jeden po druhom. Trvalo to dlho, ale voda napokon vystúpila až k okraju a vrana sa napila. Príslovie: „Trpezlivosť ruže ___.“
+
+**Správna odpoveď:** prináša  
+**Vysvetlenie:** Príslovie „Trpezlivosť ruže prináša.“ znamená: Kto vie trpezlivo čakať, dočká sa dobrého výsledku.  
+**Typická chyba:** Najprv si povedz vlastnými slovami, čo sa postava naučila, a potom hľadaj príslovie s rovnakým významom.
+
+#### `sjl-bajky-prislovia:mc:404`
+
+uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
+
+Ktoré príslovie najlepšie vystihuje ponaučenie z bájky? Vrabec v tuhej zime prosil holuba, ktorý mal plnú sýpku, o jedno zrnko. Holub sa mu vysmial: „Načo toľko narieka? Zrnko predsa nájde kdekoľvek.“ Sám mal plné hrdlo a nevedel si ani predstaviť, aký je vrabec hladný.
+
+A) Sýty hladnému neverí. · B) Kto neskoro chodí, sám sebe škodí. · C) Darovanému koňovi na zuby nepozeraj. · D) Lepší vrabec v hrsti ako holub na streche.
+
+**Správna odpoveď:** A) Sýty hladnému neverí.  
+**Vysvetlenie:** Príslovie „Sýty hladnému neverí.“ znamená: Kto nemá starosti, nechápe toho, kto ich má.  
+**Typická chyba:** Najprv si povedz vlastnými slovami, čo sa postava naučila, a potom hľadaj príslovie s rovnakým významom.
+
+#### `sjl-bajky-prislovia:mc:505`
+
+uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
+
+Ktoré príslovie najlepšie vystihuje ponaučenie z bájky? Vrabec v tuhej zime prosil holuba, ktorý mal plnú sýpku, o jedno zrnko. Holub sa mu vysmial: „Načo toľko narieka? Zrnko predsa nájde kdekoľvek.“ Sám mal plné hrdlo a nevedel si ani predstaviť, aký je vrabec hladný.
+
+A) Sýty hladnému neverí. · B) Trpezlivosť ruže prináša. · C) Kto druhému jamu kope, sám do nej padne. · D) Opakovanie je matka múdrosti.
+
+**Správna odpoveď:** A) Sýty hladnému neverí.  
+**Vysvetlenie:** Príslovie „Sýty hladnému neverí.“ znamená: Kto nemá starosti, nechápe toho, kto ich má.  
+**Typická chyba:** Najprv si povedz vlastnými slovami, čo sa postava naučila, a potom hľadaj príslovie s rovnakým významom.
+
+#### `sjl-bajky-prislovia:mc:606`
+
+uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
+
+Ktoré príslovie by sa hodilo ako ponaučenie na koniec bájky? Zajac sa vysmieval korytnačke, aká je pomalá, a vyzval ju na preteky. Hneď na začiatku jej utiekol tak ďaleko, že si ľahol pod strom a zaspal. Korytnačka sa pomaly, ale bez zastavenia blížila k cieľu. Keď sa zajac zobudil, korytnačka už stála v cieli.
+
+A) Kto sa smeje naposledy, ten sa smeje najlepšie. · B) Darovanému koňovi na zuby nepozeraj. · C) Aká práca, taká pláca. · D) Vrana k vrane sadá.
+
+**Správna odpoveď:** A) Kto sa smeje naposledy, ten sa smeje najlepšie.  
+**Vysvetlenie:** Príslovie „Kto sa smeje naposledy, ten sa smeje najlepšie.“ znamená: Rozhoduje až konečný výsledok, nie to, ako sa veci začali.  
+**Typická chyba:** Najprv si povedz vlastnými slovami, čo sa postava naučila, a potom hľadaj príslovie s rovnakým významom.
+
+### Rozprávač: ich-forma a er-forma · `sjl-rozpravac`
+
+- **Z čoho:** 8 vlastných krátkych ukážok, polovica v ich-forme, polovica v er-forme (aj s priamou rečou v 1. osobe)
+- **Obmedzenia:** forma aj časť, podľa ktorej sa dá určiť, sú ručne určené; nesprávne časti sú z tej istej ukážky
+- **Nesprávne možnosti:** forma určená podľa priamej reči („Ja som tu chytal ryby“) namiesto podľa rozprávača
+
+**Znenia zadaní:**
+
+1. Kto rozpráva príbeh v ukážke? {text} _(len uzavretá)_
+2. Na základe ktorej časti ukážky sa dá určiť spôsob rozprávania (ich-forma alebo er-forma)? {text} _(len uzavretá)_
+3. Je ukážka napísaná v ich-forme, alebo v er-forme? {text} Napíš ich-forma alebo er-forma. _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-rozpravac:open:101`
+
+otvorená · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft
+
+Je ukážka napísaná v ich-forme, alebo v er-forme? Nikdy nezabudnem na deň, keď nám dedko daroval šteniatko. Bolo malé, chlpaté a hneď mi zaspalo v náručí. Napíš ich-forma alebo er-forma.
+
+**Správna odpoveď:** ich-forma  
+**Uznať aj:** ich forma, v ich-forme, ja-rozprávanie, ja rozprávanie  
+**Vysvetlenie:** Ukážka je napísaná v ich-forme – prezrádza to „Nikdy nezabudnem“. Spôsob rozprávania určíš podľa rozprávača, nie podľa priamej reči: aj v er-forme môže postava povedať „ja“. Ich-forma: rozprávač je postavou a hovorí o sebe (som dobehol). Er-forma: rozprávač stojí mimo príbehu (Tomáš otvoril).  
+**Typická chyba:** Priamu reč (v úvodzovkách) pri určovaní rozprávača vynechaj – rozhoduje, ako sa rozpráva mimo nej.
+
+#### `sjl-rozpravac:open:202`
+
+otvorená · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft
+
+Je ukážka napísaná v ich-forme, alebo v er-forme? Celú noc som nemohol zaspať. Vonku hučal vietor a staré hodiny v kuchyni hlasno tikali. Napíš ich-forma alebo er-forma.
+
+**Správna odpoveď:** ich-forma  
+**Uznať aj:** ich forma, v ich-forme, ja-rozprávanie, ja rozprávanie  
+**Vysvetlenie:** Ukážka je napísaná v ich-forme – prezrádza to „som nemohol zaspať“. Spôsob rozprávania určíš podľa rozprávača, nie podľa priamej reči: aj v er-forme môže postava povedať „ja“. Ich-forma: rozprávač je postavou a hovorí o sebe (som dobehol). Er-forma: rozprávač stojí mimo príbehu (Tomáš otvoril).  
+**Typická chyba:** Priamu reč (v úvodzovkách) pri určovaní rozprávača vynechaj – rozhoduje, ako sa rozpráva mimo nej.
+
+#### `sjl-rozpravac:open:303`
+
+otvorená · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft
+
+Je ukážka napísaná v ich-forme, alebo v er-forme? Nikdy nezabudnem na deň, keď nám dedko daroval šteniatko. Bolo malé, chlpaté a hneď mi zaspalo v náručí. Napíš ich-forma alebo er-forma.
+
+**Správna odpoveď:** ich-forma  
+**Uznať aj:** ich forma, v ich-forme, ja-rozprávanie, ja rozprávanie  
+**Vysvetlenie:** Ukážka je napísaná v ich-forme – prezrádza to „Nikdy nezabudnem“. Spôsob rozprávania určíš podľa rozprávača, nie podľa priamej reči: aj v er-forme môže postava povedať „ja“. Ich-forma: rozprávač je postavou a hovorí o sebe (som dobehol). Er-forma: rozprávač stojí mimo príbehu (Tomáš otvoril).  
+**Typická chyba:** Priamu reč (v úvodzovkách) pri určovaní rozprávača vynechaj – rozhoduje, ako sa rozpráva mimo nej.
+
+#### `sjl-rozpravac:mc:404`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft
+
+Kto rozpráva príbeh v ukážke? Celú noc som nemohol zaspať. Vonku hučal vietor a staré hodiny v kuchyni hlasno tikali.
+
+A) Rozpráva ho jedna z postáv v 1. osobe (ich-forma, ja-rozprávanie). · B) Rozpráva ho rozprávač, ktorý nie je postavou, v 3. osobe (er-forma, on-rozprávanie). · C) Rozprávač je postavou príbehu, ale o sebe hovorí v 3. osobe. · D) Príbeh nemá rozprávača, tvoria ho len repliky postáv ako v dráme.
+
+**Správna odpoveď:** A) Rozpráva ho jedna z postáv v 1. osobe (ich-forma, ja-rozprávanie).  
+**Vysvetlenie:** Ukážka je napísaná v ich-forme – prezrádza to „som nemohol zaspať“. Spôsob rozprávania určíš podľa rozprávača, nie podľa priamej reči: aj v er-forme môže postava povedať „ja“. Ich-forma: rozprávač je postavou a hovorí o sebe (som dobehol). Er-forma: rozprávač stojí mimo príbehu (Tomáš otvoril).  
+**Typická chyba:** Priamu reč (v úvodzovkách) pri určovaní rozprávača vynechaj – rozhoduje, ako sa rozpráva mimo nej.
+
+#### `sjl-rozpravac:mc:505`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft
+
+Kto rozpráva príbeh v ukážke? Nikdy nezabudnem na deň, keď nám dedko daroval šteniatko. Bolo malé, chlpaté a hneď mi zaspalo v náručí.
+
+A) Rozpráva ho jedna z postáv v 1. osobe (ich-forma, ja-rozprávanie). · B) Rozpráva ho rozprávač, ktorý nie je postavou, v 3. osobe (er-forma, on-rozprávanie). · C) Rozprávač je postavou príbehu, ale o sebe hovorí v 3. osobe. · D) Príbeh nemá rozprávača, tvoria ho len repliky postáv ako v dráme.
+
+**Správna odpoveď:** A) Rozpráva ho jedna z postáv v 1. osobe (ich-forma, ja-rozprávanie).  
+**Vysvetlenie:** Ukážka je napísaná v ich-forme – prezrádza to „Nikdy nezabudnem“. Spôsob rozprávania určíš podľa rozprávača, nie podľa priamej reči: aj v er-forme môže postava povedať „ja“. Ich-forma: rozprávač je postavou a hovorí o sebe (som dobehol). Er-forma: rozprávač stojí mimo príbehu (Tomáš otvoril).  
+**Typická chyba:** Priamu reč (v úvodzovkách) pri určovaní rozprávača vynechaj – rozhoduje, ako sa rozpráva mimo nej.
+
+#### `sjl-rozpravac:mc:606`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ťažká · stav: draft
+
+Na základe ktorej časti ukážky sa dá určiť spôsob rozprávania (ich-forma alebo er-forma)? Do školy som dobehol na poslednú chvíľu. Pani učiteľka sa na mňa prísne pozrela, ale nepovedala nič. Sadol som si do lavice a vydýchol si.
+
+A) Do školy som dobehol · B) nepovedala nič · C) prísne pozrela · D) do lavice
+
+**Správna odpoveď:** A) Do školy som dobehol  
+**Vysvetlenie:** Ukážka je napísaná v ich-forme – prezrádza to „Do školy som dobehol“. Spôsob rozprávania určíš podľa rozprávača, nie podľa priamej reči: aj v er-forme môže postava povedať „ja“. Ich-forma: rozprávač je postavou a hovorí o sebe (som dobehol). Er-forma: rozprávač stojí mimo príbehu (Tomáš otvoril).  
+**Typická chyba:** Priamu reč (v úvodzovkách) pri určovaní rozprávača vynechaj – rozhoduje, ako sa rozpráva mimo nej.
+
+### Synonymá, antonymá a význam slov vo vete · `sjl-slova-vo-vete`
+
+- **Z čoho:** 23 vlastných viet; žiak hľadá synonymum, antonymum alebo slovo s daným významom (často cudzie slovo: kolekcia, experiment, atmosféra)
+- **Obmedzenia:** hľadané slovo je vo vete ručne vyznačené; nesprávne možnosti sú ostatné plnovýznamové slová vety alebo slová, ktoré menia význam vety
+- **Nesprávne možnosti:** zámena synonyma a antonyma; slovo príbuzné tematicky, ale s iným významom
+
+**Znenia zadaní:**
+
+1. Vypíš z vety {what}: {sentence} _(len otvorená)_
+2. Ktoré slovo z vety je {which}? {sentence} _(len uzavretá)_
+3. Ktorým slovom možno nahradiť slovo „{answer}“ vo vete tak, aby sa nezmenil jej význam? {sentence} _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `sjl-slova-vo-vete:open:101`
+
+otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: ťažká · stav: draft
+
+Vypíš z vety antonymum slova „zhovievavá“: Porota súťaže bola prísna, ale spravodlivá.
+
+**Správna odpoveď:** prísna  
+**Uznať aj:** prísny  
+**Vysvetlenie:** Antonymá majú opačný význam: zhovievavá – prísna.  
+**Typická chyba:** Dosaď slovo do vety namiesto pôvodného a over, či veta znamená to isté (synonymum), alebo opak (antonymum).
+
+#### `sjl-slova-vo-vete:open:202`
+
+otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: ťažká · stav: draft
+
+Vypíš z vety slovo s významom „prístroj, v ktorom vidíme veľmi malé predmety zväčšené“: Na hodine biológie sme pozorovali bunky cibule pod mikroskopom.
+
+**Správna odpoveď:** mikroskopom  
+**Uznať aj:** mikroskop  
+**Vysvetlenie:** Slovo vo vete má práve tento význam: mikroskopom – prístroj, v ktorom vidíme veľmi malé predmety zväčšené.  
+**Typická chyba:** Dosaď slovo do vety namiesto pôvodného a over, či veta znamená to isté (synonymum), alebo opak (antonymum).
+
+#### `sjl-slova-vo-vete:open:303`
+
+otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: ťažká · stav: draft
+
+Vypíš z vety slovo s významom „svetelné efekty z výbušnín na nočnej oblohe“: Na nádvorí hradu vystúpili šermiari a večer sa začal veľkolepý ohňostroj.
+
+**Správna odpoveď:** ohňostroj  
+**Vysvetlenie:** Slovo vo vete má práve tento význam: ohňostroj – svetelné efekty z výbušnín na nočnej oblohe.  
+**Typická chyba:** Dosaď slovo do vety namiesto pôvodného a over, či veta znamená to isté (synonymum), alebo opak (antonymum).
+
+#### `sjl-slova-vo-vete:mc:404`
+
+uzavretá · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: stredná · stav: draft
+
+Ktoré slovo z vety je slovom s významom „auto poháňané elektrickým motorom“? Na veľtrhu sa predstavili výrobcovia elektromobilov z celej Európy.
+
+A) elektromobilov · B) celej · C) výrobcovia · D) predstavili
+
+**Správna odpoveď:** A) elektromobilov  
+**Vysvetlenie:** Slovo vo vete má práve tento význam: elektromobilov – auto poháňané elektrickým motorom.  
+**Typická chyba:** Dosaď slovo do vety namiesto pôvodného a over, či veta znamená to isté (synonymum), alebo opak (antonymum).
+
+#### `sjl-slova-vo-vete:mc:505`
+
+uzavretá · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: stredná · stav: draft
+
+Ktoré slovo z vety je slovom s významom „auto poháňané elektrickým motorom“? Na veľtrhu sa predstavili výrobcovia elektromobilov z celej Európy.
+
+A) elektromobilov · B) predstavili · C) celej · D) Európy
+
+**Správna odpoveď:** A) elektromobilov  
+**Vysvetlenie:** Slovo vo vete má práve tento význam: elektromobilov – auto poháňané elektrickým motorom.  
+**Typická chyba:** Dosaď slovo do vety namiesto pôvodného a over, či veta znamená to isté (synonymum), alebo opak (antonymum).
+
+#### `sjl-slova-vo-vete:mc:606`
+
+uzavretá · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: stredná · stav: draft
+
+Ktorým slovom možno nahradiť slovo „Rekonštrukcia“ vo vete tak, aby sa nezmenil jej význam? Rekonštrukcia školy sa začne hneď po skončení školského roka.
+
+A) Obnova · B) Prehliadka · C) Kontrola · D) Výstavba
+
+**Správna odpoveď:** A) Obnova  
+**Vysvetlenie:** Rekonštrukcia – Obnova: majú rovnaký význam, veta sa nezmení. Ostatné slová by zmenili význam vety.  
+**Typická chyba:** Dosaď slovo do vety namiesto pôvodného a over, či veta znamená to isté (synonymum), alebo opak (antonymum).
+
 ### Slohové postupy a útvary · `sjl-slohove-postupy`
 
 - **Z čoho:** 20 vlastných krátkych ukážok, po štyri ku každému slohovému postupu, a slohové útvary každého postupu

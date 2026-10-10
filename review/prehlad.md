@@ -401,6 +401,31 @@ Dramatické žánre. Komédia je veselá hra, ktorá zosmiešňuje ľudské chyb
 
 > Príklad: Komédia: zmätok s pomýlenými listami sa vysvetlí a všetci sa zmieria.
 
+### Legenda a báj
+
+Legenda rozpráva o živote a zázrakoch svätca. Báj (mýtus) rozpráva o bohoch a hrdinoch a vysvetľuje vznik sveta či prírodných javov. Povesť sa viaže na skutočné miesto a nemusí v nej vystupovať svätec ani boh.
+
+> Príklad: Legenda: Svätý Martin rozťal plášť a polovicu daroval žobrákovi.  
+> Báj: Prometeus ukradol bohom oheň a priniesol ho ľuďom.
+
+### Anekdota, aforizmus, príslovie, porekadlo, pranostika
+
+Anekdota je krátky vtipný príbeh s pointou. Aforizmus je krátka vtipná a múdra myšlienka známeho autora. Príslovie je ľudová múdrosť, ktorá poúča. Porekadlo je ustálené ľudové prirovnanie, ktoré len konštatuje. Pranostika predpovedá počasie podľa dátumu alebo mena svätca.
+
+> Príklad: Aforizmus: „Skúsenosť je meno, ktoré dávame svojim chybám.“ (O. Wilde) – Príslovie: Bez práce nie sú koláče. – Porekadlo: Je chudobný ako kostolná myš. – Pranostika: Martin prichádza na bielom koni.
+
+### Detektívka a vedecko-fantastická literatúra
+
+V detektívke niekto pátra po páchateľovi a postupne odhaľuje záhadu. Vedecko-fantastická literatúra (sci-fi) sa odohráva v budúcnosti alebo vo vesmíre a vystupuje v nej vymyslená technika. Vedecko-populárna literatúra naopak zrozumiteľne vysvetľuje skutočné vedecké poznatky.
+
+> Príklad: Detektívka: kľúč trčal vo dverách zvnútra, a predsa obraz zmizol. Sci-fi: roku 2350 pristála na Marse tretia výprava.
+
+### Životopis, cestopis, denník
+
+Životopis rozpráva o živote skutočnej osobnosti s dátumami a faktami. V cestopise autor opisuje zážitky a dojmy z cesty. Denník tvoria osobné záznamy pisateľa označené dátumom.
+
+> Príklad: Životopis: Ľudovít Štúr sa narodil v roku 1815 v Uhrovci. Denník: 15. júla. Prvý deň v tábore…
+
 ## Stavba literárneho diela
 
 ### Téma a hlavná myšlienka
