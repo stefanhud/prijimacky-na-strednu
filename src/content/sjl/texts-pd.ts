@@ -101,6 +101,42 @@ export const PUBLIC_DOMAIN_TEXTS: ReadingText[] = [
     taskIds: ids('smrt-janosikova'),
   },
   {
+    // Botto's ballad (1879); the faktor (raft master) tells young raftsmen the story of two rocks in the Váh.
+    id: 'margita-besna',
+    title: 'Margita a Besná (úryvok)',
+    genre: 'umelecky',
+    source: {
+      kind: 'public-domain',
+      author: 'Ján Botto',
+      yearOfDeath: 1881,
+      work: 'Margita a Besná',
+      edition:
+        'Smrť Jánošíkova, Margita a Besná. Vybrané slovenské spisy I. Zvolen: Kníhtlačiareň Eduarda Bertana, 1908, s. 48 – 50 a 54 (Digitálna knižnica SNK, uuid:054718d9-7a64-4211-b8fe-bad26430aa1c). Upravené: V tom → Vtom, so skaly → zo skaly, z poza stromou → spoza stromov, plťam → pltiam, zkamenelý → skamenelý. Interpunkcia veršov je pôvodná. Vynechané verše sú označené (…), úvodnú vetu v zátvorke sme pripísali my.',
+    },
+    body: [
+      '(Starý pltník rozpráva mladým pltníkom pri vatre, čo sa kedysi stalo pri dvoch skalách vo Váhu, ktorým ľudia hovoria Margita a Besná.)',
+      'Ponad Váhom biely dom.\nPekná vdova býva v ňom;\nale krajšia dievčina\nMargita, pastorkyňa.\nVdovička pekná, mladá,\nvydávať by sa rada.\nVysedúva pri okne\na dievča v poli mokne;\noblieka sa v zamaty\na dievčatko v záplaty;\numýva sa vôdkami\na sirota slzami.',
+      'Idú, idú vohľači;\nna vdovu nik’ nepáči,\nlen sa každý hneď pýta:\nA kdeže je Margita?',
+      '„Hejže, Bože, prebože —\ntakto to byť nemôže!\nMne cestička zaťatá\nkým ona nie vydatá.\nVydať ju? — vec daromná.\nkto potom príde po mňa?\nBohatstvo pôjde za ňou:\nja slúžkou, ona paňou.“\nRozmýšľa, vzdychá, šepce:\n„Pre ňu ma — ach! nik’ nechce\npre ňu sa mi nešťastí:\npreč! — ona musí z cesty!“\nA zlým ohňom zbĺkne zrak:\n„Počkaj, počkaj! — zrobím tak!“',
+      '„Margito! — už po lete —\npôjdeš do Turca k tete.\nTam obžinky, jasoty:\nčas oddýchnuť z roboty.\n(…)',
+      'Ide dievča dolinou\na macocha sihlinou;\ndievča letí jako vták\na macocha jako drak.',
+      'Prišlo ono nad bralo,\nkvietky vodou hádzalo:\n„Hejže, Váhu, veštec náš!\nkam ja pôjdem na sobáš?!“ —\nVtom vzteklica pripáli:\nplesk! dievčinu zo skaly —\n„Na! tu tebe sobáš tvoj!“\nVoda, hora zhučí: hoj! —',
+      'Vdova kradne sa domov:\n„Hoj, hoj!“ — ktos’ za ňou volá,\nktos’ kuká spoza stromov,\nale ticho dokola.\n„Chachacha! kto o tom vie?\nTicho, ticho svedomie!\nUž cestička preťatá,\nuž Margita vydatá.“',
+      '(…)',
+      'Tak sa stalo. — Od tých čias, vraj, o polnočnej chvíli\npočuť, jako na tých skalách čosi clivo kvíli.\nNa vrch Besnej chachot, chichot, svadobníci vreštia;\nale vtedy beda pltiam, to blízko nešťastia.\nA tak to vraj, bude bývať, kým sa v prach nezmelí\nto veliké, hrozné bralo, ten hriech skamenelý.',
+    ],
+    notes: [
+      'pltník – muž, ktorý splavuje drevo po rieke na plti (drevenom vore)',
+      'pastorkyňa – nevlastná dcéra; vôdky – voňavé vody; vohľači – nápadníci, ženíchovia',
+      'nik’ – nikto; nepáči – nepozerá; cestička zaťatá – cesta zatarasená; daromná – márna',
+      'zbĺkne – zablčí; zrobím – urobím; obžinky – slávnosť na konci žatvy; jasoty – radovánky',
+      'sihlina – hustý mladý les; jako – ako; bralo – vysoká skala; veštec – ten, kto predpovedá budúcnosť',
+      'vzteklica – zúrivá žena; pripáli – priskočí; ktos’ – ktosi, niekto; kuká – nazerá; preťatá – voľná, otvorená',
+      'clivo kvíli – smutne narieka; chachot, chichot – smiech',
+    ],
+    taskIds: ids('margita-besna'),
+  },
+  {
     id: 'bacik-z-chocholova',
     title: 'Keď báčik z Chochoľova umre… (úryvok)',
     genre: 'umelecky',

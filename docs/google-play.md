@@ -70,7 +70,7 @@ Je to neoficiálna cvičná aplikácia – nie je spojená s NIVaM a neobsahuje 
 • Cvičenia podľa tém s okamžitou kontrolou a vysvetlením riešenia
 • Cvičné testy v rozsahu skutočného testu: 30 úloh, časomiera a výsledok podľa tém
 • Matematiku v 26 témach – od zlomkov a percent cez rovnice a geometriu po pravdepodobnosť a logiku; úlohy sa generujú stále nové
-• Slovenčinu v 26 témach – pravopis, gramatika, sloh, literatúra a čítanie s porozumením na 49 ukážkach vrátane úryvkov z diel Dobšinského, Podjavorinskej, Bottu, Chalupku, Hviezdoslava, Kukučína, Timravy, Jesenského a Tajovského
+• Slovenčinu v 26 témach – pravopis, gramatika, sloh, literatúra a čítanie s porozumením na 53 ukážkach vrátane úryvkov z diel Dobšinského, Podjavorinskej, Bottu, Chalupku, Hviezdoslava, Kukučína, Timravy, Jesenského a Tajovského
 • Prehľad vzorcov a teórie literatúry a jazyka
 • Moje chyby – zopakuj si úlohy, ktoré ti nevyšli
 • Cestu k testu: hviezdy za témy, pripravenosť na test a odpočítavanie dní

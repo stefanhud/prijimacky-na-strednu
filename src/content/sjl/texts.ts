@@ -1,6 +1,7 @@
 import type { ReadingText } from '../types';
 import { TEXTS_2 } from './texts-2';
 import { TEXTS_3 } from './texts-3';
+import { TEXTS_4 } from './texts-4';
 import { PUBLIC_DOMAIN_TEXTS } from './texts-pd';
 
 /**
@@ -259,4 +260,5 @@ export const READING_TEXTS: ReadingText[] = [
   },
   ...TEXTS_2,
   ...TEXTS_3,
+  ...TEXTS_4,
 ];
