@@ -54,6 +54,8 @@ export interface OpenTask extends TaskBase {
   /** Shown next to the input field, e.g. "€" or "m". Never a word that has to agree with a number. */
   unit?: string;
   caseSensitive?: boolean;
+  /** The answer is several words: any separator counts (commas, dashes, spaces); 'any' – in any order. */
+  wordList?: 'ordered' | 'any';
 }
 
 export type Task = McTask | OpenTask;

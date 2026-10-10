@@ -1091,14 +1091,17 @@ export type AdjPattern = 'pekný' | 'cudzí' | 'páví' | 'otcov' | 'matkin';
 
 export const ADJ_KINDS: Record<AdjKind, { label: string; why: string }> = {
   akostne: { label: 'akostné', why: 'Akostné prídavné mená vyjadrujú vlastnosť (aký?) a dajú sa stupňovať: vysoký – vyšší – najvyšší.' },
-  vztahove: { label: 'vzťahové', why: 'Vzťahové prídavné mená vyjadrujú vzťah k niečomu – z čoho vec je, kedy alebo kde je, k čomu patrí (drevený, letný, vtáčí). Nestupňujú sa.' },
-  privlastnovacie: { label: 'privlastňovacie', why: 'Privlastňovacie prídavné mená vyjadrujú, komu niečo patrí (čí?): otcov, mamin, Petrova.' },
+  vztahove: { label: 'vzťahové', why: 'Vzťahové prídavné mená vyjadrujú vzťah k niečomu – z čoho vec je, kedy alebo kde je, k čomu patrí (drevený, letný, školský). Nestupňujú sa.' },
+  privlastnovacie: {
+    label: 'privlastňovacie',
+    why: 'Privlastňovacie prídavné mená vyjadrujú, komu niečo patrí (čí?). Individuálne patria jednej osobe (otcov, mamin, Petrova), druhové celému druhu zvierat (vtáčí, psí, medvedí – vzor páví).',
+  },
 };
 
 export const ADJ_PATTERNS: Record<AdjPattern, string> = {
   pekný: 'Podľa vzoru pekný sa skloňujú prídavné mená s tvrdým zakončením -ý (vysoký, drevený).',
   cudzí: 'Podľa vzoru cudzí sa skloňujú prídavné mená s mäkkým zakončením -í – aj 2. a 3. stupeň (vyšší, najlepší).',
-  páví: 'Podľa vzoru páví sa skloňujú prídavné mená utvorené od názvov zvierat (vtáčí, psí, medvedí).',
+  páví: 'Podľa vzoru páví sa skloňujú druhové privlastňovacie prídavné mená utvorené od názvov zvierat (vtáčí, psí, medvedí).',
   otcov: 'Podľa vzoru otcov sa skloňujú privlastňovacie prídavné mená od mien mužov na -ov (otcov, Petrov, dedkov).',
   matkin: 'Podľa vzoru matkin sa skloňujú privlastňovacie prídavné mená od mien žien na -in (mamin, sestrin, Zuzkin).',
 };
@@ -1134,9 +1137,10 @@ export const PRIDAVNE_MENA: AdjInSentence[] = [
   { sentence: 'Cez letné prázdniny pôjdeme k moru.', word: 'letné', kind: 'vztahove', pattern: 'pekný' },
   { sentence: 'Z kuchyne voňal jablkový koláč.', word: 'jablkový', kind: 'vztahove', pattern: 'pekný' },
   { sentence: 'Kráľ mal na hlave zlatú korunu.', word: 'zlatú', kind: 'vztahove', pattern: 'pekný' },
-  { sentence: 'Z lesa sa ozýval vtáčí spev.', word: 'vtáčí', kind: 'vztahove', pattern: 'páví' },
-  { sentence: 'Na plote visel psí obojok.', word: 'psí', kind: 'vztahove', pattern: 'páví' },
-  { sentence: 'Medvedí brloh bol skrytý v lese.', word: 'Medvedí', kind: 'vztahove', pattern: 'páví' },
+  // Druhové privlastňovacie (vzor páví) – NIVaM's tests call them so (jašterí, karetí).
+  { sentence: 'Z lesa sa ozýval vtáčí spev.', word: 'vtáčí', kind: 'privlastnovacie', pattern: 'páví' },
+  { sentence: 'Na plote visel psí obojok.', word: 'psí', kind: 'privlastnovacie', pattern: 'páví' },
+  { sentence: 'Medvedí brloh bol skrytý v lese.', word: 'Medvedí', kind: 'privlastnovacie', pattern: 'páví' },
   { sentence: 'Otcov bicykel stojí v garáži.', word: 'Otcov', kind: 'privlastnovacie', pattern: 'otcov' },
   { sentence: 'Petrova sestra chodí do škôlky.', word: 'Petrova', kind: 'privlastnovacie', pattern: 'otcov', fromName: true },
   { sentence: 'Dedkova záhrada je plná kvetov.', word: 'Dedkova', kind: 'privlastnovacie', pattern: 'otcov' },

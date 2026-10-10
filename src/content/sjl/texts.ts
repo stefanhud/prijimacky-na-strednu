@@ -9,6 +9,8 @@ import { PUBLIC_DOMAIN_TEXTS } from './texts-pd';
  * (at least one umelecký and one vecný or nesúvislý text).
  */
 export const READING_TEXTS: ReadingText[] = [
+  // The classics first: public-domain excerpts, then our own texts.
+  ...PUBLIC_DOMAIN_TEXTS,
   {
     id: 'rano-pod-tatrami',
     title: 'Ráno pod Tatrami',
@@ -257,5 +259,4 @@ export const READING_TEXTS: ReadingText[] = [
   },
   ...TEXTS_2,
   ...TEXTS_3,
-  ...PUBLIC_DOMAIN_TEXTS,
 ];

@@ -108,25 +108,33 @@ export default function SubjectScreen() {
 
       {subject === 'sjl' && (
         <>
-          <SectionTitle>Ukážky s úlohami</SectionTitle>
-          {READING_TEXTS.map((text) => (
-            <Card
-              key={text.id}
-              onPress={() => router.push({ pathname: '/drill', params: { subject, text: text.id } })}
-              accessibilityLabel={`Ukážka ${text.title}`}>
-              <Row style={{ gap: space.md }}>
-                <View style={[styles.icon, { backgroundColor: p.soft }]}>
-                  <Icon name="book" color={p.main} size={20} />
-                </View>
-                <View style={{ flex: 1 }}>
-                  <Txt variant="bodyStrong">{text.title}</Txt>
-                  <Txt variant="small" muted>
-                    {withCount(text.taskIds.length, NOUNS.uloha)} · {text.source.kind === 'own' ? 'pôvodný text' : text.source.author}
-                  </Txt>
-                </View>
-                <Icon name="chevron" color={c.textFaint} size={16} />
-              </Row>
-            </Card>
+          {/* The classics (public-domain excerpts) first, then our own texts. */}
+          {[
+            { title: 'Ukážky zo slovenskej klasiky', texts: READING_TEXTS.filter((t) => t.source.kind !== 'own') },
+            { title: 'Ďalšie ukážky s úlohami', texts: READING_TEXTS.filter((t) => t.source.kind === 'own') },
+          ].map((group) => (
+            <View key={group.title} style={{ gap: space.md }}>
+              <SectionTitle>{group.title}</SectionTitle>
+              {group.texts.map((text) => (
+                <Card
+                  key={text.id}
+                  onPress={() => router.push({ pathname: '/drill', params: { subject, text: text.id } })}
+                  accessibilityLabel={`Ukážka ${text.title}`}>
+                  <Row style={{ gap: space.md }}>
+                    <View style={[styles.icon, { backgroundColor: p.soft }]}>
+                      <Icon name="book" color={p.main} size={20} />
+                    </View>
+                    <View style={{ flex: 1 }}>
+                      <Txt variant="bodyStrong">{text.title}</Txt>
+                      <Txt variant="small" muted>
+                        {withCount(text.taskIds.length, NOUNS.uloha)} · {text.source.kind === 'own' ? 'pôvodný text' : text.source.author}
+                      </Txt>
+                    </View>
+                    <Icon name="chevron" color={c.textFaint} size={16} />
+                  </Row>
+                </Card>
+              ))}
+            </View>
           ))}
         </>
       )}

@@ -80,6 +80,15 @@ export function checkAnswer(task: Task, answer: string): CheckResult {
       return { correct: true };
     }
     case 'text': {
+      if (task.wordList) {
+        // Several words: separators don't matter (byliny, zmesi – obilnín), order only when 'ordered'.
+        const words = (s: string) => {
+          const w = normalizeText(s, task.caseSensitive).split(/[\s,;–—\-/]+/).filter(Boolean);
+          return (task.wordList === 'any' ? w.sort() : w).join(' ');
+        };
+        const given = words(answer);
+        return { correct: [task.correct, ...(task.acceptedAnswers ?? [])].some((a) => words(a) === given) };
+      }
       const given = normalizeText(answer, task.caseSensitive);
       const accepted = [task.correct, ...(task.acceptedAnswers ?? [])].map((a) => normalizeText(a, task.caseSensitive));
       return { correct: accepted.includes(given) };

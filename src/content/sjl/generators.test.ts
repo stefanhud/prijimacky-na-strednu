@@ -70,7 +70,7 @@ import {
 const SEEDS = Array.from({ length: 400 }, (_, i) => i * 7919 + 3);
 const TYPES: TaskType[] = ['open', 'mc'];
 const byId = (id: string) => SJL_GENERATORS.find((g) => g.id === id)!;
-const allTasks = (id: string): Task[] => TYPES.flatMap((type) => SEEDS.map((seed) => generateTask(byId(id), type, seed)));
+const allTasks = (id: string): Task[] => (byId(id).types ?? TYPES).flatMap((type) => SEEDS.map((seed) => generateTask(byId(id), type, seed)));
 
 describe('word lists', () => {
   test('every i/y sentence has exactly one marked letter i, í, y or ý', () => {
@@ -467,13 +467,13 @@ describe('word lists: podstatné a prídavné mená, vetné členy', () => {
       assert.ok(lc(n.ask).endsWith(lc(n.word)), n.ask);
     }
   });
-  test('adjectives: degree only for akostné, 2nd and 3rd degree follow cudzí, possessives follow otcov or matkin', () => {
+  test('adjectives: degree only for akostné, 2nd and 3rd degree follow cudzí, possessives follow otcov, matkin or páví (druhové)', () => {
     for (const a of PRIDAVNE_MENA) {
       assert.equal(tokens(a.sentence).filter((w) => w === a.word).length, 1, a.sentence);
       assert.equal(a.kind === 'akostne', !!a.degree, a.sentence);
       if (a.degree && a.degree > 1) assert.equal(a.pattern, 'cudzí', a.sentence);
       if (a.degree === 3) assert.ok(lc(a.word).startsWith('naj'), a.sentence);
-      assert.equal(a.kind === 'privlastnovacie', a.pattern === 'otcov' || a.pattern === 'matkin', a.sentence);
+      assert.equal(a.kind === 'privlastnovacie', ['otcov', 'matkin', 'páví'].includes(a.pattern), a.sentence);
     }
     for (const c of STUPNOVANIE) {
       assert.equal(c.superlative, `naj${c.comparative}`, c.base);

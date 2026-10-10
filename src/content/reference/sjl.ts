@@ -371,7 +371,7 @@ export const SJL_REFERENCE: RefSection[] = [
       {
         id: 'pridavne',
         title: 'Prídavné mená: druhy a stupňovanie',
-        text: 'Akostné vyjadrujú vlastnosť a stupňujú sa (vysoký – vyšší – najvyšší), vzťahové vyjadrujú vzťah k niečomu (drevený, letný), privlastňovacie vlastníka (otcov, mamin). 2. a 3. stupeň sa skloňuje podľa vzoru cudzí.',
+        text: 'Akostné vyjadrujú vlastnosť a stupňujú sa (vysoký – vyšší – najvyšší), vzťahové vyjadrujú vzťah k niečomu (drevený, letný), privlastňovacie vlastníka – jednu osobu (otcov, mamin) alebo celý druh, tzv. druhové (vtáčí, psí, jašterí). 2. a 3. stupeň sa skloňuje podľa vzoru cudzí.',
         example: '**dobrý – lepší – najlepší**, zlý – horší – najhorší, veľký – väčší – najväčší',
       },
       {

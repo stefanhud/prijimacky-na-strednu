@@ -25,6 +25,7 @@ export interface Generated {
   /** Open text answers: other accepted spellings; and whether capital letters matter. */
   acceptedAnswers?: string[];
   caseSensitive?: boolean;
+  wordList?: 'ordered' | 'any';
   /** Data shown with the task. */
   table?: TextTable;
   chart?: TextChart;
@@ -112,5 +113,6 @@ export function generateTask(template: MathTemplate, type: TaskType, seed: numbe
     unit: g.unit,
     acceptedAnswers: g.acceptedAnswers,
     caseSensitive: g.caseSensitive,
+    ...(g.wordList ? { wordList: g.wordList } : null),
   };
 }

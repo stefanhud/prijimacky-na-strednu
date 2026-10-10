@@ -675,9 +675,9 @@ Pri neurčitých číslovkách sa neponúka možnosť „základná“ (veľa, m
 | Cez letné prázdniny pôjdeme k moru. | letné | vzťahové | pekný | – |
 | Z kuchyne voňal jablkový koláč. | jablkový | vzťahové | pekný | – |
 | Kráľ mal na hlave zlatú korunu. | zlatú | vzťahové | pekný | – |
-| Z lesa sa ozýval vtáčí spev. | vtáčí | vzťahové | páví | – |
-| Na plote visel psí obojok. | psí | vzťahové | páví | – |
-| Medvedí brloh bol skrytý v lese. | Medvedí | vzťahové | páví | – |
+| Z lesa sa ozýval vtáčí spev. | vtáčí | privlastňovacie | páví | – |
+| Na plote visel psí obojok. | psí | privlastňovacie | páví | – |
+| Medvedí brloh bol skrytý v lese. | Medvedí | privlastňovacie | páví | – |
 | Otcov bicykel stojí v garáži. | Otcov | privlastňovacie | otcov | – |
 | Petrova sestra chodí do škôlky. | Petrova | privlastňovacie | otcov | – |
 | Dedkova záhrada je plná kvetov. | Dedkova | privlastňovacie | otcov | – |
@@ -965,3 +965,152 @@ Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo 
 30. Zimné prázdniny sú príliš krátke. – **názor**
 31. Matematika je ťažšia ako slovenčina. – **názor**
 32. Najzaujímavejšie zviera je delfín. – **názor**
+
+## Pravopis vo vete – viac vynechaných písmen
+
+Tučné sú písmená, ktoré žiak dopĺňa (i/y alebo veľké či malé písmeno); za vetou je vysvetlenie každého z nich v poradí.
+
+1. Ráno b**y**lo s**y**chravo, a tak sme si na v**ý**let do Ž**i**liny obliekli nepremokavé bundy. – _bylo – tvar slovesa byť (vybrané slovo); sychravo – príbuzné s vybraným slovom sychravý; výlet – predpona vý-; Žiliny – po mäkkej spoluhláske ž píšeme vždy i_
+2. Starý ml**y**nár s**y**pal múku do vriec, kým jeho s**y**n opravoval koleso ml**y**na. – _mlynár – príbuzné s vybraným slovom mlyn; sypal – vybrané slovo sypať; syn – vybrané slovo; mlyna – vybrané slovo mlyn_
+3. Kohút sa p**y**šne prechádzal po dvore a s**i**vé mačiatko naňho z**í**zalo spoza vrecia s ob**i**lím. – _pyšne – príbuzné s vybraným slovom pýcha; sivé – sivý nie je vybrané slovo, píšeme i; zízalo – zízať nie je vybrané slovo, píšeme í; obilím – obilie nie je vybrané slovo, píšeme i_
+4. Vo **V****y**sokých Tatrách sme v**i**deli kamzíka a počuli p**í**skanie sv**i**šťa. – _Vysoké Tatry – názov pohoria, obe slová s veľkým písmenom; Vysokých – príbuzné s vybraným slovom vysoký; videli – vidieť nie je vybrané slovo, píšeme i; pískanie – pískať nie je vybrané slovo, píšeme í; svišťa – svišť nie je vybrané slovo, píšeme i_
+5. Na hodine f**y**ziky sme merali r**ý**chlosť autíčok na š**i**kmej doske a v**ý**sledk**y** sme zapísali do tabuľky. – _fyziky – fyzika je slovo cudzieho pôvodu, píše sa s y; rýchlosť – príbuzné s vybraným slovom rýchly; šikmej – po mäkkej spoluhláske š píšeme vždy i; výsledky – predpona vý-; výsledky – vzor dub, akuzatív množného čísla má koncovku -y_
+6. Lekár mi na kašeľ predp**í**sal s**i**rup a odporučil mi v**y**ležať sa aspoň tr**i** dni. – _predpísal – písať nie je vybrané slovo, píšeme í; sirup – slovo cudzieho pôvodu, píše sa s i; vyležať – predpona vy-; tri – číslovka tri sa píše s i_
+7. Pod lav**i**cou šuchotala m**y**š a z kŕm**i**dla nás pozorovala zvedavá s**ý**korka. – _lavicou – lavica nie je vybrané slovo, píšeme i; myš – vybrané slovo; kŕmidla – kŕmidlo nie je vybrané slovo, píšeme i; sýkorka – vybrané slovo_
+8. Brat si pri futbale v**y**tkol členok, a tak sa doma nudil a len zab**í**jal čas pri poč**í**tači. – _vytkol – predpona vy-; zabíjal – od slova biť (udierať), nie byť; píšeme í; počítači – po mäkkej spoluhláske č píšeme vždy í_
+9. Môj strýko b**ý**va na M**y**jave a v jeho záhrade sa m**i**hajú motýle aj vážk**y**. – _býva – príbuzné s vybraným slovom bývať; Myjave – Myjava je vybrané slovo; mihajú – mihať sa nie je vybrané slovo, píšeme i; vážky – vzor žena, nominatív množného čísla má koncovku -y_
+10. Hlas**i**tý v**ý**buch ohňostroja spôsob**i**l, že sa susedov pes celú noc triasol pod posteľou. – _hlasitý – nie je vybrané slovo, píšeme i; výbuch – predpona vý-; spôsobil – spôsobiť nie je vybrané slovo, píšeme i_
+11. Náš t**í**m zv**í**ťazil v ol**y**mpiáde z b**i**ológie a postúpil do celoslovenského kola. – _tím – slovo cudzieho pôvodu, po slovensky sa píše s í; zvíťazil – víťaziť nie je vybrané slovo, píšeme í; olympiáde – slovo cudzieho pôvodu, píše sa s y; biológie – slovo cudzieho pôvodu, píše sa s i_
+12. Na hodine hudobnej v**ý**chovy sme spievali h**y**mnu a učili sa v**y**tlieskať jej r**y**tmus. – _výchovy – predpona vý-; hymnu – hymna je slovo cudzieho pôvodu, píše sa s y; vytlieskať – predpona vy-; rytmus – slovo cudzieho pôvodu, píše sa s y_
+13. Starý otec si pri oprave b**i**c**y**kla p**í**skal obľúbenú pesničku. – _bicykla – slovo cudzieho pôvodu, po b píšeme i; bicykla – po c píšeme y; pískal – pískať nie je vybrané slovo, píšeme í_
+14. Chlapc**i** z našej tried**y** pomáhali starším susedom pri hrabaní lístia, ktoré napadalo pod lip**y** a gaštan**y**. – _chlapci – vzor chlap, nominatív množného čísla má koncovku -i; triedy – vzor žena, genitív jednotného čísla má koncovku -y; lipy – vzor žena, akuzatív množného čísla má koncovku -y; gaštany – vzor dub, akuzatív množného čísla má koncovku -y_
+15. Mlad**í** hokejist**i** sa tešili z víťazstva nad súperom, ktorý mal oveľa skúsenejš**í**ch hráčov a vysok**ý**ch obrancov. – _mladí – prídavné meno pri mužskom životnom podstatnom mene má v nominatíve množného čísla -í; hokejisti – vzor hrdina, nominatív množného čísla má koncovku -i; skúsenejších – 2. stupeň, vzor cudzí, genitív množného čísla -ích; vysokých – vzor pekný, genitív množného čísla -ých_
+16. Deti sa hrali s mal**ý**m**i** mačiatkam**i** a s**ý**ty pes driemal pod star**ý**m stolom. – _malými – vzor pekný, inštrumentál množného čísla -ými; malými – inštrumentál množného čísla sa končí na -mi, vždy s i; mačiatkami – inštrumentál množného čísla -ami, vždy s i; sýty – vybrané slovo; starým – vzor pekný, inštrumentál jednotného čísla -ým_
+17. Dievčatá sa celé popoludnie hral**i** na ihrisku s nov**ý**m**i** loptami a kolobežkam**i**. – _hrali – minulý čas v množnom čísle má vždy koncovku -li, aj pri ženskom a strednom rode; novými – vzor pekný, inštrumentál množného čísla -ými; novými – inštrumentál množného čísla sa končí na -mi; kolobežkami – inštrumentál množného čísla -ami, vždy s i_
+18. Pes zahrabal na dvore dve kost**i** a potom sa v**y**vaľoval v tráve pod jabloňam**i**. – _kosti – vzor kosť, akuzatív množného čísla má koncovku -i; vyvaľoval – predpona vy-; jabloňami – inštrumentál množného čísla -ami, vždy s i_
+19. Žiac**i** deviatej tried**y** pripravili pre mladš**í**ch spolužiakov výstavu o vtáč**í**ch hniezdach. – _žiaci – vzor chlap, nominatív množného čísla -i; triedy – vzor žena, genitív jednotného čísla -y; mladších – 2. stupeň, vzor cudzí, genitív množného čísla -ích; vtáčích – vzor páví, lokál množného čísla -ích_
+20. Zahraničn**í** turist**i** obdivovali staré hrad**y** a fotografovali sa pred zrúcaninam**i**. – _zahraniční – prídavné meno pri mužskom životnom podstatnom mene má v nominatíve množného čísla -í; turisti – vzor hrdina, nominatív množného čísla -i; hrady – vzor dub, akuzatív množného čísla -y; zrúcaninami – inštrumentál množného čísla -ami, vždy s i_
+21. Na **V**eľkú noc sme cestovali z **B**anskej **B****y**strice do **S**tarého Smokovca. – _Veľká noc – názov sviatku, veľké písmeno len v prvom slove; Banská Bystrica – v názve mesta píšeme veľké písmeno v každom slove; Banská Bystrica – v názve mesta píšeme veľké písmeno v každom slove; Bystrice – príbuzné s vybraným slovom bystrý; Starý Smokovec – v názve obce píšeme veľké písmeno v každom slove_
+22. Leteli sme nad **A**tlantickým **o**ceánom do **S**pojených **š**tátov amerických. – _Atlantický oceán – veľké písmeno len v prvom slove; oceán – všeobecné slovo v názve oceánu píšeme malým; Spojené štáty americké – veľké písmeno len v prvom slove; štátov – všeobecné slovo v názve štátu píšeme malým_
+23. Pri **D**unaji stojí na vysokej skale zrúcanina **D**evínskeho **h**radu. – _Dunaj – názov rieky je vlastné meno; Devínsky hrad – veľké písmeno len v prvom slove; hrad – všeobecné slovo v názve hradu píšeme malým_
+24. Na **V**ianoce som dostal knihu **M**alý **p**rinc a spoločenskú hru **Č**loveče, nehnevaj sa. – _Vianoce – názov sviatku; Malý princ – v názve knihy je veľké písmeno len na začiatku; princ – ďalšie slová názvu knihy píšeme malým; Človeče, nehnevaj sa – názov hry začína veľkým písmenom_
+25. Z vrcholu **Ď**umbiera v **N**ízkych **T**atrách vidno za pekného počasia aj **V****y**soké **T**atry. – _Ďumbier – názov vrchu je vlastné meno; Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove; Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove; Vysoké Tatry – názov pohoria; Vysoké – príbuzné s vybraným slovom vysoký; Vysoké Tatry – v názve pohoria píšeme veľké písmeno v každom slove_
+26. Môj ujo pracuje v **n**emeckej firme v **B**ratislave a domov sa vracia každý **p**iatok. – _nemeckej – prídavné meno od názvu štátu píšeme malým písmenom; Bratislava – názov mesta; piatok – názvy dní píšeme malým písmenom_
+
+## Vykanie
+
+_Pri vykaní je sloveso v množnom čísle – aj jeho l-ový tvar: boli ste, mohli by ste, prišli by ste. Prídavné meno sa zhoduje s osobou, ktorej vykáme: je v jednotnom čísle a v jej rode – spokojná, istý, taká láskavá._
+
+| správne | chybné zápisy |
+|---|---|
+| Pani riaditeľka, boli by ste taká láskavá a podpísali mi žiadosť? | Pani riaditeľka, bola by ste taká láskavá a podpísala mi žiadosť? · Pani riaditeľka, boli by ste také láskavé a podpísali mi žiadosť? · Pani riaditeľka, boli by ste taká láskavá a podpísala mi žiadosť? |
+| Pán tréner, mohli by ste nám vysvetliť nové pravidlá? | Pán tréner, mohol by ste nám vysvetliť nové pravidlá? |
+| Pani Nováková, boli ste spokojná so svojím výsledkom? | Pani Nováková, bola ste spokojná so svojím výsledkom? · Pani Nováková, boli ste spokojní so svojím výsledkom? |
+| Pán doktor, ste si istý, že je ruka zlomená? | Pán doktor, ste si istí, že je ruka zlomená? |
+| Pán starosta, prišli by ste aj na náš školský koncert? | Pán starosta, prišiel by ste aj na náš školský koncert? |
+| Pani učiteľka, už ste opravili naše písomky? | Pani učiteľka, už ste opravila naše písomky? |
+| Pán Horváth, cítili ste sa po maratóne unavený? | Pán Horváth, cítil ste sa po maratóne unavený? · Pán Horváth, cítili ste sa po maratóne unavení? |
+| Pani spisovateľka, boli by ste ochotná a venovali nám svoju knihu? | Pani spisovateľka, boli by ste ochotná a venovala nám svoju knihu? · Pani spisovateľka, bola by ste ochotná a venovala nám svoju knihu? |
+| Pán profesor, nechceli by ste sa s nami odfotiť? | Pán profesor, nechcel by ste sa s nami odfotiť? |
+| Pani doktorka, ste už pripravená na ďalšieho pacienta? | Pani doktorka, ste už pripravení na ďalšieho pacienta? |
+| Pán vedúci, mali by ste po obede chvíľu čas? | Pán vedúci, mal by ste po obede chvíľu čas? |
+| Pani Kováčová, boli ste už niekedy v Japonsku? | Pani Kováčová, bola ste už niekedy v Japonsku? |
+
+## Tvary slov vo vete
+
+Žiak dopĺňa tvar slova v zátvorke (otvorená úloha) alebo vyberá z možností (správny tvar a uvedené nesprávne).
+
+| zadanie | veta | správne | nesprávne možnosti | vysvetlenie |
+|---|---|---|---|---|
+| Napíš číslovku slovom v správnom tvare | Na súťaž prišli žiaci z _____ škôl. (8) | **ôsmich** | osem, ôsmych, osemich | Z koľkých škôl? – z ôsmich. Číslovka osem má v genitíve tvar ôsmich. |
+| Napíš číslovku slovom v správnom tvare | Do finále postúpilo _____ družstiev. (21) | **dvadsaťjeden** | dvadsať jeden, dvadsaťjedna, dvacaťjeden | Zložené základné číslovky píšeme spolu ako jedno slovo: dvadsaťjeden. |
+| Napíš číslovku slovom v správnom tvare | Na výlet pôjdem so _____ spolužiakmi. (4) | **štyrmi** | štyrami, štyroma, štyri | S kým? – so štyrmi spolužiakmi. V inštrumentáli má číslovka štyri spisovný tvar štyrmi. |
+| Napíš číslovku slovom v správnom tvare | Do triedy prišli _____ noví žiaci. (2) | **dvaja** | dva, dve, dvoja | Pri mužských životných podstatných menách (žiaci) používame tvar dvaja. |
+| Napíš číslovku slovom v správnom tvare | V sade rástli _____ staré jablone. (2) | **dve** | dva, dvaja, dvoje | Pri podstatných menách ženského rodu (jablone) používame tvar dve. |
+| Napíš číslovku slovom v správnom tvare | Bývame na _____ poschodí. (5.) | **piatom** | piatem, päťom, piatim | Na koľkom poschodí? – na piatom. Radová číslovka piaty má v lokáli tvar piatom. |
+| Napíš číslovku slovom v správnom tvare | Vlak meškal _____ minút. (15) | **pätnásť** | päťnásť, patnásť, pätnást | Píšeme pätnásť – uprostred je t, nie ť (pät-násť), na konci ť. |
+| Napíš číslovku slovom v správnom tvare | Turnaja sa zúčastnilo _____ tímov. (40) | **štyridsať** | štyrydsať, štyridsat, štyrisať | Píšeme štyridsať – ako štyri, s i po r. |
+| Napíš číslovku slovom v správnom tvare | Do kina sme išli s _____ kamarátmi. (3) | **tromi / troma** | tri, trojmi, trema | S kým? – s tromi (aj s troma) kamarátmi. Oba tvary inštrumentálu sú spisovné. |
+| Napíš číslovku slovom v správnom tvare | Z _____ odpovedí bola správna len jedna. (4) | **štyroch** | štyri, štyrich, štyrech | Z koľkých odpovedí? – zo štyroch. Číslovka štyri má v genitíve tvar štyroch. |
+| Napíš číslovku slovom v správnom tvare | Dedko oslávil _____ narodeniny. (70.) | **sedemdesiate** | sedemdesiaty, sedemdesiat, sedemdesiatej | Koľké narodeniny? – sedemdesiate. Radová číslovka sa zhoduje s podstatným menom narodeniny (množné číslo). |
+| Napíš číslovku slovom v správnom tvare | Úlohu som skúšal vyriešiť _____. (3-krát) | **trikrát** | tri krát, tri-krát, trykrát | Násobné číslovky píšeme spolu ako jedno slovo: trikrát. |
+| Napíš číslovku slovom v správnom tvare | Kniha má _____ strán. (150) | **stopäťdesiat** | sto päťdesiat, stopädesiat, stopäťdesiať | Zložené základné číslovky píšeme spolu: stopäťdesiat. Na konci desiatok je t: päťdesiat. |
+| Napíš číslovku slovom v správnom tvare | Pri _____ stoloch sedeli hostia. (2) | **dvoch** | dva, dvoma, dvom | Pri koľkých stoloch? – pri dvoch. V lokáli má číslovka dva tvar dvoch. |
+| Doplň slovné spojenie v správnom tvare | Pani učiteľka sa porozprávala s _____. (naši noví spolužiaci) | **našimi novými spolužiakmi** | našími novými spolužiakmi, našimi novýmy spolužiakmi, našimi novými spolužiakami | S kým? – s našimi novými spolužiakmi (inštrumentál množného čísla). Našimi má krátke i. |
+| Doplň slovné spojenie v správnom tvare | Ďakujeme _____ za pomoc. (naši susedia) | **našim susedom** | naším susedom, našim susedov, našom susedom | Komu? – našim susedom (datív množného čísla, krátke i). Naším s dlhým í je inštrumentál jednotného čísla: s naším susedom. |
+| Doplň slovné spojenie v správnom tvare | Pred _____ sa deti hrali s loptou. (náš dom) | **naším domom** | našim domom, našom domom, nášim domom | Pred čím? – pred naším domom (inštrumentál jednotného čísla, dlhé í). |
+| Doplň slovné spojenie v správnom tvare | Na stretnutí sa zúčastnili aj _____. (slovenský športovec – v množnom čísle) | **slovenskí športovci** | slovenský športovci, slovenské športovci, slovenskí športovcy | Kto? – slovenskí športovci. Prídavné meno pri mužskom životnom podstatnom mene má v nominatíve množného čísla -í, podstatné meno (vzor chlap) -i. |
+| Doplň slovné spojenie v správnom tvare | Babka nám rozprávala o _____. (staré časy) | **starých časoch** | starích časoch, starých časiach, staré časy | O čom? – o starých časoch (lokál množného čísla). |
+| Doplň slovné spojenie v správnom tvare | Bez _____ by sme v horách zablúdili. (dobrá mapa) | **dobrej mapy** | dobrej mapi, dobrá mapy, dobrú mapu | Bez čoho? – bez dobrej mapy (genitív jednotného čísla, vzor žena: -y). |
+| Doplň slovné spojenie v správnom tvare | Pred _____ stál dlhý rad ľudí. (nové kino) | **novým kinom** | novím kinom, nového kina, novom kinom | Pred čím? – pred novým kinom (inštrumentál jednotného čísla). |
+| Doplň slovné spojenie v správnom tvare | Hráči sa tešili zo _____. (zaslúžené víťazstvo) | **zaslúženého víťazstva** | zaslúženeho víťazstva, zaslúžené víťazstvo, zaslúženého víťazstvom | Z čoho? – zo zaslúženého víťazstva (genitív jednotného čísla). |
+| Doplň slovné spojenie v správnom tvare | Starosta poďakoval _____. (všetci dobrovoľníci) | **všetkým dobrovoľníkom** | všetkím dobrovoľníkom, všetkých dobrovoľníkov, všetkým dobrovoľníkov | Komu? – všetkým dobrovoľníkom (datív množného čísla). |
+| Doplň slovné spojenie v správnom tvare | Z _____ sme vybrali tú najkrajšiu. (mnohé fotografie) | **mnohých fotografií** | mnohých fotografii, mnohích fotografií, mnohé fotografie | Z čoho? – z mnohých fotografií (genitív množného čísla, fotografia – fotografií). |
+| Doplň slovné spojenie v správnom tvare | Zdravotné sestry sa starajú o _____. (chorí ľudia) | **chorých ľudí** | chorích ľudí, chorých ľudy, chorí ľudia | O koho? – o chorých ľudí (akuzatív množného čísla). |
+| Doplň druhové privlastňovacie prídavné meno od slova v zátvorke | Z koruny stromu sa ozýval _____ spev. (vták) | **vtáčí** | vtáči, vtáčy, vtáčny | Vtáčí – vzor páví. Má dlhé -í aj po dlhej slabike (výnimka z rytmického krátenia). |
+| Doplň druhové privlastňovacie prídavné meno od slova v zátvorke | V snehu sme našli _____ stopy. (vlk) | **vlčie** | vlčé, vlčí, vlkové | Aké stopy? – vlčie (vzor páví, množné číslo: pávie → vlčie). |
+| Doplň druhové privlastňovacie prídavné meno od slova v zátvorke | Na vysokej skale bolo _____ hniezdo. (orol) | **orlie** | orlé, orlí, orlové | Aké hniezdo? – orlie (vzor páví, stredný rod: pávie → orlie). |
+| Doplň druhové privlastňovacie prídavné meno od slova v zátvorke | Mláďatá spali v _____ nore. (líška) | **líščej** | líščí, líščia, líšcej | V akej nore? – v líščej (vzor páví, lokál ženského rodu: pávej → líščej). |
+| Doplň druhové privlastňovacie prídavné meno od slova v zátvorke | Na dvore sa ozval hlasný _____ štekot. (pes) | **psí** | psý, psy, psovský | Aký štekot? – psí (vzor páví, mužský rod). |
+| Doplň druhové privlastňovacie prídavné meno od slova v zátvorke | Na trhu sme kúpili _____ med. (včela) | **včelí** | včelý, včelný, včeli | Aký med? – včelí (vzor páví, mužský rod). |
+| Doplň druhové privlastňovacie prídavné meno od slova v zátvorke | Na stene poľovníckej chaty viseli _____ parohy. (jeleň) | **jelenie** | jelení, jelenné, jeleňové | Aké parohy? – jelenie (vzor páví, množné číslo: pávie → jelenie). |
+| Doplň druhové privlastňovacie prídavné meno od slova v zátvorke | Z _____ hniezda vypadlo malé mláďa. (vták) | **vtáčieho** | vtáčího, vtáčeho, vtáčného | Z akého hniezda? – z vtáčieho (vzor páví, genitív: pávieho → vtáčieho). |
+| Doplň druhové privlastňovacie prídavné meno od slova v zátvorke | Ráno nás zobudilo _____ kikiríkanie. (kohút) | **kohútie** | kohútí, kohúté, kohútové | Aké kikiríkanie? – kohútie (vzor páví, stredný rod). |
+| Doplň prídavné meno utvorené od názvu v zátvorke | Na raňajky sme mali _____ šunku. (Praha) | **pražskú** | Pražskú, prahskú, prašskú | Prídavné mená od názvov miest píšeme malým písmenom: pražská šunka. Od Praha je pražský. |
+| Doplň prídavné meno utvorené od názvu v zátvorke | V obchode predávali _____ syry. (Holandsko) | **holandské** | Holandské, holandskie, holandský | Prídavné mená od názvov krajín píšeme malým písmenom: holandské syry. |
+| Doplň prídavné meno utvorené od názvu v zátvorke | Zúčastnili sme sa na _____ hudobnom festivale. (Trenčín) | **trenčianskom** | Trenčianskom, trenčínskom, trenčinskom | Od Trenčín je trenčiansky – malým písmenom: na trenčianskom festivale. |
+| Doplň prídavné meno utvorené od názvu v zátvorke | Na dovolenke sme ochutnali pravú _____ pizzu. (Taliansko) | **taliansku** | Taliansku, talianskú, italskú | Prídavné mená od názvov krajín píšeme malým písmenom: talianska pizza. V akuzatíve: taliansku. |
+| Doplň prídavné meno utvorené od názvu v zátvorke | Vo _____ metre bolo veľa ľudí. (Viedeň) | **viedenskom** | Viedenskom, viedeňskom, viedenském | Od Viedeň je viedenský – malým písmenom a bez mäkčeňa: vo viedenskom metre. |
+| Doplň prídavné meno utvorené od názvu v zátvorke | Pri _____ pobreží plávali delfíny. (Chorvátsko) | **chorvátskom** | Chorvátskom, chorvatskom, chorvátskem | Prídavné mená od názvov krajín píšeme malým písmenom: pri chorvátskom pobreží. |
+| Doplň prídavné meno utvorené od názvu v zátvorke | V Maďarsku sme platili _____ forintmi. (Maďarsko) | **maďarskými** | Maďarskými, maďarskýmy, maďarskími | Malým písmenom a v inštrumentáli množného čísla: maďarskými forintmi. |
+| Doplň názov krajiny v správnom tvare aj s predložkou | Tieto pomaranče dovážajú _____. (Španielsko) | **zo Španielska** | z Španielska, zo španielska, so Španielska | Odkiaľ? – zo Španielska. Pred slovom so začiatočným š píšeme zo. Názov štátu píšeme veľkým písmenom. |
+| Doplň názov krajiny v správnom tvare aj s predložkou | Teta sa vrátila _____. (Nemecko) | **z Nemecka** | zo Nemecka, s Nemecka, z nemecka | Odkiaľ? – z Nemecka (predložka z s genitívom). Názov štátu píšeme veľkým písmenom. |
+| Doplň názov krajiny v správnom tvare aj s predložkou | Cez leto pocestujeme _____. (Grécko) | **do Grécka** | do grécka, do Grécku, na Grécko | Kam? – do Grécka. Názov štátu píšeme veľkým písmenom. |
+| Doplň názov krajiny v správnom tvare aj s predložkou | Na súťaž pricestovali žiaci aj _____. (Japonsko) | **z Japonska** | zo Japonska, s Japonska, z japonska | Odkiaľ? – z Japonska (predložka z s genitívom, nie s). |
+| Doplň názov krajiny v správnom tvare aj s predložkou | Leto sme strávili _____. (Taliansko) | **v Taliansku** | vo Taliansku, v taliansku, v Talianske | Kde? – v Taliansku (lokál). Názov štátu píšeme veľkým písmenom. |
+| Doplň názov krajiny v správnom tvare aj s predložkou | Najlepší hokejisti turnaja boli _____. (Slovensko) | **zo Slovenska** | z Slovenska, so Slovenska, zo slovenska | Odkiaľ? – zo Slovenska. Pred slovom so začiatočnou skupinou spoluhlások sl- píšeme zo. |
+| Doplň prídavné meno v zátvorke v správnom stupni a tvare | Dnešný test bol ešte _____ ako ten minulý. (ťažký) | **ťažší** | ťažkejší, najťažší, ťaží | Porovnávame dve veci, preto 2. stupeň: ťažký – ťažší. |
+| Doplň prídavné meno v zátvorke v správnom stupni a tvare | Môj brat je _____ zo všetkých chlapcov v triede. (vysoký) | **najvyšší** | najvysokejší, vyšší, najvišší | Zo všetkých – 3. stupeň: vysoký – vyšší – najvyšší. |
+| Doplň prídavné meno v zátvorke v správnom stupni a tvare | Po oprave je bicykel oveľa _____ ako predtým. (rýchly) | **rýchlejší** | rýchlejši, najrýchlejší, rýchlší | Porovnávame, preto 2. stupeň: rýchly – rýchlejší. |
+| Doplň prídavné meno v zátvorke v správnom stupni a tvare | Táto cesta je _____ ako tá cez les. (krátky) | **kratšia** | krátkejšia, kratší, krátšia | 2. stupeň v ženskom rode (cesta): krátky – kratší, kratšia. |
+| Doplň prídavné meno v zátvorke v správnom stupni a tvare | Naša chata je _____ ako vaša. (malý) | **menšia** | malejšia, menší, malšia | Malý sa stupňuje nepravidelne: malý – menší. V ženskom rode: menšia. |
+| Doplň prídavné meno v zátvorke v správnom stupni a tvare | Toto bol _____ koláč, aký som kedy jedol. (zlý) | **najhorší** | najzlejší, horší, najhorši | Zlý sa stupňuje nepravidelne: zlý – horší – najhorší. |
+| Doplň prídavné meno v zátvorke v správnom stupni a tvare | Sestra je o dva roky _____ ako ja. (starý) | **staršia** | starejšia, starší, starša | 2. stupeň v ženskom rode (sestra): starý – starší, staršia. |
+| Doplň prídavné meno v zátvorke v správnom stupni a tvare | Zimy sú u nás čoraz _____. (teplý) | **teplejšie** | teplejší, teplejšé, najteplejšie | 2. stupeň v množnom čísle (zimy): teplý – teplejší, teplejšie. |
+| Utvor z prídavného mena v zátvorke príslovku a doplň ju | Pani predavačka sa na nás _____ usmiala. (priateľský) | **priateľsky** | priateľský, priateľskí, priateľsko | Príslovky od prídavných mien na -ský sa končia na -sky – s krátkym y: priateľsky. |
+| Utvor z prídavného mena v zátvorke príslovku a doplň ju | Rozprávala _____ takmer bez prízvuku. (anglický) | **anglicky** | anglický, Anglicky, anglicko | Príslovky od prídavných mien na -cký sa končia na -cky, s krátkym y a malým písmenom: anglicky. |
+| Utvor z prídavného mena v zátvorke príslovku a doplň ju | Brankár sa bránil _____ až do konca zápasu. (statočný) | **statočne** | statočný, statočno, statočnie | Od prídavného mena statočný je príslovka statočne (ako sa bránil?). |
+| Utvor z prídavného mena v zátvorke príslovku a doplň ju | Úlohu som vyriešil celkom _____. (ľahký) | **ľahko** | ľahký, ľahky, ľahke | Od prídavného mena ľahký je príslovka ľahko (ako som ju vyriešil?). |
+| Utvor z prídavného mena v zátvorke príslovku a doplň ju | Sused sa k nám vždy správal veľmi _____. (ľudský) | **ľudsky** | ľudský, ľudskí, ľudsko | Príslovky od prídavných mien na -ský sa končia na -sky, s krátkym y: ľudsky. |
+| Utvor z prídavného mena v zátvorke príslovku a doplň ju | Voda v jazere bola _____ teplá. (príjemný) | **príjemne** | príjemný, príjemno, príjemnie | Od prídavného mena príjemný je príslovka príjemne (aká teplá? – príjemne). |
+| Doplň sloveso v zátvorke v podmieňovacom spôsobe | Keby mali čas, _____ k nám aj starí rodičia. (prísť) | **prišli by / by prišli** | prišli bi, prídu, by prišly | Podmieňovací spôsob tvoríme l-ovým tvarom a slovkom by: prišli by. Minulý tvar v množnom čísle má vždy -li. |
+| Doplň sloveso v zátvorke v rozkazovacom spôsobe | Deti, _____ si ruky pred jedlom! (umyť) | **umyte** | umyjte, umite, umyli | Rozkazovací spôsob slovesa umyť: umy, umyme, umyte. Umyť je príbuzné s vybraným slovom myť. |
+| Doplň sloveso v zátvorke v budúcom čase | Zajtra _____ s otcom na ryby. (ísť – 1. osoba jednotného čísla) | **pôjdem** | budem ísť, idem, pojdem | Budúci čas slovesa ísť je pôjdem – tvar „budem ísť“ nie je spisovný. |
+| Doplň sloveso v zátvorke v rozkazovacom spôsobe | Peter, _____ mi, prosím, ten zošit. (podať – 2. osoba jednotného čísla) | **podaj** | podej, podajte, podáš | Rozkazovací spôsob slovesa podať v 2. osobe jednotného čísla: podaj. |
+| Doplň sloveso v zátvorke v minulom čase | Sestry sa včera dlho _____. (smiať sa) | **smiali** | smialy, smejú, smiálí | Minulý čas v množnom čísle má vždy koncovku -li, aj v ženskom rode: sestry sa smiali. |
+| Doplň sloveso v zátvorke v prítomnom čase | Každé ráno _____ do školy autobusom. (chodiť – 1. osoba množného čísla) | **chodíme** | chodime, chodímy, choďíme | Chodiť – my chodíme. Koncovka 1. osoby množného čísla je -me. |
+| Doplň sloveso v zátvorke v prítomnom čase | Deti sa na prázdniny veľmi _____. (tešiť sa – 3. osoba množného čísla) | **tešia** | teší, tešijú, tešiu | Tešiť sa – oni sa tešia (3. osoba množného čísla). |
+| Doplň sloveso v zátvorke v podmieňovacom spôsobe | Keby som mal krídla, _____ až k oblakom. (letieť – 1. osoba jednotného čísla) | **letel by som / by som letel** | letel bi som, letím, letel som | Podmieňovací spôsob: l-ový tvar + by + som – letel by som. |
+| Doplň sloveso v zátvorke v rozkazovacom spôsobe | Deti, _____ si, prosím, na svoje miesta. (sadnúť – 2. osoba množného čísla) | **sadnite** | sadnete, sadnúte, sadni | Rozkazovací spôsob slovesa sadnúť: sadni, sadnime, sadnite. |
+| Doplň sloveso v zátvorke v minulom čase | Žiačky _____ na súťaži krásnu báseň. (recitovať) | **recitovali** | recitovaly, recitujú, recitovalí | Minulý čas v množnom čísle má vždy koncovku -li, aj v ženskom rode: žiačky recitovali. |
+
+## Neurčitky slovies
+
+| tvar | správny neurčitok | nesprávny (lákavý) |
+|---|---|---|
+| oslavuje | oslavovať | osláviť |
+| predstavuje | predstavovať | predstaviť |
+| kupuje | kupovať | kúpiť |
+| prináša | prinášať | priniesť |
+| otvára | otvárať | otvoriť |
+| berie | brať | zobrať |
+| píše | písať | napísať |
+| rozpráva | rozprávať | rozpovedať |
+| vysvetľuje | vysvetľovať | vysvetliť |
+| pomáha | pomáhať | pomôcť |
+| vyhral | vyhrať | vyhrávať |
+| prečítala | prečítať | čítať |
+| zjedli | zjesť | jesť |
+| stretli sa | stretnúť sa | stretávať sa |
+| stáva sa | stávať sa | stať sa |
+| zavrie | zavrieť | zatvárať |

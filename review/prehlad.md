@@ -665,7 +665,7 @@ Pád zistíš pádovou otázkou: N kto? čo?, G (bez) koho? čoho?, D (ku) komu?
 
 ### Prídavné mená: druhy a stupňovanie
 
-Akostné vyjadrujú vlastnosť a stupňujú sa (vysoký – vyšší – najvyšší), vzťahové vyjadrujú vzťah k niečomu (drevený, letný), privlastňovacie vlastníka (otcov, mamin). 2. a 3. stupeň sa skloňuje podľa vzoru cudzí.
+Akostné vyjadrujú vlastnosť a stupňujú sa (vysoký – vyšší – najvyšší), vzťahové vyjadrujú vzťah k niečomu (drevený, letný), privlastňovacie vlastníka – jednu osobu (otcov, mamin) alebo celý druh, tzv. druhové (vtáčí, psí, jašterí). 2. a 3. stupeň sa skloňuje podľa vzoru cudzí.
 
 > Príklad: **dobrý – lepší – najlepší**, zlý – horší – najhorší, veľký – väčší – najväčší
 

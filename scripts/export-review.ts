@@ -15,6 +15,7 @@ import { join } from 'node:path';
 import { MATH_LOGIC, MATH_SAMPLES, MATH_TEMPLATES, READING_TEXTS, SJL_GENERATORS, SJL_TASKS } from '../src/content';
 import * as LISTS from '../src/content/sjl/word-lists';
 import * as LIT from '../src/content/sjl/literature-lists';
+import * as FORMS from '../src/content/sjl/forms-lists';
 import { MATH_REFERENCE } from '../src/content/reference/math';
 import { SJL_REFERENCE } from '../src/content/reference/sjl';
 import type { RefSection } from '../src/content/reference/types';
@@ -418,6 +419,39 @@ function wordListsMarkdown(): string {
     '## Fakt a názor',
     '',
     ...LIT.FAKTY_NAZORY.map((f, i) => `${i + 1}. ${f.text} – **${f.kind === 'fakt' ? 'fakt' : 'názor'}**${f.note ? ` _(${f.note})_` : ''}`),
+    '',
+    '## Pravopis vo vete – viac vynechaných písmen',
+    '',
+    'Tučné sú písmená, ktoré žiak dopĺňa (i/y alebo veľké či malé písmeno); za vetou je vysvetlenie každého z nich v poradí.',
+    '',
+    ...FORMS.PRAVOPIS_VETY.map(
+      (s, i) => `${i + 1}. ${s.text.replace(/\[([iíyý])\]|\{(\p{L})\}/gu, (_, a: string, b: string) => `**${a ?? b}**`)} – _${s.why.join('; ')}_`,
+    ),
+    '',
+    '## Vykanie',
+    '',
+    `_${FORMS.VYKANIE_RULE}_`,
+    '',
+    '| správne | chybné zápisy |',
+    '|---|---|',
+    ...FORMS.VYKANIE.map((v) => `| ${v.correct} | ${v.wrong.join(' · ')} |`),
+    '',
+    '## Tvary slov vo vete',
+    '',
+    'Žiak dopĺňa tvar slova v zátvorke (otvorená úloha) alebo vyberá z možností (správny tvar a uvedené nesprávne).',
+    '',
+    '| zadanie | veta | správne | nesprávne možnosti | vysvetlenie |',
+    '|---|---|---|---|---|',
+    ...FORMS.TVARY.map(
+      (t) =>
+        `| ${t.instruction} | ${t.sentence.replace('___', '_____')} (${t.base}) | **${[t.answer, ...(t.accepted ?? [])].join(' / ')}** | ${t.wrong.join(', ')} | ${t.why} |`,
+    ),
+    '',
+    '## Neurčitky slovies',
+    '',
+    '| tvar | správny neurčitok | nesprávny (lákavý) |',
+    '|---|---|---|',
+    ...FORMS.NEURCITKY.map((n) => `| ${n.form} | ${n.infinitive} | ${n.wrong} |`),
     '',
   );
   return out.join('\n');

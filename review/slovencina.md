@@ -1,8 +1,1007 @@
 # Slovenský jazyk a literatúra – ukážky a úlohy na kontrolu
 
-_Vygenerované 6. 10. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
+_Vygenerované 10. 10. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
 
 Pri každej úlohe použite kontrolný zoznam z obsahového plánu. Pripomienky píšte s kódom úlohy (napr. `m-ukazka-3` alebo `rovnica:mc:404`) – ten istý kód vidíte aj v aplikácii pod každou úlohou.
+
+## Ukážka: Soľ nad zlato (úryvok) · `sol-nad-zlato`
+
+_Zdroj: Pavol Dobšinský (rok úmrtia 1885), Soľ nad zlato (Prostonárodné slovenské povesti). Vydanie: Prostonárodné slovenské povesti. Usporiadal Pavol Dobšinský. Tretie vydanie, zošit 3. Turčiansky Sv. Martin: Kníhtlačiarsky účastinársky spolok, 1910, s. 22 – 24 (Digitálna knižnica SNK, uuid:8070d718-269d-42dd-b43e-cffea461494d). Upravené: boly → boli, slably → slabli, rozkríkly → rozkríkli, sobrala → zobrala, s očú → z očú, čiarky pred „a“ a „ako“, pomlčky._
+
+> Jeden kráľ mal tri dievky, ktoré si varoval ako oči v hlave. Keď mu už údy slabli a hlava sniežkom pripadala, často mu prichádzalo na um, ktorá by z jeho troch dievok po jeho smrti kráľovnou byť mala. Ťažko mu bolo voliť medzi nimi, lebo všetky boli driečne a všetky rovnako rád mal. Konečne mu prišlo na rozum, aby tú ustanovil za kráľovnú, ktorá by ho najradšej mala. Zavolal svoje dievky pred seba a takto im vravel: „Dievky moje, starý som, vidíte, a neznám, či dlho ešte budem s vami. Chcem tedy ustanoviť, ktorá z vás po mojej smrti bude kráľovnou. Skôr by som však rád vedieť, dievky moje, ako ma ktorá ľúbite. – Nuž, dcéra najstaršia, povedz ty najprv, ako ľúbiš svojho otca?“
+>
+> „Eh, otče môj, milší ste mi nad zlato!“ odpovedala najstaršia dcéra a otcovi pekne pobozkala ruku.
+>
+> „No, dobre; a ty, stredná, akože ty ľúbiš svojho otca?“
+>
+> „Jaj, otče môj drahý, ja vás ľúbim ako môj vienok zelený!“ riekla tá stredná a ovíjala sa otcovi okolo hrdla.
+>
+> „No, dobre; – a ty, dcérka najmladšia, akože ty mňa ľúbiš?“
+>
+> „Ja, tatuško, ľúbim si vás ako soľ!“ povedala Maruška a pozrela milo na otca.
+>
+> „Eh, ty naničhodnica, či ty otca len za toľko máš ako soľ?“ rozkríkli sa na ňu staršie sestry.
+>
+> „Veru ľúbim si ho tak ako tú soľ!“ prisvedčila Maruška ešte raz a ešte ľúbeznejšie pozrela na otca.
+>
+> Ale ani u otca nezdolala nič. Otec rozhneval sa náramne, že či dieťa len za toľko má mať vlastného otca ako tú márnu soľ, ktorú každý medzi prsty berie a rozsýpa. „Iď, iď mi z očú!“ okríkol sa na ňu, „keď si ma za viac nevážiš, len ako soľ! Až nastanú také časy, že bude soľ viacej platiť ako zlato, potom sa ohlás – budeš kráľovnou.“
+>
+> Maruška od ľútosti ani slova preriecť nemohla, keď otec jej lásku takto zaznával. Zvyklá bola otcovo slovo navlas poslúchnuť a vedela, že by sa neobstála pred sestrami viac v dome: nuž zobrala svoje hábky a pobrala sa preč. Dala sa cez hory a doly, až prišla ďaleko do tmavého lesa.
+>
+
+_* varovať – chrániť, strážiť; údy – ruky a nohy; driečne – pekné, urastené_  
+_* neznám – neviem; tedy – teda_  
+_* vienok – venček z kvetov, ktorý nosili slobodné dievčatá_  
+_* nezdolala nič – nič nedosiahla; iď – choď; zaznávať – nevážiť si, podceňovať_  
+_* neobstála by sa – nevydržala by; hábky – šaty a veci_  
+
+### Úloha 1 · `sjl-sol-nad-zlato-1`
+
+uzavretá · Literatúra – Literárne žánre · náročnosť: ľahká · stav: draft · ukážka: Soľ nad zlato (úryvok)
+
+Do ktorého literárneho žánru patrí ukážka?
+
+A) ľudová rozprávka · B) povesť · C) bájka · D) balada
+
+**Správna odpoveď:** A) ľudová rozprávka  
+**Vysvetlenie:** Vystupuje v nej kráľ a jeho tri dcéry, dej sa odohráva v neurčitom čase a mieste a najmladšia, skromná dcéra je postavená proti pyšným sestrám. Pavol Dobšinský takéto ľudové rozprávky zbieral a vydával.  
+**Typická chyba:** Povesť sa viaže na skutočné miesto alebo osobu, bájka má zvieratá s ľudskými vlastnosťami a ponaučenie, balada je báseň s tragickým koncom.
+
+### Úloha 2 · `sjl-sol-nad-zlato-2`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Soľ nad zlato (úryvok)
+
+Ktorý umelecký prostriedok je v spojení „ktoré si varoval ako oči v hlave“?
+
+A) prirovnanie · B) metafora · C) hyperbola · D) epiteton
+
+**Správna odpoveď:** A) prirovnanie  
+**Vysvetlenie:** Kráľ chránil dcéry tak ako vlastné oči – porovnanie so slovom „ako“ je prirovnanie.  
+
+### Úloha 3 · `sjl-sol-nad-zlato-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Soľ nad zlato (úryvok)
+
+Prečo sa otec na Marušku nahneval?
+
+A) Soľ považoval za bezcennú vec, a tak si myslel, že ho Maruška ľúbi málo. · B) Maruška mu odmietla pobozkať ruku. · C) Maruška chcela byť kráľovnou hneď. · D) Sestry mu povedali, že Maruška klame.
+
+**Správna odpoveď:** A) Soľ považoval za bezcennú vec, a tak si myslel, že ho Maruška ľúbi málo.  
+**Vysvetlenie:** Otec sa hnevá, že ho dcéra má „len za toľko… ako tú márnu soľ, ktorú každý medzi prsty berie a rozsýpa“. Nepochopil, že bez soli sa nedá žiť.  
+
+### Úloha 4 · `sjl-sol-nad-zlato-4`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Soľ nad zlato (úryvok)
+
+Ktorý znak typický pre tento žáner sa v ukážke výrazne prejavuje?
+
+A) číslo tri – tri dcéry a tri odpovede · B) rozprávanie v prvej osobe · C) presný dátum a miesto deja · D) rýmované verše
+
+**Správna odpoveď:** A) číslo tri – tri dcéry a tri odpovede  
+**Vysvetlenie:** Kráľ má tri dcéry a postupne sa pýta všetkých troch. Opakovanie a číslo tri sú typické pre ľudové rozprávky.  
+
+### Úloha 5 · `sjl-sol-nad-zlato-5`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Soľ nad zlato (úryvok)
+
+Čo naznačuje otcova veta „Až nastanú také časy, že bude soľ viacej platiť ako zlato, potom sa ohlás“?
+
+A) Otec si myslí, že taký čas nikdy nenastane, a tak Marušku vyháňa navždy. · B) Otec vie, že soľ čoskoro zdražie. · C) Otec chce, aby Maruška zarobila veľa zlata. · D) Otec Maruške sľubuje, že sa môže o rok vrátiť.
+
+**Správna odpoveď:** A) Otec si myslí, že taký čas nikdy nenastane, a tak Marušku vyháňa navždy.  
+**Vysvetlenie:** Otec si nevie predstaviť, že by soľ mala väčšiu cenu ako zlato. Podmienku dáva preto, lebo verí, že sa nikdy nesplní. (Názov rozprávky však naznačuje, že sa splní.)  
+
+### Úloha 6 · `sjl-sol-nad-zlato-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Soľ nad zlato (úryvok)
+
+Ako sa volá najmladšia kráľova dcéra?
+
+**Správna odpoveď:** Maruška  
+**Vysvetlenie:** „Ja, tatuško, ľúbim si vás ako soľ!“ povedala Maruška…  
+
+### Úloha 7 · `sjl-sol-nad-zlato-7`
+
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft · ukážka: Soľ nad zlato (úryvok)
+
+Vypíš z ukážky citovo zafarbené slovo, ktorým Maruška oslovuje otca.
+
+**Správna odpoveď:** tatuško  
+**Vysvetlenie:** Maruška otca oslovuje láskavo: „Ja, tatuško…“ Staršie sestry hovoria „otče môj“.  
+
+## Ukážka: Dvaja bratia (úryvok) · `dvaja-bratia`
+
+_Zdroj: Ľudmila Podjavorinská (rok úmrtia 1951), Dvaja bratia. Vydanie: Dvaja bratia. Nešťastie – pôvodcom šťastia. Dve rozprávky. Turčiansky Sv. Martin: J. Gašparík, 1909, s. 3 – 5 (Digitálna knižnica SNK, uuid:2cde5ccf-05f0-405b-b85a-46033801bd4e). Upravené: zostaly → zostali, zvalily → zvalili, míňaly → míňali, súsedného → susedného, čiarka pred „a“, pomlčky; vynechaná časť je označená […]._
+
+> Do závodského mlyna zavítala smrť dva razy jedno za druhým. Sotva uplynul mesiac, čo starý mlynár Krúžok odobral sa na večnosť, už zase rozstonala sa vdova Krúžková a po krátkej chorobe i ona odobrala sa za ním. V dobrom chýre stojací mlyn a pekné poľnosti zostali dvom synom, ktorí boli v tom veku, kde vyživí sa človek i sám, keď len je zdravý a má chuť k práci. Starší, Miško, mal už osemadvadsať rokov, Jurko, len čo bol vyzliekol vojenský kabát. Všetky starosti hospodárske zvalili sa teraz na mladých mlynárov.
+>
+> […]
+>
+> Jurko častejšie zašiel si medzi mládež, rád si zatancoval, zažartoval, ale predsa tak veľmi nepáčilo sa mu žiadne dievča v dedine, že by pomýšľal na ženbu.
+>
+> Miško zase nechodil nikde, ani nestaval sa do radu mládencov, súc o veľa rozvažitejší. Jeho najmilšou zábavou bolo čítanie poučných kníh a časopisov.
+>
+> Ešte i za života rodičov, v deň nedeľný, vyšiel si do sádku s knihou v ruke a zasadol si na breh potoka, ktorý tadiaľto preletujúc padal na mlynské koleso. Miško vždy vravieval, že je tam najtichšie a že tam môže pokojne zahrúžiť sa do čítania; ale často stalo sa, že kniha spočívala neroztvorená v tráve, a on, o nízky plôtok opretý, upreno zieral do susedného sádku, prináležajúceho vdove po kováčovi Svoreňovi a jej dcére Betke. Betka – obyčajne v nedeľu – zašla si do sádku s vyšívaním alebo tiež s knihou v ruke, a kto by im mal za zlé, že náhodou oba na čítanie zabudli?
+>
+> Dakedy prišla i matka Betkina a za milého rozhovoru míňali sa sviatočné hodiny, ani sami nevedeli, ako.
+>
+> Betka bola driečna, vysoká, štíhla, mala jemnú, trochu bľadučkú tvár a jasné modré oči, v ktorých Miškovi žiarilo toľko úprimnej vrelosti a nežného citu, že bolo mu až akosi divno z toho…
+>
+
+_* poľnosti – polia; vyzliekol vojenský kabát – vrátil sa z vojenskej služby_  
+_* súc rozvažitejší – keďže bol rozvážnejší, rozumnejší_  
+_* sádok – malý sad, záhrada s ovocnými stromami; zahrúžiť sa – zahĺbiť sa_  
+_* upreno zieral – uprene hľadel; prináležajúci – patriaci; driečna – pekná, urastená_  
+
+### Úloha 1 · `sjl-dvaja-bratia-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Dvaja bratia (úryvok)
+
+Prečo pripadli mlyn a polia dvom bratom?
+
+A) Ich rodičia krátko po sebe zomreli. · B) Otec im ich daroval na svadbu. · C) Kúpili ich za peniaze z vojenskej služby. · D) Vyhrali ich v súdnom spore.
+
+**Správna odpoveď:** A) Ich rodičia krátko po sebe zomreli.  
+**Vysvetlenie:** Starý mlynár zomrel a o mesiac po ňom aj jeho žena. Mlyn a polia „zostali dvom synom“.  
+
+### Úloha 2 · `sjl-dvaja-bratia-2`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Dvaja bratia (úryvok)
+
+Čím sa líšia bratia Jurko a Miško?
+
+A) Jurko rád chodí medzi mládež, Miško je rozvážnejší a rád číta. · B) Miško rád tancuje, Jurko radšej číta. · C) Jurko je starší a už sa oženil. · D) Miško nechce pracovať v mlyne.
+
+**Správna odpoveď:** A) Jurko rád chodí medzi mládež, Miško je rozvážnejší a rád číta.  
+**Vysvetlenie:** Jurko si rád „zatancoval, zažartoval“, Miško „nechodil nikde“ a jeho najmilšou zábavou bolo čítanie poučných kníh.  
+
+### Úloha 3 · `sjl-dvaja-bratia-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Dvaja bratia (úryvok)
+
+Prečo kniha často ležala v tráve neroztvorená?
+
+A) Miško sa namiesto čítania díval na Betku v susednom sádku. · B) Miško nevedel dobre čítať. · C) Kniha bola nudná. · D) Pri potoku bol hluk z mlynského kolesa.
+
+**Správna odpoveď:** A) Miško sa namiesto čítania díval na Betku v susednom sádku.  
+**Vysvetlenie:** Miško „upreno zieral do susedného sádku“, kde sedávala Betka. Rozprávač tým naznačuje, že sa mu Betka páči.  
+
+### Úloha 4 · `sjl-dvaja-bratia-4`
+
+uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: ľahká · stav: draft · ukážka: Dvaja bratia (úryvok)
+
+Čo znamená spojenie „odobral sa na večnosť“?
+
+A) zomrel · B) odišiel na dlhú cestu · C) odsťahoval sa navždy · D) išiel sa pomodliť do kostola
+
+**Správna odpoveď:** A) zomrel  
+**Vysvetlenie:** „Odobrať sa na večnosť“ je jemnejší, slávnostný spôsob, ako povedať, že niekto zomrel.  
+
+### Úloha 5 · `sjl-dvaja-bratia-5`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Dvaja bratia (úryvok)
+
+Akú úlohu má otázka „kto by im mal za zlé, že náhodou oba na čítanie zabudli?“
+
+A) Je to rečnícka otázka – rozprávač s humorom naznačuje, že Miško a Betka sa majú radi. · B) Rozprávač sa pýta čitateľa, kto im zakázal čítať. · C) Betka sa pýta Miška, prečo nečíta. · D) Je to otázka, na ktorú odpovie nasledujúca veta.
+
+**Správna odpoveď:** A) Je to rečnícka otázka – rozprávač s humorom naznačuje, že Miško a Betka sa majú radi.  
+**Vysvetlenie:** Na otázku sa nečaká odpoveď – je rečnícka (básnická). Slovo „náhodou“ je žartovné: Miško a Betka na knihy nezabudli náhodou, ale preto, lebo sa im páčilo byť spolu.  
+
+### Úloha 6 · `sjl-dvaja-bratia-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Dvaja bratia (úryvok)
+
+Koľko rokov mal starší brat Miško? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 28  
+**Vysvetlenie:** „Starší, Miško, mal už osemadvadsať rokov…“ Osemadvadsať je dvadsaťosem.  
+
+### Úloha 7 · `sjl-dvaja-bratia-7`
+
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft · ukážka: Dvaja bratia (úryvok)
+
+Vypíš z posledného odseku zdrobneninu, ktorou rozprávač opisuje Betkinu tvár.
+
+**Správna odpoveď:** bľadučkú  
+**Uznať aj:** bľadučká, bledučkú, bledučká  
+**Vysvetlenie:** Betka mala „jemnú, trochu bľadučkú tvár“. Bľadučký (bledučký) je zdrobnenina od bledý – citovo zafarbené slovo.  
+
+## Ukážka: Smrť Jánošíkova (úryvok z úvodu) · `smrt-janosikova`
+
+_Zdroj: Ján Botto (rok úmrtia 1881), Smrť Jánošíkova. Vydanie: Smrť Jánošíkova, Margita a Besná. Vybrané slovenské spisy I. Zvolen: Kníhtlačiareň Eduarda Bertana, 1908, s. 7 – 8 (Digitálna knižnica SNK, uuid:054718d9-7a64-4211-b8fe-bad26430aa1c). Upravené: jich → ich, pomlčky; doplnené úvodzovky na začiatku úryvku. Interpunkcia veršov je pôvodná. Úvodnú vetu v zátvorke sme pripísali my._
+
+> (Úryvok z úvodu básne. Básnik oslovuje svoje city ako svoje deti. Tie mu odpovedajú, že pôjdu do slovenských hôr za zbojníkmi, a opisujú ich.)
+>
+> „Neboj sa, mamko! dobrí to ľudia,  
+> bárs sa ich ten svet aj bojí;  
+> keď aj v zápale časom poblúdia,  
+> krajšie to, než hniť v pokoji.
+>
+> Nesúď ich! Čistá duša ich mladá –  
+> bárs aj zbroj krvou zfŕkaná.  
+> Mladosť každého objíme rada,  
+> kremä hada a tyrana.
+>
+> Nehaň ich! To nie rytieri draví  
+> krajov, kde slnko zachodí;  
+> to nie východu vzteklé ohavy:  
+> to voľné deti prírody.
+>
+> Hrdí, jak ten ich Kriváň vysoký;  
+> veselí, jak jarnie pole;  
+> smelí, jak tie ich hôrne potoky –  
+> a jak vetor svojej vôle.“
+>
+
+_* bárs – hoci; v zápale – v nadšení; zbroj – zbraň; zfŕkaná – postriekaná_  
+_* kremä – okrem; nehaň – nehovor o nich zle; vzteklé ohavy – zúrivé obludy_  
+_* jak – ako; jarnie – jarné; hôrne – horské; vetor – vietor_  
+_* Kriváň – vrch vo Vysokých Tatrách, symbol Slovenska_  
+
+### Úloha 1 · `sjl-smrt-janosikova-1`
+
+uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
+
+Aký rým je v strofách úryvku?
+
+A) striedavý (ABAB) · B) združený (AABB) · C) obkročný (ABBA) · D) prerývaný (ABCB)
+
+**Správna odpoveď:** A) striedavý (ABAB)  
+**Vysvetlenie:** Rýmuje sa prvý verš s tretím a druhý so štvrtým, napríklad ľudia – poblúdia, bojí – pokoji. Je to striedavý rým.  
+
+### Úloha 2 · `sjl-smrt-janosikova-2`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
+
+Ktorý umelecký prostriedok je vo verši „Hrdí, jak ten ich Kriváň vysoký“?
+
+A) prirovnanie · B) metafora · C) hyperbola · D) zvukomaľba
+
+**Správna odpoveď:** A) prirovnanie  
+**Vysvetlenie:** Zbojníci sa porovnávajú s Kriváňom pomocou slova „jak“ (ako) – je to prirovnanie.  
+
+### Úloha 3 · `sjl-smrt-janosikova-3`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
+
+Ako sa nazýva umelecký prostriedok v spojení „voľné deti prírody“, ktorým básnik pomenúva zbojníkov?
+
+A) metafora · B) prirovnanie · C) epifora · D) zvukomaľba
+
+**Správna odpoveď:** A) metafora  
+**Vysvetlenie:** Zbojníci nie sú naozaj deti prírody – básnik prenáša pomenovanie na základe podobnosti, bez slova „ako“. Je to metafora.  
+**Typická chyba:** Prirovnanie by malo slovo „ako“ (jak): „sú ako deti prírody“.
+
+### Úloha 4 · `sjl-smrt-janosikova-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
+
+Ako sa v úryvku hovorí o zbojníkoch?
+
+A) s obdivom – sú hrdí, veselí, smelí a slobodní · B) s odporom – sú to krutí lupiči · C) so strachom – treba sa im vyhýbať · D) s posmechom – sú smiešni a hlúpi
+
+**Správna odpoveď:** A) s obdivom – sú hrdí, veselí, smelí a slobodní  
+**Vysvetlenie:** Zbojníci majú „čistú dušu“, sú „voľné deti prírody“, hrdí, veselí a smelí. Hoci sa ich svet bojí, úryvok o nich hovorí s obdivom.  
+
+### Úloha 5 · `sjl-smrt-janosikova-5`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
+
+S čím úryvok porovnáva smelosť zbojníkov?
+
+A) s horskými potokmi · B) s Kriváňom · C) s jarným poľom · D) s vetrom
+
+**Správna odpoveď:** A) s horskými potokmi  
+**Vysvetlenie:** „smelí, jak tie ich hôrne potoky“ – hôrne znamená horské. S Kriváňom sa porovnáva ich hrdosť, s poľom veselosť a s vetrom ich voľnosť.  
+
+### Úloha 6 · `sjl-smrt-janosikova-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
+
+Ktorý vrch spomína posledná strofa? Napíš jeho názov.
+
+**Správna odpoveď:** Kriváň  
+**Vysvetlenie:** „Hrdí, jak ten ich Kriváň vysoký“ – Kriváň je vrch vo Vysokých Tatrách.  
+
+### Úloha 7 · `sjl-smrt-janosikova-7`
+
+otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
+
+Ktoré slovo z prvej strofy úryvku sa rýmuje so slovom „ľudia“? Vypíš ho.
+
+**Správna odpoveď:** poblúdia  
+**Vysvetlenie:** Prvý verš končí slovom „ľudia“, tretí slovom „poblúdia“ – tieto slová sa rýmujú.  
+
+## Ukážka: Keď báčik z Chochoľova umre… (úryvok) · `bacik-z-chocholova`
+
+_Zdroj: Martin Kukučín (rok úmrtia 1928), Keď báčik z Chochoľova umre…. Vydanie: Sobrané spisy Martina Kukučina. Z teplého hniezda – Neprebudený – Tichá voda – Keď báčik z Chochoľova umre… – Slepá kura a zrno. V Turčianskom Sv. Martine: Kníhtlačiarsky účastinársky spolok, 1910, s. 169 – 171 (Digitálna knižnica SNK, uuid:904e44b6-056f-43de-a9e4-009475f57540). Upravené: úvodzovky »…« → „…“, zkadesi → skadesi, zkade → skade, s grúňa → z grúňa, s pol centa → zo pol centa, soskočiť → zoskočiť, na slepo → naslepo, na veľa → naveľa, sezony → sezóny, čiarky pred „a“, „alebo“, „ani“ a „ako“, pomlčky; vynechaná časť je označená […]._
+
+> Ondrej Tráva, gazda v Kameňanoch, zavesil gazdovanie na klinec a oddal sa na špekuláciu. Gazdovstvo viedol jeho syn a on zaoberal sa kupectvom. Čím vlastne kupčil, ťažko zejmena povedať. Ako mešťan mení dľa sezóny a módy obleky, tak Ondrej Tráva mení dľa okolností články svojho obchodu. Niet azda plodiny ani výrobku, ktoré by nebol za čas svojho pôsobenia dovážal na trh. A čo je zvláštne a svedčí o jeho nadaní: vždy vedel, kedy treba tento článok opustiť a tamten miesto neho pochytiť, aby z toho povstal úžitok a nie škoda.
+>
+> […]
+>
+> Ale on – ako všetci vychytení ľudia – málokoho znal dôkladne alebo dľa mena: zato každému dával sa do známosti ako starému známemu. A často podarilo sa mu zaviesť ľudí, lebo dľa kroja a výrečnosti hneď vynašiel sa, kto z ktorej dediny a jakého je stavu a povolania, a dľa toho vedel sa i držať.
+>
+> „Daj Boh šťastia, Ondrej!“ počul volať chlapa v čiernej, umastenej košeli. Ondrej hneď vedel, že to skadesi valach, ale nevedel, skade ani kedy s ním bol na slove.
+>
+> „Pán Boh ušlyš, Ďuro! Akože sa máš?“ poďakoval mu a hneď ho i obdaril menom len tak naslepo.
+>
+> „Len tak, len tak. Ale ma ešte znáte?“ tešil sa valach. „Ja, že ste ma od zalanska zabudli. Čo som vám tú vlnu predal, už sme sa viac nesňali…“
+>
+> „Kdeže by ťa neznal, Juríčko! Dobre, ako vlastného brata.“ A podával mu usmiaty ruku.
+>
+> „No, keď ma tak znáte – no!“ divil sa natešený valach. „Ale ja som Mišo, nie Ďuro.“
+>
+> „Ľaľa! Bodajže ťa i s hlavou!“ A pľasol sa širokou dlaňou po čele. „Pravdaže, Mišo, teraz mi huplo do hlavy.“
+>
+> „To sa vám plietol náš bača – to je Ďuro.“
+>
+> „To-to-to – teraz už viem, už viem.“
+>
+> „A neprídete po vlnu? Zas jej máme zo pol centa. Popri mytošinskom salaši sa vozievate, vídavam vás z grúňa. Len zoskočiť, horou dvadsať-tridsať krokov, a ste tam. Príďte!“
+>
+> „Ak ma nepretiahnete, lebo vy ste…“
+>
+> „Čosi spustíme my, čosi zas vy pridáte – nuž veď sa azda len nepobijeme.“
+>
+> „Veď by to i bolo, aby sme sa rozišli! Prídem niekedy. Len pozdravuj, Mišíčko, baču!“
+>
+> Tak sa hlásili u Ondreja ľudia, keď mali niečo na predaj a peniaze potrebovali. Túto okolnosť vedel znamenite využiť. Keď mu niekto niečo ponúkol, Ondrej nikdy neukázal velikej ochoty do kúpy. Skôr sa vyhováral, že to nemá teraz nijakého odbytu, že sa to zle drží na sklade: vôbec vždy vynašiel nejakú ťažkosť, pre ktorú nehodno to kúpiť. Ale naveľa sa len dal naviesť ku kúpe, i to viac len po známosti a z priateľstva. Ľudia ho vychvaľovali, že je dobrý človek, že hodno s ním kupčiť, lebo že nie je lakomý.
+>
+> A Ondrej chodil si po jarmokoch a dedinách, kupčil a bohatol.
+>
+
+_* zejmena – menovite, presne; dľa – podľa; články obchodu – druhy tovaru; vychytení – vychýrení, známi_  
+_* znal – poznal; jaký – aký; vynašiel sa – zorientoval sa; skadesi – odniekiaľ; byť s niekým na slove – rozprávať sa, jednať_  
+_* Pán Boh ušlyš – odpoveď na pozdrav; od zalanska – od predminulého roka; nesňali sme sa – nestretli sme sa; huplo mi do hlavy – napadlo mi_  
+_* zo pol centa – asi päťdesiat kilogramov; grúň – horská pastvina; nepretiahnuť – neoklamať pri cene; spustiť – znížiť cenu_  
+_* naveľa – po dlhom prehováraní; hodno – oplatí sa_  
+
+### Úloha 1 · `sjl-bacik-z-chocholova-1`
+
+uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: ľahká · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
+
+Čo znamená spojenie „zavesil gazdovanie na klinec“?
+
+A) prestal gazdovať · B) zavesil náradie do komory · C) začal gazdovať lepšie · D) predal celý majetok
+
+**Správna odpoveď:** A) prestal gazdovať  
+**Vysvetlenie:** „Zavesiť niečo na klinec“ je frazeologizmus s významom prestať sa niečomu venovať. Ondrej prestal gazdovať – gazdovstvo viedol jeho syn – a začal kupčiť.  
+
+### Úloha 2 · `sjl-bacik-z-chocholova-2`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
+
+Aký je Ondrej Tráva podľa ukážky?
+
+A) vychytralý obchodník, ktorý vie ľudí obratne využiť · B) naivný gazda, ktorého ľudia ľahko oklamú · C) lakomý skupáň, ktorého ľudia nemajú radi · D) nesmelý človek, ktorý sa vyhýba ľuďom
+
+**Správna odpoveď:** A) vychytralý obchodník, ktorý vie ľudí obratne využiť  
+**Vysvetlenie:** Ondrej sa každému tvári ako starý známy, podľa kroja odhadne, s kým hovorí, a pri kúpe predstiera nezáujem, aby kúpil lacnejšie. Ľudia ho pritom chvália – je teda vychytralý a obratný.  
+
+### Úloha 3 · `sjl-bacik-z-chocholova-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
+
+Prečo Ondrej oslovil valacha menom Ďuro?
+
+A) Nepamätal si ho, ale chcel sa tváriť ako starý známy. · B) Valach sa naozaj volal Ďuro. · C) Pomýlil si ho s vlastným bratom. · D) Chcel ho zosmiešniť pred ľuďmi.
+
+**Správna odpoveď:** A) Nepamätal si ho, ale chcel sa tváriť ako starý známy.  
+**Vysvetlenie:** Ondrej valacha nepoznal („nevedel, skade ani kedy s ním bol na slove“), a tak ho „obdaril menom len tak naslepo“, aby vyzeral ako dobrý známy.  
+
+### Úloha 4 · `sjl-bacik-z-chocholova-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: ťažká · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
+
+Ľudia o Ondrejovi vraveli, že „nie je lakomý“. Čo tým rozprávač naznačuje?
+
+A) Opak – Ondrej schválne predstieral nezáujem, aby tovar kúpil lacnejšie. · B) Že Ondrej bol naozaj štedrý a preplácal ľuďom tovar. · C) Že Ondrej rozdával tovar zadarmo. · D) Že ľudia Ondreja nemali radi.
+
+**Správna odpoveď:** A) Opak – Ondrej schválne predstieral nezáujem, aby tovar kúpil lacnejšie.  
+**Vysvetlenie:** Ondrej sa vždy vyhováral, že tovar nemá odbyt, a „dal sa naviesť“ ku kúpe až naveľa – tak zrazil cenu. Ľudia si to vykladali ako dobrotu. Rozprávač to podáva s iróniou: hovorí opak toho, čo si myslí.  
+**Typická chyba:** Rozprávač slová ľudí len opakuje, nesúhlasí s nimi. Pozri sa, čo Ondrej naozaj robil, keď mu niekto niečo ponúkol.
+
+### Úloha 5 · `sjl-bacik-z-chocholova-5`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
+
+Ktorý umelecký prostriedok je vo vete „Ako mešťan mení dľa sezóny a módy obleky, tak Ondrej Tráva mení dľa okolností články svojho obchodu.“?
+
+A) prirovnanie · B) metafora · C) hyperbola · D) zvukomaľba
+
+**Správna odpoveď:** A) prirovnanie  
+**Vysvetlenie:** Ondrej, ktorý mení tovar, sa porovnáva s mešťanom, ktorý mení obleky, pomocou slov „ako… tak“ – je to prirovnanie.  
+
+### Úloha 6 · `sjl-bacik-z-chocholova-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
+
+Ako sa v skutočnosti volal valach, ktorého Ondrej stretol?
+
+**Správna odpoveď:** Mišo  
+**Uznať aj:** Mišíčko  
+**Vysvetlenie:** Valach Ondreja opraví: „Ale ja som Mišo, nie Ďuro.“  
+
+### Úloha 7 · `sjl-bacik-z-chocholova-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
+
+Čo chcel valach Ondrejovi predať? Odpovedz jedným slovom.
+
+**Správna odpoveď:** vlnu  
+**Uznať aj:** vlna  
+**Vysvetlenie:** „A neprídete po vlnu? Zas jej máme zo pol centa.“  
+
+## Ukážka: Jej budúci (úryvok) · `jej-buduci`
+
+_Zdroj: Jozef Gregor Tajovský (rok úmrtia 1940), Jej budúci. Komická črta v jednom dejstve. Vydanie: Jej budúci. Komická črta v jednom dejstve. V Ružomberku: Tlačou kníhtlačiarne Karla Salvu, [1898], s. 3 – 6 (Digitálna knižnica SNK, uuid:0a99a544-4de6-4a70-a05a-9df5c71d415c). Upravené: mená postáv pred replikami veľkými písmenami (Váp. → VÁPENICKÝ), na isto → naisto, rychtár → richtár, isť → ísť, zpät → späť, poshováranie → pozhováranie, topanka → topánka, boly → boli, čiarka pred „abo“, opravené tlačové chyby (bcjím → bojím, chýbajúca zátvorka a bodka), pomlčky; vynechaná časť je označená […]._
+
+> (Osoby: Vápenický, 70-ročný učiteľ, vdovec. Ella, jeho 23-ročná dcéra. Julius Kopytko, švec. Števo, mendík u Vápenických. Dej odohráva sa za našich časov v dedine Vyhnalove.)
+>
+> Výstup 1.
+>
+> (Skromne zariadená izba k bývaniu. Vápenický sedí na pohovke s tabačnicou v ruke. Často smrká abo si nos mädlí. Ella šije u stolíka, na ňomž stojí lampa. Števo pri kachľoch drieme na starej pohovke.)
+>
+> VÁPENICKÝ: (vstáva) Elluška!
+>
+> ELLA: Čo? tata.
+>
+> VÁPENICKÝ: Mohla by si prejsť k tomu richtárovi, aby nám naisto toho dreva doviezol zajtra.
+>
+> ELLA: (k sebe) Aj akože. (Hlasno). Ja sa bojím.
+>
+> VÁPENICKÝ: (ako keby nebol rozumel, pristúpi bližšie). Jak?
+>
+> ELLA: Ja sa bojím, je tma.
+>
+> VÁPENICKÝ: A čoho? Nasolený brezovec!
+>
+> ELLA: Mátohy!
+>
+> VÁPENICKÝ: (hodí rukou a prejde izbu). Mátohy? Vari, že ťa Kopytko stretne? Nasolený brezovec! Abych teda Števu poslal, keď sa ty bojíš. (Števo zdvihne hlavu).
+>
+> ELLA: (viac pre seba.) Ja najradšej, keď sami pôjdete.
+>
+> VÁPENICKÝ: (pristúpi k nej). Čo šomreš? Nasolený –
+>
+> ELLA: (do reči). Že ak ten zle vykoná.
+>
+> VÁPENICKÝ: (rýchlo sa zvrtne, trhá rukami a strčí tabačnicu do vrecka). Už ako vidím, sám musím ísť.
+>
+> ELLA: To bude aj najmúdrejšie, keď sa sami dopravíte s richtárom.
+>
+> ŠTEVO: (ide k Vápenickému. Detským, tenkým hlasom). Veď ja pôjdem!
+>
+> VÁPENICKÝ: Eh, iba jiesť a spať! Idem sám. (Vezme palicu, červenú čapicu na hlavu a odíde. Števo vráti sa späť na pohovku a drieme ďalej.)
+>
+> ELLA: (po chvíli). To sa mi podarilo. – Ach, keby on zvedel teraz, že je otec preč. – Takú príležitosť sme už dávno nemali, ani nebudeme mať tak priam k pozhováraniu. Môj bombónik sladký! keby ti dal Pán Boh vnuknutie teraz do nášho (vstane a na kuse odtiahne záclonu) obloka prísť kuknúť. Čož toto (na Števu) by som ľahko odoslala voľakam. (Myslí.) Alebo – už viem! Azda len nepríde. (Odloží šitie a ide k Števovi). Števo, Števko!
+>
+> ŠTEVO: (sa prebudí.) Ruku bozkávam, čo rozkážete?
+>
+> ELLA: Chytro si vezmi čiapku a prebehni k pánu majstrovi, že mám topánku deravú, aby hneď a zaraz prišiel. Ale vieš pobehni!
+>
+> ŠTEVO: (vstane). Idem, ale či ma nebude mátať? Stará mati nám rozprávala –
+>
+> ELLA: (do reči). Nie, neboj sa, to len dievčatá máta.
+>
+> ŠTEVO: (pozerá na nohy). Nuž ale veď ráno boli ešte obe dobré.
+>
+> ELLA: Keď ti vravím, teda poslúchni.
+>
+> […]
+>
+> ŠTEVO: (veselšie). A čo mi dáte, keď som hneď tu?
+>
+> ELLA: Dám ti dva; ale sa musíš – jedna noha tu, druhá tam.
+>
+> ŠTEVO: (vezme čiapku s dôrazom). Teda dva krajciare! Ale že ma neoklamete, lebo ja sa potom nebudem ponáhľať. (Preč).
+>
+
+_* švec – obuvník; mendík – chlapec, ktorý slúžil u učiteľa a popritom sa učil_  
+_* abo – alebo; na ňomž – na ktorom; Jak? – Ako?; mátohy – strašidlá; mátať – strašiť_  
+_* Nasolený brezovec! – žartovné zahrešenie; abych – aby som; dopraviť sa s richtárom – dohodnúť sa s richtárom; jiesť – jesť_  
+_* zvedel – dozvedel sa; priam – práve; obloka – okna; na kuse – kúsok; voľakam – niekam_  
+_* zaraz – hneď; krajciar – drobná minca_  
+
+### Úloha 1 · `sjl-jej-buduci-1`
+
+uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: ľahká · stav: draft · ukážka: Jej budúci (úryvok)
+
+Do ktorého literárneho druhu patrí ukážka?
+
+A) dráma · B) epika · C) lyrika · D) vecný text
+
+**Správna odpoveď:** A) dráma  
+**Vysvetlenie:** Ukážka má zoznam osôb, repliky postáv a scénické poznámky v zátvorkách a je určená na hranie – je to dráma.  
+
+### Úloha 2 · `sjl-jej-buduci-2`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Jej budúci (úryvok)
+
+Prečo Ella nechce ísť k richtárovi sama?
+
+A) Chce, aby odišiel otec a ona mohla doma stretnúť Kopytka. · B) Naozaj sa bojí mátoh. · C) Nevie, kde richtár býva. · D) Musí dokončiť šitie.
+
+**Správna odpoveď:** A) Chce, aby odišiel otec a ona mohla doma stretnúť Kopytka.  
+**Vysvetlenie:** Keď otec odíde, Ella povie „To sa mi podarilo“ a hneď posiela Števa po pána majstra – obuvníka Kopytka. Strach z tmy bola len výhovorka.  
+
+### Úloha 3 · `sjl-jej-buduci-3`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Jej budúci (úryvok)
+
+Pod akou zámienkou posiela Ella Števa k pánu majstrovi?
+
+A) že má deravú topánku a majster má hneď prísť · B) že otec potrebuje nové čižmy · C) že treba doviezť drevo · D) že majster dostane krajciare
+
+**Správna odpoveď:** A) že má deravú topánku a majster má hneď prísť  
+**Vysvetlenie:** „Chytro si vezmi čiapku a prebehni k pánu majstrovi, že mám topánku deravú, aby hneď a zaraz prišiel.“  
+
+### Úloha 4 · `sjl-jej-buduci-4`
+
+uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: ľahká · stav: draft · ukážka: Jej budúci (úryvok)
+
+Čo znamená Ellina veta „jedna noha tu, druhá tam“?
+
+A) Musíš sa veľmi poponáhľať. · B) Musíš skákať po jednej nohe. · C) Môžeš ísť bosý. · D) Nesmieš si zablatiť topánky.
+
+**Správna odpoveď:** A) Musíš sa veľmi poponáhľať.  
+**Vysvetlenie:** „Jedna noha tu, druhá tam“ je ustálené spojenie, ktorým niekoho súrime, aby sa veľmi ponáhľal.  
+
+### Úloha 5 · `sjl-jej-buduci-5`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Jej budúci (úryvok)
+
+Čo prezrádza Števova poznámka „Nuž ale veď ráno boli ešte obe dobré.“?
+
+A) Števo si všimol, že Ellina topánka je v poriadku a zámienka je vymyslená. · B) Števo má sám deravé topánky. · C) Števo sa bojí tmy. · D) Števo chce za cestu dostať nové topánky.
+
+**Správna odpoveď:** A) Števo si všimol, že Ellina topánka je v poriadku a zámienka je vymyslená.  
+**Vysvetlenie:** Števo sa pozerá Elle na nohy a vidí, že topánky sú celé. Komicky tým prezradí, že Ella si deravú topánku vymyslela.  
+
+### Úloha 6 · `sjl-jej-buduci-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Jej budúci (úryvok)
+
+Koľko krajciarov sľúbi Ella Števovi? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 2  
+**Vysvetlenie:** „Dám ti dva…“ – Števo to zopakuje: „Teda dva krajciare!“  
+
+### Úloha 7 · `sjl-jej-buduci-7`
+
+otvorená · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Jej budúci (úryvok)
+
+Vypíš priezvisko postavy, ktorá je Ellin otec.
+
+**Správna odpoveď:** Vápenický  
+**Vysvetlenie:** V zozname osôb: „Vápenický, 70-ročný učiteľ, vdovec. Ella, jeho 23-ročná dcéra.“  
+
+## Ukážka: Mor ho! (úryvky) · `mor-ho`
+
+_Zdroj: Samo Chalupka (rok úmrtia 1883), Mor ho!. Vydanie: Spevy Sama Chalupku. V Turčianskom Sv. Martine: Nákladom Kníhtlačiarskeho účastinárskeho spolku, 1912, s. 8 a 11 (Digitálna knižnica SNK, uuid:1d2ca787-fb87-4efe-8019-b2874cb34837). Upravené: úvodzovky »…« → „…“, Sleteli → Zleteli, s Tatry → z Tatry, so stolca → zo stolca, zahraly → zahrali, vydaly → vydali, pomlčky; vynechaná časť je označená […]. Ostatné tvary (čez, té, okol) a interpunkcia veršov sú pôvodné._
+
+> Zleteli orli z Tatry, tiahnu na podolia,  
+> Ponad vysoké hory, ponad rovné polia;  
+> Preleteli čez Dunaj, čez tú šíru vodu,  
+> Sadli tam za pomedzím slovenského rodu.
+>
+> Duní Dunaj a luna za lunou sa valí:  
+> Nad ním svieti pevný hrad na vysokom bralí.  
+> Pod tým hradom riman-cár zastal si táborom:  
+> Belia sa rady šiatrov ďalekým priestorom.  
+> Pokraj táboru sedí cár na zlatom stolci,  
+> Okol neho cárska stráž, tuhí to paholci,  
+> A pred cárom družina neveliká stojí:  
+> Sú to cudzí víťazi, každý v jasnej zbroji.
+>
+> […]
+>
+> Hriema pyšný cár, hriema zo stolca zlatého,  
+> Lenže Slovan nejde sa ľakať pýchy jeho.  
+> Hoj, rozovrela tá krv slovanská divoko,  
+> A junák ti cárovi pozrel okom v oko;  
+> A z oka ti mu božia zablysla sa strela,  
+> Ruka sa napružila a na zbroj udrela;  
+> A jedným veľkým citom srdcia im zahrali  
+> A jeden strašný ohlas ústa im vydali:  
+> „Mor ho!“ kríkla družina slovanská odrazu  
+> A meč zasvietil v pästi každému víťazu:  
+> „Mor ho!“ kríkla a razom na cára sa metá:  
+> To ti na rímsku pýchu slovanská odveta.
+>
+
+_* podolia – nížiny, údolia; čez – cez; pomedzie – hranica; luna – vlna_  
+_* riman-cár – rímsky cisár; šiater – stan; pokraj – na okraji; okol – okolo; paholci – tu: vojaci, strážcovia_  
+_* družina – skupina mužov, tu: slovenskí poslovia; víťaz – tu: bojovník, hrdina; zbroj – zbraň, výzbroj_  
+_* junák – mladý odvážny muž; razom – naraz; metá sa – vrhá sa; odveta – odpoveď_  
+
+### Úloha 1 · `sjl-mor-ho-1`
+
+uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: stredná · stav: draft · ukážka: Mor ho! (úryvky)
+
+Mor ho! je epická báseň. Prečo patrí do epiky?
+
+A) Rozpráva príbeh, ktorý má dej a postavy. · B) Vyjadruje len pocity básnika a nemá dej. · C) Tvoria ju repliky postáv a scénické poznámky. · D) Vecne informuje o skutočnej udalosti.
+
+**Správna odpoveď:** A) Rozpráva príbeh, ktorý má dej a postavy.  
+**Vysvetlenie:** Báseň rozpráva príbeh: slovenskí poslovia prídu k rímskemu cárovi a keď im vyhráža, vrhnú sa na neho. Má dej a postavy – patrí do epiky, hoci je napísaná vo veršoch.  
+
+### Úloha 2 · `sjl-mor-ho-2`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ťažká · stav: draft · ukážka: Mor ho! (úryvky)
+
+Koho v básni predstavujú orli, ktorí „zleteli z Tatry“?
+
+A) slovenských poslov – odvážnych mužov spod Tatier · B) skutočné vtáky, ktoré lovia pri Dunaji · C) rímskych vojakov z cárskej stráže · D) cára a jeho družinu
+
+**Správna odpoveď:** A) slovenských poslov – odvážnych mužov spod Tatier  
+**Vysvetlenie:** Orli sú metafora: básnik tak nazýva slovenských junákov, ktorí prišli z Tatier k cárovi. Orol je obraz odvahy, sily a slobody.  
+
+### Úloha 3 · `sjl-mor-ho-3`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Mor ho! (úryvky)
+
+Ako sa nazýva umelecký prostriedok, keď sa slová „Mor ho!“ kríkla opakujú na začiatku dvoch veršov?
+
+A) anafora · B) epifora · C) prirovnanie · D) hyperbola
+
+**Správna odpoveď:** A) anafora  
+**Vysvetlenie:** Opakovanie toho istého slova alebo slov na začiatku po sebe idúcich veršov je anafora.  
+**Typická chyba:** Epifora je opakovanie na konci veršov, anafora na začiatku.
+
+### Úloha 4 · `sjl-mor-ho-4`
+
+uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Mor ho! (úryvky)
+
+Aký rým je v prvej strofe (podolia – polia, vodu – rodu)?
+
+A) združený (AABB) · B) striedavý (ABAB) · C) obkročný (ABBA) · D) prerývaný (ABCB)
+
+**Správna odpoveď:** A) združený (AABB)  
+**Vysvetlenie:** Rýmujú sa dva susedné verše – prvý s druhým (podolia – polia) a tretí so štvrtým (vodu – rodu). To je združený rým AABB.  
+
+### Úloha 5 · `sjl-mor-ho-5`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Mor ho! (úryvky)
+
+Na čo odpovedajú slovenskí junáci útokom na cára?
+
+A) na cárovu pýchu a vyhrážky · B) na to, že ich cár nepustil do tábora · C) na rozkaz slovenského snemu · D) na to, že chceli získať zlatý stolec
+
+**Správna odpoveď:** A) na cárovu pýchu a vyhrážky  
+**Vysvetlenie:** „Hriema pyšný cár“, ale „Slovan nejde sa ľakať pýchy jeho“. Posledný verš to zhŕňa: „To ti na rímsku pýchu slovanská odveta.“  
+
+### Úloha 6 · `sjl-mor-ho-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Mor ho! (úryvky)
+
+Na čom sedí cár? Napíš to slovami z textu.
+
+**Správna odpoveď:** na zlatom stolci  
+**Uznať aj:** zlatom stolci, zlatý stolec, na zlatom stolci., stolec, na stolci  
+**Vysvetlenie:** „Pokraj táboru sedí cár na zlatom stolci.“ Stolec je tu trón.  
+
+### Úloha 7 · `sjl-mor-ho-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Mor ho! (úryvky)
+
+Vypíš zvolanie, ktoré kríkla slovanská družina.
+
+**Správna odpoveď:** Mor ho!  
+**Uznať aj:** Mor ho, „Mor ho!“  
+**Vysvetlenie:** „„Mor ho!“ kríkla družina slovanská odrazu“ – zvolanie dalo básni aj názov.  
+
+## Ukážka: Slnečný kúpeľ (úryvok) · `slnecny-kupel`
+
+_Zdroj: Janko Jesenský (rok úmrtia 1945), Slnečný kúpeľ (Malomestské rozprávky). Vydanie: Malomestské rozprávky. Ružomberok: Ján Párička, 1913, s. 15 – 18 (Digitálna knižnica SNK, uuid:9f0a8a96-fa14-4073-a1fc-b6e4822444a6). Upravené: So dňa → Zo dňa, s tymito → s týmito, s hústými → s hustými, zelenaly → zelenali, s kvitnúcich → z kvitnúcich, soschnutého → zoschnutého, mrvily → mrvili, zkúsiť → skúsiť, boly → boli, rozzelenaly → rozzelenali, poezia → poézia, so tri razy → zo tri razy, opravené tlačové chyby (bežpečnejšie → bezpečnejšie, chýbajúce znamienko za „brehy“), pomlčky; vynechaná časť je označená […]._
+
+> Mestský notár Škorec, s chudou umučenou tvárou, na ktorej kožka len tak visela, si už zúfal. Zo dňa na deň mu bolo ťažšie prejsť cez veľký mestský rýnok. Akýsi neurčitý pocit strachu sa ho zmocňoval, keď prechádzal cez jeho holý, žabicou vydláždený priestor. Zdalo sa mu, že sa v samom prostriedku rynku potočí, zakrúti, nebude sa môcť na nič podopreť a odpadne. Druhí mávajú ten istý pocit, keď musia prejsť ponad potok cez úzku lavičku.
+>
+> Dlho sa premáhal a chodil cez rýnok, aby vzdoroval tomuto strachu. Konečne raz skutočne dostal závrat a musel sa opreť, na vidomoči mnohých, o stĺp lampy a tak stáť za chvíľku, kým sa osmelil ďalej ísť.
+>
+> Zdôveril sa s týmito pocitami aj mestskému doktorovi Edutovi, mladému ešte človekovi, bez fúzov, s hustými bakombardami, dobrej a vážnej tvári.
+>
+> Doktor ho zachytil prejsť sa za mesto.
+>
+> – Nervozita, – povedal mu, – šport, kamarát, a ozdravieš. V zime ródle, korčule, ski, v lete chôdza, kúpele, menovite slnečný kúpeľ…
+>
+> – Neverím ani vzduchu, ani slncu, – odporoval temno Škorec. – Pre mňa sa chystá tma – mozgová tma… Dovoľ, aby som sa ťa chytil. O mnoho bezpečnejšie sa cítim, keď sa držím niekoho.
+>
+> Šli poľnou cestou medzi brehami, ktoré sa už zelenali novou, bledozelenou trávou. Slnce lahodne pálilo cez hrubé súkno svrchníkov. Vzduch priezračný a ľahký mimovoľne šíril nozdry a pľúca. Pohladkával líca, ako neviditeľná, jemná hodvábna šatka. Tento závan prírody vlnil drobnú oziminu a striasal kvet z kvitnúcich čerešieň. Cesta sa už prášila a hrudky zoschnutého blata mrvili sa pod nohami.
+>
+> Doktor sa uštipačne zasmial:
+>
+> – Neveríš vzduchu, ani slncu. Nepotrebuješ veriť, len pozreť pred seba a skúsiť ich… Aká bola táto cesta pred troma týždňami. Blato po kolená, mláky. Pozri, teraz je ako dlaň… A tieto brehy… Aké smutné a holé boli. Pozri, rozzelenali sa… I ty si také bahno a mláka, holý a smutný breh… Buď na vzduchu a slnci, omladneš, ako, ľaľa, tamten brezový hájik. Veru.
+>
+> – Filozofia alebo poézia je, čo vravíš.
+>
+> – Čoby. Zdravoveda… Vieš, čo? V júni začneme spolu slnečné kúpele, aby ti nebolo samému smutno. Pribereme k sebe aj zverolekára Papsta. To je tiež taký nervózny pán. Vždy sa chytá za hlavu a tancuje ešte aj vtedy, keď sedí pri pive.
+>
+> […]
+>
+> Leto bolo krásne, horúce, bez vetrov, a tak sa naši páni každé popoludnie kúpali. Ohoreli od slnca od hlavy do päty. Notár sa už-už zotavoval a bez strachu prešiel zo tri razy cez rýnok.
+>
+
+_* rýnok – námestie; žabica – dlažobné kamene; potočí sa – zatočí sa; na vidomoči mnohých – pred očami mnohých ľudí_  
+_* bakombardy – bokombrady, fúzy na bokoch tváre; zachytil ho prejsť sa – vytiahol ho na prechádzku_  
+_* ródle – sánky; ski – lyže; menovite – najmä; temno – zachmúrene, ponuro_  
+_* slnce – slnko; svrchník – kabát; ozimina – obilie zasiate na jeseň; ľaľa – hľa, pozri_  
+_* čoby – ale kdeže; zdravoveda – náuka o zdraví; zo tri razy – asi trikrát_  
+
+### Úloha 1 · `sjl-slnecny-kupel-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Slnečný kúpeľ (úryvok)
+
+Čoho sa notár Škorec bál?
+
+A) prechádzať cez veľký mestský rýnok · B) prejsť ponad potok cez úzku lavičku · C) kúpať sa v rieke · D) chodiť k doktorovi
+
+**Správna odpoveď:** A) prechádzať cez veľký mestský rýnok  
+**Vysvetlenie:** „Zo dňa na deň mu bolo ťažšie prejsť cez veľký mestský rýnok.“ Lávka ponad potok je len prirovnanie k pocitu, ktorý mávajú iní ľudia.  
+**Typická chyba:** Úzka lavička je v texte len príklad, aby sme pochopili Škorcov pocit – sám Škorec sa bál rýnku.
+
+### Úloha 2 · `sjl-slnecny-kupel-2`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Slnečný kúpeľ (úryvok)
+
+Kto rozpráva príbeh?
+
+A) rozprávač, ktorý nie je postavou príbehu (rozpráva v 3. osobe) · B) notár Škorec v 1. osobe · C) doktor Edut v 1. osobe · D) zverolekár Papst
+
+**Správna odpoveď:** A) rozprávač, ktorý nie je postavou príbehu (rozpráva v 3. osobe)  
+**Vysvetlenie:** Rozprávač o postavách hovorí v 3. osobe („si už zúfal“, „povedal mu“) a sám v deji nevystupuje – je to er-forma.  
+
+### Úloha 3 · `sjl-slnecny-kupel-3`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Slnečný kúpeľ (úryvok)
+
+Ktorý umelecký prostriedok je v spojení „Pohladkával líca, ako neviditeľná, jemná hodvábna šatka“?
+
+A) prirovnanie · B) anafora · C) hyperbola · D) básnická otázka
+
+**Správna odpoveď:** A) prirovnanie  
+**Vysvetlenie:** Vzduch je porovnaný s hodvábnou šatkou pomocou slova ako – je to prirovnanie.  
+
+### Úloha 4 · `sjl-slnecny-kupel-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Slnečný kúpeľ (úryvok)
+
+Prečo doktor ukazuje Škorcovi cestu, ktorá už vyschla, a rozzelenené brehy?
+
+A) Chce mu ukázať, že na vzduchu a slnku sa aj on zotaví, ako sa na jar zotavila príroda. · B) Chce ho presvedčiť, aby sa presťahoval na vidiek. · C) Chce mu ukázať, kadiaľ budú chodiť na kúpanie. · D) Chce sa mu vysmiať, že nepozná prírodu.
+
+**Správna odpoveď:** A) Chce mu ukázať, že na vzduchu a slnku sa aj on zotaví, ako sa na jar zotavila príroda.  
+**Vysvetlenie:** Doktor prirovnáva Škorca k bahnu a holému brehu: „Buď na vzduchu a slnci, omladneš, ako… tamten brezový hájik.“ Ako sa zmenila príroda, tak sa môže zmeniť aj on.  
+
+### Úloha 5 · `sjl-slnecny-kupel-5`
+
+uzavretá · Pravopis a zvuková rovina – Interpunkcia, priama reč · náročnosť: ľahká · stav: draft · ukážka: Slnečný kúpeľ (úryvok)
+
+Čo v ukážke označujú pomlčky na začiatku odsekov („– Nervozita, – povedal mu…“)?
+
+A) priamu reč postáv · B) vynechaný text · C) myšlienky rozprávača · D) nadpisy častí príbehu
+
+**Správna odpoveď:** A) priamu reč postáv  
+**Vysvetlenie:** Jesenský označuje priamu reč pomlčkami namiesto úvodzoviek – každá replika postavy začína pomlčkou.  
+
+### Úloha 6 · `sjl-slnecny-kupel-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Slnečný kúpeľ (úryvok)
+
+Ako sa volá zverolekár, ktorého chce doktor pribrať ku kúpeľom?
+
+**Správna odpoveď:** Papst  
+**Uznať aj:** zverolekár Papst, Papsta  
+**Vysvetlenie:** „Pribereme k sebe aj zverolekára Papsta.“  
+
+### Úloha 7 · `sjl-slnecny-kupel-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Slnečný kúpeľ (úryvok)
+
+Koľkokrát prešiel notár na konci úryvku bez strachu cez rýnok?
+
+**Správna odpoveď:** trikrát  
+**Uznať aj:** 3, tri, asi trikrát, asi 3, tri razy, zo tri razy, 3-krát, 3 krát, 3x  
+**Vysvetlenie:** „Notár sa už-už zotavoval a bez strachu prešiel zo tri razy cez rýnok.“ Zo tri razy znamená asi trikrát.  
+
+## Ukážka: Ťažké položenie (úryvok) · `tazke-polozenie`
+
+_Zdroj: Božena Slančíková-Timrava (rok úmrtia 1951), Ťažké položenie. Vydanie: Timrava: Sobrané spisy I. Ťažké položenie – Pozde – Na jednom dvore – Bál. V Turčianskom Sv. Martine: Lipa, 1921, s. 4 (Digitálna knižnica SNK, uuid:8c0da8cf-22ca-47c9-ad6b-fc62e716f62c). Text je bez zmien okrem pomlčiek; úvodnú vetu v zátvorke sme pripísali my. Tvary rýchle, láskave, odchodí sú pôvodné._
+
+> (Ľudmila Karmanová prišla zo záhrady do dvora.)
+>
+> Tam pod lipou sedeli jej rodičia s nevestou Juliou, šla teda k nim a oprela sa o sneť lipy, dajúc ruky za pás. Matka a otec boli už dosť starí, ona päťdesiatšesť-, on šesťdesiatšesťročný. Sedeli jeden pri druhom na stolcoch, on v čítaní novín pohrúžený, ona prizerala sa na vnučku Vieročku, ktorej na Jána minul deviaty rok – ako nanáša s veľkým namáhaním päťročného buclatého bračeka, hrajúc sa s ním, že ho nesie na krst. Naproti nim sedela nevesta Julia, mladá pani peknej bielej tvári. Mesiac minul pred troma dňami, čo sa vydala za ich syna Daniela, a už vzdychala, obracajúc oči k nebu a myslela si: „Áno, banujem strašne, že som sa vydala!“
+>
+> Myslela si totiž, že keď sa vydá, stane sa čosi neobyčajného, áno vznešeného; a tu svet ostal takým, aký bol, život celkom obyčajný. Jej muž, úradník na blízkej, pol hodiny vzdialenej železničnej stanici, odchodí ráno a nepríde len večer celkom proste. A jemu ani nepríde na um diviť sa, aká krásna je ona, aká oslavovaná bola, ako neobyčajne duchaplná, ale všetci títo domáci: rodičia, dve sestry i muž staršej sestry, Žovkin, pokladajú ju za nič nie zvláštnu, ba sám Daniel ani len nie je pyšný na ňu! Nesmierne sklamanou sa cítiac, sťahovala obrvy nechutne, vše-vše hodiac zrakom hore ku vetvičkám lipy. Domáci pán, ako videl, že jej je clivo, prihovoril sa jej bol láskave, no že len jednoslabične odpovedala, dal jej pokoj.
+>
+
+_* sneť – konár; na Jána minul deviaty rok – na sviatok Jána (24. júna) mala deväť rokov; nanáša – s námahou nosí_  
+_* nevesta – tu: manželka syna; banujem – ľutujem; nepríde len večer – príde až večer; odchodí – odchádza_  
+_* obrvy – obočie; nechutne – nevrlo, s nevôľou; vše-vše – občas; clivo – smutno, ťažko na duši_  
+_* prihovoril sa jej bol láskave – láskavo sa jej prihovoril_  
+
+### Úloha 1 · `sjl-tazke-polozenie-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: stredná · stav: draft · ukážka: Ťažké položenie (úryvok)
+
+Ako dlho je Julia vydatá?
+
+A) o niečo viac ako mesiac · B) tri dni · C) deväť rokov · D) pol roka
+
+**Správna odpoveď:** A) o niečo viac ako mesiac  
+**Vysvetlenie:** „Mesiac minul pred troma dňami, čo sa vydala“ – vydatá je mesiac a tri dni.  
+
+### Úloha 2 · `sjl-tazke-polozenie-2`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Ťažké položenie (úryvok)
+
+Prečo Julia ľutuje, že sa vydala?
+
+A) Čakala, že po svadbe sa stane niečo neobyčajné, a život zostal obyčajný. · B) Jej muž sa k nej správa zle. · C) Musí sa starať o deti svojej švagriny. · D) Rodina jej nedovolí chodiť na stanicu.
+
+**Správna odpoveď:** A) Čakala, že po svadbe sa stane niečo neobyčajné, a život zostal obyčajný.  
+**Vysvetlenie:** „Myslela si totiž, že keď sa vydá, stane sa čosi neobyčajného, áno vznešeného; a tu svet ostal takým, aký bol, život celkom obyčajný.“  
+
+### Úloha 3 · `sjl-tazke-polozenie-3`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Ťažké položenie (úryvok)
+
+Ako autorka zobrazuje postavu Julie?
+
+A) ako márnivú ženu, ktorá sa pokladá za výnimočnú a túži po obdive · B) ako skromnú a pracovitú nevestu · C) ako nešťastnú ženu, ktorej ubližuje manžel · D) ako veselú a spokojnú mladú paniu
+
+**Správna odpoveď:** A) ako márnivú ženu, ktorá sa pokladá za výnimočnú a túži po obdive  
+**Vysvetlenie:** Julia si myslí, aká je krásna, oslavovaná a duchaplná, a hnevá sa, že ju domáci nepokladajú za zvláštnu. Autorka ju zobrazuje s iróniou ako márnivú.  
+
+### Úloha 4 · `sjl-tazke-polozenie-4`
+
+uzavretá · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: ľahká · stav: draft · ukážka: Ťažké položenie (úryvok)
+
+Čo znamená slovo „banujem“ vo vete „Áno, banujem strašne, že som sa vydala!“?
+
+A) ľutujem · B) bojím sa · C) teším sa · D) hnevám sa
+
+**Správna odpoveď:** A) ľutujem  
+**Vysvetlenie:** Banovať je nárečové a zastarané slovo – znamená ľutovať.  
+
+### Úloha 5 · `sjl-tazke-polozenie-5`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ťažké položenie (úryvok)
+
+Kde pracuje Juliin muž Daniel?
+
+A) na železničnej stanici · B) na obecnom úrade · C) v škole · D) na poli
+
+**Správna odpoveď:** A) na železničnej stanici  
+**Vysvetlenie:** Daniel je „úradník na blízkej, pol hodiny vzdialenej železničnej stanici“.  
+
+### Úloha 6 · `sjl-tazke-polozenie-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ťažké položenie (úryvok)
+
+Koľko rokov má Ľudmilin otec? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 66  
+**Vysvetlenie:** Matka je „päťdesiatšesť-, on šesťdesiatšesťročný“ – otec má 66 rokov.  
+
+### Úloha 7 · `sjl-tazke-polozenie-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ťažké položenie (úryvok)
+
+Pod akým stromom sedia rodičia? Napíš jedno slovo.
+
+**Správna odpoveď:** lipa  
+**Uznať aj:** lipou, pod lipou, lipa.  
+**Vysvetlenie:** „Tam pod lipou sedeli jej rodičia s nevestou Juliou.“  
+
+## Ukážka: K Tatrám (prvé dve strofy) · `k-tatram`
+
+_Zdroj: Pavol Országh Hviezdoslav (rok úmrtia 1921), K Tatrám. Vydanie: Oddiel lyrický. Turčiansky Sv. Martin: Kníhtlačiarsky účastinársky spolok, 1914, s. 45 (Digitálna knižnica SNK, uuid:6857d799-253f-469b-bf95-a62ec0a8036d). Upravené: neunavné → neúnavné, Abela → Ábela, pomlčky. Ostatné tvary (výšava, nichž, abo, ver’) a interpunkcia veršov sú pôvodné._
+
+> Tatry naše, Tatry slávne,  
+> neraz tak sa domýšľam:  
+> stĺpy ste, hej, neúnavné,  
+> zasadené k hlbinám,  
+> postavené do výšavy,  
+> na nichž klenba odpočíva,  
+> jasný nebies baldachýn –  
+> Jak však? – otázka v to clivá –  
+> v tom že raji, v sieni slávy  
+> tak nešťastný je váš syn?
+>
+> Tatry naše, Tatry zlaté,  
+> z rána abo pod večer  
+> zase tak mi predchádzate:  
+> oltáre ste, ony ver’,  
+> krby, stoly – túžob sklady;  
+> na nich zhára obeť práve  
+> bohumilá, veselá –  
+> V tom skvílenie preboľavé –  
+> Čo to? – Zase výčin zrady?  
+> preliata krv Ábela…?
+>
+
+_* domýšľam sa – premýšľam, predstavujem si; výšava – výška; na nichž – na ktorých_  
+_* klenba nebies, baldachýn – nebo ako strecha nad hlavou; v to clivá – smutná, bolestná_  
+_* abo – alebo; predchádzate mi – zdáte sa mi, predstavujete sa mi; ver’ – veru; zhára – horí_  
+_* skvílenie – nárek, plač; výčin – čin, skutok; krv Ábela – podľa Biblie zabil Kain svojho brata Ábela; tu: krivda medzi bratmi_  
+
+### Úloha 1 · `sjl-k-tatram-1`
+
+uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: ľahká · stav: draft · ukážka: K Tatrám (prvé dve strofy)
+
+Do ktorého literárneho druhu patrí báseň K Tatrám?
+
+A) lyrika · B) epika · C) dráma · D) vecný text
+
+**Správna odpoveď:** A) lyrika  
+**Vysvetlenie:** Báseň vyjadruje pocity a myšlienky básnika pri pohľade na Tatry a nemá dej – patrí do lyriky.  
+
+### Úloha 2 · `sjl-k-tatram-2`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: K Tatrám (prvé dve strofy)
+
+Ako sa nazýva opakovanie slov „Tatry naše“ na začiatku oboch strof?
+
+A) anafora · B) epifora · C) prirovnanie · D) zvukomaľba
+
+**Správna odpoveď:** A) anafora  
+**Vysvetlenie:** Opakovanie rovnakých slov na začiatku veršov alebo strof je anafora.  
+
+### Úloha 3 · `sjl-k-tatram-3`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: K Tatrám (prvé dve strofy)
+
+Ktorý umelecký prostriedok je vo verši „stĺpy ste, hej, neúnavné“?
+
+A) metafora · B) prirovnanie · C) hyperbola · D) epifora
+
+**Správna odpoveď:** A) metafora  
+**Vysvetlenie:** Básnik nazýva Tatry stĺpmi, ktoré držia nebo, bez slova ako – je to metafora.  
+**Typická chyba:** Keby básnik napísal „ste ako stĺpy“, bolo by to prirovnanie. Bez slova ako ide o metaforu.
+
+### Úloha 4 · `sjl-k-tatram-4`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: K Tatrám (prvé dve strofy)
+
+Ktoré verše tvoria básnickú (rečnícku) otázku?
+
+A) „v tom že raji, v sieni slávy / tak nešťastný je váš syn?“ · B) „Tatry naše, Tatry slávne, / neraz tak sa domýšľam:“ · C) „oltáre ste, ony ver’, / krby, stoly – túžob sklady;“ · D) „na nich zhára obeť práve / bohumilá, veselá –“
+
+**Správna odpoveď:** A) „v tom že raji, v sieni slávy / tak nešťastný je váš syn?“  
+**Vysvetlenie:** Básnik sa pýta, prečo je syn Tatier nešťastný, hoci žije v takom „raji“. Nečaká odpoveď – je to básnická otázka.  
+
+### Úloha 5 · `sjl-k-tatram-5`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: ťažká · stav: draft · ukážka: K Tatrám (prvé dve strofy)
+
+Čo trápi básnika v prvej strofe?
+
+A) že v takej krásnej krajine pod Tatrami žije nešťastný národ · B) že sa nemôže dostať na vrchol Tatier · C) že Tatry zahalili mraky · D) že musí odísť z domova
+
+**Správna odpoveď:** A) že v takej krásnej krajine pod Tatrami žije nešťastný národ  
+**Vysvetlenie:** Tatry sú pre básnika slávne a krásne ako raj, no „tak nešťastný je váš syn“ – syn Tatier je slovenský národ, ktorý žije pod nimi.  
+
+### Úloha 6 · `sjl-k-tatram-6`
+
+otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft · ukážka: K Tatrám (prvé dve strofy)
+
+Koľko veršov má každá strofa ukážky? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 10  
+**Vysvetlenie:** Obe strofy majú po desať veršov.  
+
+### Úloha 7 · `sjl-k-tatram-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: stredná · stav: draft · ukážka: K Tatrám (prvé dve strofy)
+
+Vypíš z druhej strofy meno biblickej postavy.
+
+**Správna odpoveď:** Ábel  
+**Uznať aj:** Ábela, Abel, Abela  
+**Vysvetlenie:** „preliata krv Ábela…?“ – podľa Biblie zabil Ábela jeho brat Kain.  
 
 ## Ukážka: Ráno pod Tatrami · `rano-pod-tatrami`
 
@@ -3754,1005 +4753,6 @@ Ktoré zviera sa veveričke vysmievalo? Napíš jedno slovo.
 **Uznať aj:** vranka  
 **Vysvetlenie:** „Vrana, ktorá celé dni presedela na konári, sa jej vysmievala.“  
 
-## Ukážka: Soľ nad zlato (úryvok) · `sol-nad-zlato`
-
-_Zdroj: Pavol Dobšinský (rok úmrtia 1885), Soľ nad zlato (Prostonárodné slovenské povesti). Vydanie: Prostonárodné slovenské povesti. Usporiadal Pavol Dobšinský. Tretie vydanie, zošit 3. Turčiansky Sv. Martin: Kníhtlačiarsky účastinársky spolok, 1910, s. 22 – 24 (Digitálna knižnica SNK, uuid:8070d718-269d-42dd-b43e-cffea461494d). Upravené: boly → boli, slably → slabli, rozkríkly → rozkríkli, sobrala → zobrala, s očú → z očú, čiarky pred „a“ a „ako“, pomlčky._
-
-> Jeden kráľ mal tri dievky, ktoré si varoval ako oči v hlave. Keď mu už údy slabli a hlava sniežkom pripadala, často mu prichádzalo na um, ktorá by z jeho troch dievok po jeho smrti kráľovnou byť mala. Ťažko mu bolo voliť medzi nimi, lebo všetky boli driečne a všetky rovnako rád mal. Konečne mu prišlo na rozum, aby tú ustanovil za kráľovnú, ktorá by ho najradšej mala. Zavolal svoje dievky pred seba a takto im vravel: „Dievky moje, starý som, vidíte, a neznám, či dlho ešte budem s vami. Chcem tedy ustanoviť, ktorá z vás po mojej smrti bude kráľovnou. Skôr by som však rád vedieť, dievky moje, ako ma ktorá ľúbite. – Nuž, dcéra najstaršia, povedz ty najprv, ako ľúbiš svojho otca?“
->
-> „Eh, otče môj, milší ste mi nad zlato!“ odpovedala najstaršia dcéra a otcovi pekne pobozkala ruku.
->
-> „No, dobre; a ty, stredná, akože ty ľúbiš svojho otca?“
->
-> „Jaj, otče môj drahý, ja vás ľúbim ako môj vienok zelený!“ riekla tá stredná a ovíjala sa otcovi okolo hrdla.
->
-> „No, dobre; – a ty, dcérka najmladšia, akože ty mňa ľúbiš?“
->
-> „Ja, tatuško, ľúbim si vás ako soľ!“ povedala Maruška a pozrela milo na otca.
->
-> „Eh, ty naničhodnica, či ty otca len za toľko máš ako soľ?“ rozkríkli sa na ňu staršie sestry.
->
-> „Veru ľúbim si ho tak ako tú soľ!“ prisvedčila Maruška ešte raz a ešte ľúbeznejšie pozrela na otca.
->
-> Ale ani u otca nezdolala nič. Otec rozhneval sa náramne, že či dieťa len za toľko má mať vlastného otca ako tú márnu soľ, ktorú každý medzi prsty berie a rozsýpa. „Iď, iď mi z očú!“ okríkol sa na ňu, „keď si ma za viac nevážiš, len ako soľ! Až nastanú také časy, že bude soľ viacej platiť ako zlato, potom sa ohlás – budeš kráľovnou.“
->
-> Maruška od ľútosti ani slova preriecť nemohla, keď otec jej lásku takto zaznával. Zvyklá bola otcovo slovo navlas poslúchnuť a vedela, že by sa neobstála pred sestrami viac v dome: nuž zobrala svoje hábky a pobrala sa preč. Dala sa cez hory a doly, až prišla ďaleko do tmavého lesa.
->
-
-_* varovať – chrániť, strážiť; údy – ruky a nohy; driečne – pekné, urastené_  
-_* neznám – neviem; tedy – teda_  
-_* vienok – venček z kvetov, ktorý nosili slobodné dievčatá_  
-_* nezdolala nič – nič nedosiahla; iď – choď; zaznávať – nevážiť si, podceňovať_  
-_* neobstála by sa – nevydržala by; hábky – šaty a veci_  
-
-### Úloha 1 · `sjl-sol-nad-zlato-1`
-
-uzavretá · Literatúra – Literárne žánre · náročnosť: ľahká · stav: draft · ukážka: Soľ nad zlato (úryvok)
-
-Do ktorého literárneho žánru patrí ukážka?
-
-A) ľudová rozprávka · B) povesť · C) bájka · D) balada
-
-**Správna odpoveď:** A) ľudová rozprávka  
-**Vysvetlenie:** Vystupuje v nej kráľ a jeho tri dcéry, dej sa odohráva v neurčitom čase a mieste a najmladšia, skromná dcéra je postavená proti pyšným sestrám. Pavol Dobšinský takéto ľudové rozprávky zbieral a vydával.  
-**Typická chyba:** Povesť sa viaže na skutočné miesto alebo osobu, bájka má zvieratá s ľudskými vlastnosťami a ponaučenie, balada je báseň s tragickým koncom.
-
-### Úloha 2 · `sjl-sol-nad-zlato-2`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Soľ nad zlato (úryvok)
-
-Ktorý umelecký prostriedok je v spojení „ktoré si varoval ako oči v hlave“?
-
-A) prirovnanie · B) metafora · C) hyperbola · D) epiteton
-
-**Správna odpoveď:** A) prirovnanie  
-**Vysvetlenie:** Kráľ chránil dcéry tak ako vlastné oči – porovnanie so slovom „ako“ je prirovnanie.  
-
-### Úloha 3 · `sjl-sol-nad-zlato-3`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Soľ nad zlato (úryvok)
-
-Prečo sa otec na Marušku nahneval?
-
-A) Soľ považoval za bezcennú vec, a tak si myslel, že ho Maruška ľúbi málo. · B) Maruška mu odmietla pobozkať ruku. · C) Maruška chcela byť kráľovnou hneď. · D) Sestry mu povedali, že Maruška klame.
-
-**Správna odpoveď:** A) Soľ považoval za bezcennú vec, a tak si myslel, že ho Maruška ľúbi málo.  
-**Vysvetlenie:** Otec sa hnevá, že ho dcéra má „len za toľko… ako tú márnu soľ, ktorú každý medzi prsty berie a rozsýpa“. Nepochopil, že bez soli sa nedá žiť.  
-
-### Úloha 4 · `sjl-sol-nad-zlato-4`
-
-uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Soľ nad zlato (úryvok)
-
-Ktorý znak typický pre tento žáner sa v ukážke výrazne prejavuje?
-
-A) číslo tri – tri dcéry a tri odpovede · B) rozprávanie v prvej osobe · C) presný dátum a miesto deja · D) rýmované verše
-
-**Správna odpoveď:** A) číslo tri – tri dcéry a tri odpovede  
-**Vysvetlenie:** Kráľ má tri dcéry a postupne sa pýta všetkých troch. Opakovanie a číslo tri sú typické pre ľudové rozprávky.  
-
-### Úloha 5 · `sjl-sol-nad-zlato-5`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Soľ nad zlato (úryvok)
-
-Čo naznačuje otcova veta „Až nastanú také časy, že bude soľ viacej platiť ako zlato, potom sa ohlás“?
-
-A) Otec si myslí, že taký čas nikdy nenastane, a tak Marušku vyháňa navždy. · B) Otec vie, že soľ čoskoro zdražie. · C) Otec chce, aby Maruška zarobila veľa zlata. · D) Otec Maruške sľubuje, že sa môže o rok vrátiť.
-
-**Správna odpoveď:** A) Otec si myslí, že taký čas nikdy nenastane, a tak Marušku vyháňa navždy.  
-**Vysvetlenie:** Otec si nevie predstaviť, že by soľ mala väčšiu cenu ako zlato. Podmienku dáva preto, lebo verí, že sa nikdy nesplní. (Názov rozprávky však naznačuje, že sa splní.)  
-
-### Úloha 6 · `sjl-sol-nad-zlato-6`
-
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Soľ nad zlato (úryvok)
-
-Ako sa volá najmladšia kráľova dcéra?
-
-**Správna odpoveď:** Maruška  
-**Vysvetlenie:** „Ja, tatuško, ľúbim si vás ako soľ!“ povedala Maruška…  
-
-### Úloha 7 · `sjl-sol-nad-zlato-7`
-
-otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft · ukážka: Soľ nad zlato (úryvok)
-
-Vypíš z ukážky citovo zafarbené slovo, ktorým Maruška oslovuje otca.
-
-**Správna odpoveď:** tatuško  
-**Vysvetlenie:** Maruška otca oslovuje láskavo: „Ja, tatuško…“ Staršie sestry hovoria „otče môj“.  
-
-## Ukážka: Dvaja bratia (úryvok) · `dvaja-bratia`
-
-_Zdroj: Ľudmila Podjavorinská (rok úmrtia 1951), Dvaja bratia. Vydanie: Dvaja bratia. Nešťastie – pôvodcom šťastia. Dve rozprávky. Turčiansky Sv. Martin: J. Gašparík, 1909, s. 3 – 5 (Digitálna knižnica SNK, uuid:2cde5ccf-05f0-405b-b85a-46033801bd4e). Upravené: zostaly → zostali, zvalily → zvalili, míňaly → míňali, súsedného → susedného, čiarka pred „a“, pomlčky; vynechaná časť je označená […]._
-
-> Do závodského mlyna zavítala smrť dva razy jedno za druhým. Sotva uplynul mesiac, čo starý mlynár Krúžok odobral sa na večnosť, už zase rozstonala sa vdova Krúžková a po krátkej chorobe i ona odobrala sa za ním. V dobrom chýre stojací mlyn a pekné poľnosti zostali dvom synom, ktorí boli v tom veku, kde vyživí sa človek i sám, keď len je zdravý a má chuť k práci. Starší, Miško, mal už osemadvadsať rokov, Jurko, len čo bol vyzliekol vojenský kabát. Všetky starosti hospodárske zvalili sa teraz na mladých mlynárov.
->
-> […]
->
-> Jurko častejšie zašiel si medzi mládež, rád si zatancoval, zažartoval, ale predsa tak veľmi nepáčilo sa mu žiadne dievča v dedine, že by pomýšľal na ženbu.
->
-> Miško zase nechodil nikde, ani nestaval sa do radu mládencov, súc o veľa rozvažitejší. Jeho najmilšou zábavou bolo čítanie poučných kníh a časopisov.
->
-> Ešte i za života rodičov, v deň nedeľný, vyšiel si do sádku s knihou v ruke a zasadol si na breh potoka, ktorý tadiaľto preletujúc padal na mlynské koleso. Miško vždy vravieval, že je tam najtichšie a že tam môže pokojne zahrúžiť sa do čítania; ale často stalo sa, že kniha spočívala neroztvorená v tráve, a on, o nízky plôtok opretý, upreno zieral do susedného sádku, prináležajúceho vdove po kováčovi Svoreňovi a jej dcére Betke. Betka – obyčajne v nedeľu – zašla si do sádku s vyšívaním alebo tiež s knihou v ruke, a kto by im mal za zlé, že náhodou oba na čítanie zabudli?
->
-> Dakedy prišla i matka Betkina a za milého rozhovoru míňali sa sviatočné hodiny, ani sami nevedeli, ako.
->
-> Betka bola driečna, vysoká, štíhla, mala jemnú, trochu bľadučkú tvár a jasné modré oči, v ktorých Miškovi žiarilo toľko úprimnej vrelosti a nežného citu, že bolo mu až akosi divno z toho…
->
-
-_* poľnosti – polia; vyzliekol vojenský kabát – vrátil sa z vojenskej služby_  
-_* súc rozvažitejší – keďže bol rozvážnejší, rozumnejší_  
-_* sádok – malý sad, záhrada s ovocnými stromami; zahrúžiť sa – zahĺbiť sa_  
-_* upreno zieral – uprene hľadel; prináležajúci – patriaci; driečna – pekná, urastená_  
-
-### Úloha 1 · `sjl-dvaja-bratia-1`
-
-uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Dvaja bratia (úryvok)
-
-Prečo pripadli mlyn a polia dvom bratom?
-
-A) Ich rodičia krátko po sebe zomreli. · B) Otec im ich daroval na svadbu. · C) Kúpili ich za peniaze z vojenskej služby. · D) Vyhrali ich v súdnom spore.
-
-**Správna odpoveď:** A) Ich rodičia krátko po sebe zomreli.  
-**Vysvetlenie:** Starý mlynár zomrel a o mesiac po ňom aj jeho žena. Mlyn a polia „zostali dvom synom“.  
-
-### Úloha 2 · `sjl-dvaja-bratia-2`
-
-uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Dvaja bratia (úryvok)
-
-Čím sa líšia bratia Jurko a Miško?
-
-A) Jurko rád chodí medzi mládež, Miško je rozvážnejší a rád číta. · B) Miško rád tancuje, Jurko radšej číta. · C) Jurko je starší a už sa oženil. · D) Miško nechce pracovať v mlyne.
-
-**Správna odpoveď:** A) Jurko rád chodí medzi mládež, Miško je rozvážnejší a rád číta.  
-**Vysvetlenie:** Jurko si rád „zatancoval, zažartoval“, Miško „nechodil nikde“ a jeho najmilšou zábavou bolo čítanie poučných kníh.  
-
-### Úloha 3 · `sjl-dvaja-bratia-3`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Dvaja bratia (úryvok)
-
-Prečo kniha často ležala v tráve neroztvorená?
-
-A) Miško sa namiesto čítania díval na Betku v susednom sádku. · B) Miško nevedel dobre čítať. · C) Kniha bola nudná. · D) Pri potoku bol hluk z mlynského kolesa.
-
-**Správna odpoveď:** A) Miško sa namiesto čítania díval na Betku v susednom sádku.  
-**Vysvetlenie:** Miško „upreno zieral do susedného sádku“, kde sedávala Betka. Rozprávač tým naznačuje, že sa mu Betka páči.  
-
-### Úloha 4 · `sjl-dvaja-bratia-4`
-
-uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: ľahká · stav: draft · ukážka: Dvaja bratia (úryvok)
-
-Čo znamená spojenie „odobral sa na večnosť“?
-
-A) zomrel · B) odišiel na dlhú cestu · C) odsťahoval sa navždy · D) išiel sa pomodliť do kostola
-
-**Správna odpoveď:** A) zomrel  
-**Vysvetlenie:** „Odobrať sa na večnosť“ je jemnejší, slávnostný spôsob, ako povedať, že niekto zomrel.  
-
-### Úloha 5 · `sjl-dvaja-bratia-5`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Dvaja bratia (úryvok)
-
-Akú úlohu má otázka „kto by im mal za zlé, že náhodou oba na čítanie zabudli?“
-
-A) Je to rečnícka otázka – rozprávač s humorom naznačuje, že Miško a Betka sa majú radi. · B) Rozprávač sa pýta čitateľa, kto im zakázal čítať. · C) Betka sa pýta Miška, prečo nečíta. · D) Je to otázka, na ktorú odpovie nasledujúca veta.
-
-**Správna odpoveď:** A) Je to rečnícka otázka – rozprávač s humorom naznačuje, že Miško a Betka sa majú radi.  
-**Vysvetlenie:** Na otázku sa nečaká odpoveď – je rečnícka (básnická). Slovo „náhodou“ je žartovné: Miško a Betka na knihy nezabudli náhodou, ale preto, lebo sa im páčilo byť spolu.  
-
-### Úloha 6 · `sjl-dvaja-bratia-6`
-
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Dvaja bratia (úryvok)
-
-Koľko rokov mal starší brat Miško? Odpoveď napíš číslom.
-
-**Správna odpoveď:** 28  
-**Vysvetlenie:** „Starší, Miško, mal už osemadvadsať rokov…“ Osemadvadsať je dvadsaťosem.  
-
-### Úloha 7 · `sjl-dvaja-bratia-7`
-
-otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft · ukážka: Dvaja bratia (úryvok)
-
-Vypíš z posledného odseku zdrobneninu, ktorou rozprávač opisuje Betkinu tvár.
-
-**Správna odpoveď:** bľadučkú  
-**Uznať aj:** bľadučká, bledučkú, bledučká  
-**Vysvetlenie:** Betka mala „jemnú, trochu bľadučkú tvár“. Bľadučký (bledučký) je zdrobnenina od bledý – citovo zafarbené slovo.  
-
-## Ukážka: Smrť Jánošíkova (úryvok z úvodu) · `smrt-janosikova`
-
-_Zdroj: Ján Botto (rok úmrtia 1881), Smrť Jánošíkova. Vydanie: Smrť Jánošíkova, Margita a Besná. Vybrané slovenské spisy I. Zvolen: Kníhtlačiareň Eduarda Bertana, 1908, s. 7 – 8 (Digitálna knižnica SNK, uuid:054718d9-7a64-4211-b8fe-bad26430aa1c). Upravené: jich → ich, pomlčky; doplnené úvodzovky na začiatku úryvku. Interpunkcia veršov je pôvodná. Úvodnú vetu v zátvorke sme pripísali my._
-
-> (Úryvok z úvodu básne. Básnik oslovuje svoje city ako svoje deti. Tie mu odpovedajú, že pôjdu do slovenských hôr za zbojníkmi, a opisujú ich.)
->
-> „Neboj sa, mamko! dobrí to ľudia,  
-> bárs sa ich ten svet aj bojí;  
-> keď aj v zápale časom poblúdia,  
-> krajšie to, než hniť v pokoji.
->
-> Nesúď ich! Čistá duša ich mladá –  
-> bárs aj zbroj krvou zfŕkaná.  
-> Mladosť každého objíme rada,  
-> kremä hada a tyrana.
->
-> Nehaň ich! To nie rytieri draví  
-> krajov, kde slnko zachodí;  
-> to nie východu vzteklé ohavy:  
-> to voľné deti prírody.
->
-> Hrdí, jak ten ich Kriváň vysoký;  
-> veselí, jak jarnie pole;  
-> smelí, jak tie ich hôrne potoky –  
-> a jak vetor svojej vôle.“
->
-
-_* bárs – hoci; v zápale – v nadšení; zbroj – zbraň; zfŕkaná – postriekaná_  
-_* kremä – okrem; nehaň – nehovor o nich zle; vzteklé ohavy – zúrivé obludy_  
-_* jak – ako; jarnie – jarné; hôrne – horské; vetor – vietor_  
-_* Kriváň – vrch vo Vysokých Tatrách, symbol Slovenska_  
-
-### Úloha 1 · `sjl-smrt-janosikova-1`
-
-uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
-
-Aký rým je v strofách úryvku?
-
-A) striedavý (ABAB) · B) združený (AABB) · C) obkročný (ABBA) · D) prerývaný (ABCB)
-
-**Správna odpoveď:** A) striedavý (ABAB)  
-**Vysvetlenie:** Rýmuje sa prvý verš s tretím a druhý so štvrtým, napríklad ľudia – poblúdia, bojí – pokoji. Je to striedavý rým.  
-
-### Úloha 2 · `sjl-smrt-janosikova-2`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
-
-Ktorý umelecký prostriedok je vo verši „Hrdí, jak ten ich Kriváň vysoký“?
-
-A) prirovnanie · B) metafora · C) hyperbola · D) zvukomaľba
-
-**Správna odpoveď:** A) prirovnanie  
-**Vysvetlenie:** Zbojníci sa porovnávajú s Kriváňom pomocou slova „jak“ (ako) – je to prirovnanie.  
-
-### Úloha 3 · `sjl-smrt-janosikova-3`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
-
-Ako sa nazýva umelecký prostriedok v spojení „voľné deti prírody“, ktorým básnik pomenúva zbojníkov?
-
-A) metafora · B) prirovnanie · C) epifora · D) zvukomaľba
-
-**Správna odpoveď:** A) metafora  
-**Vysvetlenie:** Zbojníci nie sú naozaj deti prírody – básnik prenáša pomenovanie na základe podobnosti, bez slova „ako“. Je to metafora.  
-**Typická chyba:** Prirovnanie by malo slovo „ako“ (jak): „sú ako deti prírody“.
-
-### Úloha 4 · `sjl-smrt-janosikova-4`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
-
-Ako sa v úryvku hovorí o zbojníkoch?
-
-A) s obdivom – sú hrdí, veselí, smelí a slobodní · B) s odporom – sú to krutí lupiči · C) so strachom – treba sa im vyhýbať · D) s posmechom – sú smiešni a hlúpi
-
-**Správna odpoveď:** A) s obdivom – sú hrdí, veselí, smelí a slobodní  
-**Vysvetlenie:** Zbojníci majú „čistú dušu“, sú „voľné deti prírody“, hrdí, veselí a smelí. Hoci sa ich svet bojí, úryvok o nich hovorí s obdivom.  
-
-### Úloha 5 · `sjl-smrt-janosikova-5`
-
-uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
-
-S čím úryvok porovnáva smelosť zbojníkov?
-
-A) s horskými potokmi · B) s Kriváňom · C) s jarným poľom · D) s vetrom
-
-**Správna odpoveď:** A) s horskými potokmi  
-**Vysvetlenie:** „smelí, jak tie ich hôrne potoky“ – hôrne znamená horské. S Kriváňom sa porovnáva ich hrdosť, s poľom veselosť a s vetrom ich voľnosť.  
-
-### Úloha 6 · `sjl-smrt-janosikova-6`
-
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
-
-Ktorý vrch spomína posledná strofa? Napíš jeho názov.
-
-**Správna odpoveď:** Kriváň  
-**Vysvetlenie:** „Hrdí, jak ten ich Kriváň vysoký“ – Kriváň je vrch vo Vysokých Tatrách.  
-
-### Úloha 7 · `sjl-smrt-janosikova-7`
-
-otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Smrť Jánošíkova (úryvok z úvodu)
-
-Ktoré slovo z prvej strofy úryvku sa rýmuje so slovom „ľudia“? Vypíš ho.
-
-**Správna odpoveď:** poblúdia  
-**Vysvetlenie:** Prvý verš končí slovom „ľudia“, tretí slovom „poblúdia“ – tieto slová sa rýmujú.  
-
-## Ukážka: Keď báčik z Chochoľova umre… (úryvok) · `bacik-z-chocholova`
-
-_Zdroj: Martin Kukučín (rok úmrtia 1928), Keď báčik z Chochoľova umre…. Vydanie: Sobrané spisy Martina Kukučina. Z teplého hniezda – Neprebudený – Tichá voda – Keď báčik z Chochoľova umre… – Slepá kura a zrno. V Turčianskom Sv. Martine: Kníhtlačiarsky účastinársky spolok, 1910, s. 169 – 171 (Digitálna knižnica SNK, uuid:904e44b6-056f-43de-a9e4-009475f57540). Upravené: úvodzovky »…« → „…“, zkadesi → skadesi, zkade → skade, s grúňa → z grúňa, s pol centa → zo pol centa, soskočiť → zoskočiť, na slepo → naslepo, na veľa → naveľa, sezony → sezóny, čiarky pred „a“, „alebo“, „ani“ a „ako“, pomlčky; vynechaná časť je označená […]._
-
-> Ondrej Tráva, gazda v Kameňanoch, zavesil gazdovanie na klinec a oddal sa na špekuláciu. Gazdovstvo viedol jeho syn a on zaoberal sa kupectvom. Čím vlastne kupčil, ťažko zejmena povedať. Ako mešťan mení dľa sezóny a módy obleky, tak Ondrej Tráva mení dľa okolností články svojho obchodu. Niet azda plodiny ani výrobku, ktoré by nebol za čas svojho pôsobenia dovážal na trh. A čo je zvláštne a svedčí o jeho nadaní: vždy vedel, kedy treba tento článok opustiť a tamten miesto neho pochytiť, aby z toho povstal úžitok a nie škoda.
->
-> […]
->
-> Ale on – ako všetci vychytení ľudia – málokoho znal dôkladne alebo dľa mena: zato každému dával sa do známosti ako starému známemu. A často podarilo sa mu zaviesť ľudí, lebo dľa kroja a výrečnosti hneď vynašiel sa, kto z ktorej dediny a jakého je stavu a povolania, a dľa toho vedel sa i držať.
->
-> „Daj Boh šťastia, Ondrej!“ počul volať chlapa v čiernej, umastenej košeli. Ondrej hneď vedel, že to skadesi valach, ale nevedel, skade ani kedy s ním bol na slove.
->
-> „Pán Boh ušlyš, Ďuro! Akože sa máš?“ poďakoval mu a hneď ho i obdaril menom len tak naslepo.
->
-> „Len tak, len tak. Ale ma ešte znáte?“ tešil sa valach. „Ja, že ste ma od zalanska zabudli. Čo som vám tú vlnu predal, už sme sa viac nesňali…“
->
-> „Kdeže by ťa neznal, Juríčko! Dobre, ako vlastného brata.“ A podával mu usmiaty ruku.
->
-> „No, keď ma tak znáte – no!“ divil sa natešený valach. „Ale ja som Mišo, nie Ďuro.“
->
-> „Ľaľa! Bodajže ťa i s hlavou!“ A pľasol sa širokou dlaňou po čele. „Pravdaže, Mišo, teraz mi huplo do hlavy.“
->
-> „To sa vám plietol náš bača – to je Ďuro.“
->
-> „To-to-to – teraz už viem, už viem.“
->
-> „A neprídete po vlnu? Zas jej máme zo pol centa. Popri mytošinskom salaši sa vozievate, vídavam vás z grúňa. Len zoskočiť, horou dvadsať-tridsať krokov, a ste tam. Príďte!“
->
-> „Ak ma nepretiahnete, lebo vy ste…“
->
-> „Čosi spustíme my, čosi zas vy pridáte – nuž veď sa azda len nepobijeme.“
->
-> „Veď by to i bolo, aby sme sa rozišli! Prídem niekedy. Len pozdravuj, Mišíčko, baču!“
->
-> Tak sa hlásili u Ondreja ľudia, keď mali niečo na predaj a peniaze potrebovali. Túto okolnosť vedel znamenite využiť. Keď mu niekto niečo ponúkol, Ondrej nikdy neukázal velikej ochoty do kúpy. Skôr sa vyhováral, že to nemá teraz nijakého odbytu, že sa to zle drží na sklade: vôbec vždy vynašiel nejakú ťažkosť, pre ktorú nehodno to kúpiť. Ale naveľa sa len dal naviesť ku kúpe, i to viac len po známosti a z priateľstva. Ľudia ho vychvaľovali, že je dobrý človek, že hodno s ním kupčiť, lebo že nie je lakomý.
->
-> A Ondrej chodil si po jarmokoch a dedinách, kupčil a bohatol.
->
-
-_* zejmena – menovite, presne; dľa – podľa; články obchodu – druhy tovaru; vychytení – vychýrení, známi_  
-_* znal – poznal; jaký – aký; vynašiel sa – zorientoval sa; skadesi – odniekiaľ; byť s niekým na slove – rozprávať sa, jednať_  
-_* Pán Boh ušlyš – odpoveď na pozdrav; od zalanska – od predminulého roka; nesňali sme sa – nestretli sme sa; huplo mi do hlavy – napadlo mi_  
-_* zo pol centa – asi päťdesiat kilogramov; grúň – horská pastvina; nepretiahnuť – neoklamať pri cene; spustiť – znížiť cenu_  
-_* naveľa – po dlhom prehováraní; hodno – oplatí sa_  
-
-### Úloha 1 · `sjl-bacik-z-chocholova-1`
-
-uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: ľahká · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
-
-Čo znamená spojenie „zavesil gazdovanie na klinec“?
-
-A) prestal gazdovať · B) zavesil náradie do komory · C) začal gazdovať lepšie · D) predal celý majetok
-
-**Správna odpoveď:** A) prestal gazdovať  
-**Vysvetlenie:** „Zavesiť niečo na klinec“ je frazeologizmus s významom prestať sa niečomu venovať. Ondrej prestal gazdovať – gazdovstvo viedol jeho syn – a začal kupčiť.  
-
-### Úloha 2 · `sjl-bacik-z-chocholova-2`
-
-uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
-
-Aký je Ondrej Tráva podľa ukážky?
-
-A) vychytralý obchodník, ktorý vie ľudí obratne využiť · B) naivný gazda, ktorého ľudia ľahko oklamú · C) lakomý skupáň, ktorého ľudia nemajú radi · D) nesmelý človek, ktorý sa vyhýba ľuďom
-
-**Správna odpoveď:** A) vychytralý obchodník, ktorý vie ľudí obratne využiť  
-**Vysvetlenie:** Ondrej sa každému tvári ako starý známy, podľa kroja odhadne, s kým hovorí, a pri kúpe predstiera nezáujem, aby kúpil lacnejšie. Ľudia ho pritom chvália – je teda vychytralý a obratný.  
-
-### Úloha 3 · `sjl-bacik-z-chocholova-3`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
-
-Prečo Ondrej oslovil valacha menom Ďuro?
-
-A) Nepamätal si ho, ale chcel sa tváriť ako starý známy. · B) Valach sa naozaj volal Ďuro. · C) Pomýlil si ho s vlastným bratom. · D) Chcel ho zosmiešniť pred ľuďmi.
-
-**Správna odpoveď:** A) Nepamätal si ho, ale chcel sa tváriť ako starý známy.  
-**Vysvetlenie:** Ondrej valacha nepoznal („nevedel, skade ani kedy s ním bol na slove“), a tak ho „obdaril menom len tak naslepo“, aby vyzeral ako dobrý známy.  
-
-### Úloha 4 · `sjl-bacik-z-chocholova-4`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: ťažká · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
-
-Ľudia o Ondrejovi vraveli, že „nie je lakomý“. Čo tým rozprávač naznačuje?
-
-A) Opak – Ondrej schválne predstieral nezáujem, aby tovar kúpil lacnejšie. · B) Že Ondrej bol naozaj štedrý a preplácal ľuďom tovar. · C) Že Ondrej rozdával tovar zadarmo. · D) Že ľudia Ondreja nemali radi.
-
-**Správna odpoveď:** A) Opak – Ondrej schválne predstieral nezáujem, aby tovar kúpil lacnejšie.  
-**Vysvetlenie:** Ondrej sa vždy vyhováral, že tovar nemá odbyt, a „dal sa naviesť“ ku kúpe až naveľa – tak zrazil cenu. Ľudia si to vykladali ako dobrotu. Rozprávač to podáva s iróniou: hovorí opak toho, čo si myslí.  
-**Typická chyba:** Rozprávač slová ľudí len opakuje, nesúhlasí s nimi. Pozri sa, čo Ondrej naozaj robil, keď mu niekto niečo ponúkol.
-
-### Úloha 5 · `sjl-bacik-z-chocholova-5`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
-
-Ktorý umelecký prostriedok je vo vete „Ako mešťan mení dľa sezóny a módy obleky, tak Ondrej Tráva mení dľa okolností články svojho obchodu.“?
-
-A) prirovnanie · B) metafora · C) hyperbola · D) zvukomaľba
-
-**Správna odpoveď:** A) prirovnanie  
-**Vysvetlenie:** Ondrej, ktorý mení tovar, sa porovnáva s mešťanom, ktorý mení obleky, pomocou slov „ako… tak“ – je to prirovnanie.  
-
-### Úloha 6 · `sjl-bacik-z-chocholova-6`
-
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
-
-Ako sa v skutočnosti volal valach, ktorého Ondrej stretol?
-
-**Správna odpoveď:** Mišo  
-**Uznať aj:** Mišíčko  
-**Vysvetlenie:** Valach Ondreja opraví: „Ale ja som Mišo, nie Ďuro.“  
-
-### Úloha 7 · `sjl-bacik-z-chocholova-7`
-
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
-
-Čo chcel valach Ondrejovi predať? Odpovedz jedným slovom.
-
-**Správna odpoveď:** vlnu  
-**Uznať aj:** vlna  
-**Vysvetlenie:** „A neprídete po vlnu? Zas jej máme zo pol centa.“  
-
-## Ukážka: Jej budúci (úryvok) · `jej-buduci`
-
-_Zdroj: Jozef Gregor Tajovský (rok úmrtia 1940), Jej budúci. Komická črta v jednom dejstve. Vydanie: Jej budúci. Komická črta v jednom dejstve. V Ružomberku: Tlačou kníhtlačiarne Karla Salvu, [1898], s. 3 – 6 (Digitálna knižnica SNK, uuid:0a99a544-4de6-4a70-a05a-9df5c71d415c). Upravené: mená postáv pred replikami veľkými písmenami (Váp. → VÁPENICKÝ), na isto → naisto, rychtár → richtár, isť → ísť, zpät → späť, poshováranie → pozhováranie, topanka → topánka, boly → boli, čiarka pred „abo“, opravené tlačové chyby (bcjím → bojím, chýbajúca zátvorka a bodka), pomlčky; vynechaná časť je označená […]._
-
-> (Osoby: Vápenický, 70-ročný učiteľ, vdovec. Ella, jeho 23-ročná dcéra. Julius Kopytko, švec. Števo, mendík u Vápenických. Dej odohráva sa za našich časov v dedine Vyhnalove.)
->
-> Výstup 1.
->
-> (Skromne zariadená izba k bývaniu. Vápenický sedí na pohovke s tabačnicou v ruke. Často smrká abo si nos mädlí. Ella šije u stolíka, na ňomž stojí lampa. Števo pri kachľoch drieme na starej pohovke.)
->
-> VÁPENICKÝ: (vstáva) Elluška!
->
-> ELLA: Čo? tata.
->
-> VÁPENICKÝ: Mohla by si prejsť k tomu richtárovi, aby nám naisto toho dreva doviezol zajtra.
->
-> ELLA: (k sebe) Aj akože. (Hlasno). Ja sa bojím.
->
-> VÁPENICKÝ: (ako keby nebol rozumel, pristúpi bližšie). Jak?
->
-> ELLA: Ja sa bojím, je tma.
->
-> VÁPENICKÝ: A čoho? Nasolený brezovec!
->
-> ELLA: Mátohy!
->
-> VÁPENICKÝ: (hodí rukou a prejde izbu). Mátohy? Vari, že ťa Kopytko stretne? Nasolený brezovec! Abych teda Števu poslal, keď sa ty bojíš. (Števo zdvihne hlavu).
->
-> ELLA: (viac pre seba.) Ja najradšej, keď sami pôjdete.
->
-> VÁPENICKÝ: (pristúpi k nej). Čo šomreš? Nasolený –
->
-> ELLA: (do reči). Že ak ten zle vykoná.
->
-> VÁPENICKÝ: (rýchlo sa zvrtne, trhá rukami a strčí tabačnicu do vrecka). Už ako vidím, sám musím ísť.
->
-> ELLA: To bude aj najmúdrejšie, keď sa sami dopravíte s richtárom.
->
-> ŠTEVO: (ide k Vápenickému. Detským, tenkým hlasom). Veď ja pôjdem!
->
-> VÁPENICKÝ: Eh, iba jiesť a spať! Idem sám. (Vezme palicu, červenú čapicu na hlavu a odíde. Števo vráti sa späť na pohovku a drieme ďalej.)
->
-> ELLA: (po chvíli). To sa mi podarilo. – Ach, keby on zvedel teraz, že je otec preč. – Takú príležitosť sme už dávno nemali, ani nebudeme mať tak priam k pozhováraniu. Môj bombónik sladký! keby ti dal Pán Boh vnuknutie teraz do nášho (vstane a na kuse odtiahne záclonu) obloka prísť kuknúť. Čož toto (na Števu) by som ľahko odoslala voľakam. (Myslí.) Alebo – už viem! Azda len nepríde. (Odloží šitie a ide k Števovi). Števo, Števko!
->
-> ŠTEVO: (sa prebudí.) Ruku bozkávam, čo rozkážete?
->
-> ELLA: Chytro si vezmi čiapku a prebehni k pánu majstrovi, že mám topánku deravú, aby hneď a zaraz prišiel. Ale vieš pobehni!
->
-> ŠTEVO: (vstane). Idem, ale či ma nebude mátať? Stará mati nám rozprávala –
->
-> ELLA: (do reči). Nie, neboj sa, to len dievčatá máta.
->
-> ŠTEVO: (pozerá na nohy). Nuž ale veď ráno boli ešte obe dobré.
->
-> ELLA: Keď ti vravím, teda poslúchni.
->
-> […]
->
-> ŠTEVO: (veselšie). A čo mi dáte, keď som hneď tu?
->
-> ELLA: Dám ti dva; ale sa musíš – jedna noha tu, druhá tam.
->
-> ŠTEVO: (vezme čiapku s dôrazom). Teda dva krajciare! Ale že ma neoklamete, lebo ja sa potom nebudem ponáhľať. (Preč).
->
-
-_* švec – obuvník; mendík – chlapec, ktorý slúžil u učiteľa a popritom sa učil_  
-_* abo – alebo; na ňomž – na ktorom; Jak? – Ako?; mátohy – strašidlá; mátať – strašiť_  
-_* Nasolený brezovec! – žartovné zahrešenie; abych – aby som; dopraviť sa s richtárom – dohodnúť sa s richtárom; jiesť – jesť_  
-_* zvedel – dozvedel sa; priam – práve; obloka – okna; na kuse – kúsok; voľakam – niekam_  
-_* zaraz – hneď; krajciar – drobná minca_  
-
-### Úloha 1 · `sjl-jej-buduci-1`
-
-uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: ľahká · stav: draft · ukážka: Jej budúci (úryvok)
-
-Do ktorého literárneho druhu patrí ukážka?
-
-A) dráma · B) epika · C) lyrika · D) vecný text
-
-**Správna odpoveď:** A) dráma  
-**Vysvetlenie:** Ukážka má zoznam osôb, repliky postáv a scénické poznámky v zátvorkách a je určená na hranie – je to dráma.  
-
-### Úloha 2 · `sjl-jej-buduci-2`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Jej budúci (úryvok)
-
-Prečo Ella nechce ísť k richtárovi sama?
-
-A) Chce, aby odišiel otec a ona mohla doma stretnúť Kopytka. · B) Naozaj sa bojí mátoh. · C) Nevie, kde richtár býva. · D) Musí dokončiť šitie.
-
-**Správna odpoveď:** A) Chce, aby odišiel otec a ona mohla doma stretnúť Kopytka.  
-**Vysvetlenie:** Keď otec odíde, Ella povie „To sa mi podarilo“ a hneď posiela Števa po pána majstra – obuvníka Kopytka. Strach z tmy bola len výhovorka.  
-
-### Úloha 3 · `sjl-jej-buduci-3`
-
-uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Jej budúci (úryvok)
-
-Pod akou zámienkou posiela Ella Števa k pánu majstrovi?
-
-A) že má deravú topánku a majster má hneď prísť · B) že otec potrebuje nové čižmy · C) že treba doviezť drevo · D) že majster dostane krajciare
-
-**Správna odpoveď:** A) že má deravú topánku a majster má hneď prísť  
-**Vysvetlenie:** „Chytro si vezmi čiapku a prebehni k pánu majstrovi, že mám topánku deravú, aby hneď a zaraz prišiel.“  
-
-### Úloha 4 · `sjl-jej-buduci-4`
-
-uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: ľahká · stav: draft · ukážka: Jej budúci (úryvok)
-
-Čo znamená Ellina veta „jedna noha tu, druhá tam“?
-
-A) Musíš sa veľmi poponáhľať. · B) Musíš skákať po jednej nohe. · C) Môžeš ísť bosý. · D) Nesmieš si zablatiť topánky.
-
-**Správna odpoveď:** A) Musíš sa veľmi poponáhľať.  
-**Vysvetlenie:** „Jedna noha tu, druhá tam“ je ustálené spojenie, ktorým niekoho súrime, aby sa veľmi ponáhľal.  
-
-### Úloha 5 · `sjl-jej-buduci-5`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Jej budúci (úryvok)
-
-Čo prezrádza Števova poznámka „Nuž ale veď ráno boli ešte obe dobré.“?
-
-A) Števo si všimol, že Ellina topánka je v poriadku a zámienka je vymyslená. · B) Števo má sám deravé topánky. · C) Števo sa bojí tmy. · D) Števo chce za cestu dostať nové topánky.
-
-**Správna odpoveď:** A) Števo si všimol, že Ellina topánka je v poriadku a zámienka je vymyslená.  
-**Vysvetlenie:** Števo sa pozerá Elle na nohy a vidí, že topánky sú celé. Komicky tým prezradí, že Ella si deravú topánku vymyslela.  
-
-### Úloha 6 · `sjl-jej-buduci-6`
-
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Jej budúci (úryvok)
-
-Koľko krajciarov sľúbi Ella Števovi? Odpoveď napíš číslom.
-
-**Správna odpoveď:** 2  
-**Vysvetlenie:** „Dám ti dva…“ – Števo to zopakuje: „Teda dva krajciare!“  
-
-### Úloha 7 · `sjl-jej-buduci-7`
-
-otvorená · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Jej budúci (úryvok)
-
-Vypíš priezvisko postavy, ktorá je Ellin otec.
-
-**Správna odpoveď:** Vápenický  
-**Vysvetlenie:** V zozname osôb: „Vápenický, 70-ročný učiteľ, vdovec. Ella, jeho 23-ročná dcéra.“  
-
-## Ukážka: Mor ho! (úryvky) · `mor-ho`
-
-_Zdroj: Samo Chalupka (rok úmrtia 1883), Mor ho!. Vydanie: Spevy Sama Chalupku. V Turčianskom Sv. Martine: Nákladom Kníhtlačiarskeho účastinárskeho spolku, 1912, s. 8 a 11 (Digitálna knižnica SNK, uuid:1d2ca787-fb87-4efe-8019-b2874cb34837). Upravené: úvodzovky »…« → „…“, Sleteli → Zleteli, s Tatry → z Tatry, so stolca → zo stolca, zahraly → zahrali, vydaly → vydali, pomlčky; vynechaná časť je označená […]. Ostatné tvary (čez, té, okol) a interpunkcia veršov sú pôvodné._
-
-> Zleteli orli z Tatry, tiahnu na podolia,  
-> Ponad vysoké hory, ponad rovné polia;  
-> Preleteli čez Dunaj, čez tú šíru vodu,  
-> Sadli tam za pomedzím slovenského rodu.
->
-> Duní Dunaj a luna za lunou sa valí:  
-> Nad ním svieti pevný hrad na vysokom bralí.  
-> Pod tým hradom riman-cár zastal si táborom:  
-> Belia sa rady šiatrov ďalekým priestorom.  
-> Pokraj táboru sedí cár na zlatom stolci,  
-> Okol neho cárska stráž, tuhí to paholci,  
-> A pred cárom družina neveliká stojí:  
-> Sú to cudzí víťazi, každý v jasnej zbroji.
->
-> […]
->
-> Hriema pyšný cár, hriema zo stolca zlatého,  
-> Lenže Slovan nejde sa ľakať pýchy jeho.  
-> Hoj, rozovrela tá krv slovanská divoko,  
-> A junák ti cárovi pozrel okom v oko;  
-> A z oka ti mu božia zablysla sa strela,  
-> Ruka sa napružila a na zbroj udrela;  
-> A jedným veľkým citom srdcia im zahrali  
-> A jeden strašný ohlas ústa im vydali:  
-> „Mor ho!“ kríkla družina slovanská odrazu  
-> A meč zasvietil v pästi každému víťazu:  
-> „Mor ho!“ kríkla a razom na cára sa metá:  
-> To ti na rímsku pýchu slovanská odveta.
->
-
-_* podolia – nížiny, údolia; čez – cez; pomedzie – hranica; luna – vlna_  
-_* riman-cár – rímsky cisár; šiater – stan; pokraj – na okraji; okol – okolo; paholci – tu: vojaci, strážcovia_  
-_* družina – skupina mužov, tu: slovenskí poslovia; víťaz – tu: bojovník, hrdina; zbroj – zbraň, výzbroj_  
-_* junák – mladý odvážny muž; razom – naraz; metá sa – vrhá sa; odveta – odpoveď_  
-
-### Úloha 1 · `sjl-mor-ho-1`
-
-uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: stredná · stav: draft · ukážka: Mor ho! (úryvky)
-
-Mor ho! je epická báseň. Prečo patrí do epiky?
-
-A) Rozpráva príbeh, ktorý má dej a postavy. · B) Vyjadruje len pocity básnika a nemá dej. · C) Tvoria ju repliky postáv a scénické poznámky. · D) Vecne informuje o skutočnej udalosti.
-
-**Správna odpoveď:** A) Rozpráva príbeh, ktorý má dej a postavy.  
-**Vysvetlenie:** Báseň rozpráva príbeh: slovenskí poslovia prídu k rímskemu cárovi a keď im vyhráža, vrhnú sa na neho. Má dej a postavy – patrí do epiky, hoci je napísaná vo veršoch.  
-
-### Úloha 2 · `sjl-mor-ho-2`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ťažká · stav: draft · ukážka: Mor ho! (úryvky)
-
-Koho v básni predstavujú orli, ktorí „zleteli z Tatry“?
-
-A) slovenských poslov – odvážnych mužov spod Tatier · B) skutočné vtáky, ktoré lovia pri Dunaji · C) rímskych vojakov z cárskej stráže · D) cára a jeho družinu
-
-**Správna odpoveď:** A) slovenských poslov – odvážnych mužov spod Tatier  
-**Vysvetlenie:** Orli sú metafora: básnik tak nazýva slovenských junákov, ktorí prišli z Tatier k cárovi. Orol je obraz odvahy, sily a slobody.  
-
-### Úloha 3 · `sjl-mor-ho-3`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Mor ho! (úryvky)
-
-Ako sa nazýva umelecký prostriedok, keď sa slová „Mor ho!“ kríkla opakujú na začiatku dvoch veršov?
-
-A) anafora · B) epifora · C) prirovnanie · D) hyperbola
-
-**Správna odpoveď:** A) anafora  
-**Vysvetlenie:** Opakovanie toho istého slova alebo slov na začiatku po sebe idúcich veršov je anafora.  
-**Typická chyba:** Epifora je opakovanie na konci veršov, anafora na začiatku.
-
-### Úloha 4 · `sjl-mor-ho-4`
-
-uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Mor ho! (úryvky)
-
-Aký rým je v prvej strofe (podolia – polia, vodu – rodu)?
-
-A) združený (AABB) · B) striedavý (ABAB) · C) obkročný (ABBA) · D) prerývaný (ABCB)
-
-**Správna odpoveď:** A) združený (AABB)  
-**Vysvetlenie:** Rýmujú sa dva susedné verše – prvý s druhým (podolia – polia) a tretí so štvrtým (vodu – rodu). To je združený rým AABB.  
-
-### Úloha 5 · `sjl-mor-ho-5`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Mor ho! (úryvky)
-
-Na čo odpovedajú slovenskí junáci útokom na cára?
-
-A) na cárovu pýchu a vyhrážky · B) na to, že ich cár nepustil do tábora · C) na rozkaz slovenského snemu · D) na to, že chceli získať zlatý stolec
-
-**Správna odpoveď:** A) na cárovu pýchu a vyhrážky  
-**Vysvetlenie:** „Hriema pyšný cár“, ale „Slovan nejde sa ľakať pýchy jeho“. Posledný verš to zhŕňa: „To ti na rímsku pýchu slovanská odveta.“  
-
-### Úloha 6 · `sjl-mor-ho-6`
-
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Mor ho! (úryvky)
-
-Na čom sedí cár? Napíš to slovami z textu.
-
-**Správna odpoveď:** na zlatom stolci  
-**Uznať aj:** zlatom stolci, zlatý stolec, na zlatom stolci., stolec, na stolci  
-**Vysvetlenie:** „Pokraj táboru sedí cár na zlatom stolci.“ Stolec je tu trón.  
-
-### Úloha 7 · `sjl-mor-ho-7`
-
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Mor ho! (úryvky)
-
-Vypíš zvolanie, ktoré kríkla slovanská družina.
-
-**Správna odpoveď:** Mor ho!  
-**Uznať aj:** Mor ho, „Mor ho!“  
-**Vysvetlenie:** „„Mor ho!“ kríkla družina slovanská odrazu“ – zvolanie dalo básni aj názov.  
-
-## Ukážka: Slnečný kúpeľ (úryvok) · `slnecny-kupel`
-
-_Zdroj: Janko Jesenský (rok úmrtia 1945), Slnečný kúpeľ (Malomestské rozprávky). Vydanie: Malomestské rozprávky. Ružomberok: Ján Párička, 1913, s. 15 – 18 (Digitálna knižnica SNK, uuid:9f0a8a96-fa14-4073-a1fc-b6e4822444a6). Upravené: So dňa → Zo dňa, s tymito → s týmito, s hústými → s hustými, zelenaly → zelenali, s kvitnúcich → z kvitnúcich, soschnutého → zoschnutého, mrvily → mrvili, zkúsiť → skúsiť, boly → boli, rozzelenaly → rozzelenali, poezia → poézia, so tri razy → zo tri razy, opravené tlačové chyby (bežpečnejšie → bezpečnejšie, chýbajúce znamienko za „brehy“), pomlčky; vynechaná časť je označená […]._
-
-> Mestský notár Škorec, s chudou umučenou tvárou, na ktorej kožka len tak visela, si už zúfal. Zo dňa na deň mu bolo ťažšie prejsť cez veľký mestský rýnok. Akýsi neurčitý pocit strachu sa ho zmocňoval, keď prechádzal cez jeho holý, žabicou vydláždený priestor. Zdalo sa mu, že sa v samom prostriedku rynku potočí, zakrúti, nebude sa môcť na nič podopreť a odpadne. Druhí mávajú ten istý pocit, keď musia prejsť ponad potok cez úzku lavičku.
->
-> Dlho sa premáhal a chodil cez rýnok, aby vzdoroval tomuto strachu. Konečne raz skutočne dostal závrat a musel sa opreť, na vidomoči mnohých, o stĺp lampy a tak stáť za chvíľku, kým sa osmelil ďalej ísť.
->
-> Zdôveril sa s týmito pocitami aj mestskému doktorovi Edutovi, mladému ešte človekovi, bez fúzov, s hustými bakombardami, dobrej a vážnej tvári.
->
-> Doktor ho zachytil prejsť sa za mesto.
->
-> – Nervozita, – povedal mu, – šport, kamarát, a ozdravieš. V zime ródle, korčule, ski, v lete chôdza, kúpele, menovite slnečný kúpeľ…
->
-> – Neverím ani vzduchu, ani slncu, – odporoval temno Škorec. – Pre mňa sa chystá tma – mozgová tma… Dovoľ, aby som sa ťa chytil. O mnoho bezpečnejšie sa cítim, keď sa držím niekoho.
->
-> Šli poľnou cestou medzi brehami, ktoré sa už zelenali novou, bledozelenou trávou. Slnce lahodne pálilo cez hrubé súkno svrchníkov. Vzduch priezračný a ľahký mimovoľne šíril nozdry a pľúca. Pohladkával líca, ako neviditeľná, jemná hodvábna šatka. Tento závan prírody vlnil drobnú oziminu a striasal kvet z kvitnúcich čerešieň. Cesta sa už prášila a hrudky zoschnutého blata mrvili sa pod nohami.
->
-> Doktor sa uštipačne zasmial:
->
-> – Neveríš vzduchu, ani slncu. Nepotrebuješ veriť, len pozreť pred seba a skúsiť ich… Aká bola táto cesta pred troma týždňami. Blato po kolená, mláky. Pozri, teraz je ako dlaň… A tieto brehy… Aké smutné a holé boli. Pozri, rozzelenali sa… I ty si také bahno a mláka, holý a smutný breh… Buď na vzduchu a slnci, omladneš, ako, ľaľa, tamten brezový hájik. Veru.
->
-> – Filozofia alebo poézia je, čo vravíš.
->
-> – Čoby. Zdravoveda… Vieš, čo? V júni začneme spolu slnečné kúpele, aby ti nebolo samému smutno. Pribereme k sebe aj zverolekára Papsta. To je tiež taký nervózny pán. Vždy sa chytá za hlavu a tancuje ešte aj vtedy, keď sedí pri pive.
->
-> […]
->
-> Leto bolo krásne, horúce, bez vetrov, a tak sa naši páni každé popoludnie kúpali. Ohoreli od slnca od hlavy do päty. Notár sa už-už zotavoval a bez strachu prešiel zo tri razy cez rýnok.
->
-
-_* rýnok – námestie; žabica – dlažobné kamene; potočí sa – zatočí sa; na vidomoči mnohých – pred očami mnohých ľudí_  
-_* bakombardy – bokombrady, fúzy na bokoch tváre; zachytil ho prejsť sa – vytiahol ho na prechádzku_  
-_* ródle – sánky; ski – lyže; menovite – najmä; temno – zachmúrene, ponuro_  
-_* slnce – slnko; svrchník – kabát; ozimina – obilie zasiate na jeseň; ľaľa – hľa, pozri_  
-_* čoby – ale kdeže; zdravoveda – náuka o zdraví; zo tri razy – asi trikrát_  
-
-### Úloha 1 · `sjl-slnecny-kupel-1`
-
-uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Slnečný kúpeľ (úryvok)
-
-Čoho sa notár Škorec bál?
-
-A) prechádzať cez veľký mestský rýnok · B) prejsť ponad potok cez úzku lavičku · C) kúpať sa v rieke · D) chodiť k doktorovi
-
-**Správna odpoveď:** A) prechádzať cez veľký mestský rýnok  
-**Vysvetlenie:** „Zo dňa na deň mu bolo ťažšie prejsť cez veľký mestský rýnok.“ Lávka ponad potok je len prirovnanie k pocitu, ktorý mávajú iní ľudia.  
-**Typická chyba:** Úzka lavička je v texte len príklad, aby sme pochopili Škorcov pocit – sám Škorec sa bál rýnku.
-
-### Úloha 2 · `sjl-slnecny-kupel-2`
-
-uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Slnečný kúpeľ (úryvok)
-
-Kto rozpráva príbeh?
-
-A) rozprávač, ktorý nie je postavou príbehu (rozpráva v 3. osobe) · B) notár Škorec v 1. osobe · C) doktor Edut v 1. osobe · D) zverolekár Papst
-
-**Správna odpoveď:** A) rozprávač, ktorý nie je postavou príbehu (rozpráva v 3. osobe)  
-**Vysvetlenie:** Rozprávač o postavách hovorí v 3. osobe („si už zúfal“, „povedal mu“) a sám v deji nevystupuje – je to er-forma.  
-
-### Úloha 3 · `sjl-slnecny-kupel-3`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Slnečný kúpeľ (úryvok)
-
-Ktorý umelecký prostriedok je v spojení „Pohladkával líca, ako neviditeľná, jemná hodvábna šatka“?
-
-A) prirovnanie · B) anafora · C) hyperbola · D) básnická otázka
-
-**Správna odpoveď:** A) prirovnanie  
-**Vysvetlenie:** Vzduch je porovnaný s hodvábnou šatkou pomocou slova ako – je to prirovnanie.  
-
-### Úloha 4 · `sjl-slnecny-kupel-4`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Slnečný kúpeľ (úryvok)
-
-Prečo doktor ukazuje Škorcovi cestu, ktorá už vyschla, a rozzelenené brehy?
-
-A) Chce mu ukázať, že na vzduchu a slnku sa aj on zotaví, ako sa na jar zotavila príroda. · B) Chce ho presvedčiť, aby sa presťahoval na vidiek. · C) Chce mu ukázať, kadiaľ budú chodiť na kúpanie. · D) Chce sa mu vysmiať, že nepozná prírodu.
-
-**Správna odpoveď:** A) Chce mu ukázať, že na vzduchu a slnku sa aj on zotaví, ako sa na jar zotavila príroda.  
-**Vysvetlenie:** Doktor prirovnáva Škorca k bahnu a holému brehu: „Buď na vzduchu a slnci, omladneš, ako… tamten brezový hájik.“ Ako sa zmenila príroda, tak sa môže zmeniť aj on.  
-
-### Úloha 5 · `sjl-slnecny-kupel-5`
-
-uzavretá · Pravopis a zvuková rovina – Interpunkcia, priama reč · náročnosť: ľahká · stav: draft · ukážka: Slnečný kúpeľ (úryvok)
-
-Čo v ukážke označujú pomlčky na začiatku odsekov („– Nervozita, – povedal mu…“)?
-
-A) priamu reč postáv · B) vynechaný text · C) myšlienky rozprávača · D) nadpisy častí príbehu
-
-**Správna odpoveď:** A) priamu reč postáv  
-**Vysvetlenie:** Jesenský označuje priamu reč pomlčkami namiesto úvodzoviek – každá replika postavy začína pomlčkou.  
-
-### Úloha 6 · `sjl-slnecny-kupel-6`
-
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Slnečný kúpeľ (úryvok)
-
-Ako sa volá zverolekár, ktorého chce doktor pribrať ku kúpeľom?
-
-**Správna odpoveď:** Papst  
-**Uznať aj:** zverolekár Papst, Papsta  
-**Vysvetlenie:** „Pribereme k sebe aj zverolekára Papsta.“  
-
-### Úloha 7 · `sjl-slnecny-kupel-7`
-
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Slnečný kúpeľ (úryvok)
-
-Koľkokrát prešiel notár na konci úryvku bez strachu cez rýnok?
-
-**Správna odpoveď:** trikrát  
-**Uznať aj:** 3, tri, asi trikrát, asi 3, tri razy, zo tri razy, 3-krát, 3 krát, 3x  
-**Vysvetlenie:** „Notár sa už-už zotavoval a bez strachu prešiel zo tri razy cez rýnok.“ Zo tri razy znamená asi trikrát.  
-
-## Ukážka: Ťažké položenie (úryvok) · `tazke-polozenie`
-
-_Zdroj: Božena Slančíková-Timrava (rok úmrtia 1951), Ťažké položenie. Vydanie: Timrava: Sobrané spisy I. Ťažké položenie – Pozde – Na jednom dvore – Bál. V Turčianskom Sv. Martine: Lipa, 1921, s. 4 (Digitálna knižnica SNK, uuid:8c0da8cf-22ca-47c9-ad6b-fc62e716f62c). Text je bez zmien okrem pomlčiek; úvodnú vetu v zátvorke sme pripísali my. Tvary rýchle, láskave, odchodí sú pôvodné._
-
-> (Ľudmila Karmanová prišla zo záhrady do dvora.)
->
-> Tam pod lipou sedeli jej rodičia s nevestou Juliou, šla teda k nim a oprela sa o sneť lipy, dajúc ruky za pás. Matka a otec boli už dosť starí, ona päťdesiatšesť-, on šesťdesiatšesťročný. Sedeli jeden pri druhom na stolcoch, on v čítaní novín pohrúžený, ona prizerala sa na vnučku Vieročku, ktorej na Jána minul deviaty rok – ako nanáša s veľkým namáhaním päťročného buclatého bračeka, hrajúc sa s ním, že ho nesie na krst. Naproti nim sedela nevesta Julia, mladá pani peknej bielej tvári. Mesiac minul pred troma dňami, čo sa vydala za ich syna Daniela, a už vzdychala, obracajúc oči k nebu a myslela si: „Áno, banujem strašne, že som sa vydala!“
->
-> Myslela si totiž, že keď sa vydá, stane sa čosi neobyčajného, áno vznešeného; a tu svet ostal takým, aký bol, život celkom obyčajný. Jej muž, úradník na blízkej, pol hodiny vzdialenej železničnej stanici, odchodí ráno a nepríde len večer celkom proste. A jemu ani nepríde na um diviť sa, aká krásna je ona, aká oslavovaná bola, ako neobyčajne duchaplná, ale všetci títo domáci: rodičia, dve sestry i muž staršej sestry, Žovkin, pokladajú ju za nič nie zvláštnu, ba sám Daniel ani len nie je pyšný na ňu! Nesmierne sklamanou sa cítiac, sťahovala obrvy nechutne, vše-vše hodiac zrakom hore ku vetvičkám lipy. Domáci pán, ako videl, že jej je clivo, prihovoril sa jej bol láskave, no že len jednoslabične odpovedala, dal jej pokoj.
->
-
-_* sneť – konár; na Jána minul deviaty rok – na sviatok Jána (24. júna) mala deväť rokov; nanáša – s námahou nosí_  
-_* nevesta – tu: manželka syna; banujem – ľutujem; nepríde len večer – príde až večer; odchodí – odchádza_  
-_* obrvy – obočie; nechutne – nevrlo, s nevôľou; vše-vše – občas; clivo – smutno, ťažko na duši_  
-_* prihovoril sa jej bol láskave – láskavo sa jej prihovoril_  
-
-### Úloha 1 · `sjl-tazke-polozenie-1`
-
-uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: stredná · stav: draft · ukážka: Ťažké položenie (úryvok)
-
-Ako dlho je Julia vydatá?
-
-A) o niečo viac ako mesiac · B) tri dni · C) deväť rokov · D) pol roka
-
-**Správna odpoveď:** A) o niečo viac ako mesiac  
-**Vysvetlenie:** „Mesiac minul pred troma dňami, čo sa vydala“ – vydatá je mesiac a tri dni.  
-
-### Úloha 2 · `sjl-tazke-polozenie-2`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Ťažké položenie (úryvok)
-
-Prečo Julia ľutuje, že sa vydala?
-
-A) Čakala, že po svadbe sa stane niečo neobyčajné, a život zostal obyčajný. · B) Jej muž sa k nej správa zle. · C) Musí sa starať o deti svojej švagriny. · D) Rodina jej nedovolí chodiť na stanicu.
-
-**Správna odpoveď:** A) Čakala, že po svadbe sa stane niečo neobyčajné, a život zostal obyčajný.  
-**Vysvetlenie:** „Myslela si totiž, že keď sa vydá, stane sa čosi neobyčajného, áno vznešeného; a tu svet ostal takým, aký bol, život celkom obyčajný.“  
-
-### Úloha 3 · `sjl-tazke-polozenie-3`
-
-uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Ťažké položenie (úryvok)
-
-Ako autorka zobrazuje postavu Julie?
-
-A) ako márnivú ženu, ktorá sa pokladá za výnimočnú a túži po obdive · B) ako skromnú a pracovitú nevestu · C) ako nešťastnú ženu, ktorej ubližuje manžel · D) ako veselú a spokojnú mladú paniu
-
-**Správna odpoveď:** A) ako márnivú ženu, ktorá sa pokladá za výnimočnú a túži po obdive  
-**Vysvetlenie:** Julia si myslí, aká je krásna, oslavovaná a duchaplná, a hnevá sa, že ju domáci nepokladajú za zvláštnu. Autorka ju zobrazuje s iróniou ako márnivú.  
-
-### Úloha 4 · `sjl-tazke-polozenie-4`
-
-uzavretá · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: ľahká · stav: draft · ukážka: Ťažké položenie (úryvok)
-
-Čo znamená slovo „banujem“ vo vete „Áno, banujem strašne, že som sa vydala!“?
-
-A) ľutujem · B) bojím sa · C) teším sa · D) hnevám sa
-
-**Správna odpoveď:** A) ľutujem  
-**Vysvetlenie:** Banovať je nárečové a zastarané slovo – znamená ľutovať.  
-
-### Úloha 5 · `sjl-tazke-polozenie-5`
-
-uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ťažké položenie (úryvok)
-
-Kde pracuje Juliin muž Daniel?
-
-A) na železničnej stanici · B) na obecnom úrade · C) v škole · D) na poli
-
-**Správna odpoveď:** A) na železničnej stanici  
-**Vysvetlenie:** Daniel je „úradník na blízkej, pol hodiny vzdialenej železničnej stanici“.  
-
-### Úloha 6 · `sjl-tazke-polozenie-6`
-
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ťažké položenie (úryvok)
-
-Koľko rokov má Ľudmilin otec? Odpoveď napíš číslom.
-
-**Správna odpoveď:** 66  
-**Vysvetlenie:** Matka je „päťdesiatšesť-, on šesťdesiatšesťročný“ – otec má 66 rokov.  
-
-### Úloha 7 · `sjl-tazke-polozenie-7`
-
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ťažké položenie (úryvok)
-
-Pod akým stromom sedia rodičia? Napíš jedno slovo.
-
-**Správna odpoveď:** lipa  
-**Uznať aj:** lipou, pod lipou, lipa.  
-**Vysvetlenie:** „Tam pod lipou sedeli jej rodičia s nevestou Juliou.“  
-
-## Ukážka: K Tatrám (prvé dve strofy) · `k-tatram`
-
-_Zdroj: Pavol Országh Hviezdoslav (rok úmrtia 1921), K Tatrám. Vydanie: Oddiel lyrický. Turčiansky Sv. Martin: Kníhtlačiarsky účastinársky spolok, 1914, s. 45 (Digitálna knižnica SNK, uuid:6857d799-253f-469b-bf95-a62ec0a8036d). Upravené: neunavné → neúnavné, Abela → Ábela, pomlčky. Ostatné tvary (výšava, nichž, abo, ver’) a interpunkcia veršov sú pôvodné._
-
-> Tatry naše, Tatry slávne,  
-> neraz tak sa domýšľam:  
-> stĺpy ste, hej, neúnavné,  
-> zasadené k hlbinám,  
-> postavené do výšavy,  
-> na nichž klenba odpočíva,  
-> jasný nebies baldachýn –  
-> Jak však? – otázka v to clivá –  
-> v tom že raji, v sieni slávy  
-> tak nešťastný je váš syn?
->
-> Tatry naše, Tatry zlaté,  
-> z rána abo pod večer  
-> zase tak mi predchádzate:  
-> oltáre ste, ony ver’,  
-> krby, stoly – túžob sklady;  
-> na nich zhára obeť práve  
-> bohumilá, veselá –  
-> V tom skvílenie preboľavé –  
-> Čo to? – Zase výčin zrady?  
-> preliata krv Ábela…?
->
-
-_* domýšľam sa – premýšľam, predstavujem si; výšava – výška; na nichž – na ktorých_  
-_* klenba nebies, baldachýn – nebo ako strecha nad hlavou; v to clivá – smutná, bolestná_  
-_* abo – alebo; predchádzate mi – zdáte sa mi, predstavujete sa mi; ver’ – veru; zhára – horí_  
-_* skvílenie – nárek, plač; výčin – čin, skutok; krv Ábela – podľa Biblie zabil Kain svojho brata Ábela; tu: krivda medzi bratmi_  
-
-### Úloha 1 · `sjl-k-tatram-1`
-
-uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: ľahká · stav: draft · ukážka: K Tatrám (prvé dve strofy)
-
-Do ktorého literárneho druhu patrí báseň K Tatrám?
-
-A) lyrika · B) epika · C) dráma · D) vecný text
-
-**Správna odpoveď:** A) lyrika  
-**Vysvetlenie:** Báseň vyjadruje pocity a myšlienky básnika pri pohľade na Tatry a nemá dej – patrí do lyriky.  
-
-### Úloha 2 · `sjl-k-tatram-2`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: K Tatrám (prvé dve strofy)
-
-Ako sa nazýva opakovanie slov „Tatry naše“ na začiatku oboch strof?
-
-A) anafora · B) epifora · C) prirovnanie · D) zvukomaľba
-
-**Správna odpoveď:** A) anafora  
-**Vysvetlenie:** Opakovanie rovnakých slov na začiatku veršov alebo strof je anafora.  
-
-### Úloha 3 · `sjl-k-tatram-3`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: K Tatrám (prvé dve strofy)
-
-Ktorý umelecký prostriedok je vo verši „stĺpy ste, hej, neúnavné“?
-
-A) metafora · B) prirovnanie · C) hyperbola · D) epifora
-
-**Správna odpoveď:** A) metafora  
-**Vysvetlenie:** Básnik nazýva Tatry stĺpmi, ktoré držia nebo, bez slova ako – je to metafora.  
-**Typická chyba:** Keby básnik napísal „ste ako stĺpy“, bolo by to prirovnanie. Bez slova ako ide o metaforu.
-
-### Úloha 4 · `sjl-k-tatram-4`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: K Tatrám (prvé dve strofy)
-
-Ktoré verše tvoria básnickú (rečnícku) otázku?
-
-A) „v tom že raji, v sieni slávy / tak nešťastný je váš syn?“ · B) „Tatry naše, Tatry slávne, / neraz tak sa domýšľam:“ · C) „oltáre ste, ony ver’, / krby, stoly – túžob sklady;“ · D) „na nich zhára obeť práve / bohumilá, veselá –“
-
-**Správna odpoveď:** A) „v tom že raji, v sieni slávy / tak nešťastný je váš syn?“  
-**Vysvetlenie:** Básnik sa pýta, prečo je syn Tatier nešťastný, hoci žije v takom „raji“. Nečaká odpoveď – je to básnická otázka.  
-
-### Úloha 5 · `sjl-k-tatram-5`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: ťažká · stav: draft · ukážka: K Tatrám (prvé dve strofy)
-
-Čo trápi básnika v prvej strofe?
-
-A) že v takej krásnej krajine pod Tatrami žije nešťastný národ · B) že sa nemôže dostať na vrchol Tatier · C) že Tatry zahalili mraky · D) že musí odísť z domova
-
-**Správna odpoveď:** A) že v takej krásnej krajine pod Tatrami žije nešťastný národ  
-**Vysvetlenie:** Tatry sú pre básnika slávne a krásne ako raj, no „tak nešťastný je váš syn“ – syn Tatier je slovenský národ, ktorý žije pod nimi.  
-
-### Úloha 6 · `sjl-k-tatram-6`
-
-otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft · ukážka: K Tatrám (prvé dve strofy)
-
-Koľko veršov má každá strofa ukážky? Odpoveď napíš číslom.
-
-**Správna odpoveď:** 10  
-**Vysvetlenie:** Obe strofy majú po desať veršov.  
-
-### Úloha 7 · `sjl-k-tatram-7`
-
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: stredná · stav: draft · ukážka: K Tatrám (prvé dve strofy)
-
-Vypíš z druhej strofy meno biblickej postavy.
-
-**Správna odpoveď:** Ábel  
-**Uznať aj:** Ábela, Abel, Abela  
-**Vysvetlenie:** „preliata krv Ábela…?“ – podľa Biblie zabil Ábela jeho brat Kain.  
-
 ## Voľné úlohy
 
 ### `sjl-v-vybrane-1`
@@ -5829,7 +5829,7 @@ otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náro
 Urči druh prídavného mena „Otcov“ vo vete: Otcov bicykel stojí v garáži. Napíš jedno slovo: akostné, vzťahové alebo privlastňovacie.
 
 **Správna odpoveď:** privlastňovacie  
-**Vysvetlenie:** „Otcov“ je privlastňovacie prídavné meno, vzor otcov. Privlastňovacie prídavné mená vyjadrujú, komu niečo patrí (čí?): otcov, mamin, Petrova.  
+**Vysvetlenie:** „Otcov“ je privlastňovacie prídavné meno, vzor otcov. Privlastňovacie prídavné mená vyjadrujú, komu niečo patrí (čí?). Individuálne patria jednej osobe (otcov, mamin, Petrova), druhové celému druhu zvierat (vtáčí, psí, medvedí – vzor páví).  
 **Typická chyba:** Akostné prídavné meno sa dá stupňovať (vysoký – vyšší), vzťahové nie (drevený). Privlastňovacie odpovedá na otázku čí?
 
 #### `sjl-pridavne-mena:open:202`
@@ -5839,7 +5839,7 @@ otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náro
 Urči druh prídavného mena „Sestrin“ vo vete: Sestrin zošit som našiel pod lavicou. Napíš jedno slovo: akostné, vzťahové alebo privlastňovacie.
 
 **Správna odpoveď:** privlastňovacie  
-**Vysvetlenie:** „Sestrin“ je privlastňovacie prídavné meno, vzor matkin. Privlastňovacie prídavné mená vyjadrujú, komu niečo patrí (čí?): otcov, mamin, Petrova.  
+**Vysvetlenie:** „Sestrin“ je privlastňovacie prídavné meno, vzor matkin. Privlastňovacie prídavné mená vyjadrujú, komu niečo patrí (čí?). Individuálne patria jednej osobe (otcov, mamin, Petrova), druhové celému druhu zvierat (vtáčí, psí, medvedí – vzor páví).  
 **Typická chyba:** Akostné prídavné meno sa dá stupňovať (vysoký – vyšší), vzťahové nie (drevený). Privlastňovacie odpovedá na otázku čí?
 
 #### `sjl-pridavne-mena:open:303`
@@ -5870,10 +5870,10 @@ uzavretá · Tvarová rovina – Prídavné mená, zámená, číslovky · náro
 
 Ktoré z týchto prídavných mien je privlastňovacie?
 
-A) mamina · B) vtáčí · C) vlnený · D) vyšší
+A) Petrova · B) teplý · C) čierne · D) najkrajší
 
-**Správna odpoveď:** A) mamina  
-**Vysvetlenie:** „Mamina“ je privlastňovacie prídavné meno, vzor matkin. Privlastňovacie prídavné mená vyjadrujú, komu niečo patrí (čí?): otcov, mamin, Petrova.  
+**Správna odpoveď:** A) Petrova  
+**Vysvetlenie:** „Petrova“ je privlastňovacie prídavné meno, vzor otcov. Privlastňovacie prídavné mená vyjadrujú, komu niečo patrí (čí?). Individuálne patria jednej osobe (otcov, mamin, Petrova), druhové celému druhu zvierat (vtáčí, psí, medvedí – vzor páví).  
 **Typická chyba:** Akostné prídavné meno sa dá stupňovať (vysoký – vyšší), vzťahové nie (drevený). Privlastňovacie odpovedá na otázku čí?
 
 #### `sjl-pridavne-mena:mc:606`
@@ -6305,6 +6305,807 @@ A) Nech sa vám darí! · B) Kniha, ktorú mi požičala Jana, bola napínavá. 
 **Správna odpoveď:** A) Nech sa vám darí!  
 **Vysvetlenie:** Má jeden vetný základ, preto je to jednoduchá veta. Ostatné vety sú súvetia – skladajú sa z dvoch alebo viacerých viet.  
 **Typická chyba:** Spojka a ešte neznamená súvetie. Súvetie má aspoň dva vetné základy – rozhoduje, či sa spájajú celé vety, alebo len viac prísudkov či podmetov jednej vety.
+
+### Pravopis vo vete: vybrané slová a cudzie slová · `sjl-pravopis-vety-vybrane`
+
+- **Z čoho:** 13 vlastných viet s 3 – 6 vynechanými písmenami (i/í/y/ý), pri každom vysvetlenie
+- **Obmedzenia:** nesprávne možnosti a chybné vety vznikajú len zámenou i ↔ y (í ↔ ý) alebo veľkého a malého písmena na vyznačenom mieste
+- **Nesprávne možnosti:** vybrané slová a slová, ktoré nimi nie sú (sivý, zízať, obilie); slová cudzieho pôvodu (tím, sirup, rytmus); koncovky podľa vzorov; minulý čas -li aj v ženskom rode; veľké písmená vo viacslovných názvoch
+
+**Znenia zadaní:**
+
+1. V ktorej možnosti sú správne doplnené chýbajúce písmená? {gapped} _(len uzavretá)_
+2. V ktorej vete je pravopisná chyba? _(len uzavretá)_
+3. Napíš všetky {count} vyznačené slová so správne doplnenými písmenami. {gapped} _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-pravopis-vety-vybrane:open:101`
+
+otvorená · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · náročnosť: ťažká · stav: draft
+
+Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Hlas_tý v_buch ohňostroja spôsob_l, že sa susedov pes celú noc triasol pod posteľou.
+
+**Správna odpoveď:** Hlasitý, výbuch, spôsobil  
+**Vysvetlenie:** Správne: Hlasitý výbuch ohňostroja spôsobil, že sa susedov pes celú noc triasol pod posteľou. hlasitý – nie je vybrané slovo, píšeme i. výbuch – predpona vý-. spôsobil – spôsobiť nie je vybrané slovo, píšeme i.  
+**Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
+
+#### `sjl-pravopis-vety-vybrane:open:202`
+
+otvorená · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · náročnosť: ťažká · stav: draft
+
+Napíš všetky dve vyznačené slová so správne doplnenými písmenami. Starý otec si pri oprave b_c_kla p_skal obľúbenú pesničku.
+
+**Správna odpoveď:** bicykla, pískal  
+**Vysvetlenie:** Správne: Starý otec si pri oprave bicykla pískal obľúbenú pesničku. bicykla – slovo cudzieho pôvodu, po b píšeme i. bicykla – po c píšeme y. pískal – pískať nie je vybrané slovo, píšeme í.  
+**Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
+
+#### `sjl-pravopis-vety-vybrane:open:303`
+
+otvorená · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · náročnosť: ťažká · stav: draft
+
+Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Náš t_m zvíťazil v ol_mpiáde z b_ológie a postúpil do celoslovenského kola.
+
+**Správna odpoveď:** tím, olympiáde, biológie  
+**Vysvetlenie:** Správne: Náš tím zvíťazil v olympiáde z biológie a postúpil do celoslovenského kola. tím – slovo cudzieho pôvodu, po slovensky sa píše s í. zvíťazil – víťaziť nie je vybrané slovo, píšeme í. olympiáde – slovo cudzieho pôvodu, píše sa s y. biológie – slovo cudzieho pôvodu, píše sa s i.  
+**Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
+
+#### `sjl-pravopis-vety-vybrane:mc:404`
+
+uzavretá · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti sú správne doplnené chýbajúce písmená? Na hodine hudobnej v_chovy sme spievali h_mnu a učili sa v_tlieskať jej r_tmus.
+
+A) ý, y, y, y · B) í, i, y, y · C) ý, y, i, y · D) ý, i, y, y
+
+**Správna odpoveď:** A) ý, y, y, y  
+**Vysvetlenie:** Správne: Na hodine hudobnej výchovy sme spievali hymnu a učili sa vytlieskať jej rytmus. výchovy – predpona vý-. hymnu – hymna je slovo cudzieho pôvodu, píše sa s y. vytlieskať – predpona vy-. rytmus – slovo cudzieho pôvodu, píše sa s y.  
+**Typická chyba:** Pri každom vynechanom mieste sa pýtaj zvlášť: vybrané slovo? koncovka podľa vzoru? cudzie slovo? vlastné meno?
+
+#### `sjl-pravopis-vety-vybrane:mc:505`
+
+uzavretá · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti sú správne doplnené chýbajúce písmená? Na hodine hudobnej v_chovy sme spievali h_mnu a učili sa v_tlieskať jej r_tmus.
+
+A) ý, y, y, y · B) ý, y, i, i · C) ý, i, y, y · D) ý, y, i, y
+
+**Správna odpoveď:** A) ý, y, y, y  
+**Vysvetlenie:** Správne: Na hodine hudobnej výchovy sme spievali hymnu a učili sa vytlieskať jej rytmus. výchovy – predpona vý-. hymnu – hymna je slovo cudzieho pôvodu, píše sa s y. vytlieskať – predpona vy-. rytmus – slovo cudzieho pôvodu, píše sa s y.  
+**Typická chyba:** Pri každom vynechanom mieste sa pýtaj zvlášť: vybrané slovo? koncovka podľa vzoru? cudzie slovo? vlastné meno?
+
+#### `sjl-pravopis-vety-vybrane:mc:606`
+
+uzavretá · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · náročnosť: ťažká · stav: draft
+
+V ktorej vete je pravopisná chyba?
+
+A) Brat si pri futbale vitkol členok, a tak sa doma nudil a len zabíjal čas pri počítači. · B) Mladí hokejisti sa tešili z víťazstva nad súperom, ktorý mal oveľa skúsenejších hráčov a vysokých obrancov. · C) Ráno bylo sychravo, a tak sme si na výlet do Žiliny obliekli nepremokavé bundy. · D) Na Veľkú noc sme cestovali z Banskej Bystrice do Starého Smokovca.
+
+**Správna odpoveď:** A) Brat si pri futbale vitkol členok, a tak sa doma nudil a len zabíjal čas pri počítači.  
+**Vysvetlenie:** Chyba je v slove vytkol: vytkol – predpona vy-. Správne: Brat si pri futbale vytkol členok, a tak sa doma nudil a len zabíjal čas pri počítači. vytkol – predpona vy-. zabíjal – od slova biť (udierať), nie byť; píšeme í. počítači – po mäkkej spoluhláske č píšeme vždy í.  
+**Typická chyba:** Prejdi vetu slovo po slove: vybrané slovo alebo príbuzné? Koncovka podľa vzoru? Slovo cudzieho pôvodu? Vlastné meno?
+
+### Pravopis vo vete: koncovky · `sjl-pravopis-vety-koncovky`
+
+- **Z čoho:** 7 vlastných viet s 3 – 6 vynechanými písmenami (i/í/y/ý), pri každom vysvetlenie
+- **Obmedzenia:** nesprávne možnosti a chybné vety vznikajú len zámenou i ↔ y (í ↔ ý) alebo veľkého a malého písmena na vyznačenom mieste
+- **Nesprávne možnosti:** vybrané slová a slová, ktoré nimi nie sú (sivý, zízať, obilie); slová cudzieho pôvodu (tím, sirup, rytmus); koncovky podľa vzorov; minulý čas -li aj v ženskom rode; veľké písmená vo viacslovných názvoch
+
+**Znenia zadaní:**
+
+1. V ktorej možnosti sú správne doplnené chýbajúce písmená? {gapped} _(len uzavretá)_
+2. V ktorej vete je pravopisná chyba? _(len uzavretá)_
+3. Napíš všetky {count} vyznačené slová so správne doplnenými písmenami. {gapped} _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-pravopis-vety-koncovky:open:101`
+
+otvorená · Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov · náročnosť: ťažká · stav: draft
+
+Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Žiac_ deviatej tried_ pripravili pre mladších spolužiakov výstavu o vtáč_ch hniezdach.
+
+**Správna odpoveď:** Žiaci, triedy, vtáčích  
+**Vysvetlenie:** Správne: Žiaci deviatej triedy pripravili pre mladších spolužiakov výstavu o vtáčích hniezdach. žiaci – vzor chlap, nominatív množného čísla -i. triedy – vzor žena, genitív jednotného čísla -y. mladších – 2. stupeň, vzor cudzí, genitív množného čísla -ích. vtáčích – vzor páví, lokál množného čísla -ích.  
+**Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
+
+#### `sjl-pravopis-vety-koncovky:open:202`
+
+otvorená · Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov · náročnosť: ťažká · stav: draft
+
+Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Zahraniční turist_ obdivovali staré hrad_ a fotografovali sa pred zrúcaninam_.
+
+**Správna odpoveď:** turisti, hrady, zrúcaninami  
+**Vysvetlenie:** Správne: Zahraniční turisti obdivovali staré hrady a fotografovali sa pred zrúcaninami. zahraniční – prídavné meno pri mužskom životnom podstatnom mene má v nominatíve množného čísla -í. turisti – vzor hrdina, nominatív množného čísla -i. hrady – vzor dub, akuzatív množného čísla -y. zrúcaninami – inštrumentál množného čísla -ami, vždy s i.  
+**Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
+
+#### `sjl-pravopis-vety-koncovky:open:303`
+
+otvorená · Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov · náročnosť: ťažká · stav: draft
+
+Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Žiac_ deviatej triedy pripravili pre mladš_ch spolužiakov výstavu o vtáč_ch hniezdach.
+
+**Správna odpoveď:** Žiaci, mladších, vtáčích  
+**Vysvetlenie:** Správne: Žiaci deviatej triedy pripravili pre mladších spolužiakov výstavu o vtáčích hniezdach. žiaci – vzor chlap, nominatív množného čísla -i. triedy – vzor žena, genitív jednotného čísla -y. mladších – 2. stupeň, vzor cudzí, genitív množného čísla -ích. vtáčích – vzor páví, lokál množného čísla -ích.  
+**Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
+
+#### `sjl-pravopis-vety-koncovky:mc:404`
+
+uzavretá · Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti sú správne doplnené chýbajúce písmená? Zahraničn_ turist_ obdivovali staré hrad_ a fotografovali sa pred zrúcaninam_.
+
+A) í, i, y, i · B) ý, y, y, i · C) í, i, i, i · D) í, y, y, i
+
+**Správna odpoveď:** A) í, i, y, i  
+**Vysvetlenie:** Správne: Zahraniční turisti obdivovali staré hrady a fotografovali sa pred zrúcaninami. zahraniční – prídavné meno pri mužskom životnom podstatnom mene má v nominatíve množného čísla -í. turisti – vzor hrdina, nominatív množného čísla -i. hrady – vzor dub, akuzatív množného čísla -y. zrúcaninami – inštrumentál množného čísla -ami, vždy s i.  
+**Typická chyba:** Pri každom vynechanom mieste sa pýtaj zvlášť: vybrané slovo? koncovka podľa vzoru? cudzie slovo? vlastné meno?
+
+#### `sjl-pravopis-vety-koncovky:mc:505`
+
+uzavretá · Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti sú správne doplnené chýbajúce písmená? Zahraničn_ turist_ obdivovali staré hrad_ a fotografovali sa pred zrúcaninam_.
+
+A) í, i, y, i · B) í, i, i, y · C) í, y, y, i · D) í, i, i, i
+
+**Správna odpoveď:** A) í, i, y, i  
+**Vysvetlenie:** Správne: Zahraniční turisti obdivovali staré hrady a fotografovali sa pred zrúcaninami. zahraniční – prídavné meno pri mužskom životnom podstatnom mene má v nominatíve množného čísla -í. turisti – vzor hrdina, nominatív množného čísla -i. hrady – vzor dub, akuzatív množného čísla -y. zrúcaninami – inštrumentál množného čísla -ami, vždy s i.  
+**Typická chyba:** Pri každom vynechanom mieste sa pýtaj zvlášť: vybrané slovo? koncovka podľa vzoru? cudzie slovo? vlastné meno?
+
+#### `sjl-pravopis-vety-koncovky:mc:606`
+
+uzavretá · Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov · náročnosť: ťažká · stav: draft
+
+V ktorej vete je pravopisná chyba?
+
+A) Pes zahrabal na dvore dve kosty a potom sa vyvaľoval v tráve pod jabloňami. · B) Chlapci z našej triedy pomáhali starším susedom pri hrabaní lístia, ktoré napadalo pod lipy a gaštany. · C) Ráno bylo sychravo, a tak sme si na výlet do Žiliny obliekli nepremokavé bundy. · D) Na Veľkú noc sme cestovali z Banskej Bystrice do Starého Smokovca.
+
+**Správna odpoveď:** A) Pes zahrabal na dvore dve kosty a potom sa vyvaľoval v tráve pod jabloňami.  
+**Vysvetlenie:** Chyba je v slove kosti: kosti – vzor kosť, akuzatív množného čísla má koncovku -i. Správne: Pes zahrabal na dvore dve kosti a potom sa vyvaľoval v tráve pod jabloňami. kosti – vzor kosť, akuzatív množného čísla má koncovku -i. vyvaľoval – predpona vy-. jabloňami – inštrumentál množného čísla -ami, vždy s i.  
+**Typická chyba:** Prejdi vetu slovo po slove: vybrané slovo alebo príbuzné? Koncovka podľa vzoru? Slovo cudzieho pôvodu? Vlastné meno?
+
+### Pravopis vo vete: veľké písmená · `sjl-pravopis-vety-velke`
+
+- **Z čoho:** 6 vlastných viet s 3 – 6 vynechanými písmenami (i/í/y/ý a veľké či malé písmeno), pri každom vysvetlenie
+- **Obmedzenia:** nesprávne možnosti a chybné vety vznikajú len zámenou i ↔ y (í ↔ ý) alebo veľkého a malého písmena na vyznačenom mieste
+- **Nesprávne možnosti:** vybrané slová a slová, ktoré nimi nie sú (sivý, zízať, obilie); slová cudzieho pôvodu (tím, sirup, rytmus); koncovky podľa vzorov; minulý čas -li aj v ženskom rode; veľké písmená vo viacslovných názvoch
+
+**Znenia zadaní:**
+
+1. V ktorej možnosti sú správne doplnené chýbajúce písmená? {gapped} _(len uzavretá)_
+2. V ktorej vete je pravopisná chyba? _(len uzavretá)_
+3. Napíš všetky {count} vyznačené slová so správne doplnenými písmenami. {gapped} _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-pravopis-vety-velke:open:101`
+
+otvorená · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: ťažká · stav: draft
+
+Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Z vrcholu _umbiera v _ízkych Tatrách vidno za pekného počasia aj __soké Tatry.
+
+**Správna odpoveď:** Ďumbiera, Nízkych, Vysoké  
+**Vysvetlenie:** Správne: Z vrcholu Ďumbiera v Nízkych Tatrách vidno za pekného počasia aj Vysoké Tatry. Ďumbier – názov vrchu je vlastné meno. Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Vysoké Tatry – názov pohoria. Vysoké – príbuzné s vybraným slovom vysoký. Vysoké Tatry – v názve pohoria píšeme veľké písmeno v každom slove.  
+**Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
+
+#### `sjl-pravopis-vety-velke:open:202`
+
+otvorená · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: ťažká · stav: draft
+
+Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Môj ujo pracuje v _emeckej firme v _ratislave a domov sa vracia každý _iatok.
+
+**Správna odpoveď:** nemeckej, Bratislave, piatok  
+**Vysvetlenie:** Správne: Môj ujo pracuje v nemeckej firme v Bratislave a domov sa vracia každý piatok. nemeckej – prídavné meno od názvu štátu píšeme malým písmenom. Bratislava – názov mesta. piatok – názvy dní píšeme malým písmenom.  
+**Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
+
+#### `sjl-pravopis-vety-velke:open:303`
+
+otvorená · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: ťažká · stav: draft
+
+Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Z vrcholu _umbiera v Nízkych Tatrách vidno za pekného počasia aj __soké _atry.
+
+**Správna odpoveď:** Ďumbiera, Vysoké, Tatry  
+**Vysvetlenie:** Správne: Z vrcholu Ďumbiera v Nízkych Tatrách vidno za pekného počasia aj Vysoké Tatry. Ďumbier – názov vrchu je vlastné meno. Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Vysoké Tatry – názov pohoria. Vysoké – príbuzné s vybraným slovom vysoký. Vysoké Tatry – v názve pohoria píšeme veľké písmeno v každom slove.  
+**Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
+
+#### `sjl-pravopis-vety-velke:mc:404`
+
+uzavretá · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti sú správne doplnené chýbajúce písmená? Môj ujo pracuje v _emeckej firme v _ratislave a domov sa vracia každý _iatok.
+
+A) n, B, p · B) N, b, p · C) n, b, p · D) n, B, P
+
+**Správna odpoveď:** A) n, B, p  
+**Vysvetlenie:** Správne: Môj ujo pracuje v nemeckej firme v Bratislave a domov sa vracia každý piatok. nemeckej – prídavné meno od názvu štátu píšeme malým písmenom. Bratislava – názov mesta. piatok – názvy dní píšeme malým písmenom.  
+**Typická chyba:** Pri každom vynechanom mieste sa pýtaj zvlášť: vybrané slovo? koncovka podľa vzoru? cudzie slovo? vlastné meno?
+
+#### `sjl-pravopis-vety-velke:mc:505`
+
+uzavretá · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti sú správne doplnené chýbajúce písmená? Môj ujo pracuje v _emeckej firme v _ratislave a domov sa vracia každý _iatok.
+
+A) n, B, p · B) n, b, P · C) n, b, p · D) n, B, P
+
+**Správna odpoveď:** A) n, B, p  
+**Vysvetlenie:** Správne: Môj ujo pracuje v nemeckej firme v Bratislave a domov sa vracia každý piatok. nemeckej – prídavné meno od názvu štátu píšeme malým písmenom. Bratislava – názov mesta. piatok – názvy dní píšeme malým písmenom.  
+**Typická chyba:** Pri každom vynechanom mieste sa pýtaj zvlášť: vybrané slovo? koncovka podľa vzoru? cudzie slovo? vlastné meno?
+
+#### `sjl-pravopis-vety-velke:mc:606`
+
+uzavretá · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: ťažká · stav: draft
+
+V ktorej vete je pravopisná chyba?
+
+A) Na vianoce som dostal knihu Malý princ a spoločenskú hru Človeče, nehnevaj sa. · B) Chlapci z našej triedy pomáhali starším susedom pri hrabaní lístia, ktoré napadalo pod lipy a gaštany. · C) Ráno bylo sychravo, a tak sme si na výlet do Žiliny obliekli nepremokavé bundy. · D) Zahraniční turisti obdivovali staré hrady a fotografovali sa pred zrúcaninami.
+
+**Správna odpoveď:** A) Na vianoce som dostal knihu Malý princ a spoločenskú hru Človeče, nehnevaj sa.  
+**Vysvetlenie:** Chyba je v slove Vianoce: Vianoce – názov sviatku. Správne: Na Vianoce som dostal knihu Malý princ a spoločenskú hru Človeče, nehnevaj sa. Vianoce – názov sviatku. Malý princ – v názve knihy je veľké písmeno len na začiatku. princ – ďalšie slová názvu knihy píšeme malým. Človeče, nehnevaj sa – názov hry začína veľkým písmenom.  
+**Typická chyba:** Prejdi vetu slovo po slove: vybrané slovo alebo príbuzné? Koncovka podľa vzoru? Slovo cudzieho pôvodu? Vlastné meno?
+
+### Vykanie · `sjl-vykanie`
+
+- **Z čoho:** 12 vlastných viet s vykaním, pri každej správny zápis a typické chybné zápisy
+- **Obmedzenia:** správna aj chybné vety sú ručne napísané; v jednej úlohe je každá veta z inej dvojice
+- **Nesprávne možnosti:** sloveso v jednotnom čísle (bola ste); prídavné meno v množnom čísle (ste spokojní); druhé sloveso v jednotnom čísle (boli by ste taká láskavá a podpísala)
+
+**Znenia zadaní:**
+
+1. V ktorej možnosti je správne zapísané vykanie? _(len uzavretá)_
+2. V ktorej možnosti je chyba vo vykaní? _(len uzavretá)_
+3. Ktorá otázka do rozhovoru je napísaná správne? _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `sjl-vykanie:open:101`
+
+otvorená · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+V ktorej možnosti je správne zapísané vykanie?
+
+**Správna odpoveď:** Pán profesor, nechceli by ste sa s nami odfotiť?  
+**Vysvetlenie:** Pri vykaní je sloveso v množnom čísle – aj jeho l-ový tvar: boli ste, mohli by ste, prišli by ste. Prídavné meno sa zhoduje s osobou, ktorej vykáme: je v jednotnom čísle a v jej rode – spokojná, istý, taká láskavá. Správne je: Pán profesor, nechceli by ste sa s nami odfotiť?  
+**Typická chyba:** Bola ste, ste spokojní – to sú chyby. Sloveso daj do množného čísla, prídavné meno nechaj v jednotnom.
+
+#### `sjl-vykanie:open:202`
+
+otvorená · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+V ktorej možnosti je správne zapísané vykanie?
+
+**Správna odpoveď:** Pani učiteľka, už ste opravili naše písomky?  
+**Vysvetlenie:** Pri vykaní je sloveso v množnom čísle – aj jeho l-ový tvar: boli ste, mohli by ste, prišli by ste. Prídavné meno sa zhoduje s osobou, ktorej vykáme: je v jednotnom čísle a v jej rode – spokojná, istý, taká láskavá. Správne je: Pani učiteľka, už ste opravili naše písomky?  
+**Typická chyba:** Bola ste, ste spokojní – to sú chyby. Sloveso daj do množného čísla, prídavné meno nechaj v jednotnom.
+
+#### `sjl-vykanie:open:303`
+
+otvorená · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+Ktorá otázka do rozhovoru je napísaná správne?
+
+**Správna odpoveď:** Pani spisovateľka, boli by ste ochotná a venovali nám svoju knihu?  
+**Vysvetlenie:** Pri vykaní je sloveso v množnom čísle – aj jeho l-ový tvar: boli ste, mohli by ste, prišli by ste. Prídavné meno sa zhoduje s osobou, ktorej vykáme: je v jednotnom čísle a v jej rode – spokojná, istý, taká láskavá. Správne je: Pani spisovateľka, boli by ste ochotná a venovali nám svoju knihu?  
+**Typická chyba:** Bola ste, ste spokojní – to sú chyby. Sloveso daj do množného čísla, prídavné meno nechaj v jednotnom.
+
+#### `sjl-vykanie:mc:404`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+V ktorej možnosti je chyba vo vykaní?
+
+A) Pán doktor, ste si istí, že je ruka zlomená? · B) Pani riaditeľka, boli by ste taká láskavá a podpísali mi žiadosť? · C) Pán Horváth, cítili ste sa po maratóne unavený? · D) Pani spisovateľka, boli by ste ochotná a venovali nám svoju knihu?
+
+**Správna odpoveď:** A) Pán doktor, ste si istí, že je ruka zlomená?  
+**Vysvetlenie:** Pri vykaní je sloveso v množnom čísle – aj jeho l-ový tvar: boli ste, mohli by ste, prišli by ste. Prídavné meno sa zhoduje s osobou, ktorej vykáme: je v jednotnom čísle a v jej rode – spokojná, istý, taká láskavá. Správne by bolo: Pán doktor, ste si istý, že je ruka zlomená?  
+**Typická chyba:** Bola ste, ste spokojní – to sú chyby. Sloveso daj do množného čísla, prídavné meno nechaj v jednotnom.
+
+#### `sjl-vykanie:mc:505`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+V ktorej možnosti je správne zapísané vykanie?
+
+A) Pán Horváth, cítili ste sa po maratóne unavený? · B) Pani doktorka, ste už pripravení na ďalšieho pacienta? · C) Pani riaditeľka, boli by ste taká láskavá a podpísala mi žiadosť? · D) Pán starosta, prišiel by ste aj na náš školský koncert?
+
+**Správna odpoveď:** A) Pán Horváth, cítili ste sa po maratóne unavený?  
+**Vysvetlenie:** Pri vykaní je sloveso v množnom čísle – aj jeho l-ový tvar: boli ste, mohli by ste, prišli by ste. Prídavné meno sa zhoduje s osobou, ktorej vykáme: je v jednotnom čísle a v jej rode – spokojná, istý, taká láskavá. Správne je: Pán Horváth, cítili ste sa po maratóne unavený?  
+**Typická chyba:** Bola ste, ste spokojní – to sú chyby. Sloveso daj do množného čísla, prídavné meno nechaj v jednotnom.
+
+#### `sjl-vykanie:mc:606`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+Ktorá otázka do rozhovoru je napísaná správne?
+
+A) Pani Nováková, boli ste spokojná so svojím výsledkom? · B) Pani učiteľka, už ste opravila naše písomky? · C) Pán vedúci, mal by ste po obede chvíľu čas? · D) Pán doktor, ste si istí, že je ruka zlomená?
+
+**Správna odpoveď:** A) Pani Nováková, boli ste spokojná so svojím výsledkom?  
+**Vysvetlenie:** Pri vykaní je sloveso v množnom čísle – aj jeho l-ový tvar: boli ste, mohli by ste, prišli by ste. Prídavné meno sa zhoduje s osobou, ktorej vykáme: je v jednotnom čísle a v jej rode – spokojná, istý, taká láskavá. Správne je: Pani Nováková, boli ste spokojná so svojím výsledkom?  
+**Typická chyba:** Bola ste, ste spokojní – to sú chyby. Sloveso daj do množného čísla, prídavné meno nechaj v jednotnom.
+
+### Slovné spojenia v správnom tvare · `sjl-tvary-podstatne`
+
+- **Z čoho:** 11 vlastných viet s vynechaným miestom; žiak píše slovo alebo spojenie v správnom tvare (všetky tvary sú vypísané v zozname)
+- **Obmedzenia:** správny tvar aj nesprávne možnosti sú ručne napísané v zozname
+- **Nesprávne možnosti:** nesprávny pád alebo číslo; dlhé a krátke í (naším – našim); veľké písmeno v prídavnom mene od názvu krajiny; z – zo; nepravidelné stupňovanie; minulý čas -li
+
+**Znenia zadaní:**
+
+1. {instruction}: {sentence} ({base}) _(len otvorená)_
+2. Ktorý tvar patrí na vynechané miesto? {sentence} ({base}) _(len uzavretá)_
+3. Ktorá možnosť správne doplní vetu? {sentence} ({base}) _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `sjl-tvary-podstatne:open:101`
+
+otvorená · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
+
+Doplň slovné spojenie v správnom tvare: Starosta poďakoval _____. (všetci dobrovoľníci)
+
+**Správna odpoveď:** všetkým dobrovoľníkom  
+**Vysvetlenie:** Starosta poďakoval všetkým dobrovoľníkom. Komu? – všetkým dobrovoľníkom (datív množného čísla).  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-podstatne:open:202`
+
+otvorená · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
+
+Doplň slovné spojenie v správnom tvare: Zdravotné sestry sa starajú o _____. (chorí ľudia)
+
+**Správna odpoveď:** chorých ľudí  
+**Vysvetlenie:** Zdravotné sestry sa starajú o chorých ľudí. O koho? – o chorých ľudí (akuzatív množného čísla).  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-podstatne:open:303`
+
+otvorená · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
+
+Doplň slovné spojenie v správnom tvare: Starosta poďakoval _____. (všetci dobrovoľníci)
+
+**Správna odpoveď:** všetkým dobrovoľníkom  
+**Vysvetlenie:** Starosta poďakoval všetkým dobrovoľníkom. Komu? – všetkým dobrovoľníkom (datív množného čísla).  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-podstatne:mc:404`
+
+uzavretá · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
+
+Ktorý tvar patrí na vynechané miesto? Z _____ sme vybrali tú najkrajšiu. (mnohé fotografie)
+
+A) mnohých fotografií · B) mnohých fotografii · C) mnohích fotografií · D) mnohé fotografie
+
+**Správna odpoveď:** A) mnohých fotografií  
+**Vysvetlenie:** Z mnohých fotografií sme vybrali tú najkrajšiu. Z čoho? – z mnohých fotografií (genitív množného čísla, fotografia – fotografií).  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-podstatne:mc:505`
+
+uzavretá · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
+
+Ktorý tvar patrí na vynechané miesto? Z _____ sme vybrali tú najkrajšiu. (mnohé fotografie)
+
+A) mnohých fotografií · B) mnohých fotografii · C) mnohích fotografií · D) mnohé fotografie
+
+**Správna odpoveď:** A) mnohých fotografií  
+**Vysvetlenie:** Z mnohých fotografií sme vybrali tú najkrajšiu. Z čoho? – z mnohých fotografií (genitív množného čísla, fotografia – fotografií).  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-podstatne:mc:606`
+
+uzavretá · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
+
+Ktorá možnosť správne doplní vetu? Pred _____ stál dlhý rad ľudí. (nové kino)
+
+A) novým kinom · B) novím kinom · C) nového kina · D) novom kinom
+
+**Správna odpoveď:** A) novým kinom  
+**Vysvetlenie:** Pred novým kinom stál dlhý rad ľudí. Pred čím? – pred novým kinom (inštrumentál jednotného čísla).  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+### Číslovky a prídavné mená v správnom tvare · `sjl-tvary-pridavne`
+
+- **Z čoho:** 31 vlastných viet s vynechaným miestom; žiak píše slovo alebo spojenie v správnom tvare (všetky tvary sú vypísané v zozname)
+- **Obmedzenia:** správny tvar aj nesprávne možnosti sú ručne napísané v zozname
+- **Nesprávne možnosti:** nesprávny pád alebo číslo; dlhé a krátke í (naším – našim); veľké písmeno v prídavnom mene od názvu krajiny; z – zo; nepravidelné stupňovanie; minulý čas -li
+
+**Znenia zadaní:**
+
+1. {instruction}: {sentence} ({base}) _(len otvorená)_
+2. Ktorý tvar patrí na vynechané miesto? {sentence} ({base}) _(len uzavretá)_
+3. Ktorá možnosť správne doplní vetu? {sentence} ({base}) _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `sjl-tvary-pridavne:open:101`
+
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+Doplň prídavné meno v zátvorke v správnom stupni a tvare: Dnešný test bol ešte _____ ako ten minulý. (ťažký)
+
+**Správna odpoveď:** ťažší  
+**Vysvetlenie:** Dnešný test bol ešte ťažší ako ten minulý. Porovnávame dve veci, preto 2. stupeň: ťažký – ťažší.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-pridavne:open:202`
+
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+Doplň prídavné meno v zátvorke v správnom stupni a tvare: Sestra je o dva roky _____ ako ja. (starý)
+
+**Správna odpoveď:** staršia  
+**Vysvetlenie:** Sestra je o dva roky staršia ako ja. 2. stupeň v ženskom rode (sestra): starý – starší, staršia.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-pridavne:open:303`
+
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+Doplň prídavné meno v zátvorke v správnom stupni a tvare: Môj brat je _____ zo všetkých chlapcov v triede. (vysoký)
+
+**Správna odpoveď:** najvyšší  
+**Vysvetlenie:** Môj brat je najvyšší zo všetkých chlapcov v triede. Zo všetkých – 3. stupeň: vysoký – vyšší – najvyšší.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-pridavne:mc:404`
+
+uzavretá · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+Ktorý tvar patrí na vynechané miesto? Naša chata je _____ ako vaša. (malý)
+
+A) menšia · B) malejšia · C) menší · D) malšia
+
+**Správna odpoveď:** A) menšia  
+**Vysvetlenie:** Naša chata je menšia ako vaša. Malý sa stupňuje nepravidelne: malý – menší. V ženskom rode: menšia.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-pridavne:mc:505`
+
+uzavretá · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+Ktorý tvar patrí na vynechané miesto? Naša chata je _____ ako vaša. (malý)
+
+A) menšia · B) malejšia · C) menší · D) malšia
+
+**Správna odpoveď:** A) menšia  
+**Vysvetlenie:** Naša chata je menšia ako vaša. Malý sa stupňuje nepravidelne: malý – menší. V ženskom rode: menšia.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-pridavne:mc:606`
+
+uzavretá · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+Ktorá možnosť správne doplní vetu? Mláďatá spali v _____ nore. (líška)
+
+A) líščej · B) líščí · C) líščia · D) líšcej
+
+**Správna odpoveď:** A) líščej  
+**Vysvetlenie:** Mláďatá spali v líščej nore. V akej nore? – v líščej (vzor páví, lokál ženského rodu: pávej → líščej).  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+### Slovesá v správnom tvare · `sjl-tvary-slovesa`
+
+- **Z čoho:** 10 vlastných viet s vynechaným miestom; žiak píše slovo alebo spojenie v správnom tvare (všetky tvary sú vypísané v zozname)
+- **Obmedzenia:** správny tvar aj nesprávne možnosti sú ručne napísané v zozname
+- **Nesprávne možnosti:** nesprávny pád alebo číslo; dlhé a krátke í (naším – našim); veľké písmeno v prídavnom mene od názvu krajiny; z – zo; nepravidelné stupňovanie; minulý čas -li
+
+**Znenia zadaní:**
+
+1. {instruction}: {sentence} ({base}) _(len otvorená)_
+2. Ktorý tvar patrí na vynechané miesto? {sentence} ({base}) _(len uzavretá)_
+3. Ktorá možnosť správne doplní vetu? {sentence} ({base}) _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `sjl-tvary-slovesa:open:101`
+
+otvorená · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+Doplň sloveso v zátvorke v podmieňovacom spôsobe: Keby som mal krídla, _____ až k oblakom. (letieť – 1. osoba jednotného čísla)
+
+**Správna odpoveď:** letel by som  
+**Uznať aj:** by som letel  
+**Vysvetlenie:** Keby som mal krídla, letel by som až k oblakom. Podmieňovací spôsob: l-ový tvar + by + som – letel by som.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-slovesa:open:202`
+
+otvorená · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+Doplň sloveso v zátvorke v minulom čase: Žiačky _____ na súťaži krásnu báseň. (recitovať)
+
+**Správna odpoveď:** recitovali  
+**Vysvetlenie:** Žiačky recitovali na súťaži krásnu báseň. Minulý čas v množnom čísle má vždy koncovku -li, aj v ženskom rode: žiačky recitovali.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-slovesa:open:303`
+
+otvorená · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+Doplň sloveso v zátvorke v rozkazovacom spôsobe: Deti, _____ si, prosím, na svoje miesta. (sadnúť – 2. osoba množného čísla)
+
+**Správna odpoveď:** sadnite  
+**Vysvetlenie:** Deti, sadnite si, prosím, na svoje miesta. Rozkazovací spôsob slovesa sadnúť: sadni, sadnime, sadnite.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-slovesa:mc:404`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+Ktorý tvar patrí na vynechané miesto? Deti, _____ si, prosím, na svoje miesta. (sadnúť – 2. osoba množného čísla)
+
+A) sadnite · B) sadnete · C) sadnúte · D) sadni
+
+**Správna odpoveď:** A) sadnite  
+**Vysvetlenie:** Deti, sadnite si, prosím, na svoje miesta. Rozkazovací spôsob slovesa sadnúť: sadni, sadnime, sadnite.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-slovesa:mc:505`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+Ktorý tvar patrí na vynechané miesto? Deti, _____ si, prosím, na svoje miesta. (sadnúť – 2. osoba množného čísla)
+
+A) sadnite · B) sadnete · C) sadnúte · D) sadni
+
+**Správna odpoveď:** A) sadnite  
+**Vysvetlenie:** Deti, sadnite si, prosím, na svoje miesta. Rozkazovací spôsob slovesa sadnúť: sadni, sadnime, sadnite.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-slovesa:mc:606`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+Ktorá možnosť správne doplní vetu? Každé ráno _____ do školy autobusom. (chodiť – 1. osoba množného čísla)
+
+A) chodíme · B) chodime · C) chodímy · D) choďíme
+
+**Správna odpoveď:** A) chodíme  
+**Vysvetlenie:** Každé ráno chodíme do školy autobusom. Chodiť – my chodíme. Koncovka 1. osoby množného čísla je -me.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+### Príslovky z prídavných mien · `sjl-tvary-prislovky`
+
+- **Z čoho:** 6 vlastných viet s vynechaným miestom; žiak píše slovo alebo spojenie v správnom tvare (všetky tvary sú vypísané v zozname)
+- **Obmedzenia:** správny tvar aj nesprávne možnosti sú ručne napísané v zozname
+- **Nesprávne možnosti:** nesprávny pád alebo číslo; dlhé a krátke í (naším – našim); veľké písmeno v prídavnom mene od názvu krajiny; z – zo; nepravidelné stupňovanie; minulý čas -li
+
+**Znenia zadaní:**
+
+1. {instruction}: {sentence} ({base}) _(len otvorená)_
+2. Ktorý tvar patrí na vynechané miesto? {sentence} ({base}) _(len uzavretá)_
+3. Ktorá možnosť správne doplní vetu? {sentence} ({base}) _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `sjl-tvary-prislovky:open:101`
+
+otvorená · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Utvor z prídavného mena v zátvorke príslovku a doplň ju: Sused sa k nám vždy správal veľmi _____. (ľudský)
+
+**Správna odpoveď:** ľudsky  
+**Vysvetlenie:** Sused sa k nám vždy správal veľmi ľudsky. Príslovky od prídavných mien na -ský sa končia na -sky, s krátkym y: ľudsky.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-prislovky:open:202`
+
+otvorená · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Utvor z prídavného mena v zátvorke príslovku a doplň ju: Voda v jazere bola _____ teplá. (príjemný)
+
+**Správna odpoveď:** príjemne  
+**Vysvetlenie:** Voda v jazere bola príjemne teplá. Od prídavného mena príjemný je príslovka príjemne (aká teplá? – príjemne).  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-prislovky:open:303`
+
+otvorená · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Utvor z prídavného mena v zátvorke príslovku a doplň ju: Sused sa k nám vždy správal veľmi _____. (ľudský)
+
+**Správna odpoveď:** ľudsky  
+**Vysvetlenie:** Sused sa k nám vždy správal veľmi ľudsky. Príslovky od prídavných mien na -ský sa končia na -sky, s krátkym y: ľudsky.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-prislovky:mc:404`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Ktorý tvar patrí na vynechané miesto? Voda v jazere bola _____ teplá. (príjemný)
+
+A) príjemne · B) príjemný · C) príjemno · D) príjemnie
+
+**Správna odpoveď:** A) príjemne  
+**Vysvetlenie:** Voda v jazere bola príjemne teplá. Od prídavného mena príjemný je príslovka príjemne (aká teplá? – príjemne).  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-prislovky:mc:505`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Ktorý tvar patrí na vynechané miesto? Voda v jazere bola _____ teplá. (príjemný)
+
+A) príjemne · B) príjemný · C) príjemno · D) príjemnie
+
+**Správna odpoveď:** A) príjemne  
+**Vysvetlenie:** Voda v jazere bola príjemne teplá. Od prídavného mena príjemný je príslovka príjemne (aká teplá? – príjemne).  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-prislovky:mc:606`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Ktorá možnosť správne doplní vetu? Úlohu som vyriešil celkom _____. (ľahký)
+
+A) ľahko · B) ľahký · C) ľahky · D) ľahke
+
+**Správna odpoveď:** A) ľahko  
+**Vysvetlenie:** Úlohu som vyriešil celkom ľahko. Od prídavného mena ľahký je príslovka ľahko (ako som ju vyriešil?).  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+### Názvy krajín a prídavné mená od nich · `sjl-tvary-nazvy`
+
+- **Z čoho:** 13 vlastných viet s vynechaným miestom; žiak píše slovo alebo spojenie v správnom tvare (všetky tvary sú vypísané v zozname)
+- **Obmedzenia:** správny tvar aj nesprávne možnosti sú ručne napísané v zozname
+- **Nesprávne možnosti:** nesprávny pád alebo číslo; dlhé a krátke í (naším – našim); veľké písmeno v prídavnom mene od názvu krajiny; z – zo; nepravidelné stupňovanie; minulý čas -li
+
+**Znenia zadaní:**
+
+1. {instruction}: {sentence} ({base}) _(len otvorená)_
+2. Ktorý tvar patrí na vynechané miesto? {sentence} ({base}) _(len uzavretá)_
+3. Ktorá možnosť správne doplní vetu? {sentence} ({base}) _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `sjl-tvary-nazvy:open:101`
+
+otvorená · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: stredná · stav: draft
+
+Doplň názov krajiny v správnom tvare aj s predložkou: Cez leto pocestujeme _____. (Grécko)
+
+**Správna odpoveď:** do Grécka  
+**Vysvetlenie:** Cez leto pocestujeme do Grécka. Kam? – do Grécka. Názov štátu píšeme veľkým písmenom.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-nazvy:open:202`
+
+otvorená · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: stredná · stav: draft
+
+Doplň názov krajiny v správnom tvare aj s predložkou: Najlepší hokejisti turnaja boli _____. (Slovensko)
+
+**Správna odpoveď:** zo Slovenska  
+**Vysvetlenie:** Najlepší hokejisti turnaja boli zo Slovenska. Odkiaľ? – zo Slovenska. Pred slovom so začiatočnou skupinou spoluhlások sl- píšeme zo.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-nazvy:open:303`
+
+otvorená · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: stredná · stav: draft
+
+Doplň názov krajiny v správnom tvare aj s predložkou: Na súťaž pricestovali žiaci aj _____. (Japonsko)
+
+**Správna odpoveď:** z Japonska  
+**Vysvetlenie:** Na súťaž pricestovali žiaci aj z Japonska. Odkiaľ? – z Japonska (predložka z s genitívom, nie s).  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-nazvy:mc:404`
+
+uzavretá · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: stredná · stav: draft
+
+Ktorý tvar patrí na vynechané miesto? Leto sme strávili _____. (Taliansko)
+
+A) v Taliansku · B) vo Taliansku · C) v taliansku · D) v Talianske
+
+**Správna odpoveď:** A) v Taliansku  
+**Vysvetlenie:** Leto sme strávili v Taliansku. Kde? – v Taliansku (lokál). Názov štátu píšeme veľkým písmenom.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-nazvy:mc:505`
+
+uzavretá · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: stredná · stav: draft
+
+Ktorý tvar patrí na vynechané miesto? Leto sme strávili _____. (Taliansko)
+
+A) v Taliansku · B) vo Taliansku · C) v taliansku · D) v Talianske
+
+**Správna odpoveď:** A) v Taliansku  
+**Vysvetlenie:** Leto sme strávili v Taliansku. Kde? – v Taliansku (lokál). Názov štátu píšeme veľkým písmenom.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+#### `sjl-tvary-nazvy:mc:606`
+
+uzavretá · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: stredná · stav: draft
+
+Ktorá možnosť správne doplní vetu? Tieto pomaranče dovážajú _____. (Španielsko)
+
+A) zo Španielska · B) z Španielska · C) zo španielska · D) so Španielska
+
+**Správna odpoveď:** A) zo Španielska  
+**Vysvetlenie:** Tieto pomaranče dovážajú zo Španielska. Odkiaľ? – zo Španielska. Pred slovom so začiatočným š píšeme zo. Názov štátu píšeme veľkým písmenom.  
+**Typická chyba:** Polož si otázku z vety (koho? čoho? s kým? aký?) a podľa nej urči tvar. Skontroluj aj pravopis.
+
+### Neurčitok slovesa · `sjl-neurcitok`
+
+- **Z čoho:** 16 tvarov slovies so správnym neurčitkom a s lákavým nesprávnym (spravidla iný vid)
+- **Obmedzenia:** správne aj nesprávne neurčitky sú ručne napísané
+- **Nesprávne možnosti:** neurčitok iného vidu: oslavuje – osláviť (správne oslavovať); kupuje – kúpiť (kupovať)
+
+**Znenia zadaní:**
+
+1. Pri ktorom slovese je nesprávne uvedený neurčitok? _(len uzavretá)_
+2. Pri ktorom slovese je správne uvedený neurčitok? _(len uzavretá)_
+3. Napíš neurčitok slovesa „{form}“. _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-neurcitok:open:101`
+
+otvorená · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+Napíš neurčitok slovesa „vyhral“.
+
+**Správna odpoveď:** vyhrať  
+**Vysvetlenie:** Tvar „vyhral“ má neurčitok vyhrať, nie vyhrávať. Neurčitok má rovnaký vid ako tvar slovesa: vyhral – vyhrať.  
+**Typická chyba:** Pýtaj sa rovnako: čo robí? → čo robiť? (oslavuje – oslavovať); čo urobil? → čo urobiť? (vyhral – vyhrať).
+
+#### `sjl-neurcitok:open:202`
+
+otvorená · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+Napíš neurčitok slovesa „vyhral“.
+
+**Správna odpoveď:** vyhrať  
+**Vysvetlenie:** Tvar „vyhral“ má neurčitok vyhrať, nie vyhrávať. Neurčitok má rovnaký vid ako tvar slovesa: vyhral – vyhrať.  
+**Typická chyba:** Pýtaj sa rovnako: čo robí? → čo robiť? (oslavuje – oslavovať); čo urobil? → čo urobiť? (vyhral – vyhrať).
+
+#### `sjl-neurcitok:open:303`
+
+otvorená · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+
+Napíš neurčitok slovesa „stáva sa“.
+
+**Správna odpoveď:** stávať sa  
+**Vysvetlenie:** Tvar „stáva sa“ má neurčitok stávať sa, nie stať sa. Neurčitok má rovnaký vid ako tvar slovesa: stáva sa – stávať sa.  
+**Typická chyba:** Pýtaj sa rovnako: čo robí? → čo robiť? (oslavuje – oslavovať); čo urobil? → čo urobiť? (vyhral – vyhrať).
+
+#### `sjl-neurcitok:mc:404`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: ťažká · stav: draft
+
+Pri ktorom slovese je nesprávne uvedený neurčitok?
+
+A) berie – zobrať · B) vyhral – vyhrať · C) pomáha – pomáhať · D) predstavuje – predstavovať
+
+**Správna odpoveď:** A) berie – zobrať  
+**Vysvetlenie:** Tvar „berie“ má neurčitok brať, nie zobrať. Neurčitok má rovnaký vid ako tvar slovesa: berie – brať.  
+**Typická chyba:** Pýtaj sa rovnako: čo robí? → čo robiť? (oslavuje – oslavovať); čo urobil? → čo urobiť? (vyhral – vyhrať).
+
+#### `sjl-neurcitok:mc:505`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: ťažká · stav: draft
+
+Pri ktorom slovese je nesprávne uvedený neurčitok?
+
+A) píše – napísať · B) kupuje – kupovať · C) oslavuje – oslavovať · D) zjedli – zjesť
+
+**Správna odpoveď:** A) píše – napísať  
+**Vysvetlenie:** Tvar „píše“ má neurčitok písať, nie napísať. Neurčitok má rovnaký vid ako tvar slovesa: píše – písať.  
+**Typická chyba:** Pýtaj sa rovnako: čo robí? → čo robiť? (oslavuje – oslavovať); čo urobil? → čo urobiť? (vyhral – vyhrať).
+
+#### `sjl-neurcitok:mc:606`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: ťažká · stav: draft
+
+Pri ktorom slovese je správne uvedený neurčitok?
+
+A) vysvetľuje – vysvetľovať · B) stáva sa – stať sa · C) otvára – otvoriť · D) vyhral – vyhrávať
+
+**Správna odpoveď:** A) vysvetľuje – vysvetľovať  
+**Vysvetlenie:** Tvar „vysvetľuje“ má neurčitok vysvetľovať, nie vysvetliť. Neurčitok má rovnaký vid ako tvar slovesa: vysvetľuje – vysvetľovať.  
+**Typická chyba:** Pýtaj sa rovnako: čo robí? → čo robiť? (oslavuje – oslavovať); čo urobil? → čo urobiť? (vyhral – vyhrať).
 
 ### Slohové postupy a útvary · `sjl-slohove-postupy`
 
