@@ -10,6 +10,8 @@ set -e
 
 HOST="${HOST:-root@192.168.1.168}"
 DEST="/mnt/user/appdata/prijimacky-web"
+# rsync ≥ 3.5 refuses to follow /mnt/user/appdata (a symlink owned by nobody), so upload to the real path.
+RSYNC_DEST="/mnt/cache/appdata/prijimacky-web"
 NAME="prijimacky-web"
 PORT=3090
 
@@ -21,7 +23,7 @@ for f in site/index.html site/ochrana-sukromia/index.html; do
   sed -i '' "s|style\.css?v=[0-9a-z]*|style.css?v=$v|" "$f"
 done
 
-rsync -avz --delete --exclude .DS_Store site nginx.conf "$HOST:$DEST/"
+rsync -avz --delete --exclude .DS_Store site nginx.conf "$HOST:$RSYNC_DEST/"
 
 if [ "$1" = "--setup" ]; then
   ssh "$HOST" "docker inspect $NAME >/dev/null 2>&1 && echo 'container $NAME already exists' || docker run -d \
