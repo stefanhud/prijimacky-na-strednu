@@ -1,7 +1,7 @@
 import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useHeaderHeight } from 'expo-router/react-navigation';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, View } from 'react-native';
+import { KeyboardAvoidingView, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { findText } from '@/content';
@@ -18,6 +18,7 @@ import { CelebrationCards, Confetti } from '@/ui/celebration';
 import { Button, Pill, ProgressBar, Row, Screen, Txt } from '@/ui/components';
 import { answerFeedback } from '@/ui/haptics';
 import { Icon } from '@/ui/icon';
+import { KEYBOARD_BEHAVIOR, useScrollToEndOnKeyboard } from '@/ui/keyboard';
 import { TaskView } from '@/ui/task-view';
 import { space, useColors, useSubjectPalette } from '@/ui/theme';
 
@@ -33,6 +34,7 @@ export default function Drill() {
   const insets = useSafeAreaInsets();
   const headerHeight = useHeaderHeight();
   const scroll = useRef<ScrollView>(null);
+  useScrollToEndOnKeyboard(scroll);
 
   const [items, setItems] = useState<SessionItem[] | null>(null);
   const [index, setIndex] = useState(0);
@@ -119,7 +121,7 @@ export default function Drill() {
   return (
     <KeyboardAvoidingView
       style={{ flex: 1, backgroundColor: c.background }}
-      behavior={Platform.OS === 'ios' ? 'padding' : undefined}
+      behavior={KEYBOARD_BEHAVIOR}
       keyboardVerticalOffset={headerHeight}>
       {header}
       <View style={[styles.top, { backgroundColor: c.background }]}>

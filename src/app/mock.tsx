@@ -1,7 +1,7 @@
 import { router, Stack, useLocalSearchParams, useNavigation } from 'expo-router';
 import { useHeaderHeight, usePreventRemove } from 'expo-router/react-navigation';
 import { useEffect, useRef, useState, type RefObject } from 'react';
-import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { KeyboardAvoidingView, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { NOUNS, withCount } from '@/content/forms';
@@ -18,6 +18,7 @@ import { Button, Card, ProgressBar, Row, Screen, SectionTitle, Txt } from '@/ui/
 import { confirm, notify } from '@/ui/confirm';
 import { answerFeedback, tap } from '@/ui/haptics';
 import { Icon } from '@/ui/icon';
+import { KEYBOARD_BEHAVIOR, useScrollToEndOnKeyboard } from '@/ui/keyboard';
 import { TaskView } from '@/ui/task-view';
 import { radius, roundedFont, space, useColors, useSubjectPalette } from '@/ui/theme';
 
@@ -41,6 +42,7 @@ export default function Mock() {
   const headerHeight = useHeaderHeight();
   const navigation = useNavigation();
   const scroll = useRef<ScrollView>(null);
+  useScrollToEndOnKeyboard(scroll);
 
   const [phase, setPhase] = useState<Phase>('intro');
   const [items, setItems] = useState<SessionItem[]>([]);
@@ -179,7 +181,7 @@ export default function Mock() {
   return (
     <KeyboardAvoidingView
       style={{ flex: 1, backgroundColor: c.background }}
-      behavior={Platform.OS === 'ios' ? 'padding' : undefined}
+      behavior={KEYBOARD_BEHAVIOR}
       keyboardVerticalOffset={headerHeight}>
       <Stack.Screen
         options={{
