@@ -8,6 +8,7 @@ import type { Difficulty } from '../types';
 import type { Rng } from '../math/rng';
 import { retry, variantsFor, type MathTemplate, type Variant } from '../math/template';
 import { FORM_GENERATORS } from './forms-generators';
+import { GRAMMAR_GENERATORS } from './grammar-generators';
 import { LITERATURE_GENERATORS } from './literature-generators';
 import {
   ADJ_KINDS,
@@ -1409,6 +1410,7 @@ export const SJL_GENERATORS: MathTemplate[] = [
   vetneClenyRozvite,
   druhyViet,
   ...FORM_GENERATORS,
+  ...GRAMMAR_GENERATORS,
   ...LITERATURE_GENERATORS,
 ];
 

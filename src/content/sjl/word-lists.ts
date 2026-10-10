@@ -1076,7 +1076,9 @@ export const PODSTATNE_MENA: NounInSentence[] = [
   { sentence: 'Na námestí stojí stará socha.', word: 'námestí', lemma: 'námestie', gender: 's', number: 'j', case: 'L', pattern: 'vysvedčenie', ask: 'Na kom? Na čom stojí socha? – na námestí' },
   { sentence: 'Z okna bolo vidieť hory.', word: 'okna', lemma: 'okno', gender: 's', number: 'j', case: 'G', pattern: 'mesto', ask: 'Z koho? Z čoho bolo vidieť hory? – z okna' },
   { sentence: 'Mama má dobré srdce.', word: 'srdce', lemma: 'srdce', gender: 's', number: 'j', case: 'A', pattern: 'srdce', ask: 'Koho? Čo má mama? – srdce' },
-  { sentence: 'Mačiatko sa hralo s klbkom vlny.', word: 'Mačiatko', lemma: 'mačiatko', gender: 's', number: 'j', case: 'N', pattern: 'dievča', ask: 'Kto? Čo sa hralo? – mačiatko' },
+  // Zdrobneniny na -iatko, -atko sa skloňujú podľa vzoru mesto (mačiatka, mačiatku), nie dievča.
+  { sentence: 'Mačiatko sa hralo s klbkom vlny.', word: 'Mačiatko', lemma: 'mačiatko', gender: 's', number: 'j', case: 'N', pattern: 'mesto', ask: 'Kto? Čo sa hralo? – mačiatko' },
+  { sentence: 'Kura sa schovalo pod krídlo sliepky.', word: 'Kura', lemma: 'kura', gender: 's', number: 'j', case: 'N', pattern: 'dievča', ask: 'Kto? Čo sa schovalo? – kura' },
   { sentence: 'Pomohol som babke s taškami.', word: 'taškami', lemma: 'taška', gender: 'z', number: 'm', case: 'I', pattern: 'žena', ask: 'S kým? S čím som pomohol? – s taškami' },
   { sentence: 'Do vázy dala mama ruže.', word: 'ruže', lemma: 'ruža', gender: 'z', number: 'm', case: 'A', pattern: 'ulica', ask: 'Koho? Čo dala mama do vázy? – ruže' },
   { sentence: 'Chlapci kopali na ihrisku loptu.', word: 'Chlapci', lemma: 'chlapec', gender: 'm-ziv', number: 'm', case: 'N', pattern: 'chlap', ask: 'Kto? Čo kopalo loptu? – chlapci' },

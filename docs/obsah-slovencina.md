@@ -37,7 +37,7 @@ Oblasti zo špecifikácie sú rozpísané na 26 podtém podľa ŠVP pre 2. stupe
 | Pravopis a zvuková rovina | Vybrané slová a ich odvodeniny | Generátor zo zoznamu slov |
 | Pravopis a zvuková rovina | i/y v koncovkách podľa vzorov | Generátor |
 | Pravopis a zvuková rovina | Veľké písmená vo vlastných menách a názvoch | Generátor zo zoznamu |
-| Pravopis a zvuková rovina | Spodobovanie, rytmické krátenie a jeho výnimky | Generátor zo zoznamu |
+| Pravopis a zvuková rovina | Spodobovanie, slabikotvorné spoluhlásky, rytmické krátenie a jeho výnimky | Generátor zo zoznamu |
 | Pravopis a zvuková rovina | Interpunkcia: čiarka vo vete a v súvetí, priama reč | Ručne napísané vety |
 | Významová rovina | Synonymá, antonymá, homonymá | Generátor zo zoznamu |
 | Významová rovina | Frazeologizmy, príslovia, porekadlá | Ručne |

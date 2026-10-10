@@ -359,7 +359,7 @@ export const SJL_REFERENCE: RefSection[] = [
       {
         id: 'neohybne',
         title: 'Neohybné slovné druhy',
-        text: 'Nemenia svoj tvar. Príslovky (kde? kedy? ako?), predložky (v, na, s), spojky (a, ale, lebo), častice (nech, áno, vraj), citoslovcia (ach, hej, bum).',
+        text: 'Nemenia svoj tvar. Príslovky (kde? kedy? ako?), predložky (v, na, s), spojky (a, ale, lebo), častice (nech, áno, vraj – vyjadrujú postoj hovoriaceho: istotu určite, iste, pochybnosť možno, azda), citoslovcia (ach, hej, bum). To isté slovo môže byť v rôznych vetách rôznym slovným druhom: Išli sme domov (príslovka) – veľa nových domov (podstatné meno).',
         example: '**Hej** (citoslovce), pes **rýchlo** (príslovka) pribehol **k** (predložka) bráne **a** (spojka) zaštekal.',
       },
       {
@@ -367,6 +367,12 @@ export const SJL_REFERENCE: RefSection[] = [
         title: 'Pády a vzory podstatných mien',
         text: 'Pád zistíš pádovou otázkou: N kto? čo?, G (bez) koho? čoho?, D (ku) komu? čomu?, A (vidím) koho? čo?, L (o) kom? (o) čom?, I (s) kým? (s) čím? Vzory: mužský rod chlap, hrdina, dub, stroj; ženský žena, ulica, dlaň, kosť; stredný mesto, srdce, vysvedčenie, dievča.',
         example: 'Do školy chodím **s bratom**. (S kým? – inštrumentál; brat, vzor chlap)',
+      },
+      {
+        id: 'pomnozne',
+        title: 'Pomnožné a nesklonné podstatné mená',
+        text: 'Pomnožné podstatné mená majú len tvary množného čísla, aj keď pomenúvajú jednu vec. Nesklonné podstatné mená majú vo všetkých pádoch rovnaký tvar.',
+        example: 'Pomnožné: **nohavice, dvere, husle, Piešťany** (ale deti, oči sú bežné množné číslo). Nesklonné: **finále, menu, alibi** (ale rádio – v rádiu sa skloňuje).',
       },
       {
         id: 'pridavne',
@@ -378,7 +384,7 @@ export const SJL_REFERENCE: RefSection[] = [
         id: 'zamena',
         title: 'Druhy zámen',
         text: 'Osobné (ja, ty, on, my), privlastňovacie (môj, náš, ich, svoj), ukazovacie (ten, taký, tamten), opytovacie (kto, čo, aký, čí), neurčité (niekto, nejaký, hocikto), vymedzovacie (každý, všetok, sám).',
-        example: '**Môj** (privlastňovacie) brat **ti** (osobné) požičia **ten** (ukazovacie) bicykel. **Kto** (opytovacie) to bol? **Niekto** (neurčité) klope.',
+        example: '**Môj** (privlastňovacie) brat **ti** (osobné) požičia **ten** (ukazovacie) bicykel. **Kto** (opytovacie) to bol? **Niekto** (neurčité) klope.\nPozor na jej a ich: Pomohol som **jej**. (komu? – osobné) – **Jej** brat je môj spolužiak. (čí? – privlastňovacie)',
       },
       {
         id: 'cislovky',
@@ -393,6 +399,12 @@ export const SJL_REFERENCE: RefSection[] = [
         example: 'čítam (prítomný čas) – **sme boli** (minulý čas) – **budeme písať** (budúci čas) – **Zatvor** dvere. (rozkazovací) – **Pomohol by si** mi? (podmieňovací)',
       },
       {
+        id: 'vykanie',
+        title: 'Vykanie',
+        text: 'Pri vykaní je sloveso v množnom čísle – aj jeho l-ový tvar (boli ste, mohli by ste). Prídavné meno sa zhoduje s osobou, ktorej vykáme: je v jednotnom čísle a v jej rode.',
+        example: 'Pani Nováková, **boli** ste **spokojná**? (nie bola ste, nie spokojní) – Pán tréner, **mohli** by ste nám to vysvetliť?',
+      },
+      {
         id: 'podmet-prisudok',
         title: 'Podmet a prísudok',
         text: 'Základné vetné členy. Podmet odpovedá na otázku kto? čo?, prísudok hovorí, čo podmet robí alebo aký je. Podmet môže byť nevyjadrený.',
@@ -403,6 +415,24 @@ export const SJL_REFERENCE: RefSection[] = [
         title: 'Predmet, príslovkové určenie, prívlastok',
         text: 'Predmet dopĺňa sloveso (koho? čo? komu? s kým?…), aj s predložkou. Príslovkové určenie vyjadruje miesto (kde? kam?), čas (kedy?), spôsob (ako?) alebo príčinu (prečo?). Prívlastok bližšie určuje podstatné meno (aký? ktorý? čí?): zhodný sa s ním zhoduje v rode, čísle a páde (ťažkú úlohu), nezhodný nie (pohár mlieka).',
         example: 'Babka nám **večer** (PU času) rozprávala **starú** (prívlastok) **rozprávku** (predmet).',
+      },
+      {
+        id: 'prisudzovaci-sklad',
+        title: 'Prisudzovací sklad a menný prísudok',
+        text: 'Prisudzovací sklad tvorí podmet a prísudok. Menný prísudok má dve časti – sponu (byť, stať sa) a meno; zvratné sloveso má pri sebe aj sa alebo si.',
+        example: 'Môj starší **brat je kuchár**. (menný prísudok) – Tá **kniha sa** mi **páčila**. (zvratné sloveso)',
+      },
+      {
+        id: 'pristavok',
+        title: 'Prístavok',
+        text: 'Prístavok je iné pomenovanie toho istého: podstatné meno (alebo spojenie s ním) hneď za iným podstatným menom, v rovnakom páde. Oddeľujeme ho čiarkami. Vedľajšia veta (ktorý je…) ani oslovenie nie sú prístavok.',
+        example: 'Bratislava, **hlavné mesto Slovenska**, leží na Dunaji. – ale: Bratislava, ktorá je hlavným mestom… (vedľajšia veta)',
+      },
+      {
+        id: 'clennost',
+        title: 'Jednočlenná a dvojčlenná veta',
+        text: 'Dvojčlenná veta má podmet a prísudok, podmet môže byť aj nevyjadrený. Jednočlenná veta podmet nemá a ani ho nemôže mať – často opisuje počasie alebo je to menná veta.',
+        example: 'Jednočlenné: **Celú noc snežilo.** **Pozor na schod!** Dvojčlenné: Sneh padal celú noc. Celý deň sme sa sánkovali. (my)',
       },
       {
         id: 'druhy-viet',
@@ -501,6 +531,18 @@ export const SJL_REFERENCE: RefSection[] = [
         title: 'Rytmické krátenie',
         text: 'Po dlhej slabike nasleduje krátka. Výnimkou sú napríklad prídavné mená podľa vzoru páví.',
         example: '**krásny** (nie krásný), **čítam** (nie čítám); výnimka: **vtáčí**',
+      },
+      {
+        id: 'slabikotvorne',
+        title: 'Slabikotvorné spoluhlásky',
+        text: 'Spoluhlásky r, l, ŕ, ĺ môžu tvoriť jadro slabiky namiesto samohlásky – keď stoja medzi spoluhláskami. Slovo tak môže mať dve slabiky, hoci má len jednu samohlásku.',
+        example: '**vlk, prst, vŕba**; **sr**-dce, **dl**-hý, **sl**-nko – ale kruh, brat (r stojí pri samohláske)',
+      },
+      {
+        id: 'velke-pismena',
+        title: 'Veľké písmená v názvoch',
+        text: 'V názvoch miest a pohorí píšeme veľké písmeno v každom slove (okrem predložiek). V názvoch štátov, morí, hradov a sviatkov len v prvom slove a vo vlastných menách. Prídavné mená od názvov (pražský, nemecký) a názvy dní píšeme malým.',
+        example: '**B**anská **B**ystrica, **V**ysoké **T**atry – **S**pojené štáty americké, **A**tlantický oceán, **D**evínsky hrad, **V**eľká noc – pražská šunka, v piatok',
       },
     ],
   },

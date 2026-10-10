@@ -64,7 +64,7 @@ export const SJL_TOPICS: Topic[] = [
   { id: 'vybrane-slova', area: 'pravopis', title: 'Vybrané slová a ich odvodeniny' },
   { id: 'koncovky', area: 'pravopis', title: 'i/y v koncovkách podľa vzorov' },
   { id: 'velke-pismena', area: 'pravopis', title: 'Veľké písmená vo vlastných menách a názvoch' },
-  { id: 'spodobovanie', area: 'pravopis', title: 'Spodobovanie, rytmické krátenie' },
+  { id: 'spodobovanie', area: 'pravopis', title: 'Spodobovanie, slabiky, rytmické krátenie' },
   { id: 'interpunkcia', area: 'pravopis', title: 'Interpunkcia, priama reč' },
   { id: 'synonyma', area: 'vyznam', title: 'Synonymá, antonymá, homonymá' },
   { id: 'frazeologizmy', area: 'vyznam', title: 'Frazeologizmy, príslovia, porekadlá' },

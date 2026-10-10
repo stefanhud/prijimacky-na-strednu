@@ -648,7 +648,8 @@ Pri neurčitých číslovkách sa neponúka možnosť „základná“ (veľa, m
 | Na námestí stojí stará socha. | námestí | námestie | stredný rod | jedn. | lokál | vysvedčenie | Na kom? Na čom stojí socha? – na námestí |
 | Z okna bolo vidieť hory. | okna | okno | stredný rod | jedn. | genitív | mesto | Z koho? Z čoho bolo vidieť hory? – z okna |
 | Mama má dobré srdce. | srdce | srdce | stredný rod | jedn. | akuzatív | srdce | Koho? Čo má mama? – srdce |
-| Mačiatko sa hralo s klbkom vlny. | Mačiatko | mačiatko | stredný rod | jedn. | nominatív | dievča | Kto? Čo sa hralo? – mačiatko |
+| Mačiatko sa hralo s klbkom vlny. | Mačiatko | mačiatko | stredný rod | jedn. | nominatív | mesto | Kto? Čo sa hralo? – mačiatko |
+| Kura sa schovalo pod krídlo sliepky. | Kura | kura | stredný rod | jedn. | nominatív | dievča | Kto? Čo sa schovalo? – kura |
 | Pomohol som babke s taškami. | taškami | taška | ženský rod | mn. | inštrumentál | žena | S kým? S čím som pomohol? – s taškami |
 | Do vázy dala mama ruže. | ruže | ruža | ženský rod | mn. | akuzatív | ulica | Koho? Čo dala mama do vázy? – ruže |
 | Chlapci kopali na ihrisku loptu. | Chlapci | chlapec | mužský rod, životné | mn. | nominatív | chlap | Kto? Čo kopalo loptu? – chlapci |
@@ -1114,3 +1115,166 @@ _Pri vykaní je sloveso v množnom čísle – aj jeho l-ový tvar: boli ste, mo
 | stretli sa | stretnúť sa | stretávať sa |
 | stáva sa | stávať sa | stať sa |
 | zavrie | zavrieť | zatvárať |
+
+## Slovný druh podľa vety
+
+| veta | slovo | slovný druh | vysvetlenie |
+|---|---|---|---|
+| Po vyučovaní sme išli rovno domov. | domov | príslovka | Kam sme išli? – domov. Vyjadruje okolnosť (miesto), je to príslovka. |
+| Na sídlisku postavili veľa nových domov. | domov | podstatné meno | Veľa koho? čoho? – domov. Je to genitív množného čísla podstatného mena dom. |
+| Ráno bolo chladné a hmlisté. | Ráno | podstatné meno | Kto? Čo bolo chladné? – ráno. Je to podstatné meno, podmet vety. |
+| Vstávam každý deň skoro ráno. | ráno | príslovka | Kedy vstávam? – ráno. Vyjadruje okolnosť (čas), je to príslovka. |
+| Ten večer sme sa dlho rozprávali. | večer | podstatné meno | Ktorý večer? – ten večer. Má pri sebe zámeno ten, je to podstatné meno. |
+| Večer si vždy čítam knihu. | Večer | príslovka | Kedy si čítam? – večer. Vyjadruje okolnosť (čas), je to príslovka. |
+| Teplo z kachlí zohrialo celú izbu. | Teplo | podstatné meno | Kto? Čo zohrialo izbu? – teplo. Je to podstatné meno, podmet vety. |
+| Dnes je vonku príjemne teplo. | teplo | príslovka | Ako je vonku? – teplo. Vyjadruje okolnosť, je to príslovka. |
+| Zhasni, prosím, v kuchyni svetlo. | svetlo | podstatné meno | Koho? Čo zhasni? – svetlo. Je to podstatné meno. |
+| O šiestej je už vonku svetlo. | svetlo | príslovka | Ako je vonku? – svetlo. Vyjadruje okolnosť, je to príslovka. |
+| Profesorov kabát visel na vešiaku. | Profesorov | prídavné meno | Čí kabát? – profesorov. Vyjadruje, komu niečo patrí – je to privlastňovacie prídavné meno. |
+| Na konferencii vystúpilo päť profesorov. | profesorov | podstatné meno | Päť koho? – profesorov. Je to genitív množného čísla podstatného mena profesor. |
+| Dedkova záhrada je plná kvetov. | Dedkova | prídavné meno | Čia záhrada? – dedkova. Je to privlastňovacie prídavné meno. |
+| Cez prázdniny navštívime oboch dedkov. | dedkov | podstatné meno | Navštívime koho? – dedkov. Je to akuzatív množného čísla podstatného mena dedko. |
+| Vďaka tebe sme zápas vyhrali. | Vďaka | predložka | Vďaka spája s podstatným menom alebo zámenom v datíve (vďaka tebe) – je to predložka. |
+| Veľká vďaka patrí všetkým dobrovoľníkom. | vďaka | podstatné meno | Kto? Čo patrí dobrovoľníkom? – vďaka. Je to podstatné meno, podmet vety. |
+| Naproti škole je malý park. | Naproti | predložka | Naproti čomu? – škole. Stojí pred podstatným menom a spája sa s ním, je to predložka. |
+| Pekáreň je hneď naproti. | naproti | príslovka | Kde je pekáreň? – naproti. Stojí samostatne bez podstatného mena, je to príslovka. |
+| Bývame blízko školy. | blízko | predložka | Blízko čoho? – školy. Spája sa s podstatným menom v genitíve, je to predložka. |
+| Zastávka autobusu je celkom blízko. | blízko | príslovka | Kde je zastávka? – blízko. Stojí samostatne, je to príslovka. |
+| Bežali sme okolo jazera. | okolo | predložka | Okolo čoho? – jazera. Spája sa s podstatným menom v genitíve, je to predložka. |
+| Auto prešlo okolo a ani nezastavilo. | okolo | príslovka | Kade prešlo auto? – okolo. Stojí samostatne, je to príslovka. |
+| Prišiel Peter aj Jana. | aj | spojka | Aj spája dva rovnocenné členy (Peter aj Jana) – je to spojka. |
+| Aj ty si bol na tom koncerte? | Aj | častica | Aj tu nič nespája, len zdôrazňuje slovo ty – je to častica. |
+| V chladničke zostal len jeden jogurt. | len | častica | Len vyjadruje postoj hovoriaceho (obmedzenie) – je to častica. |
+| Vraj zajtra nebude vyučovanie. | Vraj | častica | Vraj vyjadruje, že to hovorí niekto iný – je to častica. |
+| Keď prší, ostávame doma. | Keď | spojka | Keď spája dve vety do súvetia – je to spojka. |
+| Neprišiel, lebo bol chorý. | lebo | spojka | Lebo spája dve vety do súvetia – je to spojka. |
+| Počas prázdnin sme boli pri mori. | Počas | predložka | Počas čoho? – prázdnin. Spája sa s podstatným menom, je to predložka. |
+| Fuj, tu strašne páchne! | Fuj | citoslovce | Fuj vyjadruje cit (odpor) – je to citoslovce. |
+| Bác! Pohár spadol na zem. | Bác | citoslovce | Bác napodobňuje zvuk – je to citoslovce. |
+| Ach, aký krásny západ slnka! | Ach | citoslovce | Ach vyjadruje cit (obdiv) – je to citoslovce. |
+| Úlohu som vyriešil dvakrát. | dvakrát | číslovka | Koľkokrát? – dvakrát. Je to násobná číslovka. |
+| V zápase sme dali tri góly. | tri | číslovka | Koľko gólov? – tri. Je to základná číslovka. |
+| Na stole ležal jej nový telefón. | jej | zámeno | Čí telefón? – jej. Je to privlastňovacie zámeno. |
+| Brat rýchlo dobehol autobus. | rýchlo | príslovka | Ako dobehol? – rýchlo. Vyjadruje okolnosť (spôsob), je to príslovka. |
+| Na výlet sme išli spolu. | spolu | príslovka | Ako sme išli? – spolu. Vyjadruje okolnosť (spôsob), je to príslovka. |
+| Do triedy prišla nová žiačka. | nová | prídavné meno | Aká žiačka? – nová. Vyjadruje vlastnosť, je to prídavné meno. |
+| Babka nám upiekla koláč. | upiekla | sloveso | Čo urobila babka? – upiekla. Vyjadruje dej, je to sloveso. |
+
+## Tvary podstatných mien a ich vzory
+
+s bratom (brat – chlap) · žiakov (žiak – chlap) · učiteľovi (učiteľ – chlap) · susedia (sused – chlap) · hrdinovia (hrdina – hrdina) · turistom (turista – hrdina) · s kolegom (kolega – hrdina) · futbalistov (futbalista – hrdina) · stromy (strom – dub) · na stole (stôl – dub) · v lese (les – dub) · hradov (hrad – dub) · v koši (kôš – stroj) · kľúča (kľúč – stroj) · pri počítači (počítač – stroj) · čaju (čaj – stroj) · do školy (škola – žena) · na mape (mapa – žena) · lampou (lampa – žena) · hôr (hora – žena) · na ulici (ulica – ulica) · na stanici (stanica – ulica) · z práce (práca – ulica) · lavíc (lavica – ulica) · na dlani (dlaň – dlaň) · púšte (púšť – dlaň) · v posteli (posteľ – dlaň) · piesne (pieseň – dlaň) · garáže (garáž – dlaň) · kosti (kosť – kosť) · s radosťou (radosť – kosť) · v noci (noc – kosť) · soli (soľ – kosť) · myši (myš – kosť) · v meste (mesto – mesto) · okien (okno – mesto) · s mačiatkom (mačiatko – mesto) · autom (auto – mesto) · srdcia (srdce – srdce) · na poli (pole – srdce) · pri mori (more – srdce) · vajcia (vajce – srdce) · na námestí (námestie – vysvedčenie) · lístia (lístie – vysvedčenie) · prekvapením (prekvapenie – vysvedčenie) · cvičení (cvičenie – vysvedčenie) · dievčaťa (dievča – dievča) · kuratá (kura – dievča) · žriebäťu (žriebä – dievča) · mláďatá (mláďa – dievča)
+
+## Pomnožné a nesklonné podstatné mená
+
+- Mama mi kúpila nové nohavice. – **nohavice** (pomnožné)
+- Babka si nevie nájsť svoje okuliare. – **okuliare** (pomnožné)
+- Starý otec vytiahol zo zásuvky nožnice. – **nožnice** (pomnožné)
+- Cez víkend sme sa kúpali v Piešťanoch. – **Piešťanoch** (pomnožné)
+- Brat sa už tri roky učí hrať na husle. – **husle** (pomnožné)
+- Zatvor, prosím, za sebou dvere. – **dvere** (pomnožné)
+- Dedko nám v zime vyrobil drevené sane. – **sane** (pomnožné)
+- Vlak do Košíc mal veľké meškanie. – **Košíc** (pomnožné)
+- Sestra dostala od babky hodinky. – **hodinky** (pomnožné)
+- Deti otvorili od údivu ústa. – **ústa** (pomnožné)
+- Vo finále nášmu tímu chýbal brankár. – **finále** (nesklonné)
+- Čašník nám priniesol menu. – **menu** (nesklonné)
+- Podozrivý muž mal na celý večer alibi. – **alibi** (nesklonné)
+- Do ovocného šalátu sme nakrájali kiwi a banán. – **kiwi** (nesklonné)
+- Na stanicu nás odviezlo taxi. – **taxi** (nesklonné)
+- Na večeru sme mali rybacie filé. – **filé** (nesklonné)
+
+Pomnožné: nohavice, okuliare, nožnice, husle, dvere, sane, hodinky, ústa, Vianoce, prázdniny, raňajky, Tatry. Nesprávne možnosti (bežné množné číslo): stromy, deti, ľudia, knihy, oči, ruky, autá, domy, lavice, topánky.
+
+Nesklonné: finále, menu, alibi, kiwi, taxi, filé, kanoe, tabu. Nesprávne možnosti (skloňujú sa): rádio, kino, metro, kakao, auto, video, štúdio, konto.
+
+## Zámená jej, ich
+
+- Mama ma poprosila, aby som jej pomohol. – **jej**: osobné
+- Ukázal jej cestu na stanicu. – **jej**: osobné
+- Sestra mala narodeniny, tak sme jej kúpili kvety. – **jej**: osobné
+- Keď babka zavolala, povedal som jej novinky zo školy. – **jej**: osobné
+- Jej brat chodí do našej triedy. – **jej**: privlastňovacie
+- Páčila sa mi jej nová bunda. – **jej**: privlastňovacie
+- Poznáš jej rodičov? – **jej**: privlastňovacie
+- Na stole ležal Zuzkin zošit a vedľa neho jej pero. – **jej**: privlastňovacie
+- Videl som ich včera v parku. – **ich**: osobné
+- Pozvali sme ich na oslavu. – **ich**: osobné
+- Keď prišli hostia, privítali sme ich v predsieni. – **ich**: osobné
+- Psy štekali, ale nikto ich nepočul. – **ich**: osobné
+- Ich pes šteká celú noc. – **ich**: privlastňovacie
+- Ich mama pracuje ako lekárka. – **ich**: privlastňovacie
+- Obdivovali sme ich krásnu záhradu. – **ich**: privlastňovacie
+- Do ich triedy prišiel nový spolužiak. – **ich**: privlastňovacie
+
+## Prisudzovací sklad
+
+| veta | prisudzovací sklad | nesprávne možnosti |
+|---|---|---|
+| Naši hokejisti boli najlepší na turnaji. | **hokejisti boli najlepší** | hokejisti boli · Naši hokejisti · boli najlepší na turnaji |
+| Môj starší brat je výborný kuchár. | **brat je kuchár** | brat je · starší brat · je výborný kuchár |
+| V lese rástli vysoké smreky. | **rástli smreky** | vysoké smreky · V lese rástli · rástli vysoké |
+| Dedko bol v mladosti námorníkom. | **Dedko bol námorníkom** | Dedko bol · bol v mladosti · v mladosti námorníkom |
+| Tá kniha sa mi veľmi páčila. | **kniha sa páčila** | kniha páčila · Tá kniha · sa mi páčila |
+| Moja sestra sa stala lekárkou. | **sestra sa stala lekárkou** | sestra sa stala · Moja sestra · stala lekárkou |
+| Žiaci z prvej triedy spievali koledy. | **Žiaci spievali** | Žiaci z prvej triedy · spievali koledy · triedy spievali |
+| Počasie bolo celý týždeň daždivé. | **Počasie bolo daždivé** | Počasie bolo · celý týždeň · bolo daždivé |
+| Na konci rozprávky zvíťazilo dobro. | **zvíťazilo dobro** | rozprávky zvíťazilo · Na konci rozprávky · konci zvíťazilo |
+| Návštevníci múzea obdivovali staré mince. | **Návštevníci obdivovali** | Návštevníci múzea · obdivovali mince · múzea obdivovali |
+
+## Prístavok a podobné vety
+
+- Bratislava, hlavné mesto Slovenska, leží na Dunaji. – prístavok: **hlavné mesto Slovenska**
+- Peter, výborný futbalista, dal v zápase dva góly. – prístavok: **výborný futbalista**
+- Gerlachovský štít, najvyšší vrch Slovenska, láka horolezcov z celého sveta. – prístavok: **najvyšší vrch Slovenska**
+- Naša susedka, pani Kováčová, chová tri mačky. – prístavok: **pani Kováčová**
+- Lucia, moja najlepšia kamarátka, sa presťahovala do Žiliny. – prístavok: **moja najlepšia kamarátka**
+- Dunaj, druhá najdlhšia rieka Európy, preteká aj Bratislavou. – prístavok: **druhá najdlhšia rieka Európy**
+- Bratislava, ktorá je hlavným mestom Slovenska, leží na Dunaji. – vedľajšia veta
+- Peter, ktorý dobre hrá futbal, dal v zápase dva góly. – vedľajšia veta
+- Lucia, ktorú poznám zo škôlky, sa presťahovala do Žiliny. – vedľajšia veta
+- Peter, podaj mi, prosím, loptu. – oslovenie
+- Pani Kováčová, môžem si pohladkať vašu mačku? – oslovenie
+- Lucia, Zuzka a Ema išli spolu do kina. – vymenuvanie
+- Na výlet si zober bundu, čiapku a rukavice. – vymenuvanie
+
+## Jednočlenné a dvojčlenné vety
+
+- Celú noc snežilo. – **jednočlenná** _(Nemá podmet a ani ho nemôže mať – kto? čo snežilo? sa opýtať nedá.)_
+- Ráno silno mrzlo. – **jednočlenná** _(Nemá podmet a ani ho nemôže mať – kto? čo mrzlo? sa opýtať nedá.)_
+- Na horách sa blýska. – **jednočlenná** _(Nemá podmet a ani ho nemôže mať.)_
+- V izbe sa rýchlo zotmelo. – **jednočlenná** _(Nemá podmet a ani ho nemôže mať – kto? čo sa zotmelo? sa opýtať nedá.)_
+- Večer sa citeľne ochladilo. – **jednočlenná** _(Nemá podmet a ani ho nemôže mať.)_
+- Pozor na schod! – **jednočlenná** _(Je to menná jednočlenná veta – nemá sloveso ani podmet.)_
+- Sneh padal celú noc. – **dvojčlenná** _(Je dvojčlenná: podmet sneh, prísudok padal.)_
+- Mráz ráno štípal do líc. – **dvojčlenná** _(Je dvojčlenná: podmet mráz, prísudok štípal.)_
+- Blesk osvetlil celú oblohu. – **dvojčlenná** _(Je dvojčlenná: podmet blesk, prísudok osvetlil.)_
+- Obloha sa zrazu zatiahla. – **dvojčlenná** _(Je dvojčlenná: podmet obloha, prísudok sa zatiahla.)_
+- Dážď celé popoludnie bubnoval na strechu. – **dvojčlenná** _(Je dvojčlenná: podmet dážď, prísudok bubnoval.)_
+- Celý deň sme sa sánkovali. – **dvojčlenná** _(Je dvojčlenná s nevyjadreným podmetom: (my) sme sa sánkovali.)_
+- Ráno sme vstali veľmi skoro. – **dvojčlenná** _(Je dvojčlenná s nevyjadreným podmetom: (my) sme vstali.)_
+- Zajtra pôjdeš s nami na výlet. – **dvojčlenná** _(Je dvojčlenná s nevyjadreným podmetom: (ty) pôjdeš.)_
+
+## Slabikotvorné spoluhlásky a spodobovanie vo výslovnosti
+
+So slabikotvornou spoluhláskou: vlk, prst, krk, srdce, slnko, dlhý, štvrtok, vŕba, kĺb, vlna, mrkva, zrnko, tŕň, stĺp, hrdlo, zvrchovaný. Bez nej: pero, kruh, hrad, brána, slama, kríž, trieda, sliepka, hruška, vlak, krava, strom, brat, vlasy, prameň, plávať.
+
+- Na stole ležala dlhá kniha. – **dlhá** (dl-há)
+- Zajac schrumkal celú mrkvu. – **mrkvu** (mr-kvu)
+- Cez okno svietilo jasné slnko. – **slnko** (sl-nko)
+- Do záhona sme zasadili zrnko fazule. – **zrnko** (zr-nko)
+- Otec chvíľu mlčal a potom sa usmial. – **mlčal** (ml-čal)
+- Babka má dobré srdce. – **srdce** (sr-dce)
+- Pri speve ju bolelo hrdlo. – **hrdlo** (hr-dlo)
+
+Spodobovanie (píšeme – vyslovujeme): dub – dup, hrad – hrat, ľahký – ľachkí, kde – gde, vták – fták, obchod – opchot, prosba – prozba, sladký – slatkí, nôž – nôš, chlieb – chliep, rybka – ripka, mráz – mrás. Bez spodobovania: voda, lampa, ruka, okno, mesto, lopta, mačka, sestra, mlieko, kniha, stolička, jablko.
+
+## Častice istoty a pochybnosti
+
+Istota: určite, iste, samozrejme, naozaj. Pochybnosť: možno, azda, hádam. Vety (hodí sa do nich každá z častíc):
+
+- Zajtra ___ pôjdeme na výlet.
+- Tento rok ___ vyhráme celý turnaj.
+- Brat ___ zabudol kľúče doma.
+- Test ___ zvládneme bez problémov.
+- Vlak ___ príde načas.
+- Babka ___ upečie svoj slávny koláč.

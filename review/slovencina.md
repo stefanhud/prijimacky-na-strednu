@@ -5091,7 +5091,7 @@ A) Cudzý ľudia sa pýtali na cestu. · B) Na koberci spala mačka. · C) Ráno
 
 #### `sjl-spodobovanie:open:101`
 
-otvorená · Pravopis a zvuková rovina – Spodobovanie, rytmické krátenie · náročnosť: stredná · stav: draft
+otvorená · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
 
 Slovo „mliečný“ je napísané nesprávne. Napíš ho správne.
 
@@ -5101,7 +5101,7 @@ Slovo „mliečný“ je napísané nesprávne. Napíš ho správne.
 
 #### `sjl-spodobovanie:open:202`
 
-otvorená · Pravopis a zvuková rovina – Spodobovanie, rytmické krátenie · náročnosť: stredná · stav: draft
+otvorená · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
 
 Slovo „pávi“ je napísané nesprávne. Napíš ho správne.
 
@@ -5111,7 +5111,7 @@ Slovo „pávi“ je napísané nesprávne. Napíš ho správne.
 
 #### `sjl-spodobovanie:open:303`
 
-otvorená · Pravopis a zvuková rovina – Spodobovanie, rytmické krátenie · náročnosť: stredná · stav: draft
+otvorená · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
 
 Slovo „krátký“ je napísané nesprávne. Napíš ho správne.
 
@@ -5121,7 +5121,7 @@ Slovo „krátký“ je napísané nesprávne. Napíš ho správne.
 
 #### `sjl-spodobovanie:mc:404`
 
-uzavretá · Pravopis a zvuková rovina – Spodobovanie, rytmické krátenie · náročnosť: stredná · stav: draft
+uzavretá · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
 
 Ktoré slovo je napísané nesprávne?
 
@@ -5133,7 +5133,7 @@ A) riadím · B) prosba · C) mráz · D) podpis
 
 #### `sjl-spodobovanie:mc:505`
 
-uzavretá · Pravopis a zvuková rovina – Spodobovanie, rytmické krátenie · náročnosť: stredná · stav: draft
+uzavretá · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
 
 Ktoré slovo je napísané nesprávne?
 
@@ -5145,7 +5145,7 @@ A) chválím · B) krásny · C) ľahký · D) zub
 
 #### `sjl-spodobovanie:mc:606`
 
-uzavretá · Pravopis a zvuková rovina – Spodobovanie, rytmické krátenie · náročnosť: stredná · stav: draft
+uzavretá · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
 
 V ktorom slove je pravopisná chyba?
 
@@ -5723,7 +5723,7 @@ A) mňa · B) počkaj · C) na · D) Hej
 
 ### Podstatné mená: rod, pád, vzor · `sjl-podstatne-mena`
 
-- **Z čoho:** 35 podstatných mien vo vlastných vetách; pri každom ručne určený rod, číslo, pád, vzor a pádová otázka
+- **Z čoho:** 36 podstatných mien vo vlastných vetách; pri každom ručne určený rod, číslo, pád, vzor a pádová otázka
 - **Obmedzenia:** pri vzore sú nesprávne možnosti najprv vzory toho istého rodu
 - **Nesprávne možnosti:** zámena nominatívu a akuzatívu; zámena vzorov toho istého rodu (dub – stroj, žena – ulica, mesto – srdce); životné a neživotné
 
@@ -5741,11 +5741,11 @@ A) mňa · B) počkaj · C) na · D) Hej
 
 otvorená · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
 
-Urči pád podstatného mena „námestí“ vo vete: Na námestí stojí stará socha. Napíš názov pádu.
+Urči pád podstatného mena „okna“ vo vete: Z okna bolo vidieť hory. Napíš názov pádu.
 
-**Správna odpoveď:** lokál  
-**Uznať aj:** 5. pád, 5 pád, piaty pád  
-**Vysvetlenie:** Na kom? Na čom stojí socha? – na námestí. Podstatné meno „námestí“ je v 5. páde – lokál ((o) kom? (o) čom?). Základný tvar: námestie, stredný rod, vzor vysvedčenie.  
+**Správna odpoveď:** genitív  
+**Uznať aj:** 2. pád, 2 pád, druhý pád  
+**Vysvetlenie:** Z koho? Z čoho bolo vidieť hory? – z okna. Podstatné meno „okna“ je v 2. páde – genitív ((bez) koho? čoho?). Základný tvar: okno, stredný rod, vzor mesto.  
 **Typická chyba:** Pád zistíš pádovou otázkou položenou z vety. Vzor určíš podľa rodu a zakončenia v 1. páde.
 
 #### `sjl-podstatne-mena:open:202`
@@ -7106,6 +7106,732 @@ A) vysvetľuje – vysvetľovať · B) stáva sa – stať sa · C) otvára – 
 **Správna odpoveď:** A) vysvetľuje – vysvetľovať  
 **Vysvetlenie:** Tvar „vysvetľuje“ má neurčitok vysvetľovať, nie vysvetliť. Neurčitok má rovnaký vid ako tvar slovesa: vysvetľuje – vysvetľovať.  
 **Typická chyba:** Pýtaj sa rovnako: čo robí? → čo robiť? (oslavuje – oslavovať); čo urobil? → čo urobiť? (vyhral – vyhrať).
+
+### Slovný druh podľa vety · `sjl-slovne-druhy-kontext`
+
+- **Z čoho:** 39 vlastných viet; mnohé slová sú v jednej vete jedným a v inej iným slovným druhom (domov, ráno, vďaka, naproti, profesorov)
+- **Obmedzenia:** slovný druh každého slova je ručne určený vo vete; pri porovnávaní je práve jedna možnosť správna
+- **Nesprávne možnosti:** slovo určené podľa tvaru, nie podľa vety: ráno ako podstatné meno aj príslovka, domov ako príslovka aj tvar podstatného mena, vďaka ako predložka aj podstatné meno
+
+**Znenia zadaní:**
+
+1. V ktorej možnosti je slovo v úvodzovkách rovnakým slovným druhom ako slovo „{word}“ vo vete: {sentence} _(len uzavretá)_
+2. V ktorej možnosti je slovo v úvodzovkách iným slovným druhom ako v ostatných troch? _(len uzavretá)_
+3. Urči slovný druh slova „{word}“ vo vete: {sentence} Napíš názov slovného druhu. _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-slovne-druhy-kontext:open:101`
+
+otvorená · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Urči slovný druh slova „Fuj“ vo vete: Fuj, tu strašne páchne! Napíš názov slovného druhu.
+
+**Správna odpoveď:** citoslovce  
+**Vysvetlenie:** Fuj vyjadruje cit (odpor) – je to citoslovce.  
+**Typická chyba:** Slovný druh neurčuj podľa tvaru slova, ale podľa toho, čo slovo robí vo vete: pomenúva (podstatné meno), vyjadruje okolnosť (príslovka), spája sa s podstatným menom (predložka)…
+
+#### `sjl-slovne-druhy-kontext:open:202`
+
+otvorená · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Urči slovný druh slova „nová“ vo vete: Do triedy prišla nová žiačka. Napíš názov slovného druhu.
+
+**Správna odpoveď:** prídavné meno  
+**Vysvetlenie:** Aká žiačka? – nová. Vyjadruje vlastnosť, je to prídavné meno.  
+**Typická chyba:** Slovný druh neurčuj podľa tvaru slova, ale podľa toho, čo slovo robí vo vete: pomenúva (podstatné meno), vyjadruje okolnosť (príslovka), spája sa s podstatným menom (predložka)…
+
+#### `sjl-slovne-druhy-kontext:open:303`
+
+otvorená · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Urči slovný druh slova „Ach“ vo vete: Ach, aký krásny západ slnka! Napíš názov slovného druhu.
+
+**Správna odpoveď:** citoslovce  
+**Vysvetlenie:** Ach vyjadruje cit (obdiv) – je to citoslovce.  
+**Typická chyba:** Slovný druh neurčuj podľa tvaru slova, ale podľa toho, čo slovo robí vo vete: pomenúva (podstatné meno), vyjadruje okolnosť (príslovka), spája sa s podstatným menom (predložka)…
+
+#### `sjl-slovne-druhy-kontext:mc:404`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti je slovo v úvodzovkách rovnakým slovným druhom ako slovo „tri“ vo vete: V zápase sme dali tri góly.
+
+A) „dvakrát“ – Úlohu som vyriešil dvakrát. · B) „Teplo“ – Teplo z kachlí zohrialo celú izbu. · C) „Aj“ – Aj ty si bol na tom koncerte? · D) „dedkov“ – Cez prázdniny navštívime oboch dedkov.
+
+**Správna odpoveď:** A) „dvakrát“ – Úlohu som vyriešil dvakrát.  
+**Vysvetlenie:** tri je vo vete číslovka: Koľko gólov? – tri. Je to základná číslovka. Rovnako dvakrát: Koľkokrát? – dvakrát. Je to násobná číslovka.  
+**Typická chyba:** Slovný druh neurčuj podľa tvaru slova, ale podľa toho, čo slovo robí vo vete: pomenúva (podstatné meno), vyjadruje okolnosť (príslovka), spája sa s podstatným menom (predložka)…
+
+#### `sjl-slovne-druhy-kontext:mc:505`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti je slovo v úvodzovkách rovnakým slovným druhom ako slovo „dvakrát“ vo vete: Úlohu som vyriešil dvakrát.
+
+A) „tri“ – V zápase sme dali tri góly. · B) „nová“ – Do triedy prišla nová žiačka. · C) „lebo“ – Neprišiel, lebo bol chorý. · D) „domov“ – Na sídlisku postavili veľa nových domov.
+
+**Správna odpoveď:** A) „tri“ – V zápase sme dali tri góly.  
+**Vysvetlenie:** dvakrát je vo vete číslovka: Koľkokrát? – dvakrát. Je to násobná číslovka. Rovnako tri: Koľko gólov? – tri. Je to základná číslovka.  
+**Typická chyba:** Slovný druh neurčuj podľa tvaru slova, ale podľa toho, čo slovo robí vo vete: pomenúva (podstatné meno), vyjadruje okolnosť (príslovka), spája sa s podstatným menom (predložka)…
+
+#### `sjl-slovne-druhy-kontext:mc:606`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti je slovo v úvodzovkách iným slovným druhom ako v ostatných troch?
+
+A) „Vďaka“ – Vďaka tebe sme zápas vyhrali. · B) „vďaka“ – Veľká vďaka patrí všetkým dobrovoľníkom. · C) „svetlo“ – Zhasni, prosím, v kuchyni svetlo. · D) „Ráno“ – Ráno bolo chladné a hmlisté.
+
+**Správna odpoveď:** A) „Vďaka“ – Vďaka tebe sme zápas vyhrali.  
+**Vysvetlenie:** Vďaka: Vďaka spája s podstatným menom alebo zámenom v datíve (vďaka tebe) – je to predložka. Ostatné tri slová sú vo svojich vetách iným slovným druhom (podstatné meno), napríklad: Kto? Čo patrí dobrovoľníkom? – vďaka. Je to podstatné meno, podmet vety.  
+**Typická chyba:** Slovný druh neurčuj podľa tvaru slova, ale podľa toho, čo slovo robí vo vete: pomenúva (podstatné meno), vyjadruje okolnosť (príslovka), spája sa s podstatným menom (predložka)…
+
+### Vzor podstatného mena v tvare · `sjl-vzory-tvary`
+
+- **Z čoho:** 50 tvarov podstatných mien (napr. v koši, púšte, s mačiatkom) so základným tvarom a vzorom
+- **Obmedzenia:** vzor aj základný tvar sú ručne určené; nesprávne dvojice sa skladajú z dvoch rôznych vzorov, najčastejšie toho istého rodu
+- **Nesprávne možnosti:** dub – stroj, žena – ulica, dlaň – kosť, mesto – srdce, chlap – hrdina; zdrobneniny na -iatko patria k vzoru mesto, nie dievča
+
+**Znenia zadaní:**
+
+1. V ktorej možnosti sa obe podstatné mená skloňujú podľa rovnakého vzoru? _(len uzavretá)_
+2. Podľa ktorého vzoru sa skloňuje podstatné meno v tvare „{form}“? _(len uzavretá)_
+3. Napíš vzor, podľa ktorého sa skloňuje podstatné meno v tvare „{form}“. _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-vzory-tvary:open:101`
+
+otvorená · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
+
+Napíš vzor, podľa ktorého sa skloňuje podstatné meno v tvare „srdcia“.
+
+**Správna odpoveď:** srdce  
+**Vysvetlenie:** srdcia – srdce, vzor srdce.  
+**Typická chyba:** Najprv urči základný tvar (1. pád jednotného čísla) a rod; potom sa pozri na zakončenie: tvrdé (dub, žena, mesto) alebo mäkké (stroj, ulica, srdce).
+
+#### `sjl-vzory-tvary:open:202`
+
+otvorená · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
+
+Napíš vzor, podľa ktorého sa skloňuje podstatné meno v tvare „žriebäťu“.
+
+**Správna odpoveď:** dievča  
+**Vysvetlenie:** žriebäťu – žriebä, vzor dievča.  
+**Typická chyba:** Najprv urči základný tvar (1. pád jednotného čísla) a rod; potom sa pozri na zakončenie: tvrdé (dub, žena, mesto) alebo mäkké (stroj, ulica, srdce).
+
+#### `sjl-vzory-tvary:open:303`
+
+otvorená · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
+
+Napíš vzor, podľa ktorého sa skloňuje podstatné meno v tvare „pri mori“.
+
+**Správna odpoveď:** srdce  
+**Vysvetlenie:** pri mori – more, vzor srdce.  
+**Typická chyba:** Najprv urči základný tvar (1. pád jednotného čísla) a rod; potom sa pozri na zakončenie: tvrdé (dub, žena, mesto) alebo mäkké (stroj, ulica, srdce).
+
+#### `sjl-vzory-tvary:mc:404`
+
+uzavretá · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti sa obe podstatné mená skloňujú podľa rovnakého vzoru?
+
+A) lístia, prekvapením · B) v noci, púšte · C) susedia, v koši · D) s bratom, kľúča
+
+**Správna odpoveď:** A) lístia, prekvapením  
+**Vysvetlenie:** lístia – lístie, vzor vysvedčenie; prekvapením – prekvapenie, vzor vysvedčenie. Obe podstatné mená sa skloňujú podľa vzoru vysvedčenie.  
+**Typická chyba:** Najprv urči základný tvar (1. pád jednotného čísla) a rod; potom sa pozri na zakončenie: tvrdé (dub, žena, mesto) alebo mäkké (stroj, ulica, srdce).
+
+#### `sjl-vzory-tvary:mc:505`
+
+uzavretá · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti sa obe podstatné mená skloňujú podľa rovnakého vzoru?
+
+A) cvičení, lístia · B) lampou, piesne · C) na stanici, s radosťou · D) v noci, púšte
+
+**Správna odpoveď:** A) cvičení, lístia  
+**Vysvetlenie:** cvičení – cvičenie, vzor vysvedčenie; lístia – lístie, vzor vysvedčenie. Obe podstatné mená sa skloňujú podľa vzoru vysvedčenie.  
+**Typická chyba:** Najprv urči základný tvar (1. pád jednotného čísla) a rod; potom sa pozri na zakončenie: tvrdé (dub, žena, mesto) alebo mäkké (stroj, ulica, srdce).
+
+#### `sjl-vzory-tvary:mc:606`
+
+uzavretá · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
+
+Podľa ktorého vzoru sa skloňuje podstatné meno v tvare „garáže“?
+
+A) dlaň · B) ulica · C) žena · D) kosť
+
+**Správna odpoveď:** A) dlaň  
+**Vysvetlenie:** garáže – garáž, vzor dlaň.  
+**Typická chyba:** Najprv urči základný tvar (1. pád jednotného čísla) a rod; potom sa pozri na zakončenie: tvrdé (dub, žena, mesto) alebo mäkké (stroj, ulica, srdce).
+
+### Pomnožné a nesklonné podstatné mená · `sjl-pomnozne-nesklonne`
+
+- **Z čoho:** 16 vlastných viet s jedným pomnožným alebo nesklonným podstatným menom a zoznamy slov
+- **Obmedzenia:** vo vete je práve jedno pomnožné alebo nesklonné podstatné meno; nesprávne možnosti sú bežné tvary množného čísla (deti, oči) alebo sklonné cudzie slová (rádio, kino)
+- **Nesprávne možnosti:** množné číslo bežného podstatného mena pokladané za pomnožné (deti, ľudia); cudzie slovo pokladané za nesklonné (rádio – v rádiu)
+
+**Znenia zadaní:**
+
+1. Ktoré podstatné meno je pomnožné? _(len uzavretá)_
+2. Ktoré podstatné meno je nesklonné? _(len uzavretá)_
+3. Vypíš z vety {kind} podstatné meno: {sentence} _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-pomnozne-nesklonne:open:101`
+
+otvorená · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
+
+Vypíš z vety nesklonné podstatné meno: Do ovocného šalátu sme nakrájali kiwi a banán.
+
+**Správna odpoveď:** kiwi  
+**Vysvetlenie:** kiwi – Nesklonné podstatné mená majú vo všetkých pádoch rovnaký tvar (finále, menu, alibi) – nemenia koncovky.  
+**Typická chyba:** Pomnožné: len množné číslo (dvere, nohavice). Nesklonné: rovnaký tvar vo všetkých pádoch (finále, menu).
+
+#### `sjl-pomnozne-nesklonne:open:202`
+
+otvorená · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
+
+Vypíš z vety nesklonné podstatné meno: Čašník nám priniesol menu.
+
+**Správna odpoveď:** menu  
+**Vysvetlenie:** menu – Nesklonné podstatné mená majú vo všetkých pádoch rovnaký tvar (finále, menu, alibi) – nemenia koncovky.  
+**Typická chyba:** Pomnožné: len množné číslo (dvere, nohavice). Nesklonné: rovnaký tvar vo všetkých pádoch (finále, menu).
+
+#### `sjl-pomnozne-nesklonne:open:303`
+
+otvorená · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
+
+Vypíš z vety nesklonné podstatné meno: Podozrivý muž mal na celý večer alibi.
+
+**Správna odpoveď:** alibi  
+**Vysvetlenie:** alibi – Nesklonné podstatné mená majú vo všetkých pádoch rovnaký tvar (finále, menu, alibi) – nemenia koncovky.  
+**Typická chyba:** Pomnožné: len množné číslo (dvere, nohavice). Nesklonné: rovnaký tvar vo všetkých pádoch (finále, menu).
+
+#### `sjl-pomnozne-nesklonne:mc:404`
+
+uzavretá · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
+
+Ktoré podstatné meno je pomnožné?
+
+A) raňajky · B) ľudia · C) domy · D) stromy
+
+**Správna odpoveď:** A) raňajky  
+**Vysvetlenie:** raňajky – Pomnožné podstatné mená majú len tvary množného čísla, aj keď pomenúvajú jednu vec (nohavice, dvere, Piešťany). Ostatné slová sú bežné tvary množného čísla (strom – stromy, dieťa – deti).  
+**Typická chyba:** Skús slovo dať do jednotného čísla: kniha – knihy ide, „jedna nohavica“ v tomto význame nie.
+
+#### `sjl-pomnozne-nesklonne:mc:505`
+
+uzavretá · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
+
+Ktoré podstatné meno je pomnožné?
+
+A) raňajky · B) topánky · C) lavice · D) autá
+
+**Správna odpoveď:** A) raňajky  
+**Vysvetlenie:** raňajky – Pomnožné podstatné mená majú len tvary množného čísla, aj keď pomenúvajú jednu vec (nohavice, dvere, Piešťany). Ostatné slová sú bežné tvary množného čísla (strom – stromy, dieťa – deti).  
+**Typická chyba:** Skús slovo dať do jednotného čísla: kniha – knihy ide, „jedna nohavica“ v tomto význame nie.
+
+#### `sjl-pomnozne-nesklonne:mc:606`
+
+uzavretá · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
+
+Ktoré podstatné meno je nesklonné?
+
+A) taxi · B) kakao · C) štúdio · D) video
+
+**Správna odpoveď:** A) taxi  
+**Vysvetlenie:** taxi – Nesklonné podstatné mená majú vo všetkých pádoch rovnaký tvar (finále, menu, alibi) – nemenia koncovky. Ostatné slová sa skloňujú: rádio – v rádiu, kino – do kina.  
+**Typická chyba:** Daj slovo do iného pádu: v rádiu, do kina – mení sa; vo finále, z menu – nemení sa.
+
+### Zámená jej, ich: osobné alebo privlastňovacie · `sjl-zamena-jej-ich`
+
+- **Z čoho:** 16 vlastných viet so zámenom jej alebo ich
+- **Obmedzenia:** druh zámena je ručne určený; v úlohe sú len vety s tým istým zámenom
+- **Nesprávne možnosti:** jej a ich vyzerajú vždy rovnako – rozhoduje otázka: komu? koho? (osobné) alebo čí? (privlastňovacie)
+
+**Znenia zadaní:**
+
+1. V ktorej vete je zámeno „{word}“ {kind}? _(len uzavretá)_
+2. V ktorej možnosti je zámeno „{word}“ rovnakým druhom zámena ako vo vete: {sentence} _(len uzavretá)_
+3. Urči druh zámena „{word}“ vo vete: {sentence} Napíš jedno slovo: osobné alebo privlastňovacie. _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-zamena-jej-ich:open:101`
+
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+Urči druh zámena „ich“ vo vete: Ich pes šteká celú noc. Napíš jedno slovo: osobné alebo privlastňovacie.
+
+**Správna odpoveď:** privlastňovacie  
+**Uznať aj:** privlastňovacie zámeno  
+**Vysvetlenie:** Privlastňovacie zámeno vyjadruje, komu niečo patrí: jej brat (čí brat? – jej), ich dom (čí dom? – ich).  
+**Typická chyba:** Opýtaj sa: čí? – privlastňovacie (jej brat, ich dom). Komu? Koho? – osobné (pomohol som jej, videl som ich).
+
+#### `sjl-zamena-jej-ich:open:202`
+
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+Urči druh zámena „ich“ vo vete: Do ich triedy prišiel nový spolužiak. Napíš jedno slovo: osobné alebo privlastňovacie.
+
+**Správna odpoveď:** privlastňovacie  
+**Uznať aj:** privlastňovacie zámeno  
+**Vysvetlenie:** Privlastňovacie zámeno vyjadruje, komu niečo patrí: jej brat (čí brat? – jej), ich dom (čí dom? – ich).  
+**Typická chyba:** Opýtaj sa: čí? – privlastňovacie (jej brat, ich dom). Komu? Koho? – osobné (pomohol som jej, videl som ich).
+
+#### `sjl-zamena-jej-ich:open:303`
+
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+Urči druh zámena „ich“ vo vete: Ich pes šteká celú noc. Napíš jedno slovo: osobné alebo privlastňovacie.
+
+**Správna odpoveď:** privlastňovacie  
+**Uznať aj:** privlastňovacie zámeno  
+**Vysvetlenie:** Privlastňovacie zámeno vyjadruje, komu niečo patrí: jej brat (čí brat? – jej), ich dom (čí dom? – ich).  
+**Typická chyba:** Opýtaj sa: čí? – privlastňovacie (jej brat, ich dom). Komu? Koho? – osobné (pomohol som jej, videl som ich).
+
+#### `sjl-zamena-jej-ich:mc:404`
+
+uzavretá · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+V ktorej vete je zámeno „ich“ privlastňovacie?
+
+A) Obdivovali sme ich krásnu záhradu. · B) Pozvali sme ich na oslavu. · C) Keď prišli hostia, privítali sme ich v predsieni. · D) Psy štekali, ale nikto ich nepočul.
+
+**Správna odpoveď:** A) Obdivovali sme ich krásnu záhradu.  
+**Vysvetlenie:** Privlastňovacie zámeno vyjadruje, komu niečo patrí: jej brat (čí brat? – jej), ich dom (čí dom? – ich).  
+**Typická chyba:** Opýtaj sa: čí? – privlastňovacie (jej brat, ich dom). Komu? Koho? – osobné (pomohol som jej, videl som ich).
+
+#### `sjl-zamena-jej-ich:mc:505`
+
+uzavretá · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft
+
+V ktorej vete je zámeno „ich“ privlastňovacie?
+
+A) Ich mama pracuje ako lekárka. · B) Psy štekali, ale nikto ich nepočul. · C) Pozvali sme ich na oslavu. · D) Videl som ich včera v parku.
+
+**Správna odpoveď:** A) Ich mama pracuje ako lekárka.  
+**Vysvetlenie:** Privlastňovacie zámeno vyjadruje, komu niečo patrí: jej brat (čí brat? – jej), ich dom (čí dom? – ich).  
+**Typická chyba:** Opýtaj sa: čí? – privlastňovacie (jej brat, ich dom). Komu? Koho? – osobné (pomohol som jej, videl som ich).
+
+#### `sjl-zamena-jej-ich:mc:606`
+
+uzavretá · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti je zámeno „ich“ rovnakým druhom zámena ako vo vete: Pozvali sme ich na oslavu.
+
+A) Psy štekali, ale nikto ich nepočul. · B) Obdivovali sme ich krásnu záhradu. · C) Do ich triedy prišiel nový spolužiak. · D) Ich mama pracuje ako lekárka.
+
+**Správna odpoveď:** A) Psy štekali, ale nikto ich nepočul.  
+**Vysvetlenie:** Vo vete „Pozvali sme ich na oslavu.“ je ich osobné zámeno. Osobné zámeno zastupuje osobu: poďakoval som jej (komu? – jej), videl som ich (koho? – ich).  
+**Typická chyba:** Opýtaj sa: čí? – privlastňovacie (jej brat, ich dom). Komu? Koho? – osobné (pomohol som jej, videl som ich).
+
+### Prisudzovací sklad · `sjl-prisudzovaci-sklad`
+
+- **Z čoho:** 10 vlastných viet, aj s menným prísudkom a so zvratným slovesom
+- **Obmedzenia:** sklad aj nesprávne možnosti sú ručne napísané; pri písaní sa uzná ľubovoľné poradie slov
+- **Nesprávne možnosti:** menný prísudok bez mena (brat je); prívlastok pridaný k podmetu (starší brat); zabudnuté sa pri zvratnom slovese
+
+**Znenia zadaní:**
+
+1. V ktorej možnosti je správne uvedený prisudzovací sklad vety? {sentence} _(len uzavretá)_
+2. Ktoré slová tvoria prisudzovací sklad vety? {sentence} _(len uzavretá)_
+3. Vypíš z vety prisudzovací sklad: {sentence} _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-prisudzovaci-sklad:open:101`
+
+otvorená · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+
+Vypíš z vety prisudzovací sklad: Počasie bolo celý týždeň daždivé.
+
+**Správna odpoveď:** Počasie bolo daždivé  
+**Vysvetlenie:** Prisudzovací sklad: Počasie bolo daždivé. Prísudok je menný: bolo daždivé. Prisudzovací sklad tvorí podmet a prísudok. Menný prísudok má dve časti – sponu a meno (je kuchár, bolo daždivé); zvratné sloveso má aj sa (páčila sa).  
+**Typická chyba:** Nájdi prísudok (čo sa deje? aký je?) a podmet (kto? čo?). K podmetu nepridávaj prívlastok, k mennému prísudku pridaj aj meno.
+
+#### `sjl-prisudzovaci-sklad:open:202`
+
+otvorená · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+
+Vypíš z vety prisudzovací sklad: Návštevníci múzea obdivovali staré mince.
+
+**Správna odpoveď:** Návštevníci obdivovali  
+**Vysvetlenie:** Prisudzovací sklad: Návštevníci obdivovali. Prisudzovací sklad tvorí podmet a prísudok. Menný prísudok má dve časti – sponu a meno (je kuchár, bolo daždivé); zvratné sloveso má aj sa (páčila sa).  
+**Typická chyba:** Nájdi prísudok (čo sa deje? aký je?) a podmet (kto? čo?). K podmetu nepridávaj prívlastok, k mennému prísudku pridaj aj meno.
+
+#### `sjl-prisudzovaci-sklad:open:303`
+
+otvorená · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+
+Vypíš z vety prisudzovací sklad: Na konci rozprávky zvíťazilo dobro.
+
+**Správna odpoveď:** zvíťazilo dobro  
+**Vysvetlenie:** Prisudzovací sklad: zvíťazilo dobro. Prisudzovací sklad tvorí podmet a prísudok. Menný prísudok má dve časti – sponu a meno (je kuchár, bolo daždivé); zvratné sloveso má aj sa (páčila sa).  
+**Typická chyba:** Nájdi prísudok (čo sa deje? aký je?) a podmet (kto? čo?). K podmetu nepridávaj prívlastok, k mennému prísudku pridaj aj meno.
+
+#### `sjl-prisudzovaci-sklad:mc:404`
+
+uzavretá · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti je správne uvedený prisudzovací sklad vety? Na konci rozprávky zvíťazilo dobro.
+
+A) zvíťazilo dobro · B) rozprávky zvíťazilo · C) Na konci rozprávky · D) konci zvíťazilo
+
+**Správna odpoveď:** A) zvíťazilo dobro  
+**Vysvetlenie:** Prisudzovací sklad: zvíťazilo dobro. Prisudzovací sklad tvorí podmet a prísudok. Menný prísudok má dve časti – sponu a meno (je kuchár, bolo daždivé); zvratné sloveso má aj sa (páčila sa).  
+**Typická chyba:** Nájdi prísudok (čo sa deje? aký je?) a podmet (kto? čo?). K podmetu nepridávaj prívlastok, k mennému prísudku pridaj aj meno.
+
+#### `sjl-prisudzovaci-sklad:mc:505`
+
+uzavretá · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti je správne uvedený prisudzovací sklad vety? Na konci rozprávky zvíťazilo dobro.
+
+A) zvíťazilo dobro · B) rozprávky zvíťazilo · C) Na konci rozprávky · D) konci zvíťazilo
+
+**Správna odpoveď:** A) zvíťazilo dobro  
+**Vysvetlenie:** Prisudzovací sklad: zvíťazilo dobro. Prisudzovací sklad tvorí podmet a prísudok. Menný prísudok má dve časti – sponu a meno (je kuchár, bolo daždivé); zvratné sloveso má aj sa (páčila sa).  
+**Typická chyba:** Nájdi prísudok (čo sa deje? aký je?) a podmet (kto? čo?). K podmetu nepridávaj prívlastok, k mennému prísudku pridaj aj meno.
+
+#### `sjl-prisudzovaci-sklad:mc:606`
+
+uzavretá · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+
+Ktoré slová tvoria prisudzovací sklad vety? Moja sestra sa stala lekárkou.
+
+A) sestra sa stala lekárkou · B) sestra sa stala · C) Moja sestra · D) stala lekárkou
+
+**Správna odpoveď:** A) sestra sa stala lekárkou  
+**Vysvetlenie:** Prisudzovací sklad: sestra sa stala lekárkou. Prísudok je menný: stala sa lekárkou. Prisudzovací sklad tvorí podmet a prísudok. Menný prísudok má dve časti – sponu a meno (je kuchár, bolo daždivé); zvratné sloveso má aj sa (páčila sa).  
+**Typická chyba:** Nájdi prísudok (čo sa deje? aký je?) a podmet (kto? čo?). K podmetu nepridávaj prívlastok, k mennému prísudku pridaj aj meno.
+
+### Prístavok · `sjl-pristavok`
+
+- **Z čoho:** 6 viet s prístavkom a 7 podobných viet (vedľajšia veta, oslovenie, vymenúvanie)
+- **Obmedzenia:** druh každej vety je ručne určený
+- **Nesprávne možnosti:** vložená vedľajšia veta (ktorá je…) pokladaná za prístavok; oslovenie na začiatku vety pokladané za prístavok
+
+**Znenia zadaní:**
+
+1. V ktorej vete je prístavok? _(len uzavretá)_
+2. V ktorej vete nie je prístavok? _(len uzavretá)_
+3. Vypíš z vety prístavok: {sentence} _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-pristavok:open:101`
+
+otvorená · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+
+Vypíš z vety prístavok: Lucia, moja najlepšia kamarátka, sa presťahovala do Žiliny.
+
+**Správna odpoveď:** moja najlepšia kamarátka  
+**Vysvetlenie:** Prístavok: moja najlepšia kamarátka. Prístavok je podstatné meno (alebo spojenie s ním), ktoré stojí hneď za iným podstatným menom, bližšie ho určuje a je v rovnakom páde: Bratislava, hlavné mesto Slovenska. Oddeľujeme ho čiarkami.  
+**Typická chyba:** Prístavok nemá prísudok (to by bola vedľajšia veta) a nie je to oslovenie. Je to iné pomenovanie toho istého v rovnakom páde.
+
+#### `sjl-pristavok:open:202`
+
+otvorená · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+
+Vypíš z vety prístavok: Dunaj, druhá najdlhšia rieka Európy, preteká aj Bratislavou.
+
+**Správna odpoveď:** druhá najdlhšia rieka Európy  
+**Vysvetlenie:** Prístavok: druhá najdlhšia rieka Európy. Prístavok je podstatné meno (alebo spojenie s ním), ktoré stojí hneď za iným podstatným menom, bližšie ho určuje a je v rovnakom páde: Bratislava, hlavné mesto Slovenska. Oddeľujeme ho čiarkami.  
+**Typická chyba:** Prístavok nemá prísudok (to by bola vedľajšia veta) a nie je to oslovenie. Je to iné pomenovanie toho istého v rovnakom páde.
+
+#### `sjl-pristavok:open:303`
+
+otvorená · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+
+Vypíš z vety prístavok: Lucia, moja najlepšia kamarátka, sa presťahovala do Žiliny.
+
+**Správna odpoveď:** moja najlepšia kamarátka  
+**Vysvetlenie:** Prístavok: moja najlepšia kamarátka. Prístavok je podstatné meno (alebo spojenie s ním), ktoré stojí hneď za iným podstatným menom, bližšie ho určuje a je v rovnakom páde: Bratislava, hlavné mesto Slovenska. Oddeľujeme ho čiarkami.  
+**Typická chyba:** Prístavok nemá prísudok (to by bola vedľajšia veta) a nie je to oslovenie. Je to iné pomenovanie toho istého v rovnakom páde.
+
+#### `sjl-pristavok:mc:404`
+
+uzavretá · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+
+V ktorej vete je prístavok?
+
+A) Dunaj, druhá najdlhšia rieka Európy, preteká aj Bratislavou. · B) Na výlet si zober bundu, čiapku a rukavice. · C) Lucia, Zuzka a Ema išli spolu do kina. · D) Peter, podaj mi, prosím, loptu.
+
+**Správna odpoveď:** A) Dunaj, druhá najdlhšia rieka Európy, preteká aj Bratislavou.  
+**Vysvetlenie:** Prístavok: druhá najdlhšia rieka Európy. Prístavok je podstatné meno (alebo spojenie s ním), ktoré stojí hneď za iným podstatným menom, bližšie ho určuje a je v rovnakom páde: Bratislava, hlavné mesto Slovenska. Oddeľujeme ho čiarkami.  
+**Typická chyba:** Prístavok nemá prísudok (to by bola vedľajšia veta) a nie je to oslovenie. Je to iné pomenovanie toho istého v rovnakom páde.
+
+#### `sjl-pristavok:mc:505`
+
+uzavretá · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+
+V ktorej vete je prístavok?
+
+A) Dunaj, druhá najdlhšia rieka Európy, preteká aj Bratislavou. · B) Lucia, ktorú poznám zo škôlky, sa presťahovala do Žiliny. · C) Lucia, Zuzka a Ema išli spolu do kina. · D) Na výlet si zober bundu, čiapku a rukavice.
+
+**Správna odpoveď:** A) Dunaj, druhá najdlhšia rieka Európy, preteká aj Bratislavou.  
+**Vysvetlenie:** Prístavok: druhá najdlhšia rieka Európy. Prístavok je podstatné meno (alebo spojenie s ním), ktoré stojí hneď za iným podstatným menom, bližšie ho určuje a je v rovnakom páde: Bratislava, hlavné mesto Slovenska. Oddeľujeme ho čiarkami.  
+**Typická chyba:** Prístavok nemá prísudok (to by bola vedľajšia veta) a nie je to oslovenie. Je to iné pomenovanie toho istého v rovnakom páde.
+
+#### `sjl-pristavok:mc:606`
+
+uzavretá · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+
+V ktorej vete nie je prístavok?
+
+A) Pani Kováčová, môžem si pohladkať vašu mačku? · B) Naša susedka, pani Kováčová, chová tri mačky. · C) Gerlachovský štít, najvyšší vrch Slovenska, láka horolezcov z celého sveta. · D) Lucia, moja najlepšia kamarátka, sa presťahovala do Žiliny.
+
+**Správna odpoveď:** A) Pani Kováčová, môžem si pohladkať vašu mačku?  
+**Vysvetlenie:** V tejto vete nie je prístavok – meno na začiatku je oslovenie – osoba, ktorej hovoríme. Prístavok je podstatné meno (alebo spojenie s ním), ktoré stojí hneď za iným podstatným menom, bližšie ho určuje a je v rovnakom páde: Bratislava, hlavné mesto Slovenska. Oddeľujeme ho čiarkami.  
+**Typická chyba:** Prístavok nemá prísudok (to by bola vedľajšia veta) a nie je to oslovenie. Je to iné pomenovanie toho istého v rovnakom páde.
+
+### Jednočlenné a dvojčlenné vety · `sjl-clennost-viet`
+
+- **Z čoho:** 14 vlastných viet, aj dvojčlenné s nevyjadreným podmetom a o počasí s podmetom (sneh padal)
+- **Obmedzenia:** členitosť každej vety je ručne určená
+- **Nesprávne možnosti:** nevyjadrený podmet pokladaný za jednočlennú vetu; veta o počasí s podmetom (mráz štípal) pokladaná za jednočlennú
+
+**Znenia zadaní:**
+
+1. V ktorej možnosti je jednočlenná veta? _(len uzavretá)_
+2. Ktorá veta je dvojčlenná? _(len uzavretá)_
+3. Je veta jednočlenná, alebo dvojčlenná? {sentence} Napíš jedno slovo. _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-clennost-viet:open:101`
+
+otvorená · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: stredná · stav: draft
+
+Je veta jednočlenná, alebo dvojčlenná? Dážď celé popoludnie bubnoval na strechu. Napíš jedno slovo.
+
+**Správna odpoveď:** dvojčlenná  
+**Uznať aj:** dvojčlenná veta  
+**Vysvetlenie:** Je dvojčlenná: podmet dážď, prísudok bubnoval. Jednočlenná veta nemá podmet a ani ho nemôže mať (snežilo, zotmelo sa, Pozor!). Dvojčlenná veta má podmet a prísudok – podmet môže byť aj nevyjadrený (sme sa sánkovali – my).  
+**Typická chyba:** Skús sa opýtať kto? čo? Ak sa podmet dá doplniť (my, ty, on), veta je dvojčlenná; ak nie (snežilo), je jednočlenná.
+
+#### `sjl-clennost-viet:open:202`
+
+otvorená · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: stredná · stav: draft
+
+Je veta jednočlenná, alebo dvojčlenná? Zajtra pôjdeš s nami na výlet. Napíš jedno slovo.
+
+**Správna odpoveď:** dvojčlenná  
+**Uznať aj:** dvojčlenná veta  
+**Vysvetlenie:** Je dvojčlenná s nevyjadreným podmetom: (ty) pôjdeš. Jednočlenná veta nemá podmet a ani ho nemôže mať (snežilo, zotmelo sa, Pozor!). Dvojčlenná veta má podmet a prísudok – podmet môže byť aj nevyjadrený (sme sa sánkovali – my).  
+**Typická chyba:** Skús sa opýtať kto? čo? Ak sa podmet dá doplniť (my, ty, on), veta je dvojčlenná; ak nie (snežilo), je jednočlenná.
+
+#### `sjl-clennost-viet:open:303`
+
+otvorená · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: stredná · stav: draft
+
+Je veta jednočlenná, alebo dvojčlenná? Celý deň sme sa sánkovali. Napíš jedno slovo.
+
+**Správna odpoveď:** dvojčlenná  
+**Uznať aj:** dvojčlenná veta  
+**Vysvetlenie:** Je dvojčlenná s nevyjadreným podmetom: (my) sme sa sánkovali. Jednočlenná veta nemá podmet a ani ho nemôže mať (snežilo, zotmelo sa, Pozor!). Dvojčlenná veta má podmet a prísudok – podmet môže byť aj nevyjadrený (sme sa sánkovali – my).  
+**Typická chyba:** Skús sa opýtať kto? čo? Ak sa podmet dá doplniť (my, ty, on), veta je dvojčlenná; ak nie (snežilo), je jednočlenná.
+
+#### `sjl-clennost-viet:mc:404`
+
+uzavretá · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti je jednočlenná veta?
+
+A) Pozor na schod! · B) Dážď celé popoludnie bubnoval na strechu. · C) Sneh padal celú noc. · D) Ráno sme vstali veľmi skoro.
+
+**Správna odpoveď:** A) Pozor na schod!  
+**Vysvetlenie:** Je to menná jednočlenná veta – nemá sloveso ani podmet. Jednočlenná veta nemá podmet a ani ho nemôže mať (snežilo, zotmelo sa, Pozor!). Dvojčlenná veta má podmet a prísudok – podmet môže byť aj nevyjadrený (sme sa sánkovali – my).  
+**Typická chyba:** Skús sa opýtať kto? čo? Ak sa podmet dá doplniť (my, ty, on), veta je dvojčlenná; ak nie (snežilo), je jednočlenná.
+
+#### `sjl-clennost-viet:mc:505`
+
+uzavretá · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti je jednočlenná veta?
+
+A) Pozor na schod! · B) Obloha sa zrazu zatiahla. · C) Ráno sme vstali veľmi skoro. · D) Zajtra pôjdeš s nami na výlet.
+
+**Správna odpoveď:** A) Pozor na schod!  
+**Vysvetlenie:** Je to menná jednočlenná veta – nemá sloveso ani podmet. Jednočlenná veta nemá podmet a ani ho nemôže mať (snežilo, zotmelo sa, Pozor!). Dvojčlenná veta má podmet a prísudok – podmet môže byť aj nevyjadrený (sme sa sánkovali – my).  
+**Typická chyba:** Skús sa opýtať kto? čo? Ak sa podmet dá doplniť (my, ty, on), veta je dvojčlenná; ak nie (snežilo), je jednočlenná.
+
+#### `sjl-clennost-viet:mc:606`
+
+uzavretá · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: ťažká · stav: draft
+
+Ktorá veta je dvojčlenná?
+
+A) Dážď celé popoludnie bubnoval na strechu. · B) V izbe sa rýchlo zotmelo. · C) Na horách sa blýska. · D) Večer sa citeľne ochladilo.
+
+**Správna odpoveď:** A) Dážď celé popoludnie bubnoval na strechu.  
+**Vysvetlenie:** Je dvojčlenná: podmet dážď, prísudok bubnoval. Jednočlenná veta nemá podmet a ani ho nemôže mať (snežilo, zotmelo sa, Pozor!). Dvojčlenná veta má podmet a prísudok – podmet môže byť aj nevyjadrený (sme sa sánkovali – my).  
+**Typická chyba:** Skús sa opýtať kto? čo? Ak sa podmet dá doplniť (my, ty, on), veta je dvojčlenná; ak nie (snežilo), je jednočlenná.
+
+### Slabikotvorné spoluhlásky a spodobovanie vo výslovnosti · `sjl-zvukova-rovina`
+
+- **Z čoho:** 16 slov so slabikotvornou spoluhláskou a 16 bez nej; 12 slov so spodobovaním (aj s výslovnosťou) a 12 bez neho
+- **Obmedzenia:** výslovnosť je ručne zapísaná; vety majú práve jedno slovo so slabikotvornou spoluhláskou
+- **Nesprávne možnosti:** r alebo l vedľa samohlásky pokladané za slabikotvorné (kruh, vlak); spodobovanie hľadané v slovách bez párovej spoluhlásky
+
+**Znenia zadaní:**
+
+1. V ktorom slove je slabikotvorná spoluhláska? _(len uzavretá)_
+2. V ktorom slove vyslovujeme inú spoluhlásku, ako píšeme (nastáva spodobovanie)? _(len uzavretá)_
+3. Vypíš z vety slovo, ktoré má dve slabiky, hoci obsahuje len jednu samohlásku: {sentence} _(len otvorená)_
+
+**Príklady úloh:**
+
+#### `sjl-zvukova-rovina:open:101`
+
+otvorená · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: ťažká · stav: draft
+
+Vypíš z vety slovo, ktoré má dve slabiky, hoci obsahuje len jednu samohlásku: Babka má dobré srdce.
+
+**Správna odpoveď:** srdce  
+**Vysvetlenie:** srdce: sr-dce. Slabikotvorné spoluhlásky r, l, ŕ, ĺ tvoria jadro slabiky namiesto samohlásky: vlk, sr-dce, dl-hý.  
+**Typická chyba:** Hľadaj r alebo l medzi dvoma spoluhláskami – vtedy tvoria slabiku samy.
+
+#### `sjl-zvukova-rovina:open:202`
+
+otvorená · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: ťažká · stav: draft
+
+Vypíš z vety slovo, ktoré má dve slabiky, hoci obsahuje len jednu samohlásku: Pri speve ju bolelo hrdlo.
+
+**Správna odpoveď:** hrdlo  
+**Vysvetlenie:** hrdlo: hr-dlo. Slabikotvorné spoluhlásky r, l, ŕ, ĺ tvoria jadro slabiky namiesto samohlásky: vlk, sr-dce, dl-hý.  
+**Typická chyba:** Hľadaj r alebo l medzi dvoma spoluhláskami – vtedy tvoria slabiku samy.
+
+#### `sjl-zvukova-rovina:open:303`
+
+otvorená · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: ťažká · stav: draft
+
+Vypíš z vety slovo, ktoré má dve slabiky, hoci obsahuje len jednu samohlásku: Babka má dobré srdce.
+
+**Správna odpoveď:** srdce  
+**Vysvetlenie:** srdce: sr-dce. Slabikotvorné spoluhlásky r, l, ŕ, ĺ tvoria jadro slabiky namiesto samohlásky: vlk, sr-dce, dl-hý.  
+**Typická chyba:** Hľadaj r alebo l medzi dvoma spoluhláskami – vtedy tvoria slabiku samy.
+
+#### `sjl-zvukova-rovina:mc:404`
+
+uzavretá · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
+
+V ktorom slove je slabikotvorná spoluhláska?
+
+A) hrdlo · B) vlasy · C) krava · D) strom
+
+**Správna odpoveď:** A) hrdlo  
+**Vysvetlenie:** hrdlo – Slabikotvorné spoluhlásky r, l, ŕ, ĺ tvoria jadro slabiky namiesto samohlásky: vlk, sr-dce, dl-hý. V ostatných slovách stojí r alebo l pri samohláske (kruh, vla-k).  
+**Typická chyba:** Slabikotvorné r alebo l stojí medzi spoluhláskami (vlk, prst) – nie vedľa samohlásky (kruh, brat).
+
+#### `sjl-zvukova-rovina:mc:505`
+
+uzavretá · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
+
+V ktorom slove je slabikotvorná spoluhláska?
+
+A) stĺp · B) hrad · C) sliepka · D) plávať
+
+**Správna odpoveď:** A) stĺp  
+**Vysvetlenie:** stĺp – Slabikotvorné spoluhlásky r, l, ŕ, ĺ tvoria jadro slabiky namiesto samohlásky: vlk, sr-dce, dl-hý. V ostatných slovách stojí r alebo l pri samohláske (kruh, vla-k).  
+**Typická chyba:** Slabikotvorné r alebo l stojí medzi spoluhláskami (vlk, prst) – nie vedľa samohlásky (kruh, brat).
+
+#### `sjl-zvukova-rovina:mc:606`
+
+uzavretá · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
+
+V ktorom slove vyslovujeme inú spoluhlásku, ako píšeme (nastáva spodobovanie)?
+
+A) prosba · B) mlieko · C) okno · D) mačka
+
+**Správna odpoveď:** A) prosba  
+**Vysvetlenie:** Slovo prosba vyslovujeme ako „prozba“. Pri spodobovaní sa znelá spoluhláska vyslovuje ako neznelá (alebo naopak) – na konci slova a pred inou párovou spoluhláskou.  
+**Typická chyba:** Vyslov slovo nahlas a pomaly. Spodobujú sa len párové spoluhlásky (b – p, d – t, z – s, ž – š, h – ch, v – f, g – k).
+
+### Častice: istota a pochybnosť · `sjl-castice`
+
+- **Z čoho:** 6 vlastných viet a 7 častíc istoty a pochybnosti
+- **Obmedzenia:** do každej vety sa hodí ktorákoľvek z častíc; rozhoduje len význam
+- **Nesprávne možnosti:** zámena častíc istoty a pochybnosti; častica pokladaná za príslovku
+
+**Znenia zadaní:**
+
+1. Ktorú časticu treba doplniť na vynechané miesto, aby veta vyjadrovala pochybnosť? {sentence} _(len uzavretá)_
+2. Ktorú časticu treba doplniť na vynechané miesto, aby veta vyjadrovala istotu? {sentence} _(len uzavretá)_
+3. Ktoré slovo vo vete je častica? {sentence} _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `sjl-castice:open:101`
+
+otvorená · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Ktorú časticu treba doplniť na vynechané miesto, aby veta vyjadrovala pochybnosť? Vlak _____ príde načas.
+
+**Správna odpoveď:** azda  
+**Vysvetlenie:** Vlak azda príde načas. Častice vyjadrujú postoj hovoriaceho k tomu, čo hovorí: istotu (určite, iste, samozrejme, naozaj) alebo pochybnosť (možno, azda, hádam).  
+**Typická chyba:** Dosaď každú možnosť do vety a pýtaj sa: je si hovoriaci istý, alebo pochybuje?
+
+#### `sjl-castice:open:202`
+
+otvorená · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Ktorú časticu treba doplniť na vynechané miesto, aby veta vyjadrovala pochybnosť? Babka _____ upečie svoj slávny koláč.
+
+**Správna odpoveď:** možno  
+**Vysvetlenie:** Babka možno upečie svoj slávny koláč. Častice vyjadrujú postoj hovoriaceho k tomu, čo hovorí: istotu (určite, iste, samozrejme, naozaj) alebo pochybnosť (možno, azda, hádam).  
+**Typická chyba:** Dosaď každú možnosť do vety a pýtaj sa: je si hovoriaci istý, alebo pochybuje?
+
+#### `sjl-castice:open:303`
+
+otvorená · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Ktoré slovo vo vete je častica? Vlak hádam príde načas.
+
+**Správna odpoveď:** hádam  
+**Vysvetlenie:** hádam – Častice vyjadrujú postoj hovoriaceho k tomu, čo hovorí: istotu (určite, iste, samozrejme, naozaj) alebo pochybnosť (možno, azda, hádam).  
+**Typická chyba:** Častica nepomenúva nič vo vete, len vyjadruje postoj hovoriaceho. Keď ju vynecháš, veta ostane úplná.
+
+#### `sjl-castice:mc:404`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Ktorú časticu treba doplniť na vynechané miesto, aby veta vyjadrovala istotu? Babka _____ upečie svoj slávny koláč.
+
+A) určite · B) azda · C) hádam · D) možno
+
+**Správna odpoveď:** A) určite  
+**Vysvetlenie:** Babka určite upečie svoj slávny koláč. Častice vyjadrujú postoj hovoriaceho k tomu, čo hovorí: istotu (určite, iste, samozrejme, naozaj) alebo pochybnosť (možno, azda, hádam).  
+**Typická chyba:** Dosaď každú možnosť do vety a pýtaj sa: je si hovoriaci istý, alebo pochybuje?
+
+#### `sjl-castice:mc:505`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Ktorú časticu treba doplniť na vynechané miesto, aby veta vyjadrovala pochybnosť? Babka _____ upečie svoj slávny koláč.
+
+A) azda · B) iste · C) naozaj · D) samozrejme
+
+**Správna odpoveď:** A) azda  
+**Vysvetlenie:** Babka azda upečie svoj slávny koláč. Častice vyjadrujú postoj hovoriaceho k tomu, čo hovorí: istotu (určite, iste, samozrejme, naozaj) alebo pochybnosť (možno, azda, hádam).  
+**Typická chyba:** Dosaď každú možnosť do vety a pýtaj sa: je si hovoriaci istý, alebo pochybuje?
+
+#### `sjl-castice:mc:606`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft
+
+Ktoré slovo vo vete je častica? Test naozaj zvládneme bez problémov.
+
+A) naozaj · B) zvládneme · C) problémov · D) Test
+
+**Správna odpoveď:** A) naozaj  
+**Vysvetlenie:** naozaj – Častice vyjadrujú postoj hovoriaceho k tomu, čo hovorí: istotu (určite, iste, samozrejme, naozaj) alebo pochybnosť (možno, azda, hádam).  
+**Typická chyba:** Častica nepomenúva nič vo vete, len vyjadruje postoj hovoriaceho. Keď ju vynecháš, veta ostane úplná.
 
 ### Slohové postupy a útvary · `sjl-slohove-postupy`
 

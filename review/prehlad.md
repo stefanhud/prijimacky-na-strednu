@@ -653,7 +653,7 @@ Menia svoj tvar. Podstatné mená (kto? čo?), prídavné mená (aký? čí?), z
 
 ### Neohybné slovné druhy
 
-Nemenia svoj tvar. Príslovky (kde? kedy? ako?), predložky (v, na, s), spojky (a, ale, lebo), častice (nech, áno, vraj), citoslovcia (ach, hej, bum).
+Nemenia svoj tvar. Príslovky (kde? kedy? ako?), predložky (v, na, s), spojky (a, ale, lebo), častice (nech, áno, vraj – vyjadrujú postoj hovoriaceho: istotu určite, iste, pochybnosť možno, azda), citoslovcia (ach, hej, bum). To isté slovo môže byť v rôznych vetách rôznym slovným druhom: Išli sme domov (príslovka) – veľa nových domov (podstatné meno).
 
 > Príklad: **Hej** (citoslovce), pes **rýchlo** (príslovka) pribehol **k** (predložka) bráne **a** (spojka) zaštekal.
 
@@ -662,6 +662,12 @@ Nemenia svoj tvar. Príslovky (kde? kedy? ako?), predložky (v, na, s), spojky (
 Pád zistíš pádovou otázkou: N kto? čo?, G (bez) koho? čoho?, D (ku) komu? čomu?, A (vidím) koho? čo?, L (o) kom? (o) čom?, I (s) kým? (s) čím? Vzory: mužský rod chlap, hrdina, dub, stroj; ženský žena, ulica, dlaň, kosť; stredný mesto, srdce, vysvedčenie, dievča.
 
 > Príklad: Do školy chodím **s bratom**. (S kým? – inštrumentál; brat, vzor chlap)
+
+### Pomnožné a nesklonné podstatné mená
+
+Pomnožné podstatné mená majú len tvary množného čísla, aj keď pomenúvajú jednu vec. Nesklonné podstatné mená majú vo všetkých pádoch rovnaký tvar.
+
+> Príklad: Pomnožné: **nohavice, dvere, husle, Piešťany** (ale deti, oči sú bežné množné číslo). Nesklonné: **finále, menu, alibi** (ale rádio – v rádiu sa skloňuje).
 
 ### Prídavné mená: druhy a stupňovanie
 
@@ -673,7 +679,8 @@ Akostné vyjadrujú vlastnosť a stupňujú sa (vysoký – vyšší – najvyš
 
 Osobné (ja, ty, on, my), privlastňovacie (môj, náš, ich, svoj), ukazovacie (ten, taký, tamten), opytovacie (kto, čo, aký, čí), neurčité (niekto, nejaký, hocikto), vymedzovacie (každý, všetok, sám).
 
-> Príklad: **Môj** (privlastňovacie) brat **ti** (osobné) požičia **ten** (ukazovacie) bicykel. **Kto** (opytovacie) to bol? **Niekto** (neurčité) klope.
+> Príklad: **Môj** (privlastňovacie) brat **ti** (osobné) požičia **ten** (ukazovacie) bicykel. **Kto** (opytovacie) to bol? **Niekto** (neurčité) klope.  
+> Pozor na jej a ich: Pomohol som **jej**. (komu? – osobné) – **Jej** brat je môj spolužiak. (čí? – privlastňovacie)
 
 ### Druhy čísloviek
 
@@ -687,6 +694,12 @@ Osoba: 1. (ja, my), 2. (ty, vy), 3. (on, oni). Číslo: jednotné, množné. Ozn
 
 > Príklad: čítam (prítomný čas) – **sme boli** (minulý čas) – **budeme písať** (budúci čas) – **Zatvor** dvere. (rozkazovací) – **Pomohol by si** mi? (podmieňovací)
 
+### Vykanie
+
+Pri vykaní je sloveso v množnom čísle – aj jeho l-ový tvar (boli ste, mohli by ste). Prídavné meno sa zhoduje s osobou, ktorej vykáme: je v jednotnom čísle a v jej rode.
+
+> Príklad: Pani Nováková, **boli** ste **spokojná**? (nie bola ste, nie spokojní) – Pán tréner, **mohli** by ste nám to vysvetliť?
+
 ### Podmet a prísudok
 
 Základné vetné členy. Podmet odpovedá na otázku kto? čo?, prísudok hovorí, čo podmet robí alebo aký je. Podmet môže byť nevyjadrený.
@@ -698,6 +711,24 @@ Základné vetné členy. Podmet odpovedá na otázku kto? čo?, prísudok hovor
 Predmet dopĺňa sloveso (koho? čo? komu? s kým?…), aj s predložkou. Príslovkové určenie vyjadruje miesto (kde? kam?), čas (kedy?), spôsob (ako?) alebo príčinu (prečo?). Prívlastok bližšie určuje podstatné meno (aký? ktorý? čí?): zhodný sa s ním zhoduje v rode, čísle a páde (ťažkú úlohu), nezhodný nie (pohár mlieka).
 
 > Príklad: Babka nám **večer** (PU času) rozprávala **starú** (prívlastok) **rozprávku** (predmet).
+
+### Prisudzovací sklad a menný prísudok
+
+Prisudzovací sklad tvorí podmet a prísudok. Menný prísudok má dve časti – sponu (byť, stať sa) a meno; zvratné sloveso má pri sebe aj sa alebo si.
+
+> Príklad: Môj starší **brat je kuchár**. (menný prísudok) – Tá **kniha sa** mi **páčila**. (zvratné sloveso)
+
+### Prístavok
+
+Prístavok je iné pomenovanie toho istého: podstatné meno (alebo spojenie s ním) hneď za iným podstatným menom, v rovnakom páde. Oddeľujeme ho čiarkami. Vedľajšia veta (ktorý je…) ani oslovenie nie sú prístavok.
+
+> Príklad: Bratislava, **hlavné mesto Slovenska**, leží na Dunaji. – ale: Bratislava, ktorá je hlavným mestom… (vedľajšia veta)
+
+### Jednočlenná a dvojčlenná veta
+
+Dvojčlenná veta má podmet a prísudok, podmet môže byť aj nevyjadrený. Jednočlenná veta podmet nemá a ani ho nemôže mať – často opisuje počasie alebo je to menná veta.
+
+> Príklad: Jednočlenné: **Celú noc snežilo.** **Pozor na schod!** Dvojčlenné: Sneh padal celú noc. Celý deň sme sa sánkovali. (my)
 
 ### Druhy viet podľa zámeru hovoriaceho
 
@@ -793,3 +824,15 @@ Spoluhlásky sa vo výslovnosti prispôsobujú susedným hláskam, v písme to v
 Po dlhej slabike nasleduje krátka. Výnimkou sú napríklad prídavné mená podľa vzoru páví.
 
 > Príklad: **krásny** (nie krásný), **čítam** (nie čítám); výnimka: **vtáčí**
+
+### Slabikotvorné spoluhlásky
+
+Spoluhlásky r, l, ŕ, ĺ môžu tvoriť jadro slabiky namiesto samohlásky – keď stoja medzi spoluhláskami. Slovo tak môže mať dve slabiky, hoci má len jednu samohlásku.
+
+> Príklad: **vlk, prst, vŕba**; **sr**-dce, **dl**-hý, **sl**-nko – ale kruh, brat (r stojí pri samohláske)
+
+### Veľké písmená v názvoch
+
+V názvoch miest a pohorí píšeme veľké písmeno v každom slove (okrem predložiek). V názvoch štátov, morí, hradov a sviatkov len v prvom slove a vo vlastných menách. Prídavné mená od názvov (pražský, nemecký) a názvy dní píšeme malým.
+
+> Príklad: **B**anská **B**ystrica, **V**ysoké **T**atry – **S**pojené štáty americké, **A**tlantický oceán, **D**evínsky hrad, **V**eľká noc – pražská šunka, v piatok
