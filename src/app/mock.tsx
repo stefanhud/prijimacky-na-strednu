@@ -20,7 +20,8 @@ import { answerFeedback, tap } from '@/ui/haptics';
 import { Icon } from '@/ui/icon';
 import { KEYBOARD_BEHAVIOR, useScrollToEndOnKeyboard } from '@/ui/keyboard';
 import { TaskView } from '@/ui/task-view';
-import { radius, roundedFont, space, useColors, useSubjectPalette } from '@/ui/theme';
+import { Stamp } from '@/ui/notebook';
+import { EDGE, radius, roundedFont, space, useColors, useSubjectPalette } from '@/ui/theme';
 
 type Phase = 'intro' | 'running' | 'done';
 
@@ -136,13 +137,15 @@ export default function Mock() {
     return (
       <Screen contentContainerStyle={{ gap: space.lg }}>
         <Stack.Screen options={{ title: 'Cvičný test' }} />
-        <View style={[styles.hero, { backgroundColor: p.main, borderBottomColor: p.edge }]}>
-          <Icon name="test" color={c.onColor} size={30} />
-          <Txt variant="title" color={c.onColor}>
-            {SUBJECT_TITLES[subject]}
-          </Txt>
-          <Txt color={p.onMainMuted}>Cvičný test v rovnakom formáte ako Testovanie 9.</Txt>
-        </View>
+        {/* The head of a test paper: subject, format and the time stamped in red. */}
+        <Card style={{ borderColor: p.main, borderBottomColor: p.edge, borderBottomWidth: EDGE, gap: space.sm }}>
+          <Row style={{ justifyContent: 'space-between', alignItems: 'flex-start' }}>
+            <Icon name="test" color={p.main} size={30} />
+            <Stamp label={`${format.minutes} min`} color={c.danger} icon={<Icon name="timer" size={14} color={c.danger} />} rotate={6} />
+          </Row>
+          <Txt variant="title">{SUBJECT_TITLES[subject]}</Txt>
+          <Txt muted>Cvičný test v rovnakom formáte ako Testovanie 9.</Txt>
+        </Card>
         <Card>
           <Rule icon="test" text={format.summary} />
           <Rule icon="timer" text={`Čas: ${withCount(format.minutes, NOUNS.minuta)}`} />
@@ -239,7 +242,7 @@ export default function Mock() {
                   {
                     backgroundColor: answered ? p.main : c.surface,
                     borderColor: current || answered ? p.edge : c.border,
-                    borderWidth: current ? 3 : 2,
+                    borderWidth: current ? 2.5 : 1.5,
                   },
                 ]}>
                 <Text style={{ color: answered ? c.onColor : c.text, fontWeight: '700', fontFamily: roundedFont }}>{i + 1}</Text>
@@ -320,19 +323,17 @@ function Results({
     <View style={{ flex: 1 }}>
       <Screen ref={scroll} contentContainerStyle={{ gap: space.lg }}>
         <Stack.Screen options={{ title: 'Výsledok testu', headerRight: () => null }} />
-        <View style={[styles.hero, { backgroundColor: p.main, borderBottomColor: p.edge, alignItems: 'center' }]}>
-          <Icon name={score / items.length >= 0.7 ? 'trophy' : 'sparkles'} color={c.onColor} size={40} />
-          <Txt variant="display" color={c.onColor}>
-            {score} / {items.length}
-          </Txt>
-          <Txt variant="heading" color={c.onColor}>
+        {/* The score stamped on the test paper like a teacher's mark. */}
+        <Card style={{ alignItems: 'center', gap: space.md, paddingVertical: space.xl }}>
+          <Stamp label={`${score} / ${items.length}`} color={score / items.length >= 0.7 ? c.success : p.main} size="lg" rotate={-5} delay={250} />
+          <Txt variant="heading" style={{ textAlign: 'center' }}>
             {praise.title}
           </Txt>
-          <Txt variant="small" color={p.onMainMuted} style={{ textAlign: 'center' }}>
+          <Txt variant="small" muted style={{ textAlign: 'center' }}>
             {withCount(score, NOUNS.bod)} · úspešnosť {Math.round((score / items.length) * 100)} % · čas{' '}
             {Math.max(1, Math.round(durationMs / 60_000))} min
           </Txt>
-        </View>
+        </Card>
 
         <CelebrationCards items={achieved} />
 
@@ -394,12 +395,11 @@ function Results({
 }
 
 const styles = StyleSheet.create({
-  hero: { borderRadius: radius.xl, padding: space.xl, gap: space.sm, borderBottomWidth: 5 },
   statusBar: { flexDirection: 'row', justifyContent: 'space-between', paddingHorizontal: space.lg, paddingVertical: space.sm },
-  pill: { flexDirection: 'row', alignItems: 'center', gap: 6, borderWidth: 2, borderRadius: radius.pill, paddingHorizontal: space.md, paddingVertical: 6 },
+  pill: { flexDirection: 'row', alignItems: 'center', gap: 6, borderWidth: 1.5, borderRadius: radius.sm, paddingHorizontal: space.md, paddingVertical: 6 },
   pillText: { fontSize: 17, fontWeight: '800', fontFamily: roundedFont, fontVariant: ['tabular-nums'] },
-  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, paddingHorizontal: space.lg, paddingBottom: space.md, borderBottomWidth: 2 },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, paddingHorizontal: space.lg, paddingBottom: space.md, borderBottomWidth: 1.5 },
   chip: { width: 44, height: 44, borderRadius: radius.sm, alignItems: 'center', justifyContent: 'center' },
-  footer: { paddingHorizontal: space.lg, paddingTop: space.md, borderTopWidth: 2, gap: 2 },
-  num: { width: 30, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center' },
+  footer: { paddingHorizontal: space.lg, paddingTop: space.md, borderTopWidth: 1.5, gap: 2 },
+  num: { width: 30, height: 30, borderRadius: 6, alignItems: 'center', justifyContent: 'center' },
 });

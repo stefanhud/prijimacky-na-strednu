@@ -169,8 +169,8 @@ export default function About() {
 }
 
 const styles = StyleSheet.create({
-  input: { borderWidth: 2, borderRadius: radius.md, paddingHorizontal: space.md, paddingVertical: space.md, fontSize: 17, fontFamily: roundedFont },
-  goal: { flex: 1, alignItems: 'center', borderWidth: 2, borderBottomWidth: 4, borderRadius: radius.md, paddingVertical: space.sm },
+  input: { borderWidth: 1.5, borderRadius: radius.md, paddingHorizontal: space.md, paddingVertical: space.md, fontSize: 17, fontFamily: roundedFont },
+  goal: { flex: 1, alignItems: 'center', borderWidth: 1.5, borderBottomWidth: 3, borderRadius: radius.md, paddingVertical: space.sm },
   goalNumber: { fontSize: 18, fontWeight: '800', fontFamily: roundedFont },
   note: { borderRadius: radius.lg, padding: space.lg },
 });

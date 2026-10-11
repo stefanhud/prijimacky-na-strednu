@@ -1,18 +1,21 @@
 import { router, Stack, useLocalSearchParams } from 'expo-router';
-import { StyleSheet, View } from 'react-native';
+import type { ReactNode } from 'react';
+import { Pressable, StyleSheet, View } from 'react-native';
 
 import { mockTestAvailable, READING_TEXTS, SJL_MOCK_TEXTS_NEEDED, topicsWithContent } from '@/content';
 import { NOUNS, withCount } from '@/content/forms';
 import { areasOf, SUBJECT_TITLES } from '@/content/topics';
 import type { Subject } from '@/content/types';
-import { daysUntilExam, GOOD_STARS, readiness, topicsPerWeek } from '@/engine/readiness';
+import { daysUntilExam, readiness, topicsPerWeek } from '@/engine/readiness';
 import { recommendTopics, topicStars as stars } from '@/engine/recommend';
 import { DRILL_LENGTH, MOCK_FORMAT } from '@/engine/session';
 import { successRate, topicKey, type Progress } from '@/storage/progress-model';
 import { useProgress } from '@/storage/progress';
-import { Button, Card, ProgressBar, Row, Screen, SectionTitle, Txt } from '@/ui/components';
+import { Button, Card, Row, Screen, SectionTitle, Txt } from '@/ui/components';
+import { tap } from '@/ui/haptics';
 import { Icon } from '@/ui/icon';
-import { EDGE, radius, space, useColors, useSubjectPalette } from '@/ui/theme';
+import { Chapter, LeaderRow, Ruler, Stamp } from '@/ui/notebook';
+import { EDGE, space, useColors, useSubjectPalette } from '@/ui/theme';
 
 export default function SubjectScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -33,25 +36,25 @@ export default function SubjectScreen() {
       <ReadinessCard subject={subject} percent={ready.percent} topicsToGo={ready.topicsToGo} />
 
       {mockTestAvailable(subject) ? (
-        <View style={[styles.hero, { backgroundColor: p.soft }]}>
-          <Row>
-            <Icon name="test" color={p.main} size={22} />
-            <Txt variant="heading" color={p.softText}>
-              Cvičný test
-            </Txt>
+        <Card style={{ borderColor: p.main, borderBottomColor: p.edge, borderBottomWidth: EDGE, gap: space.md }}>
+          <Row style={{ justifyContent: 'space-between', alignItems: 'flex-start' }}>
+            <View style={{ flex: 1, gap: 2 }}>
+              <Txt variant="heading">Cvičný test</Txt>
+              <Txt variant="small" muted>
+                Ako v skutočnom teste: {format.summary}.
+              </Txt>
+            </View>
+            <Stamp label={`${format.minutes} min`} color={c.danger} icon={<Icon name="timer" size={14} color={c.danger} />} rotate={6} />
           </Row>
-          <Txt variant="small" color={p.softText}>
-            Ako v skutočnom teste: {format.summary}. Na všetko máš {withCount(format.minutes, NOUNS.minuta)}.
-          </Txt>
           <Button
             title="Začať cvičný test"
             fill={p.main}
             edge={p.edge}
             onPress={() => router.push({ pathname: '/mock', params: { subject } })}
           />
-        </View>
+        </Card>
       ) : (
-        <View style={[styles.hero, { backgroundColor: c.surfaceMuted }]}>
+        <Card style={{ backgroundColor: c.surfaceMuted }}>
           <Row>
             <Icon name="lock" color={c.textMuted} size={20} />
             <Txt variant="heading">Cvičný test pripravujeme</Txt>
@@ -60,7 +63,7 @@ export default function SubjectScreen() {
             Test zo slovenčiny má 3 ukážky so 7 úlohami a 9 samostatných úloh. Spustíme ho, keď budú pripravené všetky ukážky
             (zatiaľ {READING_TEXTS.length} z {SJL_MOCK_TEXTS_NEEDED}). Dovtedy si môžeš precvičovať úlohy nižšie.
           </Txt>
-        </View>
+        </Card>
       )}
 
       <Button
@@ -70,123 +73,145 @@ export default function SubjectScreen() {
         onPress={() => router.push({ pathname: '/prehlad/[subject]', params: { subject } })}
       />
 
-
-      <SectionTitle>Cesta k testu</SectionTitle>
-      <Txt variant="small" muted style={{ marginTop: -space.sm }}>
-        Každá zastávka je jedna téma. Zbieraj hviezdy – od dvoch hviezd je téma na dobrej ceste.
+      <SectionTitle>Obsah</SectionTitle>
+      <Txt variant="small" muted style={{ marginTop: -space.xs }}>
+        Každá téma je jedna kapitola. Zbieraj hviezdy – od dvoch hviezd je téma na dobrej ceste.
       </Txt>
-      {areasOf(subject).map((area) => {
-        const inArea = topics.filter((t) => t.topic.area === area.id);
-        if (!inArea.length) return null;
-        const areaPercent = ready.areas.find((a) => a.area === area.id)?.percent ?? 0;
-        return (
-          <View key={area.id}>
-            <View style={[styles.sign, { backgroundColor: p.soft }]}>
-              <Txt variant="bodyStrong" color={p.softText} style={{ flex: 1 }}>
-                {area.title}
-              </Txt>
-              <Txt variant="small" color={p.softText} style={{ fontWeight: '800' }}>
-                {areaPercent} %
-              </Txt>
-            </View>
-            {inArea.map(({ topic, staticCount, generated }, i) => (
-              <Stop
-                key={topic.id}
-                subject={subject}
-                progress={progress}
-                topicId={topic.id}
-                title={topic.title}
-                count={generated ? DRILL_LENGTH : Math.min(staticCount, DRILL_LENGTH)}
-                generated={generated}
-                next={topic.id === next}
-                last={i === inArea.length - 1}
-              />
-            ))}
-          </View>
-        );
-      })}
+      {areasOf(subject)
+        .filter((area) => topics.some((t) => t.topic.area === area.id))
+        .map((area, a) => {
+          const inArea = topics.filter((t) => t.topic.area === area.id);
+          const areaPercent = ready.areas.find((x) => x.area === area.id)?.percent ?? 0;
+          return (
+            <Card key={area.id} style={{ gap: 0, paddingTop: space.md }}>
+              <Chapter number={`${a + 1}`} title={area.title} color={p.main} right={`${areaPercent}\u00a0%`} />
+              {inArea.map(({ topic, staticCount, generated }, i) => (
+                <TopicRow
+                  key={topic.id}
+                  subject={subject}
+                  progress={progress}
+                  number={`${a + 1}.${i + 1}`}
+                  topicId={topic.id}
+                  title={topic.title}
+                  count={generated ? DRILL_LENGTH : Math.min(staticCount, DRILL_LENGTH)}
+                  generated={generated}
+                  next={topic.id === next}
+                  last={i === inArea.length - 1}
+                />
+              ))}
+            </Card>
+          );
+        })}
 
-      {subject === 'sjl' && (
-        <>
-          {/* The classics (public-domain excerpts) first, then our own texts. */}
-          {[
-            { title: 'Ukážky zo slovenskej klasiky', texts: READING_TEXTS.filter((t) => t.source.kind !== 'own') },
-            { title: 'Ďalšie ukážky s úlohami', texts: READING_TEXTS.filter((t) => t.source.kind === 'own') },
-          ].map((group) => (
-            <View key={group.title} style={{ gap: space.md }}>
-              <SectionTitle>{group.title}</SectionTitle>
-              {group.texts.map((text) => (
-                <Card
+      {subject === 'sjl' &&
+        // The classics (public-domain excerpts) first, then our own texts.
+        [
+          { title: 'Ukážky zo slovenskej klasiky', texts: READING_TEXTS.filter((t) => t.source.kind !== 'own') },
+          { title: 'Ďalšie ukážky s úlohami', texts: READING_TEXTS.filter((t) => t.source.kind === 'own') },
+        ].map((group) => (
+          <View key={group.title} style={{ gap: space.md }}>
+            <SectionTitle>{group.title}</SectionTitle>
+            <Card style={{ gap: 0, paddingVertical: space.xs }}>
+              {group.texts.map((text, i) => (
+                <PressRow
                   key={text.id}
+                  last={i === group.texts.length - 1}
                   onPress={() => router.push({ pathname: '/drill', params: { subject, text: text.id } })}
                   accessibilityLabel={`Ukážka ${text.title}`}>
-                  <Row style={{ gap: space.md }}>
-                    <View style={[styles.icon, { backgroundColor: p.soft }]}>
-                      <Icon name="book" color={p.main} size={20} />
-                    </View>
-                    <View style={{ flex: 1 }}>
-                      <Txt variant="bodyStrong">{text.title}</Txt>
+                  <LeaderRow
+                    title={<Txt variant="bodyStrong">{text.title}</Txt>}
+                    right={
                       <Txt variant="small" muted>
-                        {withCount(text.taskIds.length, NOUNS.uloha)} · {text.source.kind === 'own' ? 'pôvodný text' : text.source.author}
+                        {withCount(text.taskIds.length, NOUNS.uloha)}
                       </Txt>
-                    </View>
-                    <Icon name="chevron" color={c.textFaint} size={16} />
-                  </Row>
-                </Card>
+                    }
+                  />
+                  <Txt variant="caption" muted>
+                    {text.source.kind === 'own' ? 'pôvodný text' : text.source.author}
+                  </Txt>
+                </PressRow>
               ))}
-            </View>
-          ))}
-        </>
-      )}
+            </Card>
+          </View>
+        ))}
     </Screen>
   );
 }
 
-/** Readiness for the test, the countdown and a weekly plan. */
-function ReadinessCard({ subject, percent, topicsToGo }: { subject: Subject; percent: number; topicsToGo: number }) {
-  const p = useSubjectPalette(subject);
+/** A row in a notebook list: pressable, with a thin rule under it. */
+function PressRow({
+  children,
+  onPress,
+  accessibilityLabel,
+  last,
+}: {
+  children: ReactNode;
+  onPress: () => void;
+  accessibilityLabel: string;
+  last?: boolean;
+}) {
   const c = useColors();
+  return (
+    <Pressable
+      onPress={() => {
+        tap();
+        onPress();
+      }}
+      accessibilityRole="button"
+      accessibilityLabel={accessibilityLabel}
+      style={({ pressed }) => [
+        styles.pressRow,
+        !last && { borderBottomWidth: StyleSheet.hairlineWidth * 2, borderBottomColor: c.rule },
+        pressed && { backgroundColor: c.surfaceMuted },
+      ]}>
+      {children}
+    </Pressable>
+  );
+}
+
+/** Readiness for the test, the countdown and a weekly plan – the percentage on a ruler. */
+function ReadinessCard({ subject, percent, topicsToGo }: { subject: Subject; percent: number; topicsToGo: number }) {
+  const c = useColors();
+  const p = useSubjectPalette(subject);
   const days = daysUntilExam();
   const perWeek = topicsPerWeek(topicsToGo);
   return (
-    <View style={[styles.ready, { backgroundColor: p.main, borderBottomColor: p.edge }]}>
+    <Card style={{ gap: space.sm }}>
       <Row style={{ justifyContent: 'space-between', alignItems: 'flex-end' }}>
-        <View style={{ gap: 2 }}>
-          <Row style={{ gap: 6 }}>
-            <Icon name="map" color={c.onColor} size={18} />
-            <Txt variant="bodyStrong" color={c.onColor}>
-              Pripravenosť na test
-            </Txt>
-          </Row>
+        <View style={{ gap: 2, flex: 1 }}>
+          <Txt variant="heading">Pripravenosť na test</Txt>
           {days > 0 && (
-            <Txt variant="small" color={p.onMainMuted}>
+            <Txt variant="small" muted>
               Test je o {withCount(days, NOUNS.den)}
             </Txt>
           )}
         </View>
-        <Txt variant="display" color={c.onColor}>
-          {percent} %
+        <Txt variant="title" color={p.main} style={{ fontSize: 38, lineHeight: 44 }}>
+          {`${percent}\u00a0%`}
         </Txt>
       </Row>
-      <ProgressBar value={percent / 100} color={c.amber} track="rgba(255,255,255,0.25)" height={12} />
-      <Txt variant="small" color={p.onMainMuted}>
-        {topicsToGo === 0
-          ? 'Všetky témy máš aspoň na dve hviezdy. Teraz cvičné testy a tretie hviezdy!'
-          : days > 0
-            ? `Plán: ${withCount(perWeek, NOUNS.tema)} za týždeň a do testu budú všetky témy aspoň na dve hviezdy.`
-            : `Na dve hviezdy ešte chýba: ${withCount(topicsToGo, NOUNS.tema)}.`}
+      <Ruler value={percent / 100} color={p.main} />
+      <Txt variant="small">
+        <Txt variant="small" style={{ fontWeight: '600', backgroundColor: c.highlight }}>
+          {topicsToGo === 0
+            ? 'Všetky témy máš aspoň na dve hviezdy. Teraz cvičné testy a tretie hviezdy!'
+            : days > 0
+              ? `Plán: ${withCount(perWeek, NOUNS.tema)} za týždeň a do testu budú všetky témy aspoň na dve hviezdy.`
+              : `Na dve hviezdy ešte chýba: ${withCount(topicsToGo, NOUNS.tema)}.`}
+        </Txt>
       </Txt>
-      <Txt variant="caption" color={p.onMainMuted}>
+      <Txt variant="caption" muted>
         Počítame z hviezd v témach. Témy, ktorých je v teste viac, majú väčšiu váhu.
       </Txt>
-    </View>
+    </Card>
   );
 }
 
-/** One topic on the road: a stop that fills up with the stars, and the topic card next to it. */
-function Stop({
+/** One topic as a line of the table of contents: number, title … stars; the recommended one highlighted. */
+function TopicRow({
   subject,
   progress,
+  number,
   topicId,
   title,
   count,
@@ -196,6 +221,7 @@ function Stop({
 }: {
   subject: Subject;
   progress: Progress;
+  number: string;
   topicId: string;
   title: string;
   count: number;
@@ -208,63 +234,43 @@ function Stop({
   const stats = progress.topics[topicKey(subject, topicId)];
   const rate = successRate(stats);
   const earned = stars(stats);
-  const node =
-    earned === 3
-      ? { fill: c.amber, border: c.amber, icon: 'check' as const, color: c.onColor }
-      : earned >= GOOD_STARS
-        ? { fill: p.main, border: p.main, icon: 'star' as const, color: c.onColor }
-        : stats
-          ? { fill: p.soft, border: p.main, icon: 'star' as const, color: p.main }
-          : { fill: c.background, border: c.borderStrong, icon: null, color: c.textFaint };
+  const label = (
+    <Txt variant="bodyStrong">
+      <Txt variant="small" color={p.main} style={{ fontWeight: '700' }}>
+        {number}
+        {'  '}
+      </Txt>
+      {/* The recommended topic is marked with a highlighter. */}
+      <Txt variant="bodyStrong" style={next ? { backgroundColor: c.highlight } : undefined}>
+        {title}
+      </Txt>
+    </Txt>
+  );
   return (
-    <View style={styles.stop}>
-      <View style={styles.rail}>
-        <View style={[styles.line, { backgroundColor: c.border, flexGrow: 0, height: space.md }]} />
-        <View style={[styles.node, { backgroundColor: node.fill, borderColor: node.border }]}>
-          {node.icon && <Icon name={node.icon} color={node.color} size={14} />}
-        </View>
-        {!last && <View style={[styles.line, { backgroundColor: earned >= GOOD_STARS ? p.main : c.border }]} />}
-      </View>
-      <Card
-        onPress={() => router.push({ pathname: '/drill', params: { subject, topic: topicId } })}
-        accessibilityLabel={`${title}${next ? ', odporúčaná ďalšia téma' : ''}`}
-        style={[{ flex: 1, marginTop: space.sm }, next && { borderColor: p.main, borderBottomColor: p.edge }]}>
-        {next && (
-          <View style={[styles.next, { backgroundColor: p.main }]}>
-            <Txt variant="caption" color={c.onColor} style={{ fontWeight: '800' }}>
-              Ďalej
-            </Txt>
-          </View>
-        )}
-        <Row style={{ alignItems: 'flex-start' }}>
-          <Txt variant="bodyStrong" style={{ flex: 1 }}>
-            {title}
-          </Txt>
-          <Row style={{ gap: 2 }}>
+    <PressRow
+      last={last}
+      onPress={() => router.push({ pathname: '/drill', params: { subject, topic: topicId } })}
+      accessibilityLabel={`${title}, ${earned} z 3 hviezd${next ? ', odporúčaná ďalšia téma' : ''}`}>
+      <LeaderRow
+        title={label}
+        right={
+          <Row style={{ gap: 1 }}>
             {[0, 1, 2].map((i) => (
-              <Icon key={i} name="star" size={16} color={i < earned ? c.amber : c.border} />
+              <Icon key={i} name="star" size={15} color={i < earned ? c.amber : c.border} />
             ))}
           </Row>
-        </Row>
-        {rate !== null && <ProgressBar value={rate / 100} color={p.main} height={8} />}
-        <Txt variant="caption" muted>
-          {withCount(count, NOUNS.uloha)}
-          {generated ? ' · zakaždým nové' : ''}
-          {rate !== null ? ` · úspešnosť ${rate} %` : ''}
-        </Txt>
-      </Card>
-    </View>
+        }
+      />
+      <Txt variant="caption" muted>
+        {next && <Txt variant="caption" color={c.amberText} style={{ fontWeight: '800' }}>{'Ďalej na rade · '}</Txt>}
+        {withCount(count, NOUNS.uloha)}
+        {generated ? ' · zakaždým nové' : ''}
+        {rate !== null ? ` · úspešnosť ${rate} %` : ''}
+      </Txt>
+    </PressRow>
   );
 }
 
 const styles = StyleSheet.create({
-  hero: { borderRadius: radius.xl, padding: space.lg, gap: space.md },
-  ready: { borderRadius: radius.xl, padding: space.lg, gap: space.sm, borderBottomWidth: EDGE + 1 },
-  sign: { flexDirection: 'row', alignItems: 'center', gap: space.sm, borderRadius: radius.md, paddingVertical: space.sm, paddingHorizontal: space.md, marginTop: space.md },
-  stop: { flexDirection: 'row', alignItems: 'stretch', gap: space.sm },
-  rail: { width: 30, alignItems: 'center' },
-  line: { width: 4, flexGrow: 1, borderRadius: 2 },
-  node: { width: 30, height: 30, borderRadius: 15, borderWidth: 3, alignItems: 'center', justifyContent: 'center' },
-  next: { alignSelf: 'flex-start', borderRadius: radius.pill, paddingHorizontal: space.sm, paddingVertical: 2 },
-  icon: { width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center' },
+  pressRow: { paddingVertical: space.sm, marginHorizontal: -space.sm, paddingHorizontal: space.sm, borderRadius: 6 },
 });

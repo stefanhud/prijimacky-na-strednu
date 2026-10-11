@@ -15,10 +15,11 @@ import { mistakesDrill, textDrill, topicDrill, type SessionItem } from '@/engine
 import { answeredToday, streak, type Progress } from '@/storage/progress-model';
 import { loadProgress, recordAnswers } from '@/storage/progress';
 import { CelebrationCards, Confetti } from '@/ui/celebration';
-import { Button, Pill, ProgressBar, Row, Screen, Txt } from '@/ui/components';
+import { Button, Card, Pill, Row, Screen, Txt } from '@/ui/components';
 import { answerFeedback } from '@/ui/haptics';
 import { Icon } from '@/ui/icon';
 import { KEYBOARD_BEHAVIOR, useScrollToEndOnKeyboard } from '@/ui/keyboard';
+import { PenCheck, PenCross, Stamp } from '@/ui/notebook';
 import { TaskView } from '@/ui/task-view';
 import { space, useColors, useSubjectPalette } from '@/ui/theme';
 
@@ -126,9 +127,7 @@ export default function Drill() {
       {header}
       <View style={[styles.top, { backgroundColor: c.background }]}>
         <Row>
-          <View style={{ flex: 1 }}>
-            <ProgressBar value={(index + (revealed ? 1 : 0)) / items.length} color={p.main} height={14} />
-          </View>
+          <AnswerBoxes results={results} count={items.length} current={index} color={p.main} />
           <Txt variant="small" muted style={{ minWidth: 44, textAlign: 'right', fontVariant: ['tabular-nums'] }}>
             {index + 1}/{items.length}
           </Txt>
@@ -195,24 +194,16 @@ function Summary({
     <View style={{ flex: 1 }}>
       <Screen contentContainerStyle={{ gap: space.lg, alignItems: 'stretch' }}>
         {header}
-        <View style={{ alignItems: 'center', gap: space.sm, paddingTop: space.lg }}>
-          <View style={[styles.badge, { backgroundColor: c.amberSoft }]}>
-            <Icon name={correct / items.length >= 0.7 ? 'trophy' : 'sparkles'} color={c.amber} size={44} />
+        {/* The score stamped onto the page like a teacher's mark. */}
+        <View style={{ alignItems: 'center', gap: space.md, paddingTop: space.lg }}>
+          <View style={{ alignSelf: 'center' }}>
+            <Stamp label={`${correct} z ${items.length} správne`} color={correct / items.length >= 0.7 ? c.success : p.main} size="lg" rotate={-5} delay={250} />
           </View>
           <Txt variant="title" style={{ textAlign: 'center' }}>
             {praise.title}
           </Txt>
           <Txt muted style={{ textAlign: 'center' }}>
             {praise.subtitle}
-          </Txt>
-        </View>
-
-        <View style={[styles.scoreCard, { backgroundColor: p.soft }]}>
-          <Txt variant="display" color={p.softText}>
-            {correct} z {items.length}
-          </Txt>
-          <Txt variant="small" color={p.softText}>
-            správne
           </Txt>
         </View>
 
@@ -235,10 +226,10 @@ function Summary({
           </Row>
         )}
 
-        <View style={{ gap: space.sm }}>
+        <Card style={{ gap: space.sm }}>
           {items.map((item, i) => (
             <Row key={item.task.id} style={{ alignItems: 'flex-start' }}>
-              <Icon name={results[i]?.correct ? 'check' : 'close'} color={results[i]?.correct ? c.success : c.danger} size={18} />
+              {results[i]?.correct ? <PenCheck color={c.success} size={18} /> : <PenCross color={c.danger} size={16} />}
               <View style={{ flex: 1 }}>
                 <Txt variant="small" numberOfLines={2}>
                   {item.task.prompt}
@@ -251,7 +242,7 @@ function Summary({
               </View>
             </Row>
           ))}
-        </View>
+        </Card>
 
         <Button title={mistakesMode ? 'Opakovať zvyšné chyby' : 'Precvičiť znova'} fill={p.main} edge={p.edge} onPress={onAgain} />
         <Button title="Hotovo" kind="secondary" onPress={() => router.back()} />
@@ -261,9 +252,35 @@ function Summary({
   );
 }
 
+/** The drill's tasks as a row of squares: ticked, crossed out, the current one outlined. */
+function AnswerBoxes({ results, count, current, color }: { results: (CheckResult | undefined)[]; count: number; current: number; color: string }) {
+  const c = useColors();
+  return (
+    <View style={styles.boxes} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+      {Array.from({ length: count }, (_, i) => {
+        const r = results[i];
+        return (
+          <View
+            key={i}
+            style={[
+              styles.box,
+              {
+                borderColor: r ? (r.correct ? c.success : c.danger) : i === current ? color : c.borderStrong,
+                borderWidth: i === current && !r ? 2 : 1.5,
+                backgroundColor: r ? (r.correct ? c.successSoft : c.dangerSoft) : c.surface,
+              },
+            ]}>
+            {r && (r.correct ? <PenCheck color={c.success} size={14} /> : <PenCross color={c.danger} size={12} />)}
+          </View>
+        );
+      })}
+    </View>
+  );
+}
+
 const styles = StyleSheet.create({
   top: { paddingHorizontal: space.lg, paddingTop: space.sm, paddingBottom: space.xs },
-  footer: { paddingHorizontal: space.lg, paddingTop: space.md, borderTopWidth: 2 },
-  badge: { width: 88, height: 88, borderRadius: 44, alignItems: 'center', justifyContent: 'center' },
-  scoreCard: { borderRadius: 22, padding: space.lg, alignItems: 'center' },
+  footer: { paddingHorizontal: space.lg, paddingTop: space.md, borderTopWidth: 1.5 },
+  boxes: { flex: 1, flexDirection: 'row', gap: 4 },
+  box: { flex: 1, maxWidth: 34, height: 22, borderRadius: 4, alignItems: 'center', justifyContent: 'center' },
 });

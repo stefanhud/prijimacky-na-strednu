@@ -27,31 +27,38 @@ function formatDay(key: string): string {
   return `${d}. ${m}. ${y}`;
 }
 
-/** All badges in a grid: earned ones in colour with the day, locked ones grey with what earns them. */
+/** A sticker's slight tilt, fixed per badge so it doesn't jump between renders. */
+const TILTS = [-6, 4, -2, 5, -4, 3];
+
+/**
+ * All badges as a sticker sheet: earned ones are stuck on (coloured, white rim, a little askew) with
+ * the day, locked ones are a dashed outline with what earns them.
+ */
 export function BadgeGrid({ progress }: { progress: Progress }) {
   const c = useColors();
   return (
-    <View style={styles.grid}>
-      {BADGES.map((b) => {
+    <View style={[styles.sheet, { backgroundColor: c.surface, borderColor: c.border }]}>
+      {BADGES.map((b, i) => {
         const day = progress.badges[b.id];
         return (
           <View
             key={b.id}
             accessible
             accessibilityLabel={`${b.title}: ${b.detail}. ${day ? `Získaný ${formatDay(day)}.` : 'Zatiaľ nezískaný.'}`}
-            style={[
-              styles.badge,
-              day
-                ? { backgroundColor: c.amberSoft, borderColor: c.amberSoft, borderBottomColor: c.amber }
-                : { backgroundColor: c.surface, borderColor: c.border, borderBottomColor: c.border },
-            ]}>
-            <View style={[styles.circle, { backgroundColor: day ? c.amber : c.surfaceMuted }]}>
+            style={styles.badge}>
+            <View
+              style={[
+                styles.sticker,
+                day
+                  ? { backgroundColor: c.amber, borderColor: c.surface, transform: [{ rotate: `${TILTS[i % TILTS.length]}deg` }], ...styles.stuck }
+                  : { borderColor: c.borderStrong, borderStyle: 'dashed', borderWidth: 1.5 },
+              ]}>
               <Icon name={BADGE_ICONS[b.id] ?? 'medal'} color={day ? c.onColor : c.textFaint} size={24} />
             </View>
-            <Txt variant="small" color={day ? c.amberText : c.text} style={styles.title}>
+            <Txt variant="small" color={day ? c.text : c.textMuted} style={styles.title}>
               {b.title}
             </Txt>
-            <Txt variant="caption" color={day ? c.amberText : c.textMuted} style={styles.center}>
+            <Txt variant="caption" color={day ? c.amberText : c.textFaint} style={styles.center}>
               {day ? formatDay(day) : b.detail}
             </Txt>
           </View>
@@ -62,19 +69,13 @@ export function BadgeGrid({ progress }: { progress: Progress }) {
 }
 
 const styles = StyleSheet.create({
-  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
-  badge: {
-    width: '31.5%',
-    flexGrow: 1,
-    alignItems: 'center',
-    gap: 4,
-    padding: space.sm,
-    paddingTop: space.md,
-    borderRadius: radius.lg,
-    borderWidth: 2,
-    borderBottomWidth: 4,
+  sheet: { flexDirection: 'row', flexWrap: 'wrap', rowGap: space.lg, borderWidth: 1.5, borderRadius: radius.lg, paddingVertical: space.lg, paddingHorizontal: space.xs },
+  badge: { width: '33.33%', alignItems: 'center', gap: 4, paddingHorizontal: space.xs },
+  sticker: { width: 56, height: 56, borderRadius: 28, alignItems: 'center', justifyContent: 'center', marginBottom: 2 },
+  stuck: {
+    borderWidth: 3,
+    boxShadow: '0 1.5px 2px rgba(0, 0, 0, 0.18)',
   },
-  circle: { width: 48, height: 48, borderRadius: 24, alignItems: 'center', justifyContent: 'center' },
-  title: { fontWeight: '800', textAlign: 'center' },
+  title: { fontWeight: '700', textAlign: 'center' },
   center: { textAlign: 'center' },
 });

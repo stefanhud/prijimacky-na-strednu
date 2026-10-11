@@ -131,7 +131,7 @@ export function ReminderSettings({ progress, onChange }: { progress: Progress; o
 }
 
 const styles = StyleSheet.create({
-  hour: { flex: 1, alignItems: 'center', borderWidth: 2, borderBottomWidth: 4, borderRadius: radius.md, paddingVertical: space.sm },
+  hour: { flex: 1, alignItems: 'center', borderWidth: 1.5, borderBottomWidth: 3, borderRadius: radius.md, paddingVertical: space.sm },
   hourText: { fontSize: 18, fontWeight: '800', fontFamily: roundedFont },
   warning: { borderRadius: radius.md, padding: space.md, gap: space.sm },
 });

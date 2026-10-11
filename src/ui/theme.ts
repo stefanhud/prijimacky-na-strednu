@@ -3,56 +3,76 @@ import { Platform, useColorScheme } from 'react-native';
 import type { Subject } from '@/content/types';
 
 /**
- * Direction B – bright and playful: warm paper background, chunky colour tiles with a darker
- * "pressable" bottom edge. Every colour has a dark-mode twin.
+ * „Zošit“ (notebook, 2026-10-11): ruled paper and ink in light mode, a school chalkboard in dark
+ * mode. Corrections are in red pen, good answers in green pen, the daily goal is a highlighter.
+ * Every colour has a dark-mode twin.
  */
 const light = {
-  background: '#FBF7EF',
-  surface: '#FFFFFF',
-  surfaceMuted: '#F1EFE8',
-  border: '#EAE6DC',
-  borderStrong: '#D3D1C7',
-  text: '#2C2C2A',
-  textMuted: '#5F5E5A',
-  textFaint: '#888780',
+  background: '#FBF8F1',
+  surface: '#FFFEFA',
+  surfaceMuted: '#F3EEE2',
+  border: '#E4DCCB',
+  borderStrong: '#CDC3AD',
+  /** Ink */
+  text: '#1F2A5C',
+  textMuted: '#555C7D',
+  textFaint: '#9499AF',
   /** Streak, daily goal, timer warnings */
-  amber: '#EF9F27',
-  amberSoft: '#FAEEDA',
-  amberText: '#854F0B',
-  success: '#639922',
-  successEdge: '#3B6D11',
-  successSoft: '#EAF3DE',
-  successBorder: '#97C459',
-  successText: '#27500A',
-  danger: '#E24B4A',
-  dangerSoft: '#FCEBEB',
-  dangerBorder: '#F09595',
-  dangerText: '#791F1F',
+  amber: '#E39B18',
+  amberSoft: '#FFF1C2',
+  amberText: '#6B4A00',
+  /** Green pen */
+  success: '#2E7D4F',
+  successEdge: '#21603B',
+  successSoft: '#E5F2E8',
+  successBorder: '#8CC5A0',
+  successText: '#1D4F31',
+  /** Red pen */
+  danger: '#C8372D',
+  dangerSoft: '#FBE9E6',
+  dangerBorder: '#E8A097',
+  dangerText: '#7E1F17',
   onColor: '#FFFFFF',
+  /** Ruled lines of the page and the red margin line */
+  rule: '#ECE5D5',
+  margin: '#EDB5AB',
+  /** Highlighter stroke (daily goal, „Ďalej“) */
+  highlight: 'rgba(255, 221, 64, 0.55)',
+  /** Sticky note */
+  note: '#FFE680',
+  noteEdge: '#E9C94A',
+  noteText: '#3A3000',
 };
 
 const dark: typeof light = {
-  background: '#191816',
-  surface: '#24231F',
-  surfaceMuted: '#2E2D29',
-  border: '#36352F',
-  borderStrong: '#4A4943',
-  text: '#F1EFE8',
-  textMuted: '#B4B2A9',
-  textFaint: '#888780',
-  amber: '#EF9F27',
-  amberSoft: '#412402',
-  amberText: '#FAC775',
-  success: '#639922',
-  successEdge: '#27500A',
-  successSoft: '#173404',
-  successBorder: '#639922',
-  successText: '#C0DD97',
-  danger: '#E24B4A',
-  dangerSoft: '#501313',
-  dangerBorder: '#A32D2D',
-  dangerText: '#F7C1C1',
+  background: '#1E2925',
+  surface: '#25332D',
+  surfaceMuted: '#2C3B35',
+  border: '#36483F',
+  borderStrong: '#4C6157',
+  /** Chalk */
+  text: '#EEECE5',
+  textMuted: '#AEB8B1',
+  textFaint: '#76847C',
+  amber: '#F2C14E',
+  amberSoft: '#3B3417',
+  amberText: '#F6D98A',
+  success: '#7FCB96',
+  successEdge: '#3F7F55',
+  successSoft: '#203B2C',
+  successBorder: '#5FA176',
+  successText: '#B9E6C6',
+  danger: '#F08A7E',
+  dangerSoft: '#3E2522',
+  dangerBorder: '#A9564C',
+  dangerText: '#F7C3BC',
   onColor: '#FFFFFF',
+  rule: '#25322D',
+  margin: '#5C3E39',
+  highlight: 'rgba(242, 212, 107, 0.30)',
+  note: '#E9D27A',
+  noteEdge: '#C9AE4E',
+  noteText: '#2F2A10',
 };
 
 export type Colors = typeof light;
@@ -79,9 +99,10 @@ const SUBJECTS: Record<'light' | 'dark', Record<Subject, SubjectPalette>> = {
     math: { main: '#7F77DD', edge: '#534AB7', soft: '#EEEDFE', softText: '#3C3489', onMainMuted: '#EEEDFE' },
     sjl: { main: '#D85A30', edge: '#993C1D', soft: '#FAECE7', softText: '#712B13', onMainMuted: '#FAECE7' },
   },
+  // Coloured chalk on the board.
   dark: {
-    math: { main: '#7F77DD', edge: '#3C3489', soft: '#26215C', softText: '#CECBF6', onMainMuted: '#EEEDFE' },
-    sjl: { main: '#D85A30', edge: '#712B13', soft: '#4A1B0C', softText: '#F5C4B3', onMainMuted: '#FAECE7' },
+    math: { main: '#8A82E3', edge: '#4B43A0', soft: '#2D3150', softText: '#D8D4FA', onMainMuted: '#EEEDFE' },
+    sjl: { main: '#E0704A', edge: '#8A3A1E', soft: '#45302A', softText: '#F8CDBD', onMainMuted: '#FAECE7' },
   },
 };
 
@@ -89,13 +110,19 @@ export function useSubjectPalette(subject: Subject): SubjectPalette {
   return SUBJECTS[useColorScheme() === 'dark' ? 'dark' : 'light'][subject];
 }
 
-/** SF Pro Rounded on iOS for headings and numbers – friendlier than the default font. */
+/** SF Pro Rounded on iOS for numbers, buttons and labels – friendlier than the default font. */
 export const roundedFont = Platform.select({ ios: 'ui-rounded', default: undefined });
 
+/** The notebook's handwriting-free „printed“ headings: New York on iOS, the system serif elsewhere. */
+export const serifFont = Platform.select({ ios: 'ui-serif', android: 'serif', default: 'Georgia, serif' });
+
+/** Distance between the ruled lines of the page. */
+export const RULE = 28;
+
 export const space = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 } as const;
-export const radius = { sm: 10, md: 14, lg: 18, xl: 22, pill: 999 } as const;
-/** Height of the darker bottom edge on chunky buttons, tiles and options. */
-export const EDGE = 4;
+export const radius = { sm: 8, md: 12, lg: 14, xl: 18, pill: 999 } as const;
+/** Height of the darker bottom edge on chunky buttons, tiles and options (a stack of paper). */
+export const EDGE = 3;
 
 /** On web the native tab bar floats over the top of the tab screens; on phones it sits at the bottom. */
 export const TAB_BAR_TOP = Platform.OS === 'web' ? 56 : 0;

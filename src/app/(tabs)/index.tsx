@@ -1,4 +1,5 @@
 import { router } from 'expo-router';
+import { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
@@ -12,15 +13,15 @@ import { formatHour } from '@/notifications/plan';
 import { remindersSupported } from '@/notifications/reminders';
 import { answeredToday, dayKey, streakInfo, totalAnswered, type Progress } from '@/storage/progress-model';
 import { saveProfile, useProgress } from '@/storage/progress';
-import { Button, Card, Chunky, Pill, ProgressBar, Row, Screen, Txt } from '@/ui/components';
+import { Button, Card, Chunky, Row, Screen, SectionTitle, Txt } from '@/ui/components';
 import { Icon, type IconName } from '@/ui/icon';
+import { PenCheck, Stamp, StickyNote } from '@/ui/notebook';
 import { RecommendationCard } from '@/ui/recommendation-card';
 import { enableReminders } from '@/ui/reminder-settings';
 import { radius, space, useColors, useSubjectPalette, TAB_BAR_TOP } from '@/ui/theme';
 
 export default function Home() {
   const c = useColors();
-  const math = useSubjectPalette('math');
   const sjl = useSubjectPalette('sjl');
   const insets = useSafeAreaInsets();
   const [progress, reload] = useProgress();
@@ -41,36 +42,46 @@ export default function Home() {
           </Txt>
           <Txt variant="title">{name ? `Ahoj, ${name}!` : 'Ahoj!'}</Txt>
         </View>
-        <Pill
-          label={series ? withCount(series, NOUNS.den) : 'Začni sériu'}
-          color={series ? c.amberText : c.textMuted}
-          background={series ? c.amberSoft : c.surfaceMuted}
-          icon={<Icon name="flame" size={16} color={series ? c.amber : c.textFaint} />}
-        />
+        {days > 0 && (
+          <StickyNote rotate={4} style={{ marginTop: -4, marginRight: 2 }}>
+            <View accessible accessibilityLabel={`Testovanie 9 o ${withCount(days, NOUNS.den)}, 17. marca 2027`}>
+              <Txt variant="caption" color={c.noteText}>
+                Testovanie 9
+              </Txt>
+              <Txt variant="heading" color={c.noteText}>
+                o {withCount(days, NOUNS.den)}
+              </Txt>
+              <Txt variant="caption" color={c.noteText}>
+                17. 3. 2027
+              </Txt>
+            </View>
+          </StickyNote>
+        )}
       </Row>
 
       <Card>
-        <Row style={{ justifyContent: 'space-between' }}>
-          <Row>
-            <Icon name={goalDone ? 'sparkles' : 'goal'} color={c.amber} size={20} />
-            <Txt variant="bodyStrong">{goalDone ? 'Dnešný cieľ splnený' : 'Dnešný cieľ'}</Txt>
-          </Row>
-          <Txt variant="heading">
-            {Math.min(today, goal)} / {goal}
-          </Txt>
+        <Row style={{ justifyContent: 'space-between', alignItems: 'center' }}>
+          <Txt variant="heading">{goalDone ? 'Dnešný cieľ splnený' : 'Dnešný cieľ'}</Txt>
+          {series > 0 ? (
+            <Stamp label={withCount(series, NOUNS.den)} color={c.danger} icon={<Icon name="flame" size={15} color={c.danger} />} rotate={-6} />
+          ) : (
+            <Txt variant="small" muted>
+              Začni sériu
+            </Txt>
+          )}
         </Row>
-        <ProgressBar value={today / goal} color={c.amber} height={14} />
-        {!goalDone && (
-          <Txt variant="caption" muted>
-            {today > 0
-              ? 'Ešte kúsok – stačí pokračovať v ktorejkoľvek téme.'
+        <GoalBoxes done={today} goal={goal} />
+        <Txt variant="caption" muted>
+          {goalDone
+            ? `${withCount(today, NOUNS.uloha)} dnes – skvelá práca.`
+            : today > 0
+              ? `${Math.min(today, goal)} z ${goal}. Ešte kúsok – stačí pokračovať v ktorejkoľvek téme.`
               : freeDay === yesterdayKey()
                 ? 'Včera bol voľný deň a séria ti zostala. Dnes ju predĺž – ďalší voľný deň máš o týždeň.'
                 : series > 0
                   ? 'Vyrieš dnes pár úloh a predĺž sériu.'
                   : 'Vyrieš dnes pár úloh a začni sériu.'}
-          </Txt>
-        )}
+        </Txt>
       </Card>
 
       <View style={{ flexDirection: 'row', gap: space.md }}>
@@ -82,7 +93,7 @@ export default function Home() {
 
       {totalAnswered(progress) > 0 && recommendTopics(progress, 1).map((r) => (
         <View key="tip" style={{ gap: space.sm }}>
-          <Txt variant="bodyStrong">Tip na dnes</Txt>
+          <SectionTitle>Tip na dnes</SectionTitle>
           <RecommendationCard r={r} />
         </View>
       ))}
@@ -99,12 +110,47 @@ export default function Home() {
         <ListRow icon="mistakes" iconColor={c.textFaint} title="Moje chyby" detail="zatiaľ žiadne" />
       )}
 
-      {days > 0 && <ListRow icon="calendar" iconColor={math.main} title="Testovanie 9" subtitle="17. marca 2027" detail={`o ${withCount(days, NOUNS.den)}`} />}
-
       <Txt variant="caption" muted style={{ textAlign: 'center', marginTop: space.sm }}>
         Neoficiálna cvičná aplikácia. Nie je spojená s NIVaM.
       </Txt>
     </Screen>
+  );
+}
+
+/**
+ * Today's goal as squares of a maths exercise book: each answered task ticks one off with a pen
+ * stroke (new ticks are drawn when the screen comes back into view). At most 10 per row.
+ */
+function GoalBoxes({ done, goal }: { done: number; goal: number }) {
+  const c = useColors();
+  const [width, setWidth] = useState(0);
+  const perRow = Math.min(goal, 10);
+  const gap = 6;
+  const size = width ? Math.min(34, (width - gap * (perRow - 1)) / perRow) : 0;
+  return (
+    <View
+      onLayout={(e) => setWidth(e.nativeEvent.layout.width)}
+      accessible
+      accessibilityLabel={`Dnešný cieľ: ${Math.min(done, goal)} z ${goal}`}
+      style={{ flexDirection: 'row', flexWrap: 'wrap', gap, paddingVertical: space.xs }}>
+      {size > 0 &&
+        Array.from({ length: goal }, (_, i) => (
+          <View
+            key={i}
+            style={{
+              width: size,
+              height: size,
+              borderRadius: 4,
+              borderWidth: 1.5,
+              borderColor: i < done ? c.text : c.borderStrong,
+              backgroundColor: i < done ? c.surface : c.surfaceMuted,
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}>
+            {i < done && <PenCheck color={c.text} size={size * 0.62} />}
+          </View>
+        ))}
+    </View>
   );
 }
 
@@ -157,6 +203,7 @@ function ReminderOffer({ progress, onDone }: { progress: Progress; onDone: () =>
   );
 }
 
+/** A subject as a school exercise book: coloured cover, darker spine, a white name label. */
 function SubjectTile({ subject, progress }: { subject: Subject; progress: Progress }) {
   const c = useColors();
   const p = useSubjectPalette(subject);
@@ -171,16 +218,19 @@ function SubjectTile({ subject, progress }: { subject: Subject; progress: Progre
       edge={p.edge}
       accessibilityLabel={SUBJECT_TITLES[subject]}
       style={styles.tile}>
-      <View style={styles.tileIcon}>
-        <Icon name={subject === 'math' ? 'math' : 'book'} color={c.onColor} size={26} />
+      <View style={[styles.spine, { backgroundColor: p.edge }]} />
+      <View style={{ paddingTop: space.xs, paddingLeft: 2 }}>
+        <Icon name={subject === 'math' ? 'math' : 'book'} color={c.onColor} size={24} />
       </View>
-      <View style={{ gap: 2 }}>
-        <Txt variant="heading" color={c.onColor}>
+      <View style={[styles.label, { backgroundColor: c.surface, borderColor: p.edge }]}>
+        <Txt variant="heading" style={{ fontSize: 17, lineHeight: 22 }} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.75}>
           {title}
         </Txt>
-        <Txt variant="small" color={p.onMainMuted}>
-          {practised ? `pripravenosť ${readiness(progress, subject).percent}\u00a0%` : content}
-        </Txt>
+        <View style={[styles.labelLine, { borderBottomColor: c.border }]}>
+          <Txt variant="caption" muted numberOfLines={1}>
+            {practised ? `pripravenosť ${readiness(progress, subject).percent}\u00a0%` : content}
+          </Txt>
+        </View>
       </View>
     </Chunky>
   );
@@ -205,9 +255,7 @@ function ListRow({
   return (
     <Card onPress={onPress} accessibilityLabel={title} style={{ paddingVertical: space.md }}>
       <Row style={{ gap: space.md }}>
-        <View style={[styles.rowIcon, { backgroundColor: c.surfaceMuted }]}>
-          <Icon name={icon} color={iconColor} size={20} />
-        </View>
+        <Icon name={icon} color={iconColor} size={20} />
         <View style={{ flex: 1 }}>
           <Txt variant="bodyStrong">{title}</Txt>
           {subtitle && (
@@ -226,14 +274,8 @@ function ListRow({
 }
 
 const styles = StyleSheet.create({
-  tile: { flex: 1, minHeight: 150, padding: space.lg, justifyContent: 'space-between', borderRadius: radius.xl },
-  tileIcon: {
-    width: 46,
-    height: 46,
-    borderRadius: 23,
-    backgroundColor: 'rgba(255,255,255,0.22)',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  rowIcon: { width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center' },
+  tile: { flex: 1, minHeight: 148, padding: space.sm + 2, paddingLeft: space.sm + 14, justifyContent: 'space-between', gap: space.md, borderRadius: radius.md, overflow: 'hidden' },
+  spine: { position: 'absolute', left: 0, top: 0, bottom: 0, width: 10, opacity: 0.7 },
+  label: { borderRadius: 6, borderWidth: 1.5, paddingHorizontal: space.sm - 2, paddingTop: space.xs, paddingBottom: space.sm, gap: 2 },
+  labelLine: { borderBottomWidth: 1, paddingBottom: 1 },
 });

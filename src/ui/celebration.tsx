@@ -9,10 +9,9 @@ import { BADGE_ICONS } from '@/ui/badges';
 import { Row, Txt } from '@/ui/components';
 import { celebrateFeedback } from '@/ui/haptics';
 import { Icon, type IconName } from '@/ui/icon';
-import { EDGE, radius, space, useColors } from '@/ui/theme';
+import { EDGE, space, useColors, useSubjectPalette } from '@/ui/theme';
 
 const nativeDriver = Platform.OS !== 'web';
-const CONFETTI_COLORS = ['#7F77DD', '#D85A30', '#EF9F27', '#639922', '#AFA9EC', '#F0997B'];
 
 function useReduceMotion(): boolean {
   const [reduce, setReduce] = useState(false);
@@ -24,6 +23,11 @@ function useReduceMotion(): boolean {
 
 /** A burst of confetti falling over the screen, once. Skipped when the phone asks for reduced motion. */
 export function Confetti({ active }: { active: boolean }) {
+  const c = useColors();
+  const math = useSubjectPalette('math');
+  const sjl = useSubjectPalette('sjl');
+  // Pen and highlighter colours: ink, red, green, yellow and the two subject colours.
+  const colors = [c.text, c.danger, c.success, c.amber, math.main, sjl.main];
   const reduce = useReduceMotion();
   const { width, height } = useWindowDimensions();
   const pieces = useMemo(
@@ -35,7 +39,7 @@ export function Confetti({ active }: { active: boolean }) {
         spin: (Math.random() < 0.5 ? -1 : 1) * (360 + Math.random() * 540),
         delay: Math.random() * 450,
         duration: 1900 + Math.random() * 1100,
-        color: CONFETTI_COLORS[i % CONFETTI_COLORS.length],
+        color: i,
         round: i % 4 === 0,
         progress: new Animated.Value(0),
       })),
@@ -62,7 +66,7 @@ export function Confetti({ active }: { active: boolean }) {
 
   if (!active || reduce || done) return null;
   return (
-    <View pointerEvents="none" style={StyleSheet.absoluteFill}>
+    <View style={[StyleSheet.absoluteFill, { pointerEvents: 'none' }]}>
       {pieces.map((p, i) => (
         <Animated.View
           key={i}
@@ -73,7 +77,7 @@ export function Confetti({ active }: { active: boolean }) {
             width: p.round ? 9 : 8,
             height: p.round ? 9 : 14,
             borderRadius: p.round ? 5 : 2,
-            backgroundColor: p.color,
+            backgroundColor: colors[p.color % colors.length],
             opacity: p.progress.interpolate({ inputRange: [0, 0.05, 0.75, 1], outputRange: [0, 1, 1, 0] }),
             transform: [
               { translateY: p.progress.interpolate({ inputRange: [0, 1], outputRange: [0, p.fall] }) },
@@ -109,19 +113,18 @@ function PopIn({ delay, children }: { delay: number; children: ReactNode }) {
   );
 }
 
-function AchievementCard({ icon, title, detail, children }: { icon: IconName; title: string; detail?: string; children?: ReactNode }) {
+/** An achievement on a yellow sticky note, stuck on slightly askew (`tilt` in degrees). */
+function AchievementCard({ icon, title, detail, tilt = 0, children }: { icon: IconName; title: string; detail?: string; tilt?: number; children?: ReactNode }) {
   const c = useColors();
   return (
-    <View style={[styles.card, { backgroundColor: c.amberSoft, borderBottomColor: c.amber }]}>
-      <View style={[styles.iconCircle, { backgroundColor: c.amber }]}>
-        <Icon name={icon} color={c.onColor} size={24} />
-      </View>
+    <View style={[styles.card, { backgroundColor: c.note, borderBottomColor: c.noteEdge, transform: [{ rotate: `${tilt}deg` }] }]}>
+      <Icon name={icon} color={c.noteText} size={26} />
       <View style={{ flex: 1, gap: 2 }}>
-        <Txt variant="bodyStrong" color={c.amberText}>
+        <Txt variant="heading" color={c.noteText} style={{ fontSize: 18, lineHeight: 23 }}>
           {title}
         </Txt>
         {detail ? (
-          <Txt variant="small" color={c.amberText}>
+          <Txt variant="small" color={c.noteText}>
             {detail}
           </Txt>
         ) : null}
@@ -139,10 +142,10 @@ function StarRow({ gain, delay }: { gain: StarGain; delay: number }) {
       {[0, 1, 2].map((i) =>
         i >= gain.from && i < gain.to ? (
           <PopIn key={i} delay={delay + (i - gain.from) * 220}>
-            <Icon name="star" size={18} color={c.amber} />
+            <Icon name="star" size={18} color={c.danger} />
           </PopIn>
         ) : (
-          <Icon key={i} name="star" size={18} color={i < gain.from ? c.amber : c.borderStrong} />
+          <Icon key={i} name="star" size={18} color={i < gain.from ? c.amber : c.noteEdge} />
         ),
       )}
     </Row>
@@ -151,22 +154,22 @@ function StarRow({ gain, delay }: { gain: StarGain; delay: number }) {
 
 const STAR_TOPICS_SHOWN = 3;
 
-function StarsCard({ gains, delay }: { gains: StarGain[]; delay: number }) {
+function StarsCard({ gains, delay, tilt }: { gains: StarGain[]; delay: number; tilt: number }) {
   const c = useColors();
   const added = gains.reduce((sum, g) => sum + g.to - g.from, 0);
   const title = (g: StarGain) => findTopic(g.subject, g.topic)?.title ?? g.topic;
   return (
-    <AchievementCard icon="star" title={added > 1 ? `Nové hviezdy: +${added}` : 'Nová hviezda!'}>
+    <AchievementCard icon="star" tilt={tilt} title={added > 1 ? `Nové hviezdy: +${added}` : 'Nová hviezda!'}>
       {gains.slice(0, STAR_TOPICS_SHOWN).map((g, i) => (
         <Row key={`${g.subject}/${g.topic}`} style={{ justifyContent: 'space-between', gap: space.sm }}>
-          <Txt variant="small" color={c.amberText} style={{ flex: 1 }} numberOfLines={2}>
+          <Txt variant="small" color={c.noteText} style={{ flex: 1 }} numberOfLines={2}>
             {title(g)}
           </Txt>
           <StarRow gain={g} delay={delay + 300 + i * 250} />
         </Row>
       ))}
       {gains.length > STAR_TOPICS_SHOWN && (
-        <Txt variant="caption" color={c.amberText}>
+        <Txt variant="caption" color={c.noteText}>
           a ďalšie: {withCount(gains.length - STAR_TOPICS_SHOWN, NOUNS.tema)}
         </Txt>
       )}
@@ -194,7 +197,7 @@ export function CelebrationCards({ items }: { items: Celebration[] }) {
         const delay = 250 + i * 350;
         return (
           <PopIn key={item.kind} delay={delay}>
-            <CelebrationCard item={item} delay={delay} />
+            <CelebrationCard item={item} delay={delay} tilt={i % 2 ? 1.2 : -1.2} />
           </PopIn>
         );
       })}
@@ -202,22 +205,22 @@ export function CelebrationCards({ items }: { items: Celebration[] }) {
   );
 }
 
-function CelebrationCard({ item, delay }: { item: Celebration; delay: number }) {
+function CelebrationCard({ item, delay, tilt }: { item: Celebration; delay: number; tilt: number }) {
   switch (item.kind) {
     case 'goal':
-      return <AchievementCard icon="goal" title="Dnešný cieľ splnený!" detail={`${withCount(item.goal, NOUNS.uloha)} za dnes. Zajtra pokračuj!`} />;
+      return <AchievementCard icon="goal" tilt={tilt} title="Dnešný cieľ splnený!" detail={`${withCount(item.goal, NOUNS.uloha)} za dnes. Zajtra pokračuj!`} />;
     case 'streak':
-      return <AchievementCard icon="flame" title={`Séria ${withCount(item.days, NOUNS.den)}!`} detail={streakMilestoneText(item.days)} />;
+      return <AchievementCard icon="flame" tilt={tilt} title={`Séria ${withCount(item.days, NOUNS.den)}!`} detail={streakMilestoneText(item.days)} />;
     case 'stars':
-      return <StarsCard gains={item.gains} delay={delay} />;
+      return <StarsCard gains={item.gains} delay={delay} tilt={tilt} />;
     case 'badges': {
       const badges = item.ids.map(findBadge).filter((b) => b !== undefined);
       const [first] = badges;
       if (!first) return null;
       return badges.length === 1 ? (
-        <AchievementCard icon={BADGE_ICONS[first.id] ?? 'medal'} title={`Nový odznak: ${first.title}`} detail={first.detail} />
+        <AchievementCard icon={BADGE_ICONS[first.id] ?? 'medal'} tilt={tilt} title={`Nový odznak: ${first.title}`} detail={first.detail} />
       ) : (
-        <AchievementCard icon="medal" title="Nové odznaky!" detail={badges.map((b) => b.title).join(', ')} />
+        <AchievementCard icon="medal" tilt={tilt} title="Nové odznaky!" detail={badges.map((b) => b.title).join(', ')} />
       );
     }
   }
@@ -229,8 +232,8 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     gap: space.md,
     padding: space.md,
-    borderRadius: radius.lg,
+    paddingVertical: space.md + 2,
+    borderRadius: 3,
     borderBottomWidth: EDGE,
   },
-  iconCircle: { width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },
 });

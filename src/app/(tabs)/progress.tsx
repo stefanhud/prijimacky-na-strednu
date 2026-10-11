@@ -10,11 +10,12 @@ import { BADGES } from '@/engine/badges';
 import { recommendTopics, summarize, topicStars } from '@/engine/recommend';
 import { answeredToday, streak, successRate, topicKey, totalAnswered, type Progress } from '@/storage/progress-model';
 import { resetProgress, useProgress } from '@/storage/progress';
-import { Button, Card, ProgressBar, Row, Screen, SectionTitle, Txt } from '@/ui/components';
+import { Button, Card, Row, Screen, SectionTitle, Txt } from '@/ui/components';
 import { confirm } from '@/ui/confirm';
 import { tap } from '@/ui/haptics';
 import { Icon, type IconName } from '@/ui/icon';
 import { BadgeGrid } from '@/ui/badges';
+import { Ruler } from '@/ui/notebook';
 import { RecommendationCard } from '@/ui/recommendation-card';
 import { radius, space, useColors, useSubjectPalette, TAB_BAR_TOP } from '@/ui/theme';
 
@@ -56,8 +57,10 @@ export default function ProgressScreen() {
       )}
 
       <View style={{ gap: space.sm + 2 }}>
-        <Row style={{ justifyContent: 'space-between', alignItems: 'baseline', marginTop: space.md }}>
-          <Txt variant="heading">Odznaky</Txt>
+        <Row style={[styles.badgesTitle, { borderBottomColor: c.text }]}>
+          <Txt variant="heading" accessibilityRole="header">
+            Odznaky
+          </Txt>
           <Txt variant="small" muted style={{ fontWeight: '700' }}>
             {Object.keys(progress.badges).length} z {BADGES.length}
           </Txt>
@@ -173,7 +176,7 @@ function SubjectProgress({ subject, progress }: { subject: Subject; progress: Pr
                   </Txt>
                   <Icon name="chevronDown" color={c.textFaint} size={14} style={{ transform: [{ rotate: expanded ? '180deg' : '0deg' }] }} />
                 </Row>
-                <ProgressBar value={(sum.rate ?? 0) / 100} color={p.main} height={8} />
+                <Ruler value={(sum.rate ?? 0) / 100} color={p.main} height={12} />
                 <Txt variant="caption" muted>
                   Precvičené témy: {sum.practised} z {sum.total}
                 </Txt>
@@ -203,7 +206,7 @@ function TopicRow({ subject, topicId, title, progress }: { subject: Subject; top
       onPress={() => startDrill(subject, topicId)}
       accessibilityRole="button"
       accessibilityLabel={`${title}, ${rate !== null ? `úspešnosť ${rate} %` : 'bez pokusu'}. Precvičiť.`}
-      style={({ pressed }) => [styles.topic, { backgroundColor: c.surfaceMuted }, pressed && { opacity: 0.7 }]}>
+      style={({ pressed }) => [styles.topic, { borderBottomColor: c.rule }, pressed && { backgroundColor: c.surfaceMuted }]}>
       <View style={{ flex: 1, gap: 2 }}>
         <Txt variant="small" style={{ fontWeight: '600' }}>
           {title}
@@ -223,7 +226,8 @@ function TopicRow({ subject, topicId, title, progress }: { subject: Subject; top
 }
 
 const styles = StyleSheet.create({
-  stat: { flex: 1, borderWidth: 2, borderBottomWidth: 4, borderRadius: radius.lg, paddingVertical: space.md, alignItems: 'center', gap: 2 },
+  stat: { flex: 1, borderWidth: 1.5, borderBottomWidth: 3, borderRadius: radius.md, paddingVertical: space.md, alignItems: 'center', gap: 2 },
   area: { borderTopWidth: 1, paddingTop: space.md },
-  topic: { flexDirection: 'row', alignItems: 'center', gap: space.sm, borderRadius: radius.md, paddingHorizontal: space.md, paddingVertical: space.sm },
+  badgesTitle: { justifyContent: 'space-between', alignItems: 'baseline', marginTop: space.md, borderBottomWidth: 1.5, paddingBottom: 2 },
+  topic: { flexDirection: 'row', alignItems: 'center', gap: space.sm, borderBottomWidth: StyleSheet.hairlineWidth * 2, borderRadius: 6, paddingHorizontal: space.xs, paddingVertical: space.sm },
 });

@@ -221,9 +221,9 @@ function Highlighted({ text, serif, accent }: { text: string; serif: boolean; ac
 }
 
 const styles = StyleSheet.create({
-  search: { flexDirection: 'row', alignItems: 'center', gap: space.sm, borderWidth: 2, borderRadius: radius.pill, paddingHorizontal: space.md },
+  search: { flexDirection: 'row', alignItems: 'center', gap: space.sm, borderWidth: 1.5, borderRadius: radius.md, paddingHorizontal: space.md },
   searchInput: { flex: 1, fontSize: 16, paddingVertical: space.sm + 2 },
-  section: { borderWidth: 2, borderBottomWidth: 4, borderRadius: radius.lg, overflow: 'hidden' },
+  section: { borderWidth: 1.5, borderBottomWidth: 3, borderRadius: radius.lg, overflow: 'hidden' },
   sectionHeader: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.md },
   sectionIcon: { width: 38, height: 38, borderRadius: 19, alignItems: 'center', justifyContent: 'center' },
   item: { borderWidth: 1.5, borderRadius: radius.md, padding: space.md, gap: space.sm },

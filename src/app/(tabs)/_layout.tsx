@@ -1,13 +1,13 @@
 import { NativeTabs } from 'expo-router/unstable-native-tabs';
 
-import { useColors, useSubjectPalette } from '@/ui/theme';
+import { useColors } from '@/ui/theme';
 
 /** Native bottom tab bar (the system iOS tab bar on iPhone). */
 export default function TabsLayout() {
   const c = useColors();
-  const accent = useSubjectPalette('math');
+  // Ink (chalk in dark mode) for the selected tab.
   return (
-    <NativeTabs tintColor={accent.main} backgroundColor={c.background}>
+    <NativeTabs tintColor={c.text} backgroundColor={c.background}>
       <NativeTabs.Trigger name="index">
         <NativeTabs.Trigger.Label>Domov</NativeTabs.Trigger.Label>
         <NativeTabs.Trigger.Icon sf={{ default: 'house', selected: 'house.fill' }} md="home" />

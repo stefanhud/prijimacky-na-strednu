@@ -7,7 +7,7 @@ import { configureNotifications, syncReminders } from '@/notifications/reminders
 import { fetchUpdateInBackground } from '@/updates';
 import { loadProgress } from '@/storage/progress';
 
-import { roundedFont, useColors } from '@/ui/theme';
+import { serifFont, useColors } from '@/ui/theme';
 
 /**
  * Root navigator. Expo Router: every file in src/app is a route (like Next.js app/).
@@ -36,7 +36,7 @@ export default function RootLayout() {
         screenOptions={{
           headerStyle: { backgroundColor: c.background },
           headerTintColor: c.text,
-          headerTitleStyle: { fontFamily: roundedFont, fontWeight: '700' },
+          headerTitleStyle: { fontFamily: serifFont, fontWeight: '600' },
           headerShadowVisible: false,
           headerBackButtonDisplayMode: 'minimal',
           contentStyle: { backgroundColor: c.background },

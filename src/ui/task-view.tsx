@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 
 import { findText } from '@/content';
 import { answerPraise } from '@/content/praise';
@@ -11,7 +11,8 @@ import type { SessionItem } from '@/engine/session';
 import { Chunky, Txt } from './components';
 import { reportTask } from './report';
 import { Icon } from './icon';
-import { radius, roundedFont, space, useColors, useSubjectPalette } from './theme';
+import { PenCheck, PenCross, PenStrike } from './notebook';
+import { radius, roundedFont, serifFont, space, useColors, useSubjectPalette } from './theme';
 
 export const LETTERS = ['A', 'B', 'C', 'D'];
 
@@ -90,14 +91,16 @@ function McOptions({
       {options.map((option, i) => {
         const selected = option === answer;
         const isCorrect = option === task.correct;
-        let look = { fill: c.surface, border: c.border, edge: c.borderStrong, bubble: c.surfaceMuted, bubbleText: c.text };
+        // The letter sits in a box like on an answer sheet; the chosen one is circled in pen.
+        let look = { fill: c.surface, border: c.border, edge: c.borderStrong, bubble: 'transparent', bubbleBorder: c.borderStrong, bubbleText: c.text, round: false };
         if (revealed && isCorrect) {
-          look = { fill: c.successSoft, border: c.successBorder, edge: c.successBorder, bubble: c.success, bubbleText: c.onColor };
+          look = { fill: c.successSoft, border: c.successBorder, edge: c.successBorder, bubble: c.success, bubbleBorder: c.success, bubbleText: c.onColor, round: selected };
         } else if (revealed && selected) {
-          look = { fill: c.dangerSoft, border: c.dangerBorder, edge: c.dangerBorder, bubble: c.danger, bubbleText: c.onColor };
+          look = { fill: c.dangerSoft, border: c.dangerBorder, edge: c.dangerBorder, bubble: 'transparent', bubbleBorder: c.danger, bubbleText: c.danger, round: true };
         } else if (selected) {
-          look = { fill: p.soft, border: p.main, edge: p.edge, bubble: p.main, bubbleText: c.onColor };
+          look = { fill: p.soft, border: p.main, edge: p.edge, bubble: p.main, bubbleBorder: p.main, bubbleText: c.onColor, round: true };
         }
+        const wrong = revealed && selected && !isCorrect;
         return (
           <Chunky
             key={option}
@@ -109,12 +112,14 @@ function McOptions({
             accessibilityState={{ checked: selected, disabled: revealed }}
             accessibilityLabel={`${LETTERS[i]}: ${option}`}
             style={styles.option}>
-            <View style={[styles.bubble, { backgroundColor: look.bubble }]}>
+            <View style={[styles.bubble, { backgroundColor: look.bubble, borderColor: look.bubbleBorder, borderRadius: look.round ? 16 : 7 }]}>
               <Text style={[styles.bubbleText, { color: look.bubbleText }]}>{LETTERS[i]}</Text>
             </View>
-            <Txt style={{ flex: 1 }}>{option}</Txt>
-            {revealed && isCorrect && <Icon name="check" color={c.success} />}
-            {revealed && selected && !isCorrect && <Icon name="close" color={c.danger} />}
+            <View style={{ flex: 1, alignSelf: 'center' }}>
+              <Txt color={wrong ? c.dangerText : undefined}>{option}</Txt>
+              {wrong && <PenStrike color={c.danger} />}
+            </View>
+            {revealed && isCorrect && <PenCheck color={c.success} size={24} />}
           </Chunky>
         );
       })}
@@ -179,12 +184,11 @@ export function Feedback({ task, result }: { task: Task; result: CheckResult }) 
   const ok = result.correct;
   const text = ok ? c.successText : c.dangerText;
   return (
-    <View style={[styles.feedback, { backgroundColor: ok ? c.successSoft : c.dangerSoft }]}>
+    // A teacher's note in the margin: a coloured line on the left, the verdict written in pen.
+    <View style={[styles.feedback, { backgroundColor: ok ? c.successSoft : c.dangerSoft, borderLeftColor: ok ? c.success : c.danger }]}>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm }}>
-        <View style={[styles.feedbackIcon, { backgroundColor: ok ? c.success : c.danger }]}>
-          <Icon name={ok ? 'check' : 'close'} color={c.onColor} size={18} />
-        </View>
-        <Txt variant="heading" color={text}>
+        {ok ? <PenCheck color={c.success} size={24} /> : <PenCross color={c.danger} size={22} />}
+        <Txt variant="heading" color={text} style={{ flex: 1 }}>
           {answerPraise(ok, task.id)}
         </Txt>
       </View>
@@ -232,7 +236,7 @@ export function ReadingTextCard({ textId, initiallyOpen = true }: { textId: stri
         style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm, flex: 1, paddingRight: space.sm }}>
           <Icon name="book" color={p.main} size={18} />
-          <Txt variant="small" style={{ fontWeight: '700', flexShrink: 1 }} color={p.softText}>
+          <Txt variant="heading" style={{ fontSize: 18, lineHeight: 23, flexShrink: 1 }}>
             {text.title}
           </Txt>
         </View>
@@ -402,16 +406,15 @@ function Paragraph({ text }: { text: string }) {
 const styles = StyleSheet.create({
   footer: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: space.sm },
   report: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingVertical: 4 },
-  prompt: { fontSize: 20, lineHeight: 28, fontWeight: '700', fontFamily: roundedFont },
-  option: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.md, minHeight: 60, borderRadius: radius.lg },
-  bubble: { width: 32, height: 32, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },
+  prompt: { fontSize: 20, lineHeight: 28, fontWeight: '600', fontFamily: serifFont, fontVariant: ['lining-nums'] },
+  option: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.md, minHeight: 60, borderRadius: radius.md },
+  bubble: { width: 32, height: 32, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center' },
   bubbleText: { fontWeight: '800', fontSize: 15, fontFamily: roundedFont },
-  inputRow: { flexDirection: 'row', alignItems: 'center', borderWidth: 2, borderBottomWidth: 4, borderRadius: radius.lg },
+  inputRow: { flexDirection: 'row', alignItems: 'center', borderWidth: 1.5, borderBottomWidth: 3, borderRadius: radius.md },
   input: { flex: 1, fontSize: 22, fontWeight: '600', paddingHorizontal: space.lg, paddingVertical: space.md, minHeight: 60, fontFamily: roundedFont },
-  feedback: { borderRadius: radius.lg, padding: space.lg, gap: space.sm },
-  feedbackIcon: { width: 30, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center' },
-  reading: { borderRadius: radius.lg, borderWidth: 2, padding: space.lg, gap: space.md },
-  readingText: { fontFamily: Platform.select({ ios: 'Georgia', default: 'serif' }), fontSize: 17, lineHeight: 27 },
+  feedback: { borderRadius: radius.sm, borderLeftWidth: 4, padding: space.lg, gap: space.sm },
+  reading: { borderRadius: radius.md, borderWidth: 1.5, padding: space.lg, gap: space.md },
+  readingText: { fontFamily: serifFont, fontSize: 17, lineHeight: 27 },
   table: { borderWidth: 1, borderRadius: radius.sm, overflow: 'hidden' },
   tableRow: { flexDirection: 'row' },
   tableCell: { flex: 1, paddingHorizontal: 6, paddingVertical: 6, fontSize: 13, lineHeight: 17 },
@@ -419,7 +422,7 @@ const styles = StyleSheet.create({
   barRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
   barLabel: { width: 96, fontSize: 13 },
   barTrack: { flex: 1, height: 18 },
-  bar: { height: '100%', borderRadius: 4 },
+  bar: { height: '100%', borderRadius: 2 },
   grid: { width: '100%', maxWidth: 360, alignSelf: 'center', borderWidth: 1, overflow: 'hidden' },
   abs: { position: 'absolute' },
   gridPoint: { width: 12, height: 12, borderRadius: 6, marginLeft: -6, marginTop: -6, borderWidth: 2 },

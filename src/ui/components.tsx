@@ -1,4 +1,4 @@
-import type { ReactNode, Ref } from 'react';
+import { useState, type ReactNode, type Ref } from 'react';
 import {
   Pressable,
   ScrollView,
@@ -13,7 +13,8 @@ import {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { tap } from './haptics';
-import { EDGE, radius, roundedFont, space, useColors } from './theme';
+import { PaperLines } from './notebook';
+import { EDGE, radius, roundedFont, serifFont, space, useColors } from './theme';
 
 type TextVariant = 'display' | 'title' | 'heading' | 'body' | 'bodyStrong' | 'small' | 'caption';
 
@@ -29,7 +30,8 @@ export function Txt({
 }
 
 /**
- * Scrollable screen body. Keeps content clear of the home indicator and the keyboard (iOS).
+ * Scrollable screen body on a ruled notebook page (the lines scroll with the content). Keeps content
+ * clear of the home indicator and the keyboard (iOS).
  * `statusBarShade`: for screens without a header (the tabs) – a strip in the background colour
  * behind the status bar, so scrolled content doesn't run under the clock.
  */
@@ -38,21 +40,29 @@ export function Screen({
   contentContainerStyle,
   ref,
   statusBarShade,
+  onContentSizeChange,
   ...rest
 }: ScrollViewProps & { children: ReactNode; ref?: Ref<ScrollView>; statusBarShade?: boolean }) {
   const c = useColors();
   const insets = useSafeAreaInsets();
+  const [height, setHeight] = useState(0);
   const body = (
     <ScrollView
       ref={ref}
       style={{ flex: 1, backgroundColor: c.background }}
       contentContainerStyle={[
-        { padding: space.lg, paddingBottom: space.xl + insets.bottom, gap: space.md },
+        // flexGrow: the ruled page reaches the bottom of the screen even when the content is short.
+        { flexGrow: 1, padding: space.lg, paddingLeft: space.lg + space.sm, paddingBottom: space.xl + insets.bottom, gap: space.md },
         contentContainerStyle,
       ]}
       keyboardShouldPersistTaps="handled"
       automaticallyAdjustKeyboardInsets
+      onContentSizeChange={(w, h) => {
+        setHeight(h);
+        onContentSizeChange?.(w, h);
+      }}
       {...rest}>
+      <PaperLines height={height} />
       {children}
     </ScrollView>
   );
@@ -60,7 +70,7 @@ export function Screen({
   return (
     <View style={{ flex: 1 }}>
       {body}
-      <View pointerEvents="none" style={{ position: 'absolute', top: 0, left: 0, right: 0, height: insets.top, backgroundColor: c.background }} />
+      <View style={{ pointerEvents: 'none', position: 'absolute', top: 0, left: 0, right: 0, height: insets.top, backgroundColor: c.background }} />
     </View>
   );
 }
@@ -99,7 +109,7 @@ export function Chunky({
     backgroundColor: fill,
     borderRadius: radius.lg,
     borderBottomColor: edge,
-    ...(border ? { borderColor: border, borderWidth: 2, borderBottomColor: edge } : null),
+    ...(border ? { borderColor: border, borderWidth: 1.5, borderBottomColor: edge } : null),
   };
   if (!onPress) {
     return <View style={[base, { borderBottomWidth: EDGE }, style]}>{children}</View>;
@@ -116,7 +126,7 @@ export function Chunky({
       accessibilityState={{ disabled: !!disabled, ...accessibilityState }}
       style={({ pressed }) => [
         base,
-        { borderBottomWidth: pressed ? (border ? 2 : 0) : EDGE, marginTop: pressed ? EDGE - (border ? 2 : 0) : 0 },
+        { borderBottomWidth: pressed ? (border ? 1.5 : 0) : EDGE, marginTop: pressed ? EDGE - (border ? 1.5 : 0) : 0 },
         disabled && { opacity: 0.45 },
         style,
       ]}>
@@ -191,32 +201,37 @@ export function Card({
       </Chunky>
     );
   }
-  return <View style={[styles.card, { backgroundColor: c.surface, borderColor: c.border, borderWidth: 2 }, style]}>{children}</View>;
+  return <View style={[styles.card, { backgroundColor: c.surface, borderColor: c.border, borderWidth: 1.5 }, style]}>{children}</View>;
 }
 
 export function ProgressBar({ value, color, track, height = 12 }: { value: number; color: string; track?: string; height?: number }) {
   const c = useColors();
   return (
-    <View style={{ height, borderRadius: height, backgroundColor: track ?? c.surfaceMuted, overflow: 'hidden' }}>
-      <View style={{ width: `${Math.max(0, Math.min(1, value)) * 100}%`, height: '100%', borderRadius: height, backgroundColor: color }} />
+    <View style={{ height, borderRadius: 3, backgroundColor: track ?? c.surfaceMuted, overflow: 'hidden' }}>
+      <View style={{ width: `${Math.max(0, Math.min(1, value)) * 100}%`, height: '100%', borderRadius: 3, backgroundColor: color }} />
     </View>
   );
 }
 
+/** A small label – drawn like a stamp or a pen-circled word: outlined in its colour. */
 export function Pill({ label, color, background, icon }: { label: string; color: string; background: string; icon?: ReactNode }) {
   return (
-    <View style={[styles.pill, { backgroundColor: background }]}>
+    <View style={[styles.pill, { backgroundColor: background, borderColor: color }]}>
       {icon}
       <Text style={[styles.pillText, { color }]}>{label}</Text>
     </View>
   );
 }
 
+/** A heading on the page, underlined like a chapter title in a notebook. */
 export function SectionTitle({ children }: { children: ReactNode }) {
+  const c = useColors();
   return (
-    <Txt variant="heading" style={{ marginTop: space.md }}>
-      {children}
-    </Txt>
+    <View style={{ marginTop: space.md, borderBottomWidth: 1.5, borderBottomColor: c.text, alignSelf: 'stretch', paddingBottom: 2 }}>
+      <Txt variant="heading" accessibilityRole="header">
+        {children}
+      </Txt>
+    </View>
   );
 }
 
@@ -225,9 +240,11 @@ export function Row({ children, style }: { children: ReactNode; style?: StylePro
 }
 
 const styles = StyleSheet.create({
-  display: { fontSize: 44, lineHeight: 50, fontWeight: '800', fontFamily: roundedFont },
-  title: { fontSize: 30, lineHeight: 36, fontWeight: '800', fontFamily: roundedFont },
-  heading: { fontSize: 20, lineHeight: 26, fontWeight: '700', fontFamily: roundedFont },
+  // Serif headings; lining figures, so numbers line up like in print (Georgia on the web defaults to old-style).
+  // paddingRight: the serif ľ/ť carons reach past the last letter and would be clipped at the end of a line.
+  display: { fontSize: 44, lineHeight: 50, fontWeight: '700', fontFamily: serifFont, fontVariant: ['lining-nums'], paddingRight: 3 },
+  title: { fontSize: 32, lineHeight: 38, fontWeight: '600', fontFamily: serifFont, fontVariant: ['lining-nums'], paddingRight: 3 },
+  heading: { fontSize: 21, lineHeight: 27, fontWeight: '600', fontFamily: serifFont, fontVariant: ['lining-nums'], paddingRight: 2 },
   body: { fontSize: 17, lineHeight: 25 },
   bodyStrong: { fontSize: 17, lineHeight: 25, fontWeight: '600' },
   small: { fontSize: 15, lineHeight: 21 },
@@ -236,7 +253,7 @@ const styles = StyleSheet.create({
   buttonInner: { minHeight: 52, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: space.sm, paddingHorizontal: space.lg },
   buttonText: { fontSize: 17, fontWeight: '700', fontFamily: roundedFont },
   ghost: { minHeight: 44, alignItems: 'center', justifyContent: 'center' },
-  pill: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: space.md, paddingVertical: 5, borderRadius: radius.pill, alignSelf: 'flex-start' },
+  pill: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: space.md, paddingVertical: 4, borderRadius: radius.sm, borderWidth: 1.5, alignSelf: 'flex-start' },
   pillText: { fontSize: 14, fontWeight: '700', fontFamily: roundedFont },
   row: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
 });
