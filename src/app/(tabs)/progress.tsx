@@ -150,7 +150,7 @@ function SubjectProgress({ subject, progress }: { subject: Subject; progress: Pr
           </Txt>
           {total.rate !== null && (
             <Txt variant="small" style={{ fontWeight: '800' }}>
-              úspešnosť {total.rate} %
+              úspešnosť {total.rate}{'\u00a0'}%
             </Txt>
           )}
         </Row>
@@ -172,7 +172,7 @@ function SubjectProgress({ subject, progress }: { subject: Subject; progress: Pr
                     {area.title}
                   </Txt>
                   <Txt variant="small" style={{ fontWeight: '800' }}>
-                    {sum.rate !== null ? `${sum.rate} %` : '–'}
+                    {sum.rate !== null ? `${sum.rate}\u00a0%` : '–'}
                   </Txt>
                   <Icon name="chevronDown" color={c.textFaint} size={14} style={{ transform: [{ rotate: expanded ? '180deg' : '0deg' }] }} />
                 </Row>
@@ -212,7 +212,7 @@ function TopicRow({ subject, topicId, title, progress }: { subject: Subject; top
           {title}
         </Txt>
         <Txt variant="caption" muted>
-          {stats ? `správne ${stats.correct} z ${stats.attempts} · ${rate} %` : 'bez pokusu'}
+          {stats ? `správne ${stats.correct} z ${stats.attempts} · ${rate}\u00a0%` : 'bez pokusu'}
         </Txt>
       </View>
       <Row style={{ gap: 1 }}>

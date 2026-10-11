@@ -116,8 +116,11 @@ function McOptions({
               <Text style={[styles.bubbleText, { color: look.bubbleText }]}>{LETTERS[i]}</Text>
             </View>
             <View style={{ flex: 1, alignSelf: 'center' }}>
-              <Txt color={wrong ? c.dangerText : undefined}>{option}</Txt>
-              {wrong && <PenStrike color={c.danger} />}
+              {/* Shrink-wrapped, so the pen stroke crosses out the answer and not the empty row. */}
+              <View style={{ alignSelf: 'flex-start' }}>
+                <Txt color={wrong ? c.dangerText : undefined}>{option}</Txt>
+                {wrong && <PenStrike color={c.danger} />}
+              </View>
             </View>
             {revealed && isCorrect && <PenCheck color={c.success} size={24} />}
           </Chunky>

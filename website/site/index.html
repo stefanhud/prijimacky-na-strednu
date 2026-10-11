@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Prijímačky na strednú – príprava na Testovanie 9</title>
   <meta name="description" content="Neoficiálna cvičná aplikácia na prípravu na Testovanie 9 a prijímačky z matematiky a slovenčiny. Cvičenia podľa tém, cvičné testy a vysvetlenie pri každej úlohe. Bez registrácie a bez reklám.">
-  <meta name="theme-color" content="#7F77DD">
+  <meta name="theme-color" content="#FBF8F1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1E2925" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://prijimacky.stevoserver.work/">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -19,20 +20,26 @@
 <body>
   <main class="wrap">
     <header class="hero">
-      <img src="/img/icon.png" alt="" width="132" height="132">
+      <img src="/img/icon.png" alt="" width="120" height="120">
       <h1>Prijímačky na strednú</h1>
-      <p class="lead">Príprava na Testovanie 9 a prijímačky z matematiky a slovenského jazyka a literatúry – v mobile, kedykoľvek máš chvíľku.</p>
-      <span class="pill">Aplikácia pre iPhone je v testovaní · čoskoro v App Store</span>
+      <p class="lead">Príprava na Testovanie 9 a prijímačky z matematiky a slovenského jazyka a literatúry – <span class="marked">v mobile, kedykoľvek máš chvíľku</span>.</p>
+      <div class="hero-notes">
+        <div class="sticky"><small>Testovanie 9</small><strong>17. 3. 2027</strong><small>náhradný termín 31. 3.</small></div>
+        <div class="stamp-wrap">
+          <span class="stamp">Čoskoro v App Store</span>
+          <p>Aplikácia pre iPhone je v testovaní</p>
+        </div>
+      </div>
     </header>
 
     <section>
       <div class="subjects">
-        <div class="subject math">
-          <h3>Matematika</h3>
+        <div class="cover math">
+          <div class="label"><h3>Matematika</h3></div>
           <p>Všetkých 26 tém testu – od percent a rovníc cez geometriu a grafy až po kombinatoriku a logiku. Úlohy sa zakaždým vytvoria nové a správny výsledok vždy vypočíta aplikácia.</p>
         </div>
-        <div class="subject sjl">
-          <h3>Slovenčina</h3>
+        <div class="cover sjl">
+          <div class="label"><h3>Slovenčina</h3></div>
           <p>53 ukážok textov – rozprávky, bájky, básne, dráma, články, recenzie aj tabuľky, cestovné poriadky a grafy, vrátane klasikov ako Dobšinský, Hviezdoslav, Kukučín, Timrava či Jesenský. K tomu pravopis, gramatika, sloh a literatúra.</p>
         </div>
       </div>
@@ -42,35 +49,39 @@
       <h2>Čo v aplikácii nájdeš</h2>
       <div class="grid">
         <div class="card">
-          <div class="icon math"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></div>
-          <h3>Cvičný test ako naozaj</h3>
+          <h3><span class="c-math"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span>Cvičný test ako naozaj</h3>
           <p>30 úloh, časomiera a vyhodnotenie podľa oblastí – v rovnakom formáte ako skutočný test.</p>
         </div>
         <div class="card">
-          <div class="icon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></div>
-          <h3>Vysvetlenie pri každej úlohe</h3>
+          <h3><span class="c-amber"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></span>Vysvetlenie pri každej úlohe</h3>
           <p>Hneď vidíš, ako sa úloha rieši a akú chybu ľudia robia najčastejšie.</p>
         </div>
         <div class="card">
-          <div class="icon sjl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
-          <h3>Prehľad vzorcov a teórie</h3>
+          <h3><span class="c-sjl"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>Prehľad vzorcov a teórie</h3>
           <p>Vzorce z matematiky a pojmy z literatúry a jazyka – každý s krátkym vysvetlením a príkladom.</p>
         </div>
         <div class="card">
-          <div class="icon green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
-          <h3>Vidíš, ako ti to ide</h3>
+          <h3><span class="c-green"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>Vidíš, ako ti to ide</h3>
           <p>Úspešnosť v každej téme, hviezdičky a tip, čo si precvičiť ďalej. Chyby si môžeš zopakovať.</p>
         </div>
         <div class="card">
-          <div class="icon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-6 1-9.5z"/></svg></div>
-          <h3>Séria a denný cieľ</h3>
+          <h3><span class="c-amber"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-6 1-9.5z"/></svg></span>Séria a denný cieľ</h3>
           <p>Pár úloh denne stačí. Ak chceš, aplikácia ti raz za deň jemne pripomenie, že je čas na precvičovanie.</p>
         </div>
         <div class="card">
-          <div class="icon math"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></svg></div>
-          <h3>Bez registrácie a bez reklám</h3>
+          <h3><span class="c-math"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></svg></span>Bez registrácie a bez reklám</h3>
           <p>Žiadne konto, žiadne sledovanie. Tvoj pokrok zostáva len v tvojom telefóne. <a href="/ochrana-sukromia/">Ochrana súkromia</a></p>
         </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Ako to vyzerá</h2>
+      <div class="screens">
+        <figure><img src="/img/screen-01-domov.webp" alt="Domovská obrazovka: denný cieľ, séria a zošity Matematika a Slovenčina" width="420" height="913" loading="lazy"><figcaption>Denný cieľ a séria</figcaption></figure>
+        <figure><img src="/img/screen-02-uloha.webp" alt="Úloha s vyhodnotením: nesprávna odpoveď je prečiarknutá a pod ňou je riešenie" width="420" height="913" loading="lazy"><figcaption>Riešenie pri každej úlohe</figcaption></figure>
+        <figure><img src="/img/screen-05-ukazka.webp" alt="Ukážka z básne K Tatrám od Hviezdoslava" width="420" height="913" loading="lazy"><figcaption>Ukážky aj od klasikov</figcaption></figure>
+        <figure><img src="/img/screen-07-oslava.webp" alt="Výsledok cvičenia: pečiatka 4 z 5 správne a nové hviezdy" width="420" height="913" loading="lazy"><figcaption>Hviezdy za pokrok</figcaption></figure>
       </div>
     </section>
 

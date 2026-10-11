@@ -265,7 +265,7 @@ function TopicRow({
         {next && <Txt variant="caption" color={c.amberText} style={{ fontWeight: '800' }}>{'Ďalej na rade · '}</Txt>}
         {withCount(count, NOUNS.uloha)}
         {generated ? ' · zakaždým nové' : ''}
-        {rate !== null ? ` · úspešnosť ${rate} %` : ''}
+        {rate !== null ? ` · úspešnosť ${rate}\u00a0%` : ''}
       </Txt>
     </PressRow>
   );

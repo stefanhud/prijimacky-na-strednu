@@ -51,9 +51,12 @@ TestFlight build 1 and the first APK were made before expo-updates was added and
 
 ## Screenshots (needed for the App Store release, not for TestFlight)
 
-`store/screenshots/app-store/` – 8 images, 1320 × 2868 (iPhone 6.9″, the size App Store Connect requires; smaller iPhones get them scaled down), RGB without transparency. Upload them in App Store Connect → the app → the version page → iPhone screenshots, in the file order.
+Apple's „Screenshot specifications“ (checked 2026-10-11) require only one iPhone size: **iPhone with Dynamic Island (medium display)** – 1206 × 2622 or 1179 × 2556 (iPhone 15 Pro … 18 Pro). Other iPhone sizes are optional; App Store Connect scales the uploaded set for them. PNG or JPEG, RGB without transparency, 1–10 per size.
 
-How they are made: a demo profile („Ema“, 7-day streak, some stars) is written into the app's storage on the iOS simulator, the status bar is set with `xcrun simctl status_bar <device> override --time 9:41 …`, Expo Go's floating tools button is turned off in its menu, and each screen is captured with `xcrun simctl io <device> screenshot`. `scripts/make-screenshots.js` then adds the background and caption.
+- `store/screenshots/app-store-1206x2622/` – 8 images, the **required** size. Upload them in App Store Connect → the app → the version page → iPhone screenshots, under the 6.3″ (Dynamic Island, medium) display, in the file order.
+- `store/screenshots/app-store-1320x2868/` – the same 8 for the optional large display (Pro Max, 6.9″), if you want sharp images there too.
+
+How they are made: a demo profile („Ema“, 6-day streak, some stars and badges, 5 tasks in Moje chyby) is written into the app's storage in Expo Go on the iPhone 18 Pro simulator (its screenshots are exactly 1206 × 2622), the status bar is set with `xcrun simctl status_bar <device> override --time 9:41 …`, Expo Go's floating tools button is turned off in its menu, and each screen is captured with `xcrun simctl io <device> screenshot`. `scripts/make-screenshots.js` then adds the background and caption.
 
 ## Texts for App Store Connect
 

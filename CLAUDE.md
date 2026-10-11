@@ -72,7 +72,7 @@ Mock tests (`MOCK_AREAS` in `src/engine/session.ts`): math 30 tasks as čísla 1
 - `website/deploy.sh` – publishes the website (landing page + privacy policy) to the Unraid server; live at https://prijimacky.stevoserver.work via the Cloudflare tunnel (see `website/README.md`)
 - `npm run build:ios` / `npm run submit:ios` – EAS cloud build for the App Store / TestFlight and upload to App Store Connect (steps and store texts in `docs/testflight.md`); `npm run build:android-apk` – an installable Android file
 - `npm run build:android` / `npm run submit:android` – Android App Bundle for Google Play and upload to the internal track (the first upload is manual; steps, store texts, Data safety and content rating in `docs/google-play.md`)
-- `npm i --no-save sharp && node scripts/make-screenshots.js` – store screenshots with Slovak captions from `store/screenshots/raw/` (App Store 1320 × 2868, Google Play 1080 × 1920)
+- `npm i --no-save sharp && node scripts/make-screenshots.js` – store screenshots with Slovak captions from `store/screenshots/raw/` (iPhone 18 Pro simulator, 1206 × 2622): App Store 1206 × 2622 (the required Dynamic Island medium size) and 1320 × 2868 (optional Pro Max), Google Play 1080 × 1920; the script checks every size and that there is no alpha channel
 - `npm i --no-save sharp && node scripts/make-icons.js` – re-renders the app icon, splash, favicon and the Play Store icon and feature graphic (`store/google-play/`) from the SVG drawing in the script
 
 ## Design

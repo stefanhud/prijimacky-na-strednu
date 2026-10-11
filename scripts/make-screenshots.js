@@ -1,14 +1,31 @@
 /**
- * Store screenshots: each simulator screenshot from store/screenshots/raw (iPhone, 1206 × 2622) is
- * placed on the subject colour with a short Slovak caption above it, in the sizes the stores take:
- *   store/screenshots/app-store/*.png    1320 × 2868 (iPhone 6.9″, the required App Store size)
- *   store/screenshots/google-play/*.png  1080 × 1920 (9:16 – Play rejects images taller than 2:1)
+ * Store screenshots: each simulator screenshot from store/screenshots/raw (iPhone 18 Pro, 1206 × 2622)
+ * is placed on the subject colour with a short Slovak caption above it, in the sizes the stores take
+ * (App Store sizes checked 2026-10-11 in Apple's „Screenshot specifications“):
+ *   store/screenshots/app-store-1206x2622/  the REQUIRED App Store size: „iPhone with Dynamic Island
+ *                                           (medium display)“ – iPhone 15 Pro … 18 Pro
+ *   store/screenshots/app-store-1320x2868/  optional: „iPhone with Dynamic Island (large display)“ – Pro Max
+ *   store/screenshots/google-play/          1080 × 1920 (9:16 – Play rejects images taller than 2:1)
+ * PNG, RGB without an alpha channel (App Store Connect rejects transparency).
  *
  * The raw screenshots come from the iOS simulator with a seeded demo profile („Ema“, 7-day
  * streak) – see docs/google-play.md. Run: npm i --no-save sharp && node scripts/make-screenshots.js
  */
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
+
+// sharp's bundled fontconfig has no config file and so finds no fonts at all (the captions came out
+// in a fallback face). Point it at the macOS font folders before sharp loads. The captions use
+// Charter, a serif close to the app's New York (which sharp can't load: a hidden system font).
+const fontConfig = path.join(os.tmpdir(), 'make-screenshots-fonts.conf');
+fs.writeFileSync(
+  fontConfig,
+  `<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd"><fontconfig>
+  <dir>/System/Library/Fonts</dir><dir>/System/Library/Fonts/Supplemental</dir><dir>/Library/Fonts</dir>
+  <cachedir>${path.join(os.tmpdir(), 'make-screenshots-fontcache')}</cachedir></fontconfig>`,
+);
+process.env.FONTCONFIG_FILE = fontConfig;
 const sharp = require('sharp');
 
 const ROOT = path.join(__dirname, '..', 'store', 'screenshots');
@@ -21,16 +38,20 @@ const CORAL = ['#E8794F', '#C24E25'];
 const SHOTS = [
   { file: '01-domov.png', colors: PURPLE, caption: ['Príprava na Testovanie 9', 'z matematiky a slovenčiny'] },
   { file: '02-uloha.png', colors: PURPLE, caption: ['Okamžitá kontrola', 's vysvetlením riešenia'] },
-  { file: '03-cesta.png', colors: PURPLE, caption: ['Cesta k testu:', 'zbieraj hviezdy v každej téme'] },
-  { file: '05-ukazka.png', colors: CORAL, caption: ['49 ukážok na čítanie', 'vrátane slovenských klasikov'] },
+  { file: '03-obsah.png', colors: PURPLE, caption: ['Všetky témy z testu,', 'v každej zbieraj hviezdy'] },
+  { file: '05-ukazka.png', colors: CORAL, caption: ['Vyše 50 ukážok na čítanie', 'vrátane slovenských klasikov'] },
   { file: '07-oslava.png', colors: CORAL, caption: ['Denný cieľ, séria', 'a nové hviezdy'] },
   { file: '04-pripravenost.png', colors: PURPLE, caption: ['Pripravenosť na test', 'a plán do marca'] },
   { file: '08-odznaky.png', colors: PURPLE, caption: ['Odznaky', 'za pravidelné učenie'] },
   { file: '06-ukazka-uloha.png', colors: CORAL, caption: ['Čítanie s porozumením', 'a vysvetlenie každej odpovede'] },
 ];
 
+/** Raw shots copied to the website (in this order). */
+const WEB_SHOTS = ['01-domov', '02-uloha', '05-ukazka', '07-oslava'];
+
 const SIZES = {
-  'app-store': { width: 1320, height: 2868, top: 560, font: 92, line: 112, radius: 70, bottom: 90 },
+  'app-store-1206x2622': { width: 1206, height: 2622, top: 512, font: 76, line: 96, radius: 64, bottom: 82 },
+  'app-store-1320x2868': { width: 1320, height: 2868, top: 560, font: 83, line: 105, radius: 70, bottom: 90 },
   'google-play': { width: 1080, height: 1920, top: 380, font: 64, line: 78, radius: 46, bottom: 50 },
 };
 
@@ -45,7 +66,7 @@ function background({ width, height, top, font, line }, colors, caption) {
     <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="${colors[0]}"/><stop offset="1" stop-color="${colors[1]}"/></linearGradient></defs>
     <rect width="${width}" height="${height}" fill="url(#bg)"/>
-    <g font-family="SF Pro Rounded, Arial Rounded MT Bold, Helvetica Neue, Arial, sans-serif" font-size="${font}" font-weight="700" fill="#FFFFFF">${text}</g>
+    <g font-family="Charter, Georgia, serif" font-size="${font}" font-weight="700" fill="#FFFFFF">${text}</g>
   </svg>`);
 }
 
@@ -69,6 +90,7 @@ async function framed(file, size) {
 (async () => {
   for (const [dir, size] of Object.entries(SIZES)) {
     const out = path.join(ROOT, dir);
+    fs.rmSync(out, { recursive: true, force: true }); // no stale files from an older set
     fs.mkdirSync(out, { recursive: true });
     for (const [i, s] of SHOTS.entries()) {
       const { shot, shadow, left } = await framed(path.join(RAW, s.file), size);
@@ -81,8 +103,20 @@ async function framed(file, size) {
         .png()
         .toBuffer();
       // App Store Connect rejects screenshots with an alpha channel; sharp composites last, so flatten in a second pass.
-      await sharp(image).flatten({ background: s.colors[1] }).removeAlpha().png().toFile(path.join(out, name));
+      const file = path.join(out, name);
+      await sharp(image).flatten({ background: s.colors[1] }).removeAlpha().png().toFile(file);
+      const meta = await sharp(file).metadata();
+      if (meta.width !== size.width || meta.height !== size.height || meta.hasAlpha) {
+        throw new Error(`${dir}/${name}: ${meta.width} × ${meta.height}, alpha ${meta.hasAlpha}`);
+      }
     }
     console.log(`store/screenshots/${dir}: ${SHOTS.length}`);
   }
+
+  // Small copies of four raw shots for the website's "Ako to vyzerá" strip (shown about 210 px wide).
+  const web = path.join(__dirname, '..', 'website', 'site', 'img');
+  for (const name of WEB_SHOTS) {
+    await sharp(path.join(RAW, `${name}.png`)).resize({ width: 420 }).webp({ quality: 80 }).toFile(path.join(web, `screen-${name}.webp`));
+  }
+  console.log(`website/site/img: ${WEB_SHOTS.length} screen-*.webp`);
 })();

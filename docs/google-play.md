@@ -85,7 +85,7 @@ Testy z minulých rokov nájdeš na webe NIVaM (nucem.sk).
 
 - **App icon:** `store/google-play/icon-512.png`
 - **Feature graphic:** `store/google-play/feature-graphic.png`
-- **Phone screenshots:** `store/screenshots/google-play/` – 8 images, 1080 × 1920, each with a Slovak caption (made by `scripts/make-screenshots.js` from the iPhone simulator shots in `store/screenshots/raw/`). Play accepts them as they are. Phone shots from Android would show its own status bar; worth replacing later, the captions and order can stay.
+- **Phone screenshots:** `store/screenshots/google-play/` – 8 images, 1080 × 1920 (RGB, no transparency), each with a Slovak caption (made by `scripts/make-screenshots.js` from the iPhone simulator shots in `store/screenshots/raw/`). Play accepts them as they are. Phone shots from Android would show its own status bar; worth replacing later, the captions and order can stay.
 - **Category:** Education. **Tags:** e.g. Education, Exam prep.
 - **Contact e-mail:** stefan.hud@gmail.com. **Website:** https://prijimacky.stevoserver.work
 

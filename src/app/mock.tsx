@@ -330,7 +330,7 @@ function Results({
             {praise.title}
           </Txt>
           <Txt variant="small" muted style={{ textAlign: 'center' }}>
-            {withCount(score, NOUNS.bod)} · úspešnosť {Math.round((score / items.length) * 100)} % · čas{' '}
+            {withCount(score, NOUNS.bod)} · úspešnosť {Math.round((score / items.length) * 100)}{'\u00a0'}% · čas{' '}
             {Math.max(1, Math.round(durationMs / 60_000))} min
           </Txt>
         </Card>

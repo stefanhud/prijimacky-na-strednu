@@ -1,7 +1,7 @@
 # Website – prijimacky.stevoserver.work
 
 Landing page and privacy policy for the app (the App Store needs a public privacy-policy URL).
-Plain HTML + CSS, no build step, no cookies, no analytics, no external fonts – the privacy page
+Same „Zošit“ look as the app (ruled paper, serif headings, sticky note, stamp). Plain HTML + CSS, no build step, no cookies, no analytics, no external fonts – the privacy page
 promises that, so keep it true.
 
 ```
@@ -24,5 +24,6 @@ After that, every change: `./deploy.sh` (live immediately, it also bumps the `st
 stamp because the CSS is cached for a week). A change to `nginx.conf` needs
 `ssh root@192.168.1.168 docker restart prijimacky-web`.
 
-`og.png` (link preview), `img/icon.png`, `apple-touch-icon.png` and `favicon.png` are rendered from
+`img/screen-*.webp` (the „Ako to vyzerá“ strip) are written by `scripts/make-screenshots.js` from the store's raw
+simulator shots. `og.png` (link preview), `img/icon.png`, `apple-touch-icon.png` and `favicon.png` are rendered from
 the app icon in `assets/images` (see `scripts/make-icons.js` for the drawing).
