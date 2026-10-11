@@ -45,7 +45,7 @@ npm run update
 
 This publishes the current code to the `production` channel, which TestFlight builds and the Android APK both read. The app checks on every launch and whenever it returns to the foreground (at most every 30 minutes), downloads quietly and switches to the new version on the next launch – never in the middle of a test. „O aplikácii“ and the error e-mails then show e.g. „0.1.0 · aktualizácia 1a2b3c4d“.
 
-An update only reaches builds with the same `version` (`runtimeVersion` policy `appVersion`). After a **native** change – a new package with native code, `npx expo install` of an Expo module, changes to `app.json` (icon, name, plugins, permissions) or an Expo SDK upgrade – raise `version` in `app.json` and make new builds (`npm run build:ios -- --auto-submit`, `npm run build:android-apk`). Otherwise an update with incompatible JS could reach an old binary.
+An update only reaches builds with the same `version` (`runtimeVersion` policy `appVersion`). After a **native** change – a new package with native code, `npx expo install` of an Expo module, changes to `app.json` (icon, name, plugins, permissions) or an Expo SDK upgrade – raise `version` in `app.json` and make new builds (`npm run build:ios -- --auto-submit`, `npm run build:android-apk`). Otherwise an update with incompatible JS could reach an old binary. Exception: a new icon or splash (images and colours only) changes nothing the JS relies on – make new builds to show it, but keep `version`, so old builds keep getting updates.
 
 TestFlight build 1 and the first APK were made before expo-updates was added and never receive updates; build 2 and later (still version 0.1.0, so no new Beta App Review) do.
 

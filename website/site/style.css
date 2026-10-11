@@ -93,7 +93,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; font-variant-numeric: 
 
 /* hero */
 .hero { position: relative; text-align: center; padding: 56px 0 24px; }
-.hero img { width: 120px; height: 120px; border-radius: 27px; box-shadow: 0 8px 24px rgba(31, 42, 92, 0.2); }
+.hero img { width: 120px; height: 120px; border-radius: 27px; border: 1.5px solid var(--border); box-shadow: 0 8px 24px rgba(31, 42, 92, 0.18); }
 .hero h1 { font-size: clamp(36px, 7vw, 56px); line-height: 1.08; margin: 22px 0 12px; letter-spacing: -0.3px; }
 .hero .lead { font-size: clamp(18px, 3.5vw, 22px); color: var(--muted); margin: 0 auto; max-width: 580px; }
 .marked { color: var(--ink); background: linear-gradient(var(--highlight), var(--highlight)) no-repeat 0 62% / 100% 62%; animation: sweep 0.8s 0.3s ease-out both; }

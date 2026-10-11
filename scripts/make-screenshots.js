@@ -12,20 +12,11 @@
  * streak) – see docs/google-play.md. Run: npm i --no-save sharp && node scripts/make-screenshots.js
  */
 const fs = require('fs');
-const os = require('os');
 const path = require('path');
 
-// sharp's bundled fontconfig has no config file and so finds no fonts at all (the captions came out
-// in a fallback face). Point it at the macOS font folders before sharp loads. The captions use
-// Charter, a serif close to the app's New York (which sharp can't load: a hidden system font).
-const fontConfig = path.join(os.tmpdir(), 'make-screenshots-fonts.conf');
-fs.writeFileSync(
-  fontConfig,
-  `<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd"><fontconfig>
-  <dir>/System/Library/Fonts</dir><dir>/System/Library/Fonts/Supplemental</dir><dir>/Library/Fonts</dir>
-  <cachedir>${path.join(os.tmpdir(), 'make-screenshots-fontcache')}</cachedir></fontconfig>`,
-);
-process.env.FONTCONFIG_FILE = fontConfig;
+// The captions use Charter, a serif close to the app's New York (which sharp can't load: a hidden
+// system font). sharp needs a fontconfig file to find system fonts at all.
+require('./sharp-fonts');
 const sharp = require('sharp');
 
 const ROOT = path.join(__dirname, '..', 'store', 'screenshots');
