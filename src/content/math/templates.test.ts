@@ -63,7 +63,10 @@ describe('all templates', () => {
         // Distractors must not have the same value as the answer (e.g. 45 l vs 45,0 l, 2/4 vs 1/2).
         // Expressions like "4x − 7", points like "[3; −2]" and statements (ending in a full stop) are not
         // numbers; they are compared as text above.
-        if (task.type === 'mc' && !/x|\[|=|·/.test(task.correct) && !/\.$/.test(task.correct)) {
+        // Options in different units (which of 45 m², 450 dm² … is the largest) may share their number.
+        const unitOf = (o: string) => plain(o).replace(/^[−-]?[\d ,]+/, '').trim();
+        const mixedUnits = task.type === 'mc' && new Set(task.options.map(unitOf)).size > 1;
+        if (task.type === 'mc' && !mixedUnits && !/x|\[|=|·/.test(task.correct) && !/\.$/.test(task.correct)) {
           const v = task.correct.includes('/') ? fractionValue(task.correct) : parseNumber(task.correct);
           for (const o of task.options.filter((o) => o !== task.correct)) {
             const ov = o.includes('/') ? fractionValue(o) : parseNumber(o);
@@ -1120,3 +1123,140 @@ describe('batch 2 (data, relations, probability, counting) – answers re-solved
     }
   });
 });
+
+describe('batch 3 (geometry) – answers re-solved from the prompt and the drawing', () => {
+  test('obsah-v-sieti: area from the drawn vertices', () => {
+    const NAMES: Record<string, number> = { trojuholník: 3, štvoruholník: 4, päťuholník: 5, šesťuholník: 6, štvorec: 4 };
+    for (const task of allTasks(byId('obsah-v-sieti'))) {
+      const pts = task.grid!.polygon!;
+      const n = pts.length;
+      const shape = /nakreslený (\S+?)[,.]/.exec(task.prompt)![1];
+      assert.equal(n, NAMES[shape], `${task.id}: ${shape} with ${n} vertices`);
+      assert.ok(pts.every(([x, y]) => x >= 0 && x <= task.grid!.cols && y >= 0 && y <= task.grid!.rows), task.id);
+      // Convex and without repeated or collinear vertices: every turn goes the same way.
+      const turns = pts.map(([x1, y1], i) => {
+        const [x2, y2] = pts[(i + 1) % n];
+        const [x3, y3] = pts[(i + 2) % n];
+        return Math.sign((x2 - x1) * (y3 - y2) - (y2 - y1) * (x3 - x2));
+      });
+      assert.ok(turns.every((t) => t === turns[0] && t !== 0), `${task.id}: not convex`);
+      if (shape === 'štvorec') {
+        const sides = pts.map(([x1, y1], i) => (pts[(i + 1) % n][0] - x1) ** 2 + (pts[(i + 1) % n][1] - y1) ** 2);
+        assert.ok(sides.every((s) => s === sides[0]), task.id);
+        assert.ok(!pts.some(([x], i) => x === pts[(i + 1) % n][0]), `${task.id}: a side lies on a grid line`);
+      }
+      const twice = Math.abs(pts.reduce((s, [x1, y1], i) => s + x1 * pts[(i + 1) % n][1] - pts[(i + 1) % n][0] * y1, 0));
+      const side = numbersIn(task.prompt.split('meria')[1])[0];
+      assert.ok(close(value(task), (twice / 2) * side * side), `${task.id}: ${task.correct}`);
+    }
+  });
+
+  test('uhly-v-praxi', () => {
+    for (const task of allTasks(byId('uhly-v-praxi'))) {
+      const prompt = plain(task.prompt);
+      const x = value(task);
+      if (/zvierajú/.test(prompt)) {
+        const [h, m] = /o (\d+)\.(\d+)\?/.exec(prompt)!.slice(1).map(Number);
+        const raw = Math.abs((h % 12) * 30 + m / 2 - m * 6);
+        assert.ok(close(x, Math.min(raw, 360 - raw)), `${task.id}: ${prompt}`);
+      } else if (/otočí/.test(prompt)) {
+        const [h1, m1, h2, m2] = /od (\d+)\.(\d+) do (\d+)\.(\d+)/.exec(prompt)!.slice(1).map(Number);
+        const minutes = h2 * 60 + m2 - (h1 * 60 + m1);
+        assert.ok(minutes > 0, task.id);
+        assert.ok(close(x, minutes * (/hodinová/.test(prompt) ? 0.5 : 6)), `${task.id}: ${prompt}`);
+      } else if (/lichobežníku/.test(prompt)) {
+        const a = numbersIn(prompt)[0];
+        const ask = /pri vrchole ([BCD])\?/.exec(prompt)![1];
+        assert.equal(x, ask === 'B' ? a : 180 - a, task.id);
+      } else {
+        const [, at, e, ask] = /vonkajší uhol pri vrchole ([AC]) veľkosť (\d+)°.*pri vrchole ([ABC])\?/.exec(prompt)!.map((s, i) => (i === 2 ? Number(s) : s)) as [string, string, number, string];
+        const gamma = at === 'C' ? 180 - e : 180 - 2 * (180 - e);
+        const base = (180 - gamma) / 2;
+        assert.ok(gamma > 0 && base > 0, task.id);
+        assert.ok(close(x, ask === 'C' ? gamma : base), `${task.id}: ${prompt}`);
+      }
+    }
+  });
+
+  test('telesa-v-praxi', () => {
+    for (const task of allTasks(byId('telesa-v-praxi'))) {
+      const prompt = plain(task.prompt);
+      const nums = numbersIn(prompt);
+      const x = value(task);
+      if (/krabice/.test(prompt)) {
+        const [a, b, c, k] = nums;
+        assert.equal(x, Math.floor(a / k) * Math.floor(b / k) * Math.floor(c / k), task.id);
+        assert.notEqual(x, Math.floor((a * b * c) / k ** 3), `${task.id}: dividing volumes would also work`);
+      } else if (/do radu/.test(prompt)) {
+        const [n, a] = nums;
+        assert.equal(x, 2 * (a * a + 2 * a * n * a), task.id);
+      } else if (/rozrežeme/.test(prompt)) {
+        const [a, b] = nums;
+        assert.equal(a % b, 0, task.id);
+        assert.equal(x, (a / b) ** 3 * 6 * b * b - 6 * a * a, task.id);
+      } else if (/Aký objem/.test(prompt)) {
+        const [a, b, h] = nums;
+        assert.ok(close(x, a * b * h), task.id);
+      } else {
+        const [a, b, v] = nums;
+        assert.ok(close(x * a * b, v), task.id);
+      }
+    }
+  });
+
+  test('jednotky-v-praxi', () => {
+    const SIZE: Record<string, number> = { 'mm²': 1, 'cm²': 100, 'dm²': 10_000, 'm²': 1_000_000, 'cm³': 1, ml: 1, 'dm³': 1000, l: 1000, 'm³': 1_000_000 };
+    const minutesOf = (t: string) => Number(t.split('.')[0]) * 60 + Number(t.split('.')[1]);
+    for (const task of allTasks(byId('jednotky-v-praxi'))) {
+      const prompt = plain(task.prompt);
+      if (/Ktorá z hodnôt/.test(prompt)) {
+        assert.equal(task.type, 'mc', task.id);
+        if (task.type !== 'mc') continue;
+        const amount = (o: string) => parseNumber(o)! * SIZE[plain(o).split(' ').pop()!];
+        const values = task.options.map(amount);
+        const target = /najväčšia/.test(prompt) ? Math.max(...values) : Math.min(...values);
+        assert.equal(values.filter((v) => close(v, target)).length, 1, task.id);
+        assert.ok(close(amount(task.correct), target), `${task.id}: ${task.options.join(' | ')}`);
+        assert.equal(new Set(task.options.map((o) => plain(o).split(' ').pop())).size, 4, `${task.id}: units repeat`);
+      } else if (/obkladačkami/.test(prompt)) {
+        const [w, h, p, q, n] = numbersIn(prompt);
+        const tiles = ((w * 100) / p) * ((h * 100) / q);
+        assert.ok(Number.isInteger((w * 100) / p) && Number.isInteger((h * 100) / q), task.id);
+        assert.equal(value(task), Math.ceil(tiles / n), task.id);
+        assert.notEqual(tiles % n, 0, task.id);
+      } else if (/odišiel/.test(prompt)) {
+        const start = minutesOf(/o (\d+\.\d+)\./.exec(prompt)![1]);
+        const m = /trvala (\d+) h(?: (\d+) min)?/.exec(prompt)!;
+        const end = (start + Number(m[1]) * 60 + Number(m[2] ?? 0)) % 1440;
+        assert.equal(task.correct, `${Math.floor(end / 60)}.${String(end % 60).padStart(2, '0')}`, `${task.id}: ${prompt}`);
+      } else {
+        const [start, end] = [...prompt.matchAll(/(\d+\.\d+)/g)].map((m) => minutesOf(m[1]));
+        assert.equal(value(task), (end - start + 1440) % 1440, `${task.id}: ${prompt}`);
+      }
+    }
+  });
+
+  test('mierka-obsah', () => {
+    for (const task of allTasks(byId('mierka-obsah'))) {
+      const prompt = plain(task.prompt);
+      const x = value(task);
+      const scales = [...prompt.matchAll(/1 : ([\d ]+\d)/g)].map((m) => parseNumber(m[1])!);
+      if (/ihrisko/.test(prompt)) {
+        const [a, b] = numbersIn(prompt.split('rozmermi')[1]);
+        assert.ok(close(x, ((a * scales[0]) / 100) * ((b * scales[0]) / 100)), task.id);
+      } else if (/lesa/.test(prompt)) {
+        const [a, b] = numbersIn(prompt.split('rozmermi')[1]);
+        assert.ok(close(x, ((a * scales[0]) / 100_000) * ((b * scales[0]) / 100_000)), task.id);
+      } else if (/Záhrada/.test(prompt)) {
+        const [a, b] = numbersIn(prompt.split('rozmery')[1]);
+        assert.ok(close(x, ((a * 100) / scales[0]) * ((b * 100) / scales[0])), task.id);
+      } else {
+        const s = numbersIn(prompt.split('obsah')[1])[0];
+        assert.ok(close(x, s * (scales[0] / scales[1]) ** 2), `${task.id}: ${prompt}`);
+      }
+      assert.ok(isIntHundredths(x), `${task.id}: ${task.correct}`);
+    }
+  });
+});
+
+const isIntHundredths = (x: number) => Math.abs(x * 100 - Math.round(x * 100)) < 1e-6;

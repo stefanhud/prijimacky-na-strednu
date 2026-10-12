@@ -47,6 +47,11 @@ import { dataVPraxi } from './data-v-praxi';
 import { kombinatorikaPodmienky } from './kombinatorika-podmienky';
 import { pravdepodobnostViac } from './pravdepodobnost-viac';
 import { umernostDve } from './umernost-dve';
+import { obsahVSieti } from './obsah-v-sieti';
+import { jednotkyVPraxi } from './jednotky-v-praxi';
+import { mierkaObsah } from './mierka-obsah';
+import { telesaVPraxi } from './telesa-v-praxi';
+import { uhlyVPraxi } from './uhly-v-praxi';
 
 /**
  * Generator templates. The first 10 are the ones listed in docs/obsah-matematika.md; the next 14
@@ -104,4 +109,10 @@ export const MATH_TEMPLATES: MathTemplate[] = [
   pravdepodobnostViac,
   kombinatorikaPodmienky,
   automat,
+  // Geometry in context (batch 3).
+  obsahVSieti,
+  uhlyVPraxi,
+  telesaVPraxi,
+  jednotkyVPraxi,
+  mierkaObsah,
 ];

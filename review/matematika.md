@@ -4490,3 +4490,432 @@ A) 11 · B) 45 · C) 4 · D) 24
 **Správna odpoveď:** A) 11  
 **Vysvetlenie:** Vyskúšame obe vetvy. Vetva „ak je“: 24 : 4 + 5 = 11. Vetva „ak nie je“: 24 · 2 − 3 = 45. Číslo 45 je väčšie ako 10, takže z 45 by automat použil inú vetvu a 24 by nevyšlo. Vložili sme 11: číslo 11 je väčšie ako 10, preto automat počíta (11 − 5) · 4 = 24.  
 **Typická chyba:** Pri ceste naspäť over, či nájdené číslo naozaj spĺňa podmienku vetvy, ktorou si počítal.
+
+### Obsah mnohouholníka v štvorcovej sieti · `obsah-v-sieti`
+
+- **Parametre:** sieť 9 × 7 štvorčekov; mnohouholník: obdĺžnik 3–7 × 3–5 štvorčekov s 1–3 odrezanými rohmi (pravouhlé trojuholníky), 3 až 6 vrcholov; šikmý štvorec so stranou p, q (1–4) štvorčeka; strana štvorčeka 1 cm alebo 2 cm
+- **Obmedzenia:** vrcholy sú v bodoch siete; odrezané trojuholníky sa neprekrývajú; obsah je celé číslo alebo x,5
+- **Nesprávne možnosti z typických chýb:** obsah celého obdĺžnika, odčítané trojuholníky bez delenia dvomi, spočítané len celé štvorčeky alebo všetky zasiahnuté štvorčeky, pri strane 2 cm násobenie dvomi namiesto štyrmi
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Na obrázku je v štvorcovej sieti nakreslený {shape}. Strana každého štvorčeka meria 1 cm. Aký obsah má tento {shape}?
+2. Na obrázku je v štvorcovej sieti nakreslený {shape}. Strana každého štvorčeka meria 2 cm. Aký obsah má tento {shape}?
+3. Na obrázku je v štvorcovej sieti nakreslený štvorec, ktorého strany neležia na čiarach siete. Strana každého štvorčeka meria 1 cm. Aký obsah má tento štvorec?
+
+**Príklady úloh:**
+
+#### `obsah-v-sieti:open:101`
+
+otvorená · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: stredná · stav: draft
+
+**Obrázok:**
+
+Sieť 9 × 7 štvorčekov, mnohouholník s vrcholmi [2; 2], [8; 1], [8; 5], [3; 5], [2; 3] (bod [x; y]: x čiar zľava, y čiar zhora)
+
+Na obrázku je v štvorcovej sieti nakreslený päťuholník. Strana každého štvorčeka meria 1 cm. Aký obsah má tento päťuholník?
+
+**Správna odpoveď:** 20 cm²  
+**Vysvetlenie:** Päťuholník doplníme na obdĺžnik 6 × 4, ktorý obsahuje 24 štvorčekov. Odrežeme z neho pravouhlé trojuholníky v rohoch: 6 · 1 : 2 = 3, 1 · 2 : 2 = 1. Obsah v štvorčekoch je 24 − 3 − 1 = 20. Jeden štvorček má obsah 1 cm², teda obsah je 20 cm².  
+**Typická chyba:** Šikmé strany delia štvorčeky na časti – nestačí ich spočítať. Doplň útvar na obdĺžnik a odčítaj pravouhlé trojuholníky; každý má obsah (a · b) : 2.
+
+#### `obsah-v-sieti:open:202`
+
+otvorená · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: stredná · stav: draft
+
+**Obrázok:**
+
+Sieť 9 × 7 štvorčekov, mnohouholník s vrcholmi [1; 3], [2; 2], [8; 2], [8; 4], [5; 5], [1; 5] (bod [x; y]: x čiar zľava, y čiar zhora)
+
+Na obrázku je v štvorcovej sieti nakreslený šesťuholník. Strana každého štvorčeka meria 1 cm. Aký obsah má tento šesťuholník?
+
+**Správna odpoveď:** 19 cm²  
+**Vysvetlenie:** Šesťuholník doplníme na obdĺžnik 7 × 3, ktorý obsahuje 21 štvorčekov. Odrežeme z neho pravouhlé trojuholníky v rohoch: 3 · 1 : 2 = 1,5, 1 · 1 : 2 = 0,5. Obsah v štvorčekoch je 21 − 1,5 − 0,5 = 19. Jeden štvorček má obsah 1 cm², teda obsah je 19 cm².  
+**Typická chyba:** Šikmé strany delia štvorčeky na časti – nestačí ich spočítať. Doplň útvar na obdĺžnik a odčítaj pravouhlé trojuholníky; každý má obsah (a · b) : 2.
+
+#### `obsah-v-sieti:open:303`
+
+otvorená · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: ťažká · stav: draft
+
+**Obrázok:**
+
+Sieť 9 × 7 štvorčekov, mnohouholník s vrcholmi [2; 3], [5; 1], [7; 4], [4; 6] (bod [x; y]: x čiar zľava, y čiar zhora)
+
+Na obrázku je v štvorcovej sieti nakreslený štvorec, ktorého strany neležia na čiarach siete. Strana každého štvorčeka meria 1 cm. Aký obsah má tento štvorec?
+
+**Správna odpoveď:** 13 cm²  
+**Vysvetlenie:** Štvorec doplníme na väčší štvorec 5 × 5, ktorý obsahuje 25 štvorčekov. Odrežeme z neho pravouhlé trojuholníky v rohoch: 3 · 2 : 2 = 3, 2 · 3 : 2 = 3, 3 · 2 : 2 = 3, 2 · 3 : 2 = 3. Obsah v štvorčekoch je 25 − 3 − 3 − 3 − 3 = 13. Jeden štvorček má obsah 1 cm², teda obsah je 13 cm².  
+**Typická chyba:** Šikmé strany delia štvorčeky na časti – nestačí ich spočítať. Doplň útvar na obdĺžnik a odčítaj pravouhlé trojuholníky; každý má obsah (a · b) : 2.
+
+#### `obsah-v-sieti:mc:404`
+
+uzavretá · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: ťažká · stav: draft
+
+**Obrázok:**
+
+Sieť 9 × 7 štvorčekov, mnohouholník s vrcholmi [2; 3], [6; 2], [6; 5], [2; 5] (bod [x; y]: x čiar zľava, y čiar zhora)
+
+Na obrázku je v štvorcovej sieti nakreslený štvoruholník. Strana každého štvorčeka meria 2 cm. Aký obsah má tento štvoruholník?
+
+A) 40 cm² · B) 48 cm² · C) 32 cm² · D) 44 cm²
+
+**Správna odpoveď:** A) 40 cm²  
+**Vysvetlenie:** Štvoruholník doplníme na obdĺžnik 4 × 3, ktorý obsahuje 12 štvorčekov. Odrežeme z neho pravouhlý trojuholník v rohu: 4 · 1 : 2 = 2. Obsah v štvorčekoch je 12 − 2 = 10. Jeden štvorček má obsah 2 · 2 = 4 cm², teda obsah je 10 · 4 = 40 cm².  
+**Typická chyba:** Štvorček so stranou 2 cm má obsah 4 cm², nie 2 cm² – počet štvorčekov treba násobiť štyrmi.
+
+#### `obsah-v-sieti:mc:505`
+
+uzavretá · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: stredná · stav: draft
+
+**Obrázok:**
+
+Sieť 9 × 7 štvorčekov, mnohouholník s vrcholmi [1; 2], [5; 2], [8; 4], [8; 6], [7; 6], [1; 5] (bod [x; y]: x čiar zľava, y čiar zhora)
+
+Na obrázku je v štvorcovej sieti nakreslený šesťuholník. Strana každého štvorčeka meria 1 cm. Aký obsah má tento šesťuholník?
+
+A) 22 cm² · B) 28 cm² · C) 16 cm² · D) 17 cm²
+
+**Správna odpoveď:** A) 22 cm²  
+**Vysvetlenie:** Šesťuholník doplníme na obdĺžnik 7 × 4, ktorý obsahuje 28 štvorčekov. Odrežeme z neho pravouhlé trojuholníky v rohoch: 3 · 2 : 2 = 3, 6 · 1 : 2 = 3. Obsah v štvorčekoch je 28 − 3 − 3 = 22. Jeden štvorček má obsah 1 cm², teda obsah je 22 cm².  
+**Typická chyba:** Šikmé strany delia štvorčeky na časti – nestačí ich spočítať. Doplň útvar na obdĺžnik a odčítaj pravouhlé trojuholníky; každý má obsah (a · b) : 2.
+
+#### `obsah-v-sieti:mc:606`
+
+uzavretá · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: ťažká · stav: draft
+
+**Obrázok:**
+
+Sieť 9 × 7 štvorčekov, mnohouholník s vrcholmi [2; 3], [3; 1], [5; 2], [4; 4] (bod [x; y]: x čiar zľava, y čiar zhora)
+
+Na obrázku je v štvorcovej sieti nakreslený štvorec, ktorého strany neležia na čiarach siete. Strana každého štvorčeka meria 1 cm. Aký obsah má tento štvorec?
+
+A) 5 cm² · B) 9 cm² · C) 1 cm² · D) 6 cm²
+
+**Správna odpoveď:** A) 5 cm²  
+**Vysvetlenie:** Štvorec doplníme na väčší štvorec 3 × 3, ktorý obsahuje 9 štvorčekov. Odrežeme z neho pravouhlé trojuholníky v rohoch: 1 · 2 : 2 = 1, 2 · 1 : 2 = 1, 1 · 2 : 2 = 1, 2 · 1 : 2 = 1. Obsah v štvorčekoch je 9 − 1 − 1 − 1 − 1 = 5. Jeden štvorček má obsah 1 cm², teda obsah je 5 cm².  
+**Typická chyba:** Šikmé strany delia štvorčeky na časti – nestačí ich spočítať. Doplň útvar na obdĺžnik a odčítaj pravouhlé trojuholníky; každý má obsah (a · b) : 2.
+
+### Uhly v praxi: ručičky hodín, rovnoramenný lichobežník a trojuholník · `uhly-v-praxi`
+
+- **Parametre:** hodiny: čas h.mm, minúty po 5, hodiny 1–12; otočenie: od 1 h do 5 h 40 min; lichobežník: uhol pri A 40°–85°; trojuholník: vonkajší uhol 100°–170° pri C alebo 95°–175° pri A
+- **Obmedzenia:** pri hodinách je výsledok menší z dvoch uhlov (najviac 180°); uhly v trojuholníku sú kladné a celé alebo x,5
+- **Nesprávne možnosti z typických chýb:** hodiny: hodinová ručička stojí na celej hodine, väčší z uhlov; otočenie: hodinová ručička rýchlosťou minútovej (6° za minútu); lichobežník: všetky uhly rovnaké, uhol ako v trojuholníku; vonkajší uhol: zamenený s vnútorným, zabudnuté delenie dvomi
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Aký veľký je menší z uhlov, ktoré zvierajú hodinová a minútová ručička hodín o {time}?
+2. O koľko stupňov sa otočí {hand} ručička hodín od {from} do {to} toho istého dňa?
+3. V rovnoramennom lichobežníku ABCD so základňami AB a CD má vnútorný uhol pri vrchole A veľkosť {a}. Akú veľkosť má vnútorný uhol pri vrchole {ask}?
+4. V rovnoramennom trojuholníku ABC so základňou AB má vonkajší uhol pri vrchole {at} veľkosť {e}. Akú veľkosť má vnútorný uhol pri vrchole {ask}?
+
+**Príklady úloh:**
+
+#### `uhly-v-praxi:open:101`
+
+otvorená · Geometria a meranie – Uhly · náročnosť: ťažká · stav: draft
+
+Aký veľký je menší z uhlov, ktoré zvierajú hodinová a minútová ručička hodín o 10.35?
+
+**Správna odpoveď:** 107,5°  
+**Vysvetlenie:** Minútová ručička sa za minútu otočí o 6°, hodinová o 0,5°. O 10.35 je minútová ručička 35 · 6° = 210° od čísla 12, hodinová 10 · 30° + 35 · 0,5° = 317,5°. Rozdiel je 107,5°.  
+**Typická chyba:** Hodinová ručička nestojí presne na čísle 10 – za 35 minút sa posunie o 35 · 0,5° = 17,5° ďalej.
+
+#### `uhly-v-praxi:open:202`
+
+otvorená · Geometria a meranie – Uhly · náročnosť: ťažká · stav: draft
+
+Aký veľký je menší z uhlov, ktoré zvierajú hodinová a minútová ručička hodín o 12.15?
+
+**Správna odpoveď:** 82,5°  
+**Vysvetlenie:** Minútová ručička sa za minútu otočí o 6°, hodinová o 0,5°. O 12.15 je minútová ručička 15 · 6° = 90° od čísla 12, hodinová 0 · 30° + 15 · 0,5° = 7,5°. Rozdiel je 82,5°.  
+**Typická chyba:** Hodinová ručička nestojí presne na čísle 12 – za 15 minút sa posunie o 15 · 0,5° = 7,5° ďalej.
+
+#### `uhly-v-praxi:open:303`
+
+otvorená · Geometria a meranie – Uhly · náročnosť: ťažká · stav: draft
+
+V rovnoramennom trojuholníku ABC so základňou AB má vonkajší uhol pri vrchole A veľkosť 120°. Akú veľkosť má vnútorný uhol pri vrchole C?
+
+**Správna odpoveď:** 60°  
+**Vysvetlenie:** Vnútorný uhol pri A je 180° − 120° = 60°. Rovnako veľký je uhol pri B (uhly pri základni sú zhodné). Uhol pri C je 180° − 2 · 60° = 60°.  
+**Typická chyba:** Vonkajší uhol leží vedľa vnútorného – spolu majú 180°. Najprv z neho vypočítaj vnútorný uhol.
+
+#### `uhly-v-praxi:mc:404`
+
+uzavretá · Geometria a meranie – Uhly · náročnosť: stredná · stav: draft
+
+O koľko stupňov sa otočí minútová ručička hodín od 8.10 do 11.30 toho istého dňa?
+
+A) 1 200° · B) 100° · C) 200° · D) 1 140°
+
+**Správna odpoveď:** A) 1 200°  
+**Vysvetlenie:** Od 8.10 do 11.30 uplynie 3 h 20 min = 200 minút. Minútová ručička prejde 360° za 60 minút, teda 6° za minútu: 200 · 6° = 1 200°.  
+**Typická chyba:** Minútová ručička obehne celý ciferník (360°) za každú hodinu – za minútu sa otočí o 6°.
+
+#### `uhly-v-praxi:mc:505`
+
+uzavretá · Geometria a meranie – Uhly · náročnosť: ťažká · stav: draft
+
+Aký veľký je menší z uhlov, ktoré zvierajú hodinová a minútová ručička hodín o 11.35?
+
+A) 137,5° · B) 120° · C) 222,5° · D) 152,5°
+
+**Správna odpoveď:** A) 137,5°  
+**Vysvetlenie:** Minútová ručička sa za minútu otočí o 6°, hodinová o 0,5°. O 11.35 je minútová ručička 35 · 6° = 210° od čísla 12, hodinová 11 · 30° + 35 · 0,5° = 347,5°. Rozdiel je 137,5°.  
+**Typická chyba:** Hodinová ručička nestojí presne na čísle 11 – za 35 minút sa posunie o 35 · 0,5° = 17,5° ďalej.
+
+#### `uhly-v-praxi:mc:606`
+
+uzavretá · Geometria a meranie – Uhly · náročnosť: ťažká · stav: draft
+
+V rovnoramennom trojuholníku ABC so základňou AB má vonkajší uhol pri vrchole A veľkosť 170°. Akú veľkosť má vnútorný uhol pri vrchole C?
+
+A) 160° · B) 10° · C) 80° · D) 170°
+
+**Správna odpoveď:** A) 160°  
+**Vysvetlenie:** Vnútorný uhol pri A je 180° − 170° = 10°. Rovnako veľký je uhol pri B (uhly pri základni sú zhodné). Uhol pri C je 180° − 2 · 10° = 160°.  
+**Typická chyba:** Vonkajší uhol leží vedľa vnútorného – spolu majú 180°. Najprv z neho vypočítaj vnútorný uhol.
+
+### Telesá v praxi: kocky v krabici, zlepené a rozrezané kocky, hladina vody · `telesa-v-praxi`
+
+- **Parametre:** krabica: rozmery 12–60 cm, kocky s hranou 3–8 cm; rad: 3–8 kociek s hranou 2–6 cm; rozrezanie: hrana 4–12 cm na kocky s hranou 1–4 cm; akvárium: dno 20–60 cm × 15–40 cm (po 5), hladina stúpne o 0,5–4 cm
+- **Obmedzenia:** krabica: aspoň jeden rozmer nie je násobkom hrany kocky a delenie objemov dá iný výsledok; rozrezanie: hrana veľkej kocky je násobkom hrany malej; akvárium: objem a výška vychádzajú na najviac 1 desatinné miesto
+- **Nesprávne možnosti z typických chýb:** krabica: objem krabice vydelený objemom kocky, zaokrúhlenie nahor; rad: súčet povrchov všetkých kociek, za každý spoj odčítaná len jedna stena; rozrezanie: celkový povrch malých kociek namiesto rozdielu; akvárium: objem celej vody, delenie len jedným rozmerom dna
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Do krabice tvaru kvádra s vnútornými rozmermi {a}, {b} a {c} ukladáme drevené kocky s hranou {k}. Najviac koľko kociek sa do krabice zmestí?
+2. Z {n} rovnakých kociek s hranou {a} zlepíme kváder tak, že ich položíme do radu jednu za druhou. Aký povrch má tento kváder?
+3. Kocku s hranou {a} rozrežeme na rovnaké kocky s hranou {b}. O koľko cm² je súčet povrchov všetkých malých kociek väčší ako povrch pôvodnej kocky?
+4. Akvárium tvaru kvádra má dno s rozmermi {a} a {b}. Keď doň ponoríme kameň, hladina vody stúpne o {h} a voda nevytečie. Aký objem má kameň v cm³?
+5. Akvárium tvaru kvádra má dno s rozmermi {a} a {b}. O koľko centimetrov stúpne hladina vody, ak doň ponoríme kameň s objemom {v}? Voda z akvária nevytečie.
+
+**Príklady úloh:**
+
+#### `telesa-v-praxi:open:101`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+
+Do krabice tvaru kvádra s vnútornými rozmermi 38 cm, 43 cm a 23 cm ukladáme drevené kocky s hranou 7 cm. Najviac koľko kociek sa do krabice zmestí?
+
+**Správna odpoveď:** 90  
+**Vysvetlenie:** Pozdĺž každej hrany krabice sa zmestí len celý počet kociek: 38 : 7 ≐ 5,43, teda 5; 43 : 7 ≐ 6,14, teda 6; 23 : 7 ≐ 3,29, teda 3. Spolu 5 · 6 · 3 = 90 kociek.  
+**Typická chyba:** Objem krabice vydelený objemom kocky (37 582 : 343) nestačí – kocky sa nedajú rozrezať, takže zvyšné miesto pri stenách zostane prázdne.
+
+#### `telesa-v-praxi:open:202`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+
+Do krabice tvaru kvádra s vnútornými rozmermi 22 cm, 36 cm a 22 cm ukladáme drevené kocky s hranou 8 cm. Najviac koľko kociek sa do krabice zmestí?
+
+**Správna odpoveď:** 16  
+**Vysvetlenie:** Pozdĺž každej hrany krabice sa zmestí len celý počet kociek: 22 : 8 = 2,75, teda 2; 36 : 8 = 4,5, teda 4; 22 : 8 = 2,75, teda 2. Spolu 2 · 4 · 2 = 16 kociek.  
+**Typická chyba:** Objem krabice vydelený objemom kocky (17 424 : 512) nestačí – kocky sa nedajú rozrezať, takže zvyšné miesto pri stenách zostane prázdne.
+
+#### `telesa-v-praxi:open:303`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+
+Akvárium tvaru kvádra má dno s rozmermi 55 cm a 25 cm. O koľko centimetrov stúpne hladina vody, ak doň ponoríme kameň s objemom 2 750 cm³? Voda z akvária nevytečie.
+
+**Správna odpoveď:** 2  
+**Vysvetlenie:** Voda, ktorú kameň vytlačí, má objem 2 750 cm³ a tvorí kváder s dnom 55 cm × 25 cm = 1 375 cm². Jeho výška: 2 750 : 1 375 = 2 cm.  
+**Typická chyba:** Objem treba vydeliť obsahom celého dna (a · b), nie len jednou jeho stranou.
+
+#### `telesa-v-praxi:mc:404`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+
+Z 8 rovnakých kociek s hranou 2 cm zlepíme kváder tak, že ich položíme do radu jednu za druhou. Aký povrch má tento kváder?
+
+A) 136 cm² · B) 192 cm² · C) 164 cm² · D) 68 cm²
+
+**Správna odpoveď:** A) 136 cm²  
+**Vysvetlenie:** Kváder má rozmery 2 cm, 2 cm a 16 cm. Jeho povrch je 2 · (2 · 2 + 2 · 16 + 2 · 16) = 136 cm². Inak: všetky kocky (8) majú spolu 8 · 6 · 4 = 192 cm², pri každom z 7 spojov sa skryjú 2 steny: 192 − 7 · 2 · 4 = 136 cm².  
+**Typická chyba:** Pri každom spoji sa skryjú dve steny – jedna na každej z dvoch kociek.
+
+#### `telesa-v-praxi:mc:505`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+
+Do krabice tvaru kvádra s vnútornými rozmermi 37 cm, 16 cm a 37 cm ukladáme drevené kocky s hranou 8 cm. Najviac koľko kociek sa do krabice zmestí?
+
+A) 32 · B) 42 · C) 43 · D) 50
+
+**Správna odpoveď:** A) 32  
+**Vysvetlenie:** Pozdĺž každej hrany krabice sa zmestí len celý počet kociek: 37 : 8 ≐ 4,63, teda 4; 16 : 8 = 2, teda 2; 37 : 8 ≐ 4,63, teda 4. Spolu 4 · 2 · 4 = 32 kociek.  
+**Typická chyba:** Objem krabice vydelený objemom kocky (21 904 : 512) nestačí – kocky sa nedajú rozrezať, takže zvyšné miesto pri stenách zostane prázdne.
+
+#### `telesa-v-praxi:mc:606`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+
+Akvárium tvaru kvádra má dno s rozmermi 45 cm a 40 cm. O koľko centimetrov stúpne hladina vody, ak doň ponoríme kameň s objemom 900 cm³? Voda z akvária nevytečie.
+
+A) 0,5 · B) 20 · C) 22,5 · D) 5
+
+**Správna odpoveď:** A) 0,5  
+**Vysvetlenie:** Voda, ktorú kameň vytlačí, má objem 900 cm³ a tvorí kváder s dnom 45 cm × 40 cm = 1 800 cm². Jeho výška: 900 : 1 800 = 0,5 cm.  
+**Typická chyba:** Objem treba vydeliť obsahom celého dna (a · b), nie len jednou jeho stranou.
+
+### Jednotky v praxi: porovnanie obsahov a objemov, obkladačky, čas · `jednotky-v-praxi`
+
+- **Parametre:** porovnanie: 4 hodnoty s rovnakými ciframi v mm², cm², dm², m² alebo cm³, dm³, l, m³; obklad: stena 1,8–3,6 m × 1,2–2,4 m, obkladačky 10–30 cm, 6–25 kusov v balení; čas: odchod 5.00–23.55, cesta 1 h 5 min až 9 h 55 min; trvanie 65–235 minút
+- **Obmedzenia:** porovnanie: najväčšia (najmenšia) hodnota je jediná a pri premene „po desiatkach“ ako pri dĺžkach by vyšla iná; obklad: obkladačky presne vyplnia stenu, balenia nevychádzajú celé; čas cez polnoc pri nočných spojoch
+- **Nesprávne možnosti z typických chýb:** porovnanie: jednotky obsahu a objemu premieňané po 10; obklad: zaokrúhlenie nadol, počet obkladačiek namiesto balení; čas: zabudnutý prechod cez celú hodinu, časy odčítané ako desatinné čísla (21.10 − 19.45 = 165)
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Ktorá z hodnôt je {which}? _(len uzavretá)_
+2. Stenu s rozmermi {w} × {h} chceme celú obložiť obkladačkami s rozmermi {p} × {q}. Obkladačky kladieme bez škár a nerežeme ich. V jednom balení je {n} obkladačiek. Koľko balení treba kúpiť?
+3. {vehicle} odišiel o {start}. Cesta trvala {duration}. O koľkej prišiel do cieľa? _(len uzavretá)_
+4. {event} sa začal o {start} a skončil o {end}. Koľko minút trval?
+
+**Príklady úloh:**
+
+#### `jednotky-v-praxi:open:101`
+
+otvorená · Geometria a meranie – Jednotky dĺžky, obsahu, objemu, hmotnosti, času · náročnosť: ťažká · stav: draft
+
+Stenu s rozmermi 3 m × 1,8 m chceme celú obložiť obkladačkami s rozmermi 10 cm × 20 cm. Obkladačky kladieme bez škár a nerežeme ich. V jednom balení je 8 obkladačiek. Koľko balení treba kúpiť?
+
+**Správna odpoveď:** 34  
+**Vysvetlenie:** Rozmery steny v centimetroch: 300 cm × 180 cm. Počet obkladačiek na šírku: 300 : 10 = 30, na výšku: 180 : 20 = 9. Spolu 30 · 9 = 270 obkladačiek. Počet balení: 270 : 8 = 33,75 – treba zaokrúhliť nahor na 34.  
+**Typická chyba:** Balenia sa kupujú celé. Keby sme zaokrúhlili nadol na 33, niekoľko obkladačiek by chýbalo.
+
+#### `jednotky-v-praxi:open:202`
+
+otvorená · Geometria a meranie – Jednotky dĺžky, obsahu, objemu, hmotnosti, času · náročnosť: ťažká · stav: draft
+
+Stenu s rozmermi 3 m × 1,5 m chceme celú obložiť obkladačkami s rozmermi 15 cm × 15 cm. Obkladačky kladieme bez škár a nerežeme ich. V jednom balení je 6 obkladačiek. Koľko balení treba kúpiť?
+
+**Správna odpoveď:** 34  
+**Vysvetlenie:** Rozmery steny v centimetroch: 300 cm × 150 cm. Počet obkladačiek na šírku: 300 : 15 = 20, na výšku: 150 : 15 = 10. Spolu 20 · 10 = 200 obkladačiek. Počet balení: 200 : 6 = 33,33 – treba zaokrúhliť nahor na 34.  
+**Typická chyba:** Balenia sa kupujú celé. Keby sme zaokrúhlili nadol na 33, niekoľko obkladačiek by chýbalo.
+
+#### `jednotky-v-praxi:open:303`
+
+otvorená · Geometria a meranie – Jednotky dĺžky, obsahu, objemu, hmotnosti, času · náročnosť: stredná · stav: draft
+
+Koncert sa začal o 17.50 a skončil o 19.25. Koľko minút trval?
+
+**Správna odpoveď:** 95  
+**Vysvetlenie:** Od 17.50 do 18.00 je 10 minút, potom do 19.25 ešte 85 minút. Spolu 95 minút (1 h 35 min).  
+**Typická chyba:** Časy sa neodčítajú ako desatinné čísla: 19.25 − 17.50 nie je 175 minút. Počítaj po celú hodinu a potom zvyšok.
+
+#### `jednotky-v-praxi:mc:404`
+
+uzavretá · Geometria a meranie – Jednotky dĺžky, obsahu, objemu, hmotnosti, času · náročnosť: ťažká · stav: draft
+
+Stenu s rozmermi 3,6 m × 2 m chceme celú obložiť obkladačkami s rozmermi 20 cm × 25 cm. Obkladačky kladieme bez škár a nerežeme ich. V jednom balení je 10 obkladačiek. Koľko balení treba kúpiť?
+
+A) 15 · B) 14 · C) 144 · D) 16
+
+**Správna odpoveď:** A) 15  
+**Vysvetlenie:** Rozmery steny v centimetroch: 360 cm × 200 cm. Počet obkladačiek na šírku: 360 : 20 = 18, na výšku: 200 : 25 = 8. Spolu 18 · 8 = 144 obkladačiek. Počet balení: 144 : 10 = 14,4 – treba zaokrúhliť nahor na 15.  
+**Typická chyba:** Balenia sa kupujú celé. Keby sme zaokrúhlili nadol na 14, niekoľko obkladačiek by chýbalo.
+
+#### `jednotky-v-praxi:mc:505`
+
+uzavretá · Geometria a meranie – Jednotky dĺžky, obsahu, objemu, hmotnosti, času · náročnosť: ťažká · stav: draft
+
+Ktorá z hodnôt je najmenšia?
+
+A) 750 cm³ · B) 7 500 dm³ · C) 0,75 m³ · D) 75 l
+
+**Správna odpoveď:** A) 750 cm³  
+**Vysvetlenie:** Premeníme všetky hodnoty na cm³: 7 500 dm³ = 7 500 000 cm³; 750 cm³; 0,75 m³ = 750 000 cm³; 75 l = 75 000 cm³. Najmenšia je 750 cm³.  
+**Typická chyba:** Jednotky objemu sa premieňajú po 1 000 (1 dm³ = 1 000 cm³ = 1 l), nie po 10 ako jednotky dĺžky.
+
+#### `jednotky-v-praxi:mc:606`
+
+uzavretá · Geometria a meranie – Jednotky dĺžky, obsahu, objemu, hmotnosti, času · náročnosť: stredná · stav: draft
+
+Film sa začal o 19.35 a skončil o 23.15. Koľko minút trval?
+
+A) 220 · B) 380 · C) 280 · D) 160
+
+**Správna odpoveď:** A) 220  
+**Vysvetlenie:** Od 19.35 do 20.00 je 25 minút, potom do 23.15 ešte 195 minút. Spolu 220 minút (3 h 40 min).  
+**Typická chyba:** Časy sa neodčítajú ako desatinné čísla: 23.15 − 19.35 nie je 380 minút. Počítaj po celú hodinu a potom zvyšok.
+
+### Mierka a obsah · `mierka-obsah`
+
+- **Parametre:** plán 1 : 500 až 1 : 2 000, ihrisko 2–12 cm × 2–12 cm; mapa 1 : 25 000 až 1 : 100 000; záhrada 10–40 m, plán 1 : 200 až 1 : 500; zmena mierky 2- až 5-krát
+- **Obmedzenia:** výsledky majú najviac 2 desatinné miesta; pri zmene mierky vychádza obsah na celé alebo polovičné cm²
+- **Nesprávne možnosti z typických chýb:** obsah zväčšený len mierkou (nie jej druhou mocninou), zlá premena cm² na m² alebo km² (po 100 namiesto 10 000), obvod namiesto obsahu
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Na pláne školského areálu s mierkou 1 : {m} má ihrisko tvar obdĺžnika s rozmermi {a} a {b}. Aký je skutočný obsah ihriska v m²?
+2. Na mape s mierkou 1 : {m} má les tvar obdĺžnika s rozmermi {a} a {b}. Aká je skutočná rozloha lesa v km²?
+3. Záhrada tvaru obdĺžnika má rozmery {a} a {b}. Aký obsah bude mať záhrada na pláne s mierkou 1 : {m}? Výsledok uveď v cm².
+4. Na mape s mierkou 1 : {m1} má jazero obsah {s}. Aký obsah bude mať to isté jazero na mape s mierkou 1 : {m2}?
+
+**Príklady úloh:**
+
+#### `mierka-obsah:open:101`
+
+otvorená · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: ťažká · stav: draft
+
+Na pláne školského areálu s mierkou 1 : 1 000 má ihrisko tvar obdĺžnika s rozmermi 9 cm a 8 cm. Aký je skutočný obsah ihriska v m²?
+
+**Správna odpoveď:** 7 200 m²  
+**Vysvetlenie:** 1 cm na pláne je 1 000 cm = 10 m v skutočnosti. Ihrisko má rozmery 9 · 10 = 90 m a 8 · 10 = 80 m, jeho obsah je 90 · 80 = 7 200 m².  
+**Typická chyba:** Najprv premeň obe dĺžky na skutočné a až potom ich vynásob. Obsah z plánu (72 cm²) sa nenásobí číslom 1 000, ale 1 000 · 1 000.
+
+#### `mierka-obsah:open:202`
+
+otvorená · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: ťažká · stav: draft
+
+Na pláne školského areálu s mierkou 1 : 2 000 má ihrisko tvar obdĺžnika s rozmermi 4 cm a 7 cm. Aký je skutočný obsah ihriska v m²?
+
+**Správna odpoveď:** 11 200 m²  
+**Vysvetlenie:** 1 cm na pláne je 2 000 cm = 20 m v skutočnosti. Ihrisko má rozmery 4 · 20 = 80 m a 7 · 20 = 140 m, jeho obsah je 80 · 140 = 11 200 m².  
+**Typická chyba:** Najprv premeň obe dĺžky na skutočné a až potom ich vynásob. Obsah z plánu (28 cm²) sa nenásobí číslom 2 000, ale 2 000 · 2 000.
+
+#### `mierka-obsah:open:303`
+
+otvorená · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: ťažká · stav: draft
+
+Na mape s mierkou 1 : 50 000 má jazero obsah 13,5 cm². Aký obsah bude mať to isté jazero na mape s mierkou 1 : 150 000?
+
+**Správna odpoveď:** 1,5 cm²  
+**Vysvetlenie:** Mierka 1 : 150 000 je 3-krát menej podrobná, preto sú všetky dĺžky na druhej mape 3-krát kratšie. Obsah sa zmení 3 · 3 = 9-krát: 13,5 : 9 = 1,5 cm².  
+**Typická chyba:** Keď sa dĺžky zmenia 3-krát, obsah sa zmení 9-krát (dĺžka aj šírka), nie 3-krát.
+
+#### `mierka-obsah:mc:404`
+
+uzavretá · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: ťažká · stav: draft
+
+Na mape s mierkou 1 : 100 000 má les tvar obdĺžnika s rozmermi 2 cm a 10,5 cm. Aká je skutočná rozloha lesa v km²?
+
+A) 21 km² · B) 2 100 km² · C) 2,1 km² · D) 25 km²
+
+**Správna odpoveď:** A) 21 km²  
+**Vysvetlenie:** 1 cm na mape je 100 000 cm = 1 km. Les má rozmery 2 · 1 = 2 km a 10,5 · 1 = 10,5 km, jeho rozloha je 2 · 10,5 = 21 km².  
+**Typická chyba:** Mierka platí pre dĺžky. Obe strany preveď na kilometre a až potom počítaj obsah.
+
+#### `mierka-obsah:mc:505`
+
+uzavretá · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: ťažká · stav: draft
+
+Na pláne školského areálu s mierkou 1 : 2 000 má ihrisko tvar obdĺžnika s rozmermi 7 cm a 3 cm. Aký je skutočný obsah ihriska v m²?
+
+A) 8 400 m² · B) 4,2 m² · C) 840 000 m² · D) 84 m²
+
+**Správna odpoveď:** A) 8 400 m²  
+**Vysvetlenie:** 1 cm na pláne je 2 000 cm = 20 m v skutočnosti. Ihrisko má rozmery 7 · 20 = 140 m a 3 · 20 = 60 m, jeho obsah je 140 · 60 = 8 400 m².  
+**Typická chyba:** Najprv premeň obe dĺžky na skutočné a až potom ich vynásob. Obsah z plánu (21 cm²) sa nenásobí číslom 2 000, ale 2 000 · 2 000.
+
+#### `mierka-obsah:mc:606`
+
+uzavretá · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: ťažká · stav: draft
+
+Na mape s mierkou 1 : 25 000 má jazero obsah 1,5 cm². Aký obsah bude mať to isté jazero na mape s mierkou 1 : 5 000?
+
+A) 37,5 cm² · B) 7,5 cm² · C) 0,06 cm² · D) 0,3 cm²
+
+**Správna odpoveď:** A) 37,5 cm²  
+**Vysvetlenie:** Mierka 1 : 5 000 je 5-krát podrobnejšia, preto sú všetky dĺžky na druhej mape 5-krát dlhšie. Obsah sa zmení 5 · 5 = 25-krát: 1,5 · 25 = 37,5 cm².  
+**Typická chyba:** Keď sa dĺžky zmenia 5-krát, obsah sa zmení 25-krát (dĺžka aj šírka), nie 5-krát.

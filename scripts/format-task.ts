@@ -17,6 +17,10 @@ export function topicLabel(task: Task): string {
  * S the centre (shown in the cell whose top-left corner it is).
  */
 export function gridLines(grid: GridFigure): string[] {
+  if (grid.polygon) {
+    const points = grid.polygon.map(([x, y]) => `[${x}; ${y}]`).join(', ');
+    return [`Sieť ${grid.cols} × ${grid.rows} štvorčekov, mnohouholník s vrcholmi ${points} (bod [x; y]: x čiar zľava, y čiar zhora)`];
+  }
   const at = (cells: [number, number][] | undefined, x: number, y: number) => cells?.some(([a, b]) => a === x && b === y);
   const lines: string[] = [];
   for (let y = 0; y < grid.rows; y++) {
@@ -40,7 +44,9 @@ export function dataMarkdown(data: { table?: TextTable; chart?: TextChart; grid?
   if (data.chart) {
     out.push(`**Graf: ${data.chart.title}**`, '', '| | počet |', '| --- | --- |', ...data.chart.bars.map((b) => `| ${b.label} | ${b.value} |`), '');
   }
-  if (data.grid) {
+  if (data.grid?.polygon) {
+    out.push('**Obrázok:**', '', ...gridLines(data.grid), '');
+  } else if (data.grid) {
     out.push('**Obrázok** (█ vyfarbené, ░ doplnené v riešení, │ ─ os o, S stred súmernosti – je v ľavom hornom rohu svojho políčka):', '', '```', ...gridLines(data.grid), '```', '');
   }
   return out;

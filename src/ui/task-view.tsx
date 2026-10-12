@@ -326,15 +326,22 @@ function BarChart({ chart, subject }: { chart: TextChart; subject: Subject }) {
 function GridDrawing({ grid, subject, revealed }: { grid: GridFigure; subject: Subject; revealed?: boolean }) {
   const c = useColors();
   const p = useSubjectPalette(subject);
+  // Slanted polygon edges are rotated views, which need the grid's size in points.
+  const [width, setWidth] = useState(0);
   const pct = (v: number, of: number) => `${(v / of) * 100}%` as const;
   const cell = ([x, y]: [number, number]) => ({ left: pct(x, grid.cols), top: pct(y, grid.rows), width: pct(1, grid.cols), height: pct(1, grid.rows) });
   const label =
-    `Štvorcová sieť ${grid.cols} × ${grid.rows}, vyfarbených štvorčekov: ${grid.cells.length}` +
+    `Štvorcová sieť ${grid.cols} × ${grid.rows}` +
+    (grid.polygon
+      ? `, mnohouholník s vrcholmi v bodoch siete (stĺpec; riadok): ${grid.polygon.map(([x, y]) => `${x}; ${y}`).join(', ')}`
+      : `, vyfarbených štvorčekov: ${grid.cells.length}`) +
     (grid.axis ? `, ${grid.axis.dir === 'v' ? 'zvislá' : 'vodorovná'} os o` : '') +
     (grid.center ? ', stred súmernosti S' : '');
+  const unit = width / grid.cols;
   return (
     <View
       style={[styles.grid, { aspectRatio: grid.cols / grid.rows, borderColor: c.borderStrong, backgroundColor: c.surface }]}
+      onLayout={grid.polygon ? (e) => setWidth(e.nativeEvent.layout.width) : undefined}
       accessibilityRole="image"
       accessibilityLabel={label}>
       {grid.cells.map((xy) => (
@@ -366,6 +373,31 @@ function GridDrawing({ grid, subject, revealed }: { grid: GridFigure; subject: S
           </Txt>
         </>
       )}
+      {unit > 0 &&
+        grid.polygon?.map(([x1, y1], i) => {
+          const [x2, y2] = grid.polygon![(i + 1) % grid.polygon!.length];
+          const length = Math.hypot(x2 - x1, y2 - y1) * unit;
+          return (
+            <View
+              key={`e${i}`}
+              style={[
+                styles.abs,
+                styles.gridEdge,
+                {
+                  left: ((x1 + x2) / 2) * unit - length / 2,
+                  top: ((y1 + y2) / 2) * unit - EDGE / 2,
+                  width: length,
+                  backgroundColor: p.main,
+                  transform: [{ rotate: `${Math.atan2(y2 - y1, x2 - x1)}rad` }],
+                },
+              ]}
+            />
+          );
+        })}
+      {unit > 0 &&
+        grid.polygon?.map(([x, y], i) => (
+          <View key={`p${i}`} style={[styles.abs, styles.gridVertex, { left: x * unit, top: y * unit, backgroundColor: p.main }]} />
+        ))}
       {grid.center && (
         <>
           <View
@@ -385,6 +417,9 @@ function GridDrawing({ grid, subject, revealed }: { grid: GridFigure; subject: S
     </View>
   );
 }
+
+/** Thickness of a polygon's outline on a grid, in points. */
+const EDGE = 3;
 
 /** Drama lines start with the speaker in capitals ("BABKA (vchádza): …"); stage directions are in parentheses. */
 const SPEAKER = /^([A-ZÁÄČĎÉÍĹĽŇÓÔŔŠŤÚÝŽ]{2,})(?=[ :(])/;
@@ -430,5 +465,7 @@ const styles = StyleSheet.create({
   abs: { position: 'absolute' },
   gridPoint: { width: 12, height: 12, borderRadius: 6, marginLeft: -6, marginTop: -6, borderWidth: 2 },
   gridLabel: { fontWeight: '800', fontStyle: 'italic', fontSize: 16 },
+  gridEdge: { height: EDGE, borderRadius: EDGE / 2 },
+  gridVertex: { width: EDGE + 3, height: EDGE + 3, borderRadius: (EDGE + 3) / 2, marginLeft: -(EDGE + 3) / 2, marginTop: -(EDGE + 3) / 2 },
   barValue: { minWidth: 30, textAlign: 'right', fontWeight: '700', fontVariant: ['tabular-nums'] },
 });

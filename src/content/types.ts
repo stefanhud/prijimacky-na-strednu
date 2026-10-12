@@ -89,6 +89,8 @@ export interface GridFigure {
   center?: [number, number];
   /** Cells shown only with the solution (the part the student had to add). */
   solution?: GridCell[];
+  /** A polygon outlined through grid points [x, y] (x lines from the left, y from the top), in order. */
+  polygon?: [number, number][];
 }
 
 /** Nesúvislý text: a horizontal bar chart. */
