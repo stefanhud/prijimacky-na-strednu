@@ -69,7 +69,9 @@ describe('grammar lists', () => {
   test('prisudzovací sklad: its words are in the sentence, wrong answers differ', () => {
     for (const s of PRISUDZOVACIE_SKLADY) {
       for (const w of s.sklad.split(' ')) assert.ok(words(s.sentence).includes(w), `${s.sentence}: ${w}`);
-      assert.equal(s.wrong.length, 3);
+      assert.equal(s.wrong.length, 4);
+      // The wrong spans come from the sentence too (an attribute or adverbial added, a word left out).
+      for (const w of s.wrong) for (const x of w.split(' ')) assert.ok(words(s.sentence).includes(x), `${s.sentence}: ${w}`);
       assert.ok(!s.wrong.includes(s.sklad), s.sentence);
     }
   });

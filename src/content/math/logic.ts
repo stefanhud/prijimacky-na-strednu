@@ -241,9 +241,9 @@ export const MATH_LOGIC: Task[] = [
     prompt: 'Ktoré tvrdenie je negáciou výroku „V našej triede je práve 12 dievčat.“?',
     options: [
       'V našej triede je menej ako 12 dievčat alebo viac ako 12 dievčat.',
-      'V našej triede je viac ako 12 dievčat.',
-      'V našej triede je najviac 12 dievčat.',
-      'V našej triede je práve 12 chlapcov.',
+      'V našej triede je viac ako 12 dievčat alebo presne 12 chlapcov.',
+      'V našej triede je najviac 12 dievčat, teda 12 alebo menej.',
+      'V našej triede nie je ani jedno dievča, sú tam len chlapci.',
     ],
     correct: 'V našej triede je menej ako 12 dievčat alebo viac ako 12 dievčat.',
     explanation:

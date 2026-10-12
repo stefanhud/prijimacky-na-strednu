@@ -174,16 +174,16 @@ export const JEJ_ICH: { sentence: string; word: 'jej' | 'ich'; kind: 'osobne' | 
  * words in the order of the sentence; `wrong`: typical wrong answers for the MC version.
  */
 export const PRISUDZOVACIE_SKLADY: { sentence: string; sklad: string; wrong: string[]; note?: string }[] = [
-  { sentence: 'Naši hokejisti boli najlepší na turnaji.', sklad: 'hokejisti boli najlepší', wrong: ['hokejisti boli', 'Naši hokejisti', 'boli najlepší na turnaji'], note: 'Prísudok je menný: boli najlepší.' },
-  { sentence: 'Môj starší brat je výborný kuchár.', sklad: 'brat je kuchár', wrong: ['brat je', 'starší brat', 'je výborný kuchár'], note: 'Prísudok je menný: je kuchár. Slovo výborný je prívlastok.' },
-  { sentence: 'V lese rástli vysoké smreky.', sklad: 'rástli smreky', wrong: ['vysoké smreky', 'V lese rástli', 'rástli vysoké'] },
-  { sentence: 'Dedko bol v mladosti námorníkom.', sklad: 'Dedko bol námorníkom', wrong: ['Dedko bol', 'bol v mladosti', 'v mladosti námorníkom'], note: 'Prísudok je menný: bol námorníkom.' },
-  { sentence: 'Tá kniha sa mi veľmi páčila.', sklad: 'kniha sa páčila', wrong: ['kniha páčila', 'Tá kniha', 'sa mi páčila'], note: 'Sloveso páčiť sa je zvratné – sa patrí k prísudku.' },
-  { sentence: 'Moja sestra sa stala lekárkou.', sklad: 'sestra sa stala lekárkou', wrong: ['sestra sa stala', 'Moja sestra', 'stala lekárkou'], note: 'Prísudok je menný: stala sa lekárkou.' },
-  { sentence: 'Žiaci z prvej triedy spievali koledy.', sklad: 'Žiaci spievali', wrong: ['Žiaci z prvej triedy', 'spievali koledy', 'triedy spievali'] },
-  { sentence: 'Počasie bolo celý týždeň daždivé.', sklad: 'Počasie bolo daždivé', wrong: ['Počasie bolo', 'celý týždeň', 'bolo daždivé'], note: 'Prísudok je menný: bolo daždivé.' },
-  { sentence: 'Na konci rozprávky zvíťazilo dobro.', sklad: 'zvíťazilo dobro', wrong: ['rozprávky zvíťazilo', 'Na konci rozprávky', 'konci zvíťazilo'] },
-  { sentence: 'Návštevníci múzea obdivovali staré mince.', sklad: 'Návštevníci obdivovali', wrong: ['Návštevníci múzea', 'obdivovali mince', 'múzea obdivovali'] },
+  { sentence: 'Naši hokejisti boli najlepší na turnaji.', sklad: 'hokejisti boli najlepší', wrong: ['hokejisti boli', 'Naši hokejisti', 'boli najlepší na turnaji', 'Naši hokejisti boli najlepší'], note: 'Prísudok je menný: boli najlepší.' },
+  { sentence: 'Môj starší brat je výborný kuchár.', sklad: 'brat je kuchár', wrong: ['brat je', 'starší brat', 'je výborný kuchár', 'starší brat je výborný kuchár'], note: 'Prísudok je menný: je kuchár. Slovo výborný je prívlastok.' },
+  { sentence: 'V lese rástli vysoké smreky.', sklad: 'rástli smreky', wrong: ['vysoké smreky', 'V lese rástli', 'rástli vysoké', 'rástli vysoké smreky'] },
+  { sentence: 'Dedko bol v mladosti námorníkom.', sklad: 'Dedko bol námorníkom', wrong: ['Dedko bol', 'bol v mladosti', 'v mladosti námorníkom', 'Dedko bol v mladosti námorníkom'], note: 'Prísudok je menný: bol námorníkom.' },
+  { sentence: 'Tá kniha sa mi veľmi páčila.', sklad: 'kniha sa páčila', wrong: ['kniha páčila', 'Tá kniha', 'sa mi páčila', 'Tá kniha sa mi veľmi páčila'], note: 'Sloveso páčiť sa je zvratné – sa patrí k prísudku.' },
+  { sentence: 'Moja sestra sa stala lekárkou.', sklad: 'sestra sa stala lekárkou', wrong: ['sestra sa stala', 'Moja sestra', 'stala lekárkou', 'Moja sestra sa stala lekárkou'], note: 'Prísudok je menný: stala sa lekárkou.' },
+  { sentence: 'Žiaci z prvej triedy spievali koledy.', sklad: 'Žiaci spievali', wrong: ['Žiaci z prvej triedy', 'spievali koledy', 'triedy spievali', 'Žiaci z prvej triedy spievali'] },
+  { sentence: 'Počasie bolo celý týždeň daždivé.', sklad: 'Počasie bolo daždivé', wrong: ['Počasie bolo', 'celý týždeň', 'bolo daždivé', 'Počasie bolo celý týždeň daždivé'], note: 'Prísudok je menný: bolo daždivé.' },
+  { sentence: 'Na konci rozprávky zvíťazilo dobro.', sklad: 'zvíťazilo dobro', wrong: ['rozprávky zvíťazilo', 'Na konci rozprávky', 'konci zvíťazilo', 'Na konci rozprávky zvíťazilo dobro'] },
+  { sentence: 'Návštevníci múzea obdivovali staré mince.', sklad: 'Návštevníci obdivovali', wrong: ['Návštevníci múzea', 'obdivovali mince', 'múzea obdivovali', 'Návštevníci múzea obdivovali mince'] },
 ];
 
 /** Prístavok and sentences that look like it (vedľajšia veta, oslovenie, vymenúvanie). */

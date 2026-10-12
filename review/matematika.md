@@ -257,7 +257,7 @@ uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · 
 
 Ktoré tvrdenie je negáciou výroku „V našej triede je práve 12 dievčat.“?
 
-A) V našej triede je menej ako 12 dievčat alebo viac ako 12 dievčat. · B) V našej triede je viac ako 12 dievčat. · C) V našej triede je najviac 12 dievčat. · D) V našej triede je práve 12 chlapcov.
+A) V našej triede je menej ako 12 dievčat alebo viac ako 12 dievčat. · B) V našej triede je viac ako 12 dievčat alebo presne 12 chlapcov. · C) V našej triede je najviac 12 dievčat, teda 12 alebo menej. · D) V našej triede nie je ani jedno dievča, sú tam len chlapci.
 
 **Správna odpoveď:** A) V našej triede je menej ako 12 dievčat alebo viac ako 12 dievčat.  
 **Vysvetlenie:** „Práve 12“ znamená presne 12, ani o jedno menej, ani o jedno viac. Výrok neplatí vo všetkých ostatných prípadoch: keď je dievčat menej ako 12 alebo viac ako 12.  

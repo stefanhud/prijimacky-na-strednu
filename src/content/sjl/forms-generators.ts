@@ -50,6 +50,27 @@ function gapWords(s: GapSentence): { word: string; indexes: number[] }[] {
   return out;
 }
 
+/** „Napíš … so správne doplnenými písmenami“ for one, two or three words. */
+const WORDS_TO_WRITE: Record<number, string> = { 1: 'vyznačené slovo', 2: 'obe vyznačené slová', 3: 'všetky tri vyznačené slová' };
+
+/**
+ * The reasons for the gaps, one sentence per word: „bicykla“ – reason for the 1st gap; reason for
+ * the 2nd gap (a reason shared by both gaps once). Each list entry is „word – reason“, one per gap.
+ */
+export function explainGaps(why: string[]): string {
+  const words: { word: string; reasons: string[] }[] = [];
+  for (const entry of why) {
+    const [word, ...rest] = entry.split(' – ');
+    const reason = rest.join(' – ');
+    const last = words[words.length - 1];
+    if (last && last.word === word) {
+      if (!last.reasons.includes(reason)) last.reasons.push(reason);
+    }
+    else words.push({ word, reasons: [reason] });
+  }
+  return words.map((w) => `„${w.word}“ – ${w.reasons.join('; ')}.`).join(' ');
+}
+
 /** "y, i, ý, U" – the letters of all gaps, as in the options of the real test. */
 const sequence = (letters: string[]) => letters.join(', ');
 
@@ -58,7 +79,7 @@ function pravopisViac(topic: GapSentence['topic'], id: string, title: string): M
   const variants: Variant[] = [
     { id: 'doplnene', text: 'V ktorej možnosti sú správne doplnené chýbajúce písmená? {gapped}', types: ['mc'] },
     { id: 'chyba', text: 'V ktorej vete je pravopisná chyba?', types: ['mc'] },
-    { id: 'napis', text: 'Napíš všetky {count} vyznačené slová so správne doplnenými písmenami. {gapped}', types: ['open'] },
+    { id: 'napis', text: 'Napíš {words} so správne doplnenými písmenami. {gapped}', types: ['open'] },
   ];
   return {
     id,
@@ -73,7 +94,7 @@ function pravopisViac(topic: GapSentence['topic'], id: string, title: string): M
       const variant = rng.pick(variantsFor(variants, type));
       const s = rng.pick(list);
       const g = gaps(s);
-      const reasons = `Správne: ${correctText(s)} ${s.why.map((w) => `${w}.`).join(' ')}`;
+      const reasons = `Správne: ${correctText(s)} ${explainGaps(s.why)}`;
       if (variant.id === 'chyba') {
         const others = rng.shuffle(PRAVOPIS_VETY.filter((x) => x !== s)).slice(0, 3);
         const wrongAt = rng.int(0, g.length - 1);
@@ -82,7 +103,7 @@ function pravopisViac(topic: GapSentence['topic'], id: string, title: string): M
           prompt: variant.text,
           correct: render(s, (i) => (i === wrongAt ? flip(g[i]) : g[i].letter)),
           distractors: others.map(correctText),
-          explanation: `Chyba je v slove ${wrongWord}: ${s.why[wrongAt]}. ${reasons}`,
+          explanation: `Chyba je v slove „${wrongWord}“: ${s.why[wrongAt].split(' – ').slice(1).join(' – ')}. ${reasons}`,
           commonMistake: 'Prejdi vetu slovo po slove: vybrané slovo alebo príbuzné? Koncovka podľa vzoru? Slovo cudzieho pôvodu? Vlastné meno?',
           difficulty: 3,
           item: s.text,
@@ -98,7 +119,7 @@ function pravopisViac(topic: GapSentence['topic'], id: string, title: string): M
         const blank = new Set(chosen.flatMap((w) => w.indexes));
         const answer = chosen.map((w) => w.word).join(', ');
         return {
-          prompt: variant.text.replace('{count}', ['', 'jedno', 'dve', 'tri'][chosen.length] ?? String(chosen.length)).replace('{gapped}', render(s, (i) => (blank.has(i) ? null : g[i].letter))),
+          prompt: variant.text.replace('{words}', WORDS_TO_WRITE[chosen.length]).replace('{gapped}', render(s, (i) => (blank.has(i) ? null : g[i].letter))),
           correct: answer,
           distractors: [],
           explanation: reasons,

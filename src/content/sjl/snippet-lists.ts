@@ -131,37 +131,37 @@ export const ROZPRAVAC_UKAZKY: { text: string; form: 'ich' | 'er'; clue: string;
   {
     text: 'Zuzka pribehla k bráne a celá zadýchaná zavolala: „Mami, vyhrala som!“ Mama ju objala a od radosti sa rozplakala.',
     form: 'er',
-    clue: 'Zuzka pribehla k bráne',
-    others: ['vyhrala som', 'celá zadýchaná', 'od radosti'],
+    clue: 'Zuzka pribehla',
+    others: ['Mami, vyhrala som!', 'celá zadýchaná', 'od radosti'],
   },
   {
     text: 'Starý rybár sedel na móle a zašíval sieť. „Ja som tu chytal ryby už ako chlapec,“ povedal turistom. Potom sa zahľadel na more a stíchol.',
     form: 'er',
-    clue: 'Starý rybár sedel na móle',
+    clue: 'rybár sedel',
     others: ['Ja som tu chytal ryby', 'už ako chlapec', 'na more'],
   },
   {
     text: 'Tomáš otvoril dvere a zbadal na stole obálku. „To je pre mňa?“ spýtal sa nahlas. V izbe však nebol nikto.',
     form: 'er',
-    clue: 'Tomáš otvoril dvere',
-    others: ['To je pre mňa?', 'na stole', 'nahlas'],
+    clue: 'Tomáš otvoril',
+    others: ['To je pre mňa?', 'na stole obálku', 'nahlas'],
   },
   {
     text: 'Babka položila na stôl misu s pirohmi. „Jedzte, kým sú teplé,“ usmiala sa. Deti sa hneď pustili do jedla.',
     form: 'er',
-    clue: 'Babka položila na stôl misu',
-    others: ['Jedzte, kým sú teplé', 's pirohmi', 'hneď'],
+    clue: 'Babka položila',
+    others: ['Jedzte, kým sú teplé', 'misu s pirohmi', 'do jedla'],
   },
   {
     text: 'Do školy som dobehol na poslednú chvíľu. Pani učiteľka sa na mňa prísne pozrela, ale nepovedala nič. Sadol som si do lavice a vydýchol si.',
     form: 'ich',
-    clue: 'Do školy som dobehol',
+    clue: 'som dobehol',
     others: ['prísne pozrela', 'nepovedala nič', 'do lavice'],
   },
   {
     text: 'Keď sme prišli k jazeru, slnko už zapadalo. Rozložila som stan a brat zatiaľ nazbieral drevo na oheň.',
     form: 'ich',
-    clue: 'Rozložila som stan',
+    clue: 'Rozložila som',
     others: ['slnko už zapadalo', 'nazbieral drevo', 'na oheň'],
   },
   {
@@ -174,7 +174,7 @@ export const ROZPRAVAC_UKAZKY: { text: string; form: 'ich' | 'er'; clue: string;
     text: 'Celú noc som nemohol zaspať. Vonku hučal vietor a staré hodiny v kuchyni hlasno tikali.',
     form: 'ich',
     clue: 'som nemohol zaspať',
-    others: ['hučal vietor', 'staré hodiny', 'hlasno tikali'],
+    others: ['hučal vietor', 'staré hodiny v kuchyni', 'hlasno tikali'],
   },
 ];
 

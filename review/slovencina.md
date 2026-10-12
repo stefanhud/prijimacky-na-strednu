@@ -41,7 +41,7 @@ uzavretá · Literatúra – Literárne žánre · náročnosť: ľahká · stav
 
 Do ktorého literárneho žánru patrí ukážka?
 
-A) ľudová rozprávka · B) povesť · C) bájka · D) balada
+A) ľudová rozprávka · B) historická povesť · C) poučná bájka · D) ľudová balada
 
 **Správna odpoveď:** A) ľudová rozprávka  
 **Vysvetlenie:** Vystupuje v nej kráľ a jeho tri dcéry, dej sa odohráva v neurčitom čase a mieste a najmladšia, skromná dcéra je postavená proti pyšným sestrám. Pavol Dobšinský takéto ľudové rozprávky zbieral a vydával.  
@@ -53,7 +53,7 @@ uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · s
 
 Ktorý umelecký prostriedok je v spojení „ktoré si varoval ako oči v hlave“?
 
-A) prirovnanie · B) metafora · C) hyperbola · D) epiteton
+A) prirovnanie · B) metafora · C) hyperbola · D) personifikácia
 
 **Správna odpoveď:** A) prirovnanie  
 **Vysvetlenie:** Kráľ chránil dcéry tak ako vlastné oči – porovnanie so slovom „ako“ je prirovnanie.  
@@ -64,9 +64,9 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo sa otec na Marušku nahneval?
 
-A) Soľ považoval za bezcennú vec, a tak si myslel, že ho Maruška ľúbi málo. · B) Maruška mu odmietla pobozkať ruku. · C) Maruška chcela byť kráľovnou hneď. · D) Sestry mu povedali, že Maruška klame.
+A) Soľ považoval za bezcennú, a tak si myslel, že ho Maruška ľúbi málo. · B) Maruška mu pred staršími sestrami odmietla pobozkať ruku a nahnevala ho. · C) Maruška chcela byť kráľovnou hneď, nie až po jeho smrti. · D) Sestry mu povedali, že Maruška klame a nemá ho rada.
 
-**Správna odpoveď:** A) Soľ považoval za bezcennú vec, a tak si myslel, že ho Maruška ľúbi málo.  
+**Správna odpoveď:** A) Soľ považoval za bezcennú, a tak si myslel, že ho Maruška ľúbi málo.  
 **Vysvetlenie:** Otec sa hnevá, že ho dcéra má „len za toľko… ako tú márnu soľ, ktorú každý medzi prsty berie a rozsýpa“. Nepochopil, že bez soli sa nedá žiť.  
 
 ### Úloha 4 · `sjl-sol-nad-zlato-4`
@@ -75,7 +75,7 @@ uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · ná
 
 Ktorý znak typický pre tento žáner sa v ukážke výrazne prejavuje?
 
-A) číslo tri – tri dcéry a tri odpovede · B) rozprávanie v prvej osobe · C) presný dátum a miesto deja · D) rýmované verše
+A) číslo tri – tri dcéry a tri odpovede · B) rozprávanie v prvej osobe – príbeh rozpráva Maruška · C) presný dátum a miesto deja – rok a názov mesta · D) rýmované verše s pravidelným rytmom
 
 **Správna odpoveď:** A) číslo tri – tri dcéry a tri odpovede  
 **Vysvetlenie:** Kráľ má tri dcéry a postupne sa pýta všetkých troch. Opakovanie a číslo tri sú typické pre ľudové rozprávky.  
@@ -86,9 +86,9 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Čo naznačuje otcova veta „Až nastanú také časy, že bude soľ viacej platiť ako zlato, potom sa ohlás“?
 
-A) Otec si myslí, že taký čas nikdy nenastane, a tak Marušku vyháňa navždy. · B) Otec vie, že soľ čoskoro zdražie. · C) Otec chce, aby Maruška zarobila veľa zlata. · D) Otec Maruške sľubuje, že sa môže o rok vrátiť.
+A) Otec si myslí, že taký čas nenastane, a tak Marušku vyháňa navždy. · B) Otec vie, že soľ čoskoro zdražie, a už teraz čaká Marušku späť ako kráľovnú. · C) Otec chce, aby Maruška vo svete zarobila veľa zlata. · D) Otec Maruške sľubuje, že sa môže o rok vrátiť domov.
 
-**Správna odpoveď:** A) Otec si myslí, že taký čas nikdy nenastane, a tak Marušku vyháňa navždy.  
+**Správna odpoveď:** A) Otec si myslí, že taký čas nenastane, a tak Marušku vyháňa navždy.  
 **Vysvetlenie:** Otec si nevie predstaviť, že by soľ mala väčšiu cenu ako zlato. Podmienku dáva preto, lebo verí, že sa nikdy nesplní. (Názov rozprávky však naznačuje, že sa splní.)  
 
 ### Úloha 6 · `sjl-sol-nad-zlato-6`
@@ -150,7 +150,7 @@ uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · ná
 
 Čím sa líšia bratia Jurko a Miško?
 
-A) Jurko rád chodí medzi mládež, Miško je rozvážnejší a rád číta. · B) Miško rád tancuje, Jurko radšej číta. · C) Jurko je starší a už sa oženil. · D) Miško nechce pracovať v mlyne.
+A) Jurko rád chodí medzi mládež, Miško je rozvážnejší a rád číta. · B) Miško rád tancuje a žartuje, Jurko je rozvážnejší a rád číta. · C) Jurko je starší a už sa oženil, Miško sa vrátil z vojny. · D) Miško nechce pracovať v mlyne, Jurko by ho rád predal.
 
 **Správna odpoveď:** A) Jurko rád chodí medzi mládež, Miško je rozvážnejší a rád číta.  
 **Vysvetlenie:** Jurko si rád „zatancoval, zažartoval“, Miško „nechodil nikde“ a jeho najmilšou zábavou bolo čítanie poučných kníh.  
@@ -161,7 +161,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo kniha často ležala v tráve neroztvorená?
 
-A) Miško sa namiesto čítania díval na Betku v susednom sádku. · B) Miško nevedel dobre čítať. · C) Kniha bola nudná. · D) Pri potoku bol hluk z mlynského kolesa.
+A) Miško sa namiesto čítania díval na Betku v susednom sádku. · B) Miško nevedel dobre čítať, a tak sa mu do kníh nechcelo. · C) Kniha bola nudná a Miško pri potoku zaspal. · D) Pri potoku bol taký hluk z mlynského kolesa, že sa nedalo čítať.
 
 **Správna odpoveď:** A) Miško sa namiesto čítania díval na Betku v susednom sádku.  
 **Vysvetlenie:** Miško „upreno zieral do susedného sádku“, kde sedávala Betka. Rozprávač tým naznačuje, že sa mu Betka páči.  
@@ -183,9 +183,9 @@ uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · 
 
 Akú úlohu má otázka „kto by im mal za zlé, že náhodou oba na čítanie zabudli?“
 
-A) Je to rečnícka otázka – rozprávač s humorom naznačuje, že Miško a Betka sa majú radi. · B) Rozprávač sa pýta čitateľa, kto im zakázal čítať. · C) Betka sa pýta Miška, prečo nečíta. · D) Je to otázka, na ktorú odpovie nasledujúca veta.
+A) Rečnícka otázka – rozprávač žartom naznačuje, že Miško a Betka sa majú radi. · B) Rozprávač sa vážne pýta čitateľa, kto Miškovi a Betke v sádku zakázal čítať. · C) Betka sa pýta Miška, prečo namiesto čítania stále pozerá cez plot. · D) Je to otázka, na ktorú rozprávač hneď odpovie v nasledujúcej vete.
 
-**Správna odpoveď:** A) Je to rečnícka otázka – rozprávač s humorom naznačuje, že Miško a Betka sa majú radi.  
+**Správna odpoveď:** A) Rečnícka otázka – rozprávač žartom naznačuje, že Miško a Betka sa majú radi.  
 **Vysvetlenie:** Na otázku sa nečaká odpoveď – je rečnícka (básnická). Slovo „náhodou“ je žartovné: Miško a Betka na knihy nezabudli náhodou, ale preto, lebo sa im páčilo byť spolu.  
 
 ### Úloha 6 · `sjl-dvaja-bratia-6`
@@ -256,7 +256,7 @@ uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · s
 
 Ktorý umelecký prostriedok je vo verši „Hrdí, jak ten ich Kriváň vysoký“?
 
-A) prirovnanie · B) metafora · C) hyperbola · D) zvukomaľba
+A) prirovnanie · B) metafora · C) hyperbola · D) personifikácia
 
 **Správna odpoveď:** A) prirovnanie  
 **Vysvetlenie:** Zbojníci sa porovnávajú s Kriváňom pomocou slova „jak“ (ako) – je to prirovnanie.  
@@ -279,7 +279,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Ako sa v úryvku hovorí o zbojníkoch?
 
-A) s obdivom – sú hrdí, veselí, smelí a slobodní · B) s odporom – sú to krutí lupiči · C) so strachom – treba sa im vyhýbať · D) s posmechom – sú smiešni a hlúpi
+A) s obdivom – sú hrdí, veselí, smelí a slobodní · B) s odporom – sú to krutí a draví lupiči · C) so strachom – sú nebezpeční a treba sa im vyhýbať · D) s posmechom – sú smiešni, hlúpi a nešikovní
 
 **Správna odpoveď:** A) s obdivom – sú hrdí, veselí, smelí a slobodní  
 **Vysvetlenie:** Zbojníci majú „čistú dušu“, sú „voľné deti prírody“, hrdí, veselí a smelí. Hoci sa ich svet bojí, úryvok o nich hovorí s obdivom.  
@@ -290,7 +290,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 S čím úryvok porovnáva smelosť zbojníkov?
 
-A) s horskými potokmi · B) s Kriváňom · C) s jarným poľom · D) s vetrom
+A) s horskými potokmi · B) s vysokým Kriváňom · C) s jarným poľom · D) s tatranskými orlami
 
 **Správna odpoveď:** A) s horskými potokmi  
 **Vysvetlenie:** „smelí, jak tie ich hôrne potoky“ – hôrne znamená horské. S Kriváňom sa porovnáva ich hrdosť, s poľom veselosť a s vetrom ich voľnosť.  
@@ -417,7 +417,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Prečo sa chcela vdova zbaviť Margity?
 
-A) Nápadníci sa pýtali na Margitu a o vdovu nemali záujem. · B) Margita jej nechcela pomáhať v domácnosti. · C) Margita jej ukradla sviatočné šaty. · D) Margita sa jej vysmievala pred susedmi.
+A) Nápadníci sa pýtali na Margitu a o vdovu nemali záujem. · B) Margita jej nechcela pomáhať v domácnosti. · C) Margita jej ukradla sviatočné šaty a šperky. · D) Margita sa jej pred susedmi vysmievala a ohovárala ju.
 
 **Správna odpoveď:** A) Nápadníci sa pýtali na Margitu a o vdovu nemali záujem.  
 **Vysvetlenie:** Vohľači sa pýtali: „A kdeže je Margita?“ a na vdovu sa nik nepozeral. Vdova si myslela: „Pre ňu ma – ach! nik nechce… preč! – ona musí z cesty!“  
@@ -429,7 +429,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Ktoré tvrdenie je podľa ukážky pravdivé?
 
-A) Vdova povedala Margite, že ju posiela na obžinky k tete do Turca. · B) Vdova sa obliekala do záplat a Margita do zamatu. · C) Margita skočila do Váhu sama, lebo sa bála macochy. · D) Margita išla k tete aj so svojím ženíchom.
+A) Vdova povedala Margite, že ju posiela na obžinky k tete do Turca. · B) Vdova sa obliekala do záplat a Margita chodila v zamatových šatách. · C) Margita skočila do Váhu sama, lebo sa bála, že ju macocha vyženie. · D) Margita išla k tete do Turca aj so svojím ženíchom.
 
 **Správna odpoveď:** A) Vdova povedala Margite, že ju posiela na obžinky k tete do Turca.  
 **Vysvetlenie:** „Margito! – už po lete – pôjdeš do Turca k tete. Tam obžinky, jasoty…“ Do zamatu sa obliekala vdova a do záplat Margita a dievčinu zo skaly zhodila macocha.  
@@ -453,7 +453,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Čo vyjadruje vdova veršami „Už cestička preťatá, / už Margita vydatá.“?
 
-A) S posmechom hovorí, že sa Margity zbavila a už jej nič nestojí v ceste. · B) Teší sa, že sa Margita naozaj vydala. · C) Ľutuje, čo urobila, a chce to napraviť. · D) Oznamuje susedom, že Margita odišla k tete.
+A) S posmechom hovorí, že sa Margity zbavila a už jej nič nestojí v ceste. · B) Teší sa, že sa Margita naozaj vydala a odišla z domu. · C) Ľutuje, čo urobila, a chce sa čím skôr priznať a všetko napraviť. · D) Oznamuje susedom, že Margita už odišla k tete do Turca na obžinky.
 
 **Správna odpoveď:** A) S posmechom hovorí, že sa Margity zbavila a už jej nič nestojí v ceste.  
 **Vysvetlenie:** Margita nie je vydatá – vdova ju zhodila do Váhu. Pred činom vdova vravela: „Mne cestička zaťatá, kým ona nie vydatá.“ Teraz s posmechom hovorí, že cesta je voľná.  
@@ -542,7 +542,7 @@ uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · ná
 
 Aký je Ondrej Tráva podľa ukážky?
 
-A) vychytralý obchodník, ktorý vie ľudí obratne využiť · B) naivný gazda, ktorého ľudia ľahko oklamú · C) lakomý skupáň, ktorého ľudia nemajú radi · D) nesmelý človek, ktorý sa vyhýba ľuďom
+A) vychytralý obchodník, ktorý vie ľudí obratne využiť · B) naivný gazda, ktorého ľudia na jarmokoch ľahko oklamú · C) lakomý skupáň, ktorého ľudia v okolí nemajú radi · D) nesmelý človek, ktorý sa vyhýba ľuďom
 
 **Správna odpoveď:** A) vychytralý obchodník, ktorý vie ľudí obratne využiť  
 **Vysvetlenie:** Ondrej sa každému tvári ako starý známy, podľa kroja odhadne, s kým hovorí, a pri kúpe predstiera nezáujem, aby kúpil lacnejšie. Ľudia ho pritom chvália – je teda vychytralý a obratný.  
@@ -553,7 +553,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo Ondrej oslovil valacha menom Ďuro?
 
-A) Nepamätal si ho, ale chcel sa tváriť ako starý známy. · B) Valach sa naozaj volal Ďuro. · C) Pomýlil si ho s vlastným bratom. · D) Chcel ho zosmiešniť pred ľuďmi.
+A) Nepamätal si ho, ale chcel sa tváriť ako starý známy. · B) Valach sa tak naozaj volal a Ondrej ho dobre poznal. · C) Pomýlil si ho so svojím vlastným bratom Ďurom. · D) Chcel ho pred ostatnými ľuďmi zosmiešniť.
 
 **Správna odpoveď:** A) Nepamätal si ho, ale chcel sa tváriť ako starý známy.  
 **Vysvetlenie:** Ondrej valacha nepoznal („nevedel, skade ani kedy s ním bol na slove“), a tak ho „obdaril menom len tak naslepo“, aby vyzeral ako dobrý známy.  
@@ -564,9 +564,9 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Ľudia o Ondrejovi vraveli, že „nie je lakomý“. Čo tým rozprávač naznačuje?
 
-A) Opak – Ondrej schválne predstieral nezáujem, aby tovar kúpil lacnejšie. · B) Že Ondrej bol naozaj štedrý a preplácal ľuďom tovar. · C) Že Ondrej rozdával tovar zadarmo. · D) Že ľudia Ondreja nemali radi.
+A) Opak – Ondrej predstieral nezáujem, aby tovar kúpil lacnejšie. · B) Že Ondrej bol naozaj štedrý a ľuďom tovar vždy preplácal. · C) Že Ondrej rozdával tovar zadarmo tým, ktorí boli v núdzi. · D) Že ľudia Ondreja nemali radi a za chrbtom ho ohovárali.
 
-**Správna odpoveď:** A) Opak – Ondrej schválne predstieral nezáujem, aby tovar kúpil lacnejšie.  
+**Správna odpoveď:** A) Opak – Ondrej predstieral nezáujem, aby tovar kúpil lacnejšie.  
 **Vysvetlenie:** Ondrej sa vždy vyhováral, že tovar nemá odbyt, a „dal sa naviesť“ ku kúpe až naveľa – tak zrazil cenu. Ľudia si to vykladali ako dobrotu. Rozprávač to podáva s iróniou: hovorí opak toho, čo si myslí.  
 **Typická chyba:** Rozprávač slová ľudí len opakuje, nesúhlasí s nimi. Pozri sa, čo Ondrej naozaj robil, keď mu niekto niečo ponúkol.
 
@@ -576,7 +576,7 @@ uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · 
 
 Ktorý umelecký prostriedok je vo vete „Ako mešťan mení dľa sezóny a módy obleky, tak Ondrej Tráva mení dľa okolností články svojho obchodu.“?
 
-A) prirovnanie · B) metafora · C) hyperbola · D) zvukomaľba
+A) prirovnanie · B) metafora · C) hyperbola · D) personifikácia
 
 **Správna odpoveď:** A) prirovnanie  
 **Vysvetlenie:** Ondrej, ktorý mení tovar, sa porovnáva s mešťanom, ktorý mení obleky, pomocou slov „ako… tak“ – je to prirovnanie.  
@@ -689,7 +689,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo Ella nechce ísť k richtárovi sama?
 
-A) Chce, aby odišiel otec a ona mohla doma stretnúť Kopytka. · B) Naozaj sa bojí mátoh. · C) Nevie, kde richtár býva. · D) Musí dokončiť šitie.
+A) Chce, aby odišiel otec a ona mohla doma stretnúť Kopytka. · B) Naozaj sa bojí mátoh, ktoré podľa nej strašia po tme. · C) Nevie, kde richtár býva, a hanbí sa to otcovi priznať. · D) Musí ešte dokončiť šitie, ktoré otcovi sľúbila na ráno.
 
 **Správna odpoveď:** A) Chce, aby odišiel otec a ona mohla doma stretnúť Kopytka.  
 **Vysvetlenie:** Keď otec odíde, Ella povie „To sa mi podarilo“ a hneď posiela Števa po pána majstra – obuvníka Kopytka. Strach z tmy bola len výhovorka.  
@@ -700,7 +700,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Pod akou zámienkou posiela Ella Števa k pánu majstrovi?
 
-A) že má deravú topánku a majster má hneď prísť · B) že otec potrebuje nové čižmy · C) že treba doviezť drevo · D) že majster dostane krajciare
+A) že má deravú topánku a majster má hneď prísť · B) že otec potrebuje nové čižmy ešte do rána · C) že treba zajtra doviezť drevo od richtára · D) že majster za cestu dostane dva krajciare
 
 **Správna odpoveď:** A) že má deravú topánku a majster má hneď prísť  
 **Vysvetlenie:** „Chytro si vezmi čiapku a prebehni k pánu majstrovi, že mám topánku deravú, aby hneď a zaraz prišiel.“  
@@ -722,9 +722,9 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Čo prezrádza Števova poznámka „Nuž ale veď ráno boli ešte obe dobré.“?
 
-A) Števo si všimol, že Ellina topánka je v poriadku a zámienka je vymyslená. · B) Števo má sám deravé topánky. · C) Števo sa bojí tmy. · D) Števo chce za cestu dostať nové topánky.
+A) Števo si všimol, že Ella má topánky celé a zámienka je vymyslená. · B) Števo má sám deravé topánky a nechce ísť po tme von. · C) Števo sa bojí tmy a hľadá dôvod, prečo nemusí ísť. · D) Števo chce, aby mu Ella za cestu k majstrovi kúpila nové topánky.
 
-**Správna odpoveď:** A) Števo si všimol, že Ellina topánka je v poriadku a zámienka je vymyslená.  
+**Správna odpoveď:** A) Števo si všimol, že Ella má topánky celé a zámienka je vymyslená.  
 **Vysvetlenie:** Števo sa pozerá Elle na nohy a vidí, že topánky sú celé. Komicky tým prezradí, že Ella si deravú topánku vymyslela.  
 
 ### Úloha 6 · `sjl-jej-buduci-6`
@@ -799,9 +799,9 @@ A) Rozpráva príbeh, ktorý má dej a postavy. · B) Vyjadruje len pocity básn
 
 uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ťažká · stav: draft · ukážka: Mor ho! (úryvky)
 
-Koho v básni predstavujú orli, ktorí „zleteli z Tatry“?
+Koho v básni predstavujú orli z verša „Zleteli orli z Tatry, tiahnu na podolia“?
 
-A) slovenských poslov – odvážnych mužov spod Tatier · B) skutočné vtáky, ktoré lovia pri Dunaji · C) rímskych vojakov z cárskej stráže · D) cára a jeho družinu
+A) slovenských poslov – odvážnych mužov spod Tatier · B) skutočné vtáky, ktoré lovia ryby pri Dunaji · C) rímskych vojakov z cárskej stráže pri hrade · D) rímskeho cára a jeho vojsko z tábora
 
 **Správna odpoveď:** A) slovenských poslov – odvážnych mužov spod Tatier  
 **Vysvetlenie:** Orli sú metafora: básnik tak nazýva slovenských junákov, ktorí prišli z Tatier k cárovi. Orol je obraz odvahy, sily a slobody.  
@@ -915,9 +915,9 @@ uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · ná
 
 Kto rozpráva príbeh?
 
-A) rozprávač, ktorý nie je postavou príbehu (rozpráva v 3. osobe) · B) notár Škorec v 1. osobe · C) doktor Edut v 1. osobe · D) zverolekár Papst
+A) rozprávač mimo deja, ktorý rozpráva v 3. osobe · B) notár Škorec, ktorý o sebe rozpráva v 1. osobe · C) doktor Edut, ktorý o sebe rozpráva v 1. osobe · D) zverolekár Papst, ktorý príbeh počul od notára
 
-**Správna odpoveď:** A) rozprávač, ktorý nie je postavou príbehu (rozpráva v 3. osobe)  
+**Správna odpoveď:** A) rozprávač mimo deja, ktorý rozpráva v 3. osobe  
 **Vysvetlenie:** Rozprávač o postavách hovorí v 3. osobe („si už zúfal“, „povedal mu“) a sám v deji nevystupuje – je to er-forma.  
 
 ### Úloha 3 · `sjl-slnecny-kupel-3`
@@ -937,9 +937,9 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo doktor ukazuje Škorcovi cestu, ktorá už vyschla, a rozzelenené brehy?
 
-A) Chce mu ukázať, že na vzduchu a slnku sa aj on zotaví, ako sa na jar zotavila príroda. · B) Chce ho presvedčiť, aby sa presťahoval na vidiek. · C) Chce mu ukázať, kadiaľ budú chodiť na kúpanie. · D) Chce sa mu vysmiať, že nepozná prírodu.
+A) Chce mu ukázať, že na slnku a vzduchu sa zotaví, tak ako príroda na jar. · B) Chce ho presvedčiť, aby sa z mesta presťahoval na vidiek. · C) Chce mu ukázať cestu, po ktorej budú v júni spolu chodiť na slnečné kúpele. · D) Chce sa mu vysmiať, že ako mešťan vôbec nepozná prírodu.
 
-**Správna odpoveď:** A) Chce mu ukázať, že na vzduchu a slnku sa aj on zotaví, ako sa na jar zotavila príroda.  
+**Správna odpoveď:** A) Chce mu ukázať, že na slnku a vzduchu sa zotaví, tak ako príroda na jar.  
 **Vysvetlenie:** Doktor prirovnáva Škorca k bahnu a holému brehu: „Buď na vzduchu a slnci, omladneš, ako… tamten brezový hájik.“ Ako sa zmenila príroda, tak sa môže zmeniť aj on.  
 
 ### Úloha 5 · `sjl-slnecny-kupel-5`
@@ -995,7 +995,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Ako dlho je Julia vydatá?
 
-A) o niečo viac ako mesiac · B) tri dni · C) deväť rokov · D) pol roka
+A) o niečo viac ako mesiac · B) o niečo viac ako tri týždne · C) skoro deväť rokov · D) približne pol roka
 
 **Správna odpoveď:** A) o niečo viac ako mesiac  
 **Vysvetlenie:** „Mesiac minul pred troma dňami, čo sa vydala“ – vydatá je mesiac a tri dni.  
@@ -1006,9 +1006,9 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo Julia ľutuje, že sa vydala?
 
-A) Čakala, že po svadbe sa stane niečo neobyčajné, a život zostal obyčajný. · B) Jej muž sa k nej správa zle. · C) Musí sa starať o deti svojej švagriny. · D) Rodina jej nedovolí chodiť na stanicu.
+A) Čakala, že po svadbe sa stane niečo neobyčajné, no život je obyčajný. · B) Jej muž na ňu doma kričí a zakazuje jej stretávať sa s vlastnou rodinou. · C) Musí sa starať o deti svojej švagriny a nemá čas na seba. · D) Rodina jej nedovolí chodiť za mužom na železničnú stanicu.
 
-**Správna odpoveď:** A) Čakala, že po svadbe sa stane niečo neobyčajné, a život zostal obyčajný.  
+**Správna odpoveď:** A) Čakala, že po svadbe sa stane niečo neobyčajné, no život je obyčajný.  
 **Vysvetlenie:** „Myslela si totiž, že keď sa vydá, stane sa čosi neobyčajného, áno vznešeného; a tu svet ostal takým, aký bol, život celkom obyčajný.“  
 
 ### Úloha 3 · `sjl-tazke-polozenie-3`
@@ -1017,7 +1017,7 @@ uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · ná
 
 Ako autorka zobrazuje postavu Julie?
 
-A) ako márnivú ženu, ktorá sa pokladá za výnimočnú a túži po obdive · B) ako skromnú a pracovitú nevestu · C) ako nešťastnú ženu, ktorej ubližuje manžel · D) ako veselú a spokojnú mladú paniu
+A) ako márnivú ženu, ktorá sa pokladá za výnimočnú a túži po obdive · B) ako skromnú a pracovitú nevestu, ktorú si rodina váži · C) ako nešťastnú ženu, ktorej manžel ubližuje a pred rodinou ju ponižuje · D) ako veselú a spokojnú mladú paniu, ktorá je rada doma
 
 **Správna odpoveď:** A) ako márnivú ženu, ktorá sa pokladá za výnimočnú a túži po obdive  
 **Vysvetlenie:** Julia si myslí, aká je krásna, oslavovaná a duchaplná, a hnevá sa, že ju domáci nepokladajú za zvláštnu. Autorka ju zobrazuje s iróniou ako márnivú.  
@@ -1039,7 +1039,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Kde pracuje Juliin muž Daniel?
 
-A) na železničnej stanici · B) na obecnom úrade · C) v škole · D) na poli
+A) na železničnej stanici · B) na obecnom úrade v dedine · C) v škole ako učiteľ · D) na poštovom úrade v meste
 
 **Správna odpoveď:** A) na železničnej stanici  
 **Vysvetlenie:** Daniel je „úradník na blízkej, pol hodiny vzdialenej železničnej stanici“.  
@@ -1146,7 +1146,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Čo trápi básnika v prvej strofe?
 
-A) že v takej krásnej krajine pod Tatrami žije nešťastný národ · B) že sa nemôže dostať na vrchol Tatier · C) že Tatry zahalili mraky · D) že musí odísť z domova
+A) že v takej krásnej krajine pod Tatrami žije nešťastný národ · B) že sa nemôže dostať na vrchol Tatier, ktoré tak obdivuje · C) že Tatry ráno aj večer zahaľujú husté mraky · D) že musí odísť z domova ďaleko od Tatier
 
 **Správna odpoveď:** A) že v takej krásnej krajine pod Tatrami žije nešťastný národ  
 **Vysvetlenie:** Tatry sú pre básnika slávne a krásne ako raj, no „tak nešťastný je váš syn“ – syn Tatier je slovenský národ, ktorý žije pod nimi.  
@@ -1189,7 +1189,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Prečo si Ema pred cestou nedala kávu?
 
-A) Nemala pri sebe peniaze. · B) Kaviareň ešte nebola otvorená. · C) Bála sa, že zmešká autobus. · D) Kávu nepije.
+A) Nemala pri sebe peniaze. · B) Kaviareň ešte nebola otvorená. · C) Bála sa, že zmešká autobus. · D) Kávu ráno nepije, pije radšej čaj.
 
 **Správna odpoveď:** B) Kaviareň ešte nebola otvorená.  
 **Vysvetlenie:** V ukážke sa píše, že kaviareň oproti stanici bola zatvorená. Otvárala sa o 7.00 a bolo 6.25.  
@@ -1278,7 +1278,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Ktoré tvrdenie je podľa textu pravdivé?
 
-A) Záhrada vznikla na streche hlavnej budovy školy. · B) Bylinky zo školskej záhrady používa pri varení školská jedáleň. · C) Cez leto sa o záhony stará každý týždeň iná trieda. · D) Kvapkovú závlahu žiaci zaviedli hneď pri prvej úrode.
+A) Záhrada vznikla na streche hlavnej budovy školy pri jedálni. · B) Bylinky zo školskej záhrady používa pri varení školská jedáleň. · C) Cez leto sa o záhony stará každý týždeň iná trieda deviatakov. · D) Kvapkovú závlahu žiaci zaviedli hneď pri prvej úrode paradajok.
 
 **Správna odpoveď:** B) Bylinky zo školskej záhrady používa pri varení školská jedáleň.  
 **Vysvetlenie:** V texte: „vypestovali aj bylinky, ktoré teraz používa školská jedáleň“. Záhrada je na streche telocvične, o záhony sa stará každý týždeň iná dvojica a kvapkovú závlahu chcú zaviesť až na budúci rok.  
@@ -1302,9 +1302,9 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Čo je hlavnou myšlienkou textu?
 
-A) Školská jedáleň varí iba zo zeleniny zo školskej záhrady. · B) Polievanie záhrady počas horúčav je pre žiakov príliš náročné. · C) Každá škola by mala mať na streche záhradu. · D) Žiaci z vlastného nápadu vybudovali na streche školy záhradu a veľa sa pri tom naučili.
+A) Školská jedáleň varí iba zo zeleniny, ktorú žiaci vypestovali na streche telocvične. · B) Polievanie záhrady počas letných horúčav je pre žiakov príliš náročné. · C) Každá škola na Slovensku by mala mať na streche vlastnú záhradu. · D) Žiaci z vlastného nápadu vybudovali na streche záhradu a veľa sa pri tom naučili.
 
-**Správna odpoveď:** D) Žiaci z vlastného nápadu vybudovali na streche školy záhradu a veľa sa pri tom naučili.  
+**Správna odpoveď:** D) Žiaci z vlastného nápadu vybudovali na streche záhradu a veľa sa pri tom naučili.  
 **Vysvetlenie:** Celý text rozpráva o tom, ako žiaci prišli s nápadom, presadili ho a starajú sa o záhradu. Ostatné možnosti sú len drobnosti z textu alebo v ňom vôbec nie sú.  
 **Typická chyba:** Text netvrdí, že každá škola by mala mať záhradu na streche – to by bol názor, ktorý v článku nezaznie.
 
@@ -1326,7 +1326,7 @@ uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: st
 
 Ktorým slovným druhom je slovo „vlastné“ v spojení „predávali vlastné koláče“?
 
-A) zámeno · B) prídavné meno · C) príslovka · D) sloveso
+A) zámeno · B) prídavné meno · C) príslovka · D) podstatné meno
 
 **Správna odpoveď:** B) prídavné meno  
 **Vysvetlenie:** Slovo „vlastné“ bližšie určuje podstatné meno koláče (aké koláče? – vlastné). Je to prídavné meno.  
@@ -1507,7 +1507,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Ktoré tvrdenie vyplýva z textu?
 
-A) Na volejbal si treba priniesť vlastnú loptu. · B) Poplatok sa platí každý mesiac. · C) Na šachový krúžok sa môže prihlásiť aj ten, kto šach ešte nehral. · D) Prihlášky sa odovzdávajú v telocvični.
+A) Na volejbal si každý musí priniesť vlastnú loptu. · B) Poplatok za krúžok sa platí každý mesiac v kancelárii. · C) Na šachový krúžok sa môže prihlásiť aj ten, kto šach ešte nehral. · D) Prihlášky na krúžky sa odovzdávajú do konca októbra v telocvični.
 
 **Správna odpoveď:** C) Na šachový krúžok sa môže prihlásiť aj ten, kto šach ešte nehral.  
 **Vysvetlenie:** V poznámke pod tabuľkou sa píše, že šachový krúžok je vhodný aj pre úplných začiatočníkov.  
@@ -1519,7 +1519,7 @@ uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnos
 
 Aký je to druh textu?
 
-A) súvislý umelecký text · B) nesúvislý text s tabuľkou · C) úvaha · D) rozprávanie
+A) súvislý umelecký text · B) nesúvislý text s tabuľkou · C) súvislý text – úvaha · D) súvislý text – rozprávanie
 
 **Správna odpoveď:** B) nesúvislý text s tabuľkou  
 **Vysvetlenie:** Väčšinu informácií obsahuje tabuľka, nie súvislé vety a odseky. Takýto text je nesúvislý.  
@@ -1578,7 +1578,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Ktoré tvrdenie o príbehu je pravdivé?
 
-A) Vietor prestal fúkať, lebo mu ľudia strhávali klobúky. · B) Mlynár hľadal vietor tri dni a tri noci v hlbokom lese. · C) Mlynár sa za vetrom vybral, lebo v dedine nemali z čoho piecť chlieb. · D) Mlyn mlel aj vtedy, keď vietor nefúkal.
+A) Vietor prestal fúkať, lebo mu ľudia strhávali klobúky. · B) Mlynár hľadal vietor tri dni a tri noci v hlbokom a tmavom lese. · C) Mlynár sa za vetrom vybral, lebo v dedine nemali z čoho piecť chlieb. · D) Mlyn mlel aj vtedy, keď vietor nefúkal, ale len pomaly.
 
 **Správna odpoveď:** C) Mlynár sa za vetrom vybral, lebo v dedine nemali z čoho piecť chlieb.  
 **Vysvetlenie:** Mlyn stál, múka sa minula a v dedine nemali z čoho piecť chlieb – preto sa mlynár vybral za vetrom. Klobúky strhával ľuďom vietor (nie naopak), vietor spal na skale, nie v lese, a mlyn mlel iba vtedy, keď fúkal vietor.  
@@ -1590,7 +1590,7 @@ uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · ná
 
 Kto rozpráva príbeh?
 
-A) mlynár · B) severný vietor · C) rozprávač, ktorý nie je postavou príbehu · D) ľudia z dediny
+A) mlynár, ktorý rozpráva o sebe v 1. osobe · B) severný vietor, ktorý rozpráva svoj príbeh · C) rozprávač, ktorý nie je postavou príbehu · D) ľudia z dediny, ktorí mlynára poznali
 
 **Správna odpoveď:** C) rozprávač, ktorý nie je postavou príbehu  
 **Vysvetlenie:** Príbeh je rozprávaný v 3. osobe (er-forma): rozprávač o mlynárovi a vetre rozpráva zvonka, sám v príbehu nevystupuje.  
@@ -1601,9 +1601,9 @@ uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · ná
 
 Aký je mlynár?
 
-A) lenivý – čaká, kým sa problém vyrieši sám · B) odvážny a vynaliezavý – nájde riešenie, ktoré pomôže celej dedine · C) chamtivý – myslí iba na seba · D) hádavý – s vetrom sa vadí
+A) lenivý – čaká, kým sa problém vyrieši sám od seba, a nič nerobí · B) odvážny a vynaliezavý – nájde riešenie, ktoré pomôže dedine · C) chamtivý – myslí iba na seba a na to, čo zarobí na mlyne · D) hádavý – s vetrom sa vadí, kým ho neprinúti fúkať
 
-**Správna odpoveď:** B) odvážny a vynaliezavý – nájde riešenie, ktoré pomôže celej dedine  
+**Správna odpoveď:** B) odvážny a vynaliezavý – nájde riešenie, ktoré pomôže dedine  
 **Vysvetlenie:** Mlynár sa sám vydá na dlhú cestu za vetrom a vymyslí, ako ho presvedčiť. Pomôže tým celej dedine.  
 
 ### Úloha 5 · `sjl-mlynar-5`
@@ -1687,7 +1687,7 @@ uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · ná
 
 Ako sa nazývajú časti textu v zátvorkách, napríklad (Zohne sa pod stôl.)?
 
-A) repliky · B) scénické poznámky · C) monológy · D) dejstvá
+A) repliky · B) scénické poznámky · C) monológy · D) výstupy a dejstvá
 
 **Správna odpoveď:** B) scénické poznámky  
 **Vysvetlenie:** Scénické poznámky opisujú prostredie a konanie postáv. Herci ich nehovoria. Repliky sú slová, ktoré postavy hovoria.  
@@ -1721,9 +1721,9 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo sa Tomáš tak ponáhľa?
 
-A) Nechce jesť raňajky. · B) Nechce, aby mama zistila, že stratil kľúč. · C) O pol hodiny mu začína test a bez bicykla to do školy nestihne. · D) Musí ísť pomôcť babke do záhrady.
+A) Nechce jesť raňajky, ktoré mu pripravila mama. · B) Nechce, aby mama zistila, že zase stratil kľúč. · C) O pol hodiny mu začína test a pešo to do školy nestihne. · D) Musí ísť ešte pred školou pomôcť babke oberať ríbezle do záhrady.
 
-**Správna odpoveď:** C) O pol hodiny mu začína test a bez bicykla to do školy nestihne.  
+**Správna odpoveď:** C) O pol hodiny mu začína test a pešo to do školy nestihne.  
 **Vysvetlenie:** Tomáš hovorí, že o pol hodiny mu začína test a pešo to do školy nestihne.  
 
 ### Úloha 6 · `sjl-kluc-6`
@@ -1788,7 +1788,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Ako sa rozprávačka cíti pred vystúpením?
 
-A) nudí sa · B) je nervózna a bojí sa, že sa jej to nepodarí · C) hnevá sa na Kristínu · D) teší sa, že bude hrať ako prvá
+A) nudí sa, lebo čaká príliš dlho · B) je nervózna a bojí sa, že sa jej to nepodarí · C) hnevá sa na Kristínu, že ju ruší · D) teší sa, že bude hrať ako prvá zo všetkých
 
 **Správna odpoveď:** B) je nervózna a bojí sa, že sa jej to nepodarí  
 **Vysvetlenie:** Studené ruky, ťažké husle a to, že si nevie spomenúť na prvý tón, ukazujú, že má trému.  
@@ -1799,7 +1799,7 @@ uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · 
 
 Ktorý umelecký prostriedok obsahuje veta „prsty si pamätajú aj to, na čo hlava zabudla“?
 
-A) personifikácia · B) prirovnanie · C) anafora · D) epiteton
+A) personifikácia · B) prirovnanie · C) anafora · D) básnická otázka
 
 **Správna odpoveď:** A) personifikácia  
 **Vysvetlenie:** Pamätať si vie človek, nie prsty. Veta pripisuje prstom ľudskú schopnosť – je to personifikácia.  
@@ -1867,7 +1867,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo v lete nevidíme v listoch žlté a oranžové farbivá?
 
-A) Lebo vznikajú až na jeseň. · B) Lebo ich prekryje zelená farba chlorofylu. · C) Lebo ich v lete zničí slnko. · D) Lebo sú iba v koreňoch stromu.
+A) Lebo vznikajú až na jeseň, keď sa ochladí. · B) Lebo ich prekryje zelená farba chlorofylu. · C) Lebo ich v lete zničí silné slnečné svetlo. · D) Lebo sú v lete iba v koreňoch a v kôre stromu.
 
 **Správna odpoveď:** B) Lebo ich prekryje zelená farba chlorofylu.  
 **Vysvetlenie:** V druhom odseku sa píše, že chlorofylu je v liste oveľa viac a jeho zelená farba ostatné farbivá prekryje.  
@@ -1962,7 +1962,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Na čo použijú výťažok z jarmoku?
 
-A) na výlet žiakov · B) na nové lavice do jedálne · C) na knihy do školskej knižnice · D) na kostýmy pre spevácky zbor
+A) na výlet žiakov do Vysokých Tatier · B) na nové lavice do jedálne · C) na knihy do školskej knižnice · D) na kostýmy pre spevácky zbor
 
 **Správna odpoveď:** C) na knihy do školskej knižnice  
 **Vysvetlenie:** V pozvánke: „Výťažok z jarmoku použijeme na nákup kníh do školskej knižnice.“  
@@ -2067,9 +2067,9 @@ uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnos
 
 Ktoré tvrdenie o prieskume je pravdivé?
 
-A) Autobusom chodí viac žiakov ako pešo. · B) Na bicykli a na kolobežke chodí spolu menej žiakov ako autom. · C) Autom chodí do školy polovica deviatakov. · D) Na kolobežke nechodí do školy nikto.
+A) Autobusom chodí do školy viac žiakov ako pešo. · B) Na bicykli a kolobežke chodí spolu menej žiakov ako autom. · C) Autom chodí do školy viac ako polovica všetkých deviatakov. · D) Na kolobežke nechodí do školy nikto z deviatakov.
 
-**Správna odpoveď:** B) Na bicykli a na kolobežke chodí spolu menej žiakov ako autom.  
+**Správna odpoveď:** B) Na bicykli a kolobežke chodí spolu menej žiakov ako autom.  
 **Vysvetlenie:** Na bicykli a na kolobežke chodí spolu 12 + 6 = 18 žiakov, autom 25 žiakov. Ostatné tvrdenia grafu nezodpovedajú.  
 
 ### Úloha 4 · `sjl-prieskum-4`
@@ -2090,7 +2090,7 @@ uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnos
 
 Čo sa z grafu nedá zistiť?
 
-A) Koľko žiakov chodí do školy pešo. · B) Či žiaci, ktorí chodia autobusom, chodia radi. · C) Ktorý spôsob dopravy je najmenej častý. · D) Koľko žiakov v prieskume odpovedalo.
+A) Koľko žiakov chodí do školy pešo alebo autobusom. · B) Či žiaci, ktorí chodia autobusom, chodia radi. · C) Ktorý spôsob dopravy je medzi deviatakmi najmenej častý. · D) Koľko žiakov celkovo v prieskume odpovedalo.
 
 **Správna odpoveď:** B) Či žiaci, ktorí chodia autobusom, chodia radi.  
 **Vysvetlenie:** Graf ukazuje iba počty žiakov pri jednotlivých spôsoboch dopravy. O tom, či ich cesta baví, nehovorí nič.  
@@ -2171,9 +2171,9 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Čo znamená poznámka, že na zastávke Nemocnica autobus stojí len na znamenie?
 
-A) Autobus tam zastaví, len ak niekto chce vystúpiť alebo nastúpiť. · B) Autobus tam nikdy nezastavuje. · C) Autobus tam vždy čaká päť minút. · D) Zastávka je zrušená.
+A) Zastaví tam, len ak niekto chce vystúpiť alebo nastúpiť. · B) Autobus tam zastavuje len cez školské prázdniny a cez víkendy. · C) Autobus tam vždy čaká päť minút na cestujúcich. · D) Zastávka je zrušená a autobus ju obchádza.
 
-**Správna odpoveď:** A) Autobus tam zastaví, len ak niekto chce vystúpiť alebo nastúpiť.  
+**Správna odpoveď:** A) Zastaví tam, len ak niekto chce vystúpiť alebo nastúpiť.  
 **Vysvetlenie:** Zastávka na znamenie znamená, že vodič zastaví, iba ak cestujúci dá znamenie, že chce vystúpiť, alebo ak niekto čaká na zastávke.  
 
 ### Úloha 5 · `sjl-linka7-5`
@@ -2238,7 +2238,7 @@ uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · ná
 
 Ktorá vlastnosť líšky sa v bájke kritizuje?
 
-A) pýcha a posmievanie sa iným · B) lenivosť · C) zbabelosť · D) lakomosť
+A) pýcha a posmievanie sa iným · B) lenivosť a nechuť pracovať · C) zbabelosť pred silnejšími · D) lakomosť a hromadenie jedla
 
 **Správna odpoveď:** A) pýcha a posmievanie sa iným  
 **Vysvetlenie:** Líška sa pýši svojím kožuchom a posmieva sa ježkovi. Práve to sa jej nakoniec vypomstí.  
@@ -2335,7 +2335,7 @@ uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · 
 
 Ktorý umelecký prostriedok je vo verši „Mráz na okno kreslí kvet“?
 
-A) personifikácia · B) prirovnanie · C) anafora · D) hyperbola
+A) personifikácia · B) prirovnanie · C) básnická otázka · D) hyperbola
 
 **Správna odpoveď:** A) personifikácia  
 **Vysvetlenie:** Kresliť vie človek, nie mráz. Básnik mrazu pripisuje ľudskú činnosť – je to personifikácia.  
@@ -2425,7 +2425,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Aký názor má autorka textu na mobily?
 
-A) Mobily sú zbytočné a treba ich zakázať. · B) Mobil je užitočný, ale nemal by nám brániť vnímať ľudí okolo nás. · C) Mobil treba používať čo najčastejšie. · D) Na mobile záleží viac ako na rodine.
+A) Mobily sú zbytočné a v rodinách by ich mali úplne zakázať. · B) Mobil je užitočný, ale nemal by nám brániť vnímať ľudí okolo nás. · C) Mobil treba používať čo najčastejšie, aj pri jedle s rodinou. · D) Na mobile a správach od kamarátov záleží viac ako na rodine.
 
 **Správna odpoveď:** B) Mobil je užitočný, ale nemal by nám brániť vnímať ľudí okolo nás.  
 **Vysvetlenie:** Autorka píše, že mobil je užitočný pomocník, no prestáva ním byť, keď pre neho nevnímame ľudí okolo seba.  
@@ -2436,7 +2436,7 @@ uzavretá · Čítanie s porozumením – Fakt a názor, porovnanie textov · n�
 
 Ktorá veta vyjadruje názor autorky?
 
-A) Otec čítal správy, brat hral hru. · B) Myslím si, že vtedy, keď pre neho prestaneme vnímať ľudí okolo seba. · C) Pri jedle mobily odkladáme do košíka na chodbe. · D) Nájdem v ňom cestovný poriadok.
+A) Otec čítal správy, brat hral hru a ja som odpisovala kamarátke. · B) Myslím si, že vtedy, keď pre neho prestaneme vnímať ľudí okolo seba. · C) Pri jedle mobily odkladáme do košíka na chodbe. · D) Nájdem v ňom cestovný poriadok, môžem sa učiť slovíčka.
 
 **Správna odpoveď:** B) Myslím si, že vtedy, keď pre neho prestaneme vnímať ľudí okolo seba.  
 **Vysvetlenie:** Slová „Myslím si“ uvádzajú osobný názor. Ostatné vety opisujú, čo sa stalo alebo čo mobil dokáže.  
@@ -2458,7 +2458,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Ktoré tvrdenie je podľa textu pravdivé?
 
-A) Pri večeri mal mobil v ruke každý člen rodiny. · B) Autorka sa za deň pozrela na mobil presne štyridsaťkrát. · C) Mobily si rodina pri jedle odkladá do zásuvky v kuchyni. · D) Pri večeri sa nerozprávala ani autorka, lebo písala kamarátke.
+A) Pri večeri mal mobil v ruke každý člen rodiny vrátane mamy. · B) Autorka sa za deň pozrela na mobil presne štyridsaťkrát. · C) Mobily si rodina pri jedle odkladá do zásuvky v kuchyni. · D) Pri večeri sa nerozprávala ani autorka, lebo písala kamarátke.
 
 **Správna odpoveď:** D) Pri večeri sa nerozprávala ani autorka, lebo písala kamarátke.  
 **Vysvetlenie:** „Ja som odpisovala kamarátke.“ Mama mobil v ruke nemala, pri štyridsiatke autorka prestala počítať (pozrela sa teda ešte viackrát) a mobily odkladajú do košíka na chodbe.  
@@ -2507,7 +2507,7 @@ uzavretá · Sloh – Slohové postupy a útvary · náročnosť: ľahká · sta
 
 Aký slohový útvar je ukážka?
 
-A) návod (opis pracovného postupu) · B) rozprávanie · C) úvaha · D) správa
+A) návod (opis pracovného postupu) · B) rozprávanie (príbeh o varení) · C) úvaha (zamyslenie sa nad jedlom) · D) správa (informácia o udalosti)
 
 **Správna odpoveď:** A) návod (opis pracovného postupu)  
 **Vysvetlenie:** Text uvádza suroviny a krok za krokom opisuje, ako palacinky pripraviť. Je to návod – opis pracovného postupu.  
@@ -2541,7 +2541,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo sa prvá palacinka často nepodarí?
 
-A) Cesto je príliš husté. · B) Panvica ešte nie je dosť zohriata. · C) V ceste chýba vajce. · D) V ceste je málo soli.
+A) Cesto je príliš husté a lepí sa na panvicu. · B) Panvica ešte nie je dosť zohriata. · C) V ceste chýba vajce, a preto sa trhá. · D) V ceste je málo soli a palacinka je bez chuti.
 
 **Správna odpoveď:** B) Panvica ešte nie je dosť zohriata.  
 **Vysvetlenie:** V tipe na konci sa píše: „panvica sa ešte len zohrieva“.  
@@ -2552,7 +2552,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Kedy treba palacinku obrátiť?
 
-A) hneď po vliatí cesta · B) keď sa jej okraje začnú odlupovať · C) po 15 minútach · D) keď začne dymiť olej
+A) hneď po vliatí cesta do panvice · B) keď sa jej okraje začnú odlupovať · C) po 15 minútach opekania · D) keď olej na panvici začne dymiť
 
 **Správna odpoveď:** B) keď sa jej okraje začnú odlupovať  
 **Vysvetlenie:** Šiesty krok: „Keď sa okraje palacinky začnú odlupovať, palacinku obráť…“  
@@ -2599,9 +2599,9 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Ktoré tvrdenie je podľa ukážky pravdivé?
 
-A) Reťaz spadla rozprávačovi z bicykla pred bránou školy. · B) Dávid opravoval reťaz takmer desať minút. · C) Rozprávač a Dávid sa obchádzali od jari, keď sa pohádali pre futbalový zápas. · D) Poznámku od pani učiteľky dostal iba rozprávač.
+A) Reťaz spadla rozprávačovi z bicykla pred bránou školy. · B) Dávid opravoval reťaz takmer desať minút, kým ju nasadil. · C) Rozprávač a Dávid sa od jari obchádzali, lebo sa pohádali pre zápas. · D) Poznámku od pani učiteľky dostal za neskorý príchod iba rozprávač.
 
-**Správna odpoveď:** C) Rozprávač a Dávid sa obchádzali od jari, keď sa pohádali pre futbalový zápas.  
+**Správna odpoveď:** C) Rozprávač a Dávid sa od jari obchádzali, lebo sa pohádali pre zápas.  
 **Vysvetlenie:** „Pohádali sme sa vtedy kvôli hlúpemu futbalovému zápasu a odvtedy sme sa na chodbe obchádzali.“ Reťaz spadla na polceste do školy, Dávidovi oprava trvala sotva desať sekúnd a poznámku dostali obaja.  
 **Typická chyba:** Desať sekúnd – desať minút: jedno slovo mení celý význam. Čísla a jednotky čítaj pozorne.
 
@@ -2611,7 +2611,7 @@ uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · ná
 
 Kto v ukážke rozpráva príbeh?
 
-A) chlapec, ktorému spadla reťaz (ja-rozprávanie) · B) Dávid (ja-rozprávanie) · C) nezúčastnený rozprávač (on-rozprávanie) · D) pani učiteľka (on-rozprávanie)
+A) chlapec, ktorému spadla reťaz (ja-rozprávanie) · B) Dávid, ktorý mu pomohol s reťazou (ja-rozprávanie) · C) nezúčastnený rozprávač (on-rozprávanie) · D) pani učiteľka, ktorá im dala poznámku (on-rozprávanie)
 
 **Správna odpoveď:** A) chlapec, ktorému spadla reťaz (ja-rozprávanie)  
 **Vysvetlenie:** Rozprávač hovorí o sebe v 1. osobe („spadla mi“, „zastal som“, „zamrmlal som“). Je to chlapec, ktorému spadla reťaz – ide o ja-rozprávanie (ich-formu).  
@@ -2623,7 +2623,7 @@ uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · s
 
 Ktorý umelecký prostriedok je v spojení „pozeral na ňu ako na hada, ktorý sa mi vysmieva“?
 
-A) prirovnanie · B) metafora · C) hyperbola · D) epiteton
+A) prirovnanie · B) metafora · C) hyperbola · D) personifikácia
 
 **Správna odpoveď:** A) prirovnanie  
 **Vysvetlenie:** Reťaz sa porovnáva s hadom pomocou slova „ako“ – je to prirovnanie.  
@@ -2710,7 +2710,7 @@ uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · ná
 
 Akú úlohu má v príbehu stará fotografia?
 
-A) Pripomenie udalosť z minulosti, o ktorej babka vnučke rozpráva. · B) Je to darček, ktorý chce babka dať Nine. · C) Nina ju potrebuje na školskú úlohu. · D) Babka ju celé popoludnie hľadala.
+A) Pripomenie udalosť z minulosti, o ktorej babka vnučke rozpráva. · B) Je to darček, ktorý chce babka dať Nine k jej dvanástym narodeninám. · C) Nina ju potrebuje na školskú úlohu o histórii rodiny. · D) Babka ju celé popoludnie hľadala, aby ju ukázala Nine.
 
 **Správna odpoveď:** A) Pripomenie udalosť z minulosti, o ktorej babka vnučke rozpráva.  
 **Vysvetlenie:** Fotografia otvorí rozhovor o babkinom detstve – dej sa vďaka nej na chvíľu vráti do minulosti (retrospektíva).  
@@ -2721,7 +2721,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Čo naznačuje babkin úsmev na konci ukážky?
 
-A) Teší sa, že sa vnučka zaujíma o jej minulosť. · B) Smeje sa, že Nina nevie hrať na husliach. · C) Je rada, že už nemusí hovoriť o koncerte. · D) Spomenula si na vtip z detstva.
+A) Teší sa, že sa vnučka zaujíma o jej minulosť. · B) Smeje sa, že Nina nevie hrať na husliach. · C) Je rada, že už nemusí hovoriť o koncerte. · D) Spomenula si na veselý vtip zo svojho detstva.
 
 **Správna odpoveď:** A) Teší sa, že sa vnučka zaujíma o jej minulosť.  
 **Vysvetlenie:** Babka bola celé popoludnie smutná, usmeje sa až vtedy, keď sa Nina spýta na husle. Teší ju, že vnučka chce o nej vedieť viac.  
@@ -2815,9 +2815,9 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo bolo Tomášovi na konci skoro ľúto, že sa svetlá rozsvietili?
 
-A) V tme videl hviezdy a Mliečnu cestu, ktoré pri svetle lámp nevidno. · B) Bál sa, že svetlo zobudí sestru. · C) Rozsvietený televízor ho rušil. · D) Chcel si ešte svietiť baterkou.
+A) V tme videl hviezdy, ktoré pri svetle lámp nevidno. · B) Bál sa, že rozsvietené svetlo zobudí sestru Elu. · C) Rozsvietený televízor ho rušil pri pozeraní von. · D) Chcel si ešte svietiť baterkou, ktorú našiel v zásuvke.
 
-**Správna odpoveď:** A) V tme videl hviezdy a Mliečnu cestu, ktoré pri svetle lámp nevidno.  
+**Správna odpoveď:** A) V tme videl hviezdy, ktoré pri svetle lámp nevidno.  
 **Vysvetlenie:** Hviezdy inak zakrýva svetlo lámp. Keď sa svetlá rozsvietili, Mliečna cesta zmizla – preto mu bolo ľúto.  
 
 ### Úloha 4 · `sjl-tma-4`
@@ -2896,9 +2896,9 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Ktoré tvrdenie je podľa ukážky pravdivé?
 
-A) Starček prosil Martu o kúsok chleba a o nocľah. · B) Pán Žigmund dal prameň vykopať a našiel v ňom ešte viac zlata. · C) Marta si zo zlatých zrniek vzala len toľko, koľko potrebovala pre deti. · D) Marta prala pri prameni plátno pre celú dedinu.
+A) Starček prosil Martu o kúsok chleba a o nocľah v jej dome. · B) Pán Žigmund dal prameň vykopať a našiel v ňom ešte viac zlata. · C) Marta si zo zrniek vzala len toľko, koľko potrebovala pre deti. · D) Marta prala pri prameni plátno pre všetky ženy z celej dediny.
 
-**Správna odpoveď:** C) Marta si zo zlatých zrniek vzala len toľko, koľko potrebovala pre deti.  
+**Správna odpoveď:** C) Marta si zo zrniek vzala len toľko, koľko potrebovala pre deti.  
 **Vysvetlenie:** „Pozbierala ich toľko, koľko potrebovala, aby jej deti netrpeli hladom.“ Starček prosil len o dúšok vody, Žigmundovi z prameňa vytekala kalná voda a zlato sa už neukázalo, a Marta prala plátno pre hradnú kuchyňu.  
 **Typická chyba:** Over, o čo starček prosil, pre koho Marta prala a ako dopadol pán Žigmund.
 
@@ -2908,7 +2908,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Ktorá myšlienka najlepšie vystihuje ukážku?
 
-A) Dobrota sa odmení, chamtivosť sa nevypláca. · B) Kto veľa pracuje, ten zbohatne. · C) Cudzím ľuďom netreba pomáhať. · D) Zlato sa najlepšie hľadá v prameňoch.
+A) Dobrota sa odmení, chamtivosť sa nevypláca. · B) Kto veľa a poctivo pracuje, ten raz zbohatne. · C) Cudzím ľuďom netreba pomáhať, ani keď prosia. · D) Zlato sa najlepšie hľadá v prameňoch.
 
 **Správna odpoveď:** A) Dobrota sa odmení, chamtivosť sa nevypláca.  
 **Vysvetlenie:** Marta pomohla starčekovi a dostala odmenu. Chamtivý pán Žigmund chcel celé zlato a nezískal nič.  
@@ -3003,9 +3003,9 @@ uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · ná
 
 Čo sú v ukážke texty v zátvorkách, napríklad „(Zbiera klobúky.)“?
 
-A) scénické poznámky – opisujú, kde sa dej odohráva a čo postavy robia · B) repliky postáv · C) myšlienky rozprávača · D) vysvetlivky ťažkých slov
+A) scénické poznámky – opisujú prostredie a konanie postáv · B) repliky postáv – slová, ktoré postavy na javisku nahlas hovoria · C) myšlienky rozprávača, ktorý príbeh rozpráva · D) vysvetlivky ťažkých a zastaraných slov
 
-**Správna odpoveď:** A) scénické poznámky – opisujú, kde sa dej odohráva a čo postavy robia  
+**Správna odpoveď:** A) scénické poznámky – opisujú prostredie a konanie postáv  
 **Vysvetlenie:** V dráme nie je rozprávač. Čo postavy robia a kde sa dej odohráva, sa dozvieme zo scénických poznámok.  
 
 ### Úloha 3 · `sjl-generalka-3`
@@ -3025,7 +3025,7 @@ uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · s
 
 Ktorý umelecký prostriedok je v spojení „bledá ako stena“?
 
-A) prirovnanie · B) metafora · C) hyperbola · D) zvukomaľba
+A) prirovnanie · B) metafora · C) hyperbola · D) personifikácia
 
 **Správna odpoveď:** A) prirovnanie  
 **Vysvetlenie:** Lucia sa porovnáva so stenou pomocou slova „ako“ – je to prirovnanie.  
@@ -3036,7 +3036,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Ktoré tvrdenie je podľa ukážky pravdivé?
 
-A) Predstavenie bude dnes o desiatej. · B) Kostýmy priniesla v krabici Lucia. · C) Lucia svoju prvú vetu včera povedala trikrát. · D) Marek pri tréme hrá len pre pani riaditeľku.
+A) Predstavenie bude ešte dnes o desiatej večer. · B) Kostýmy priniesla v krabici Lucia aj s klobúkmi. · C) Lucia svoju prvú vetu včera povedala trikrát. · D) Marek pri tréme hrá len pre pani riaditeľku.
 
 **Správna odpoveď:** C) Lucia svoju prvú vetu včera povedala trikrát.  
 **Vysvetlenie:** Marek: „Pamätáš. Včera si ju povedala trikrát.“ Predstavenie bude zajtra o desiatej, kostýmy priniesol Samo a Marek si v publiku nájde mamu.  
@@ -3099,7 +3099,7 @@ uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · s
 
 Ktorý umelecký prostriedok je vo verši „a vietor hrá sa na schovávačky“?
 
-A) personifikácia · B) prirovnanie · C) epiteton · D) hyperbola
+A) personifikácia · B) prirovnanie · C) básnická otázka · D) hyperbola
 
 **Správna odpoveď:** A) personifikácia  
 **Vysvetlenie:** Vietor sa hrá ako dieťa – neživý jav dostáva ľudskú činnosť. Je to personifikácia (zosobnenie).  
@@ -3133,7 +3133,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Akú náladu vyjadruje báseň?
 
-A) pokojnú a snivú náladu tichej noci · B) strach z tmy a samoty · C) smútok za koncom leta · D) hnev na hlučné mesto
+A) pokojnú a snivú náladu tichej noci · B) strach z tmy a zo samoty v prázdnom meste · C) smútok za koncom leta a za teplom · D) hnev na hlučné a preplnené mesto
 
 **Správna odpoveď:** A) pokojnú a snivú náladu tichej noci  
 **Vysvetlenie:** Mesto zaspáva, svet je „tichý ako sen“ a lyrický subjekt by pri okne vydržal až do rána – nálada je pokojná a snivá.  
@@ -3206,7 +3206,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Čo podľa básne robí skutočného kamaráta?
 
-A) Pomôže, keď je človeku zle. · B) Dáva drahé darčeky. · C) Veľa a rád sľubuje. · D) Býva ďaleko za horami.
+A) Pomôže, keď je človeku zle. · B) Dáva kamarátom drahé darčeky. · C) Veľa a rád sľubuje, čo všetko urobí. · D) Býva ďaleko za horami a dolami.
 
 **Správna odpoveď:** A) Pomôže, keď je človeku zle.  
 **Vysvetlenie:** „Kamarát príde, keď je ti zle“ a „nie je ten, čo iba sľúbi“. Skutočný kamarát pomôže, keď ho potrebuješ.  
@@ -3275,9 +3275,9 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Za akých podmienok podľa textu vzniká dúha?
 
-A) keď sú vo vzduchu kvapky vody a slnko svieti pozorovateľovi do chrbta · B) keď slnko svieti pozorovateľovi priamo do očí · C) len počas búrky, keď sa blýska · D) keď je slnko na poludnie najvyššie
+A) keď sú vo vzduchu kvapky a slnko svieti pozorovateľovi do chrbta · B) keď slnko svieti pozorovateľovi priamo do očí a zároveň husto prší · C) len počas búrky, keď sa blýska a padá hustý dážď · D) keď je slnko na poludnie najvyššie a obloha je jasná
 
-**Správna odpoveď:** A) keď sú vo vzduchu kvapky vody a slnko svieti pozorovateľovi do chrbta  
+**Správna odpoveď:** A) keď sú vo vzduchu kvapky a slnko svieti pozorovateľovi do chrbta  
 **Vysvetlenie:** V prvom odseku sa píše o dvoch podmienkach: kvapky vody vo vzduchu a slnko za chrbtom pozorovateľa.  
 
 ### Úloha 2 · `sjl-duha-2`
@@ -3309,7 +3309,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Kedy máš podľa textu najväčšiu šancu uvidieť dúhu?
 
-A) podvečer po letnej búrke, keď ti slnko svieti do chrbta · B) na poludnie počas jasného letného dňa · C) v noci počas dažďa · D) ráno v hustej hmle, keď slnko nesvieti
+A) podvečer po letnej búrke, keď ti slnko svieti do chrbta · B) na poludnie počas jasného letného dňa, keď nie sú žiadne mraky · C) v noci počas dažďa, keď svieti mesiac · D) ráno v hustej hmle, keď slnko vôbec nesvieti
 
 **Správna odpoveď:** A) podvečer po letnej búrke, keď ti slnko svieti do chrbta  
 **Vysvetlenie:** Treba spojiť tri informácie z textu: kvapky vody (po búrke), slnko nízko (ráno alebo podvečer) a slnko za chrbtom.  
@@ -3366,7 +3366,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Ktoré tvrdenie je podľa článku pravdivé?
 
-A) Na behu sa zúčastnilo spolu 214 ľudí vrátane učiteľov a rodičov. · B) Najviac kôl zabehla prváčka Sofia. · C) Každý bežec dostal od svojho sponzora peniaze za každé prebehnuté kolo. · D) Za vyzbierané peniaze útulok postaví nové koterce.
+A) Na behu sa zúčastnilo spolu len 214 ľudí vrátane učiteľov a všetkých rodičov. · B) Najviac kôl zo všetkých bežcov zabehla prváčka Sofia. · C) Každý bežec dostal od svojho sponzora peniaze za každé prebehnuté kolo. · D) Za vyzbierané peniaze útulok postaví nové koterce pre psov.
 
 **Správna odpoveď:** C) Každý bežec dostal od svojho sponzora peniaze za každé prebehnuté kolo.  
 **Vysvetlenie:** Sponzor daroval bežcovi „za každé prebehnuté kolo… vopred dohodnutú sumu“. Žiakov bolo 214 a k nim 18 učiteľov a rodičia, najviac kôl zabehol Patrik Novák a útulok kúpi krmivo a opraví strechu nad kotercami.  
@@ -3411,7 +3411,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Čo znamená, že psíky sa stali „hviezdami popoludnia“?
 
-A) Všetci si ich všímali a tešili sa z nich. · B) Vyhrali beh. · C) Mali na sebe trblietavé obojky. · D) Objavili sa až večer, keď vyšli hviezdy.
+A) Všetci si ich všímali a tešili sa z nich. · B) Vyhrali beh pred všetkými žiakmi. · C) Mali na sebe trblietavé obojky. · D) Objavili sa až večer, keď vyšli hviezdy.
 
 **Správna odpoveď:** A) Všetci si ich všímali a tešili sa z nich.  
 **Vysvetlenie:** Slovo „hviezda“ je tu použité v prenesenom význame: psíky boli stredobodom pozornosti.  
@@ -3468,9 +3468,9 @@ uzavretá · Sloh – Slohové postupy a útvary · náročnosť: ľahká · sta
 
 Aký publicistický útvar je text?
 
-A) rozhovor (interview) · B) správa · C) úvaha · D) oznámenie
+A) rozhovor · B) správa · C) úvaha · D) oznámenie
 
-**Správna odpoveď:** A) rozhovor (interview)  
+**Správna odpoveď:** A) rozhovor  
 **Vysvetlenie:** Text sa skladá z otázok redakcie a odpovedí Jakuba – je to rozhovor (interview).  
 
 ### Úloha 2 · `sjl-vcelar-2`
@@ -3479,9 +3479,9 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Ktoré tvrdenie je podľa rozhovoru pravdivé?
 
-A) Jakub sa stará o včely od svojich štrnástich rokov. · B) Med, ktorý Jakub vlani vytočil, väčšinou rozdali v rodine a kamarátom. · C) Najťažšie je pre Jakuba vytáčanie medu. · D) Včelám vadia len prudké pohyby, silné vône im neprekážajú.
+A) Jakub sa stará o včely od svojich štrnástich rokov. · B) Med, ktorý Jakub vlani vytočil, väčšinou rozdali rodine a kamarátom. · C) Najťažšie je pre Jakuba každoročné vytáčanie medu v lete. · D) Včelám vadia len prudké pohyby rukami, silné vône im vôbec neprekážajú.
 
-**Správna odpoveď:** B) Med, ktorý Jakub vlani vytočil, väčšinou rozdali v rodine a kamarátom.  
+**Správna odpoveď:** B) Med, ktorý Jakub vlani vytočil, väčšinou rozdali rodine a kamarátom.  
 **Vysvetlenie:** „Väčšinu sme rozdali v rodine a kamarátom.“ K včelám ho dedo vzal, keď mal desať rokov, najťažšia je zima a včely nemajú rady ani prudké pohyby, ani silné vône.  
 **Typická chyba:** V rozhovore hľadaj odpoveď pri správnej otázke redakcie.
 
@@ -3491,7 +3491,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Prečo Jakub hovorí, že ho včely naučili trpezlivosti?
 
-A) Pri včelách musí byť pokojný a nesmie robiť prudké pohyby. · B) Včely ho veľakrát poštípali. · C) Musí každý deň vstávať skoro ráno. · D) Dedo mu dlho nechcel požičať kuklu.
+A) Pri včelách musí byť pokojný a nesmie robiť prudké pohyby. · B) Včely ho na začiatku veľakrát a bolestivo poštípali. · C) Musí každý deň vstávať skoro ráno a kontrolovať úle. · D) Dedo mu dlho nechcel požičať ochrannú kuklu.
 
 **Správna odpoveď:** A) Pri včelách musí byť pokojný a nesmie robiť prudké pohyby.  
 **Vysvetlenie:** Jakub vysvetľuje, že včely nemajú rady prudké pohyby, a preto pri nich musí byť pokojný: „Preto hovorím, že ma naučili trpezlivosti.“  
@@ -3502,7 +3502,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo Jakub odkazuje spolužiakom, aby sa včiel nebáli?
 
-A) Včely sú užitočné – bez nich by ovocné stromy nemali plody. · B) Včely nikdy nepoštípu. · C) Chce spolužiakom predať svoj med. · D) Včely žijú len v úľoch a nikam nelietajú.
+A) Včely sú užitočné – bez nich by ovocné stromy nemali plody. · B) Včely ľudí nikdy nepoštípu, ani keď pri nich mávajú rukami. · C) Chce spolužiakom predať med, ktorý vlani vytočil. · D) Včely žijú len v úľoch a nikam z nich nevyletujú.
 
 **Správna odpoveď:** A) Včely sú užitočné – bez nich by ovocné stromy nemali plody.  
 **Vysvetlenie:** „Bez nich by sme nemali ani jablká, ani čerešne.“ Jakub tým naznačuje, že včely opeľujú kvety ovocných stromov.  
@@ -3597,7 +3597,7 @@ uzavretá · Sloh – Slohové postupy a útvary · náročnosť: stredná · st
 
 Čo je v žiadosti uvedené pod slovom „Vec“?
 
-A) stručný obsah (predmet) listu · B) adresa odosielateľa · C) zoznam príloh · D) dátum napísania listu
+A) stručný obsah (predmet) listu · B) adresa odosielateľa listu · C) zoznam príloh k žiadosti · D) dátum a miesto napísania listu
 
 **Správna odpoveď:** A) stručný obsah (predmet) listu  
 **Vysvetlenie:** V úradnom liste sa pod slovom „Vec“ stručne uvádza, o čo v liste ide – tu „Žiadosť o zriadenie šachového krúžku“.  
@@ -3608,7 +3608,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo Tamara k žiadosti prikladá zoznam podpisov?
 
-A) Aby ukázala, že o krúžok má záujem veľa žiakov. · B) Aby riaditeľ vedel, kto má doma šachovnicu. · C) Lebo podpisy vyžaduje okresná súťaž. · D) Aby sa žiaci mohli prihlásiť na obedy.
+A) Aby ukázala, že o krúžok má záujem veľa žiakov. · B) Aby riaditeľ vedel, kto má doma šachovnicu. · C) Lebo podpisy vyžadujú pravidlá okresnej súťaže. · D) Aby sa žiaci mohli prihlásiť na obedy.
 
 **Správna odpoveď:** A) Aby ukázala, že o krúžok má záujem veľa žiakov.  
 **Vysvetlenie:** Podpisy 16 žiakov dokazujú, že krúžok by mal dosť členov – žiadosť je tak presvedčivejšia.  
@@ -3619,9 +3619,9 @@ uzavretá · Pravopis a zvuková rovina – Veľké písmená vo vlastných men�
 
 Prečo je v žiadosti slovo „Vás“ napísané s veľkým písmenom?
 
-A) Z úcty k adresátovi – v listoch tak píšeme zámená, ktorými ho oslovujeme. · B) Lebo stojí na začiatku vety. · C) Lebo je to vlastné meno. · D) Lebo je to skratka.
+A) Z úcty k adresátovi, ktorého v liste oslovujeme. · B) Lebo stojí na začiatku novej vety v odseku. · C) Lebo je to vlastné meno pána riaditeľa. · D) Lebo je to skratka, ktorá sa píše veľkým písmenom.
 
-**Správna odpoveď:** A) Z úcty k adresátovi – v listoch tak píšeme zámená, ktorými ho oslovujeme.  
+**Správna odpoveď:** A) Z úcty k adresátovi, ktorého v liste oslovujeme.  
 **Vysvetlenie:** V listoch a žiadostiach píšeme zámená Vy, Váš, Vás s veľkým písmenom, keď nimi zdvorilo oslovujeme adresáta.  
 
 ### Úloha 6 · `sjl-ziadost-6`
@@ -3678,7 +3678,7 @@ uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnos
 
 Kedy je kúpalisko zatvorené, aj keď je leto?
 
-A) keď je teplota vzduchu nižšia ako 20 °C · B) každý pondelok · C) keď prší dlhšie ako hodinu · D) každý deň po 15.00
+A) keď je teplota vzduchu nižšia ako 20 °C · B) každý pondelok počas celého leta až do augusta · C) keď prší dlhšie ako jednu hodinu · D) každý deň po 15.00, keď je zľava
 
 **Správna odpoveď:** A) keď je teplota vzduchu nižšia ako 20 °C  
 **Vysvetlenie:** Pod nadpisom je uvedené: „Ak je teplota vzduchu nižšia ako 20 °C, kúpalisko je zatvorené.“  
@@ -3711,7 +3711,7 @@ uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnos
 
 Aký je hlavný účel textu?
 
-A) informovať návštevníkov o cenách a otváracích hodinách · B) presvedčiť ľudí, že plávanie je zdravé · C) rozprávať zážitok z kúpaliska · D) opísať, ako kúpalisko vyzerá
+A) informovať návštevníkov o cenách a otváracích hodinách · B) presvedčiť ľudí, že plávanie je zdravé a treba plávať · C) rozprávať zážitok z letného dňa na kúpalisku · D) opísať, ako kúpalisko a jeho bazény vyzerajú
 
 **Správna odpoveď:** A) informovať návštevníkov o cenách a otváracích hodinách  
 **Vysvetlenie:** Cenník s otváracími hodinami a pravidlami podáva návštevníkom praktické informácie.  
@@ -3782,7 +3782,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Ktoré tvrdenie vyplýva z grafu?
 
-A) Aspoň raz týždenne číta viac žiakov ako tých, čo nečítajú vôbec. · B) Väčšina žiakov číta každý deň. · C) Všetci žiaci čítajú aspoň raz za mesiac. · D) Najmenej žiakov číta raz za mesiac.
+A) Aspoň raz týždenne číta viac žiakov ako tých, čo nečítajú vôbec. · B) Väčšina opýtaných žiakov číta knihy vo voľnom čase každý deň. · C) Všetci opýtaní žiaci čítajú knihy vo voľnom čase aspoň raz za mesiac. · D) Najmenej žiakov číta knihy raz za mesiac.
 
 **Správna odpoveď:** A) Aspoň raz týždenne číta viac žiakov ako tých, čo nečítajú vôbec.  
 **Vysvetlenie:** Aspoň raz týždenne číta 14 + 22 = 36 žiakov, vôbec nečíta 10. Ostatné tvrdenia graf vyvracia.  
@@ -3804,7 +3804,7 @@ uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnos
 
 Čo sa v ankete do čítania nezapočítavalo?
 
-A) učebnice a povinné čítanie · B) komiksy · C) časopisy · D) elektronické knihy
+A) učebnice a povinné čítanie · B) komiksy a detektívky · C) časopisy a noviny · D) elektronické knihy a audioknihy
 
 **Správna odpoveď:** A) učebnice a povinné čítanie  
 **Vysvetlenie:** V poznámke pod grafom je uvedené: „Do čítania sa nezapočítavajú učebnice ani povinné čítanie.“  
@@ -3887,7 +3887,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo plagát uvádza, dokedy si treba rezervovať miesta?
 
-A) Organizátori potrebujú vopred vedieť, koľko divákov príde. · B) Po 18. novembri sa vstupné zdraží. · C) Predstavenie sa koná 18. novembra. · D) Pani Vargová potom odchádza na dovolenku.
+A) Organizátori potrebujú vopred vedieť, koľko divákov príde. · B) Po 18. novembri sa vstupné na predstavenie zdraží na dvojnásobok. · C) Predstavenie sa koná už 18. novembra o 17.00. · D) Pani Vargová potom odchádza na dlhšiu dovolenku.
 
 **Správna odpoveď:** A) Organizátori potrebujú vopred vedieť, koľko divákov príde.  
 **Vysvetlenie:** Rezervácie pomáhajú organizátorom pripraviť dosť miest aj občerstvenia. Predstavenie je až 20. novembra a vstupné je dobrovoľné.  
@@ -3963,7 +3963,7 @@ uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnos
 
 Kedy si môžu deti vziať mobilné telefóny?
 
-A) počas poludňajšieho oddychu · B) počas večerného programu · C) po večierke · D) počas raňajok
+A) počas poludňajšieho oddychu · B) počas večerného programu · C) po večierke, keď už všetci spia · D) počas raňajok a dopoludňajšej hry
 
 **Správna odpoveď:** A) počas poludňajšieho oddychu  
 **Vysvetlenie:** Podľa poznámky si deti môžu vziať telefóny od 12.45 do 14.00 – v tabuľke je to poludňajší oddych.  
@@ -3985,7 +3985,7 @@ uzavretá · Významová rovina – Synonymá, antonymá, homonymá · náročno
 
 Čo znamená slovo „večierka“ v programe tábora?
 
-A) čas, keď majú všetci ísť spať · B) večerná zábava s hudbou · C) malá večera · D) večerná prechádzka
+A) čas, keď majú všetci ísť spať · B) večerná zábava s hudbou · C) malá večera pred spaním · D) večerná prechádzka okolo tábora
 
 **Správna odpoveď:** A) čas, keď majú všetci ísť spať  
 **Vysvetlenie:** Večierka je čas, keď sa končí deň a všetci majú ísť spať. Nezamieňaj si ju s večierkom, čo je spoločenská zábava.  
@@ -4069,7 +4069,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo trvá cesta rýchlikom kratšie ako cesta osobným vlakom?
 
-A) Rýchlik nezastavuje na všetkých staniciach. · B) Rýchlik ide inou traťou. · C) Rýchlik má menej vozňov. · D) Rýchlik jazdí len ráno.
+A) Rýchlik nezastavuje na všetkých staniciach. · B) Rýchlik ide inou, kratšou traťou cez hory. · C) Rýchlik má menej vozňov, a preto je ľahší. · D) Rýchlik jazdí len ráno, keď je na trati voľno.
 
 **Správna odpoveď:** A) Rýchlik nezastavuje na všetkých staniciach.  
 **Vysvetlenie:** Nad tabuľkou je uvedené, že osobné vlaky zastavujú na všetkých staniciach, rýchliky len v Lipove, Hôrke a Bystrici. Menej zastávok znamená kratšiu cestu.  
@@ -4152,7 +4152,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo si žiaci v decembri požičali najmenej kníh?
 
-A) Knižnica bola časť mesiaca zatvorená. · B) Žiaci už nemali čo čítať. · C) V decembri sa konal Týždeň čítania. · D) Knižnica mala v decembri menej kníh.
+A) Knižnica bola časť mesiaca zatvorená. · B) Žiaci už nemali v decembri čo čítať. · C) V decembri sa konal Týždeň čítania. · D) Knižnica mala v decembri menej kníh.
 
 **Správna odpoveď:** A) Knižnica bola časť mesiaca zatvorená.  
 **Vysvetlenie:** V poznámke je uvedené, že knižnica bola od 18. decembra zatvorená pre vianočné prázdniny – žiaci si teda mohli požičiavať len časť mesiaca.  
@@ -4163,7 +4163,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Čo mohlo prispieť k tomu, že v novembri si žiaci požičali najviac kníh?
 
-A) V škole sa konal Týždeň čítania s besedou so spisovateľkou. · B) Knižnica bola otvorená aj cez víkendy. · C) V novembri boli prázdniny. · D) Knižnica dostala nové počítače.
+A) V škole sa konal Týždeň čítania s besedou so spisovateľkou. · B) Knižnica bola v novembri otvorená aj cez víkendy. · C) V novembri boli dlhé jesenné prázdniny. · D) Knižnica dostala v novembri nové počítače, stoly a pohodlné kreslá.
 
 **Správna odpoveď:** A) V škole sa konal Týždeň čítania s besedou so spisovateľkou.  
 **Vysvetlenie:** V poznámke sa píše, že v novembri sa konal Týždeň čítania s besedou so spisovateľkou. Ostatné možnosti v texte nie sú.  
@@ -4185,7 +4185,7 @@ uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnos
 
 Ktoré tvrdenie vyplýva z grafu?
 
-A) V októbri si žiaci požičali viac kníh ako v septembri. · B) Žiaci čítajú radšej v zime ako v lete. · C) V januári si každý žiak požičal aspoň jednu knihu. · D) Najobľúbenejšie sú dobrodružné knihy.
+A) V októbri si žiaci požičali viac kníh ako v septembri. · B) Žiaci čítajú radšej v zime ako cez letné prázdniny. · C) V januári si každý žiak požičal aspoň jednu knihu. · D) Najobľúbenejšie sú medzi žiakmi dobrodružné knihy.
 
 **Správna odpoveď:** A) V októbri si žiaci požičali viac kníh ako v septembri.  
 **Vysvetlenie:** V októbri 92 kníh, v septembri 64 kníh. O lete, o počte žiakov ani o druhoch kníh graf nič nehovorí.  
@@ -4269,7 +4269,7 @@ uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnos
 
 Čo znamená poznámka „Zmena jedálneho lístka vyhradená“?
 
-A) Jedáleň môže niektoré jedlo vymeniť za iné. · B) Žiaci si môžu jedlo vybrať sami. · C) Jedálny lístok platí aj budúci týždeň. · D) V niektorý deň sa obedy nebudú vydávať.
+A) Jedáleň môže niektoré jedlo vymeniť za iné. · B) Žiaci si môžu jedlo vybrať sami podľa chuti. · C) Jedálny lístok platí aj budúci týždeň. · D) V niektorý deň sa obedy nebudú vydávať.
 
 **Správna odpoveď:** A) Jedáleň môže niektoré jedlo vymeniť za iné.  
 **Vysvetlenie:** Jedáleň si vyhradzuje (ponecháva) právo jedálny lístok zmeniť – napríklad keď nedostane niektorú surovinu.  
@@ -4329,7 +4329,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Kam treba papier priniesť?
 
-A) ku kontajneru pri zadnom vchode do školy · B) do triedy k triednej učiteľke · C) do zberného dvora v meste · D) k hlavnému vchodu do školy
+A) ku kontajneru pri zadnom vchode do školy · B) do triedy k triednej učiteľke · C) do zberného dvora na okraji mesta pri stanici · D) k hlavnému vchodu do budovy školy
 
 **Správna odpoveď:** A) ku kontajneru pri zadnom vchode do školy  
 **Vysvetlenie:** Na letáku je uvedené: „Kde: kontajner pri zadnom vchode do školy“.  
@@ -4340,7 +4340,7 @@ uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnos
 
 Ktorú z týchto vecí do zberu priniesť nemôžeš?
 
-A) nápojový kartón od mlieka · B) starý časopis · C) krabicu od topánok · D) popísaný zošit
+A) nápojový kartón od mlieka · B) starý časopis o prírode · C) kartónovú krabicu od topánok · D) popísaný zošit z matematiky
 
 **Správna odpoveď:** A) nápojový kartón od mlieka  
 **Vysvetlenie:** Nápojové kartóny sú v časti „Čo nezbierame“. Časopisy, kartón (krabica od topánok) a staré zošity sa zbierajú.  
@@ -4351,7 +4351,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo sa každý balík pri kontajneri odváži a zapíše triede?
 
-A) aby sa vedelo, ktorá trieda nazbierala najviac · B) aby nikto nepriniesol príliš ťažký balík · C) aby sa zistilo, či je papier suchý · D) aby si žiaci mohli balík zobrať späť
+A) aby sa vedelo, ktorá trieda nazbierala najviac · B) aby nikto nepriniesol príliš ťažký balík · C) aby sa zistilo, či je papier suchý a čistý · D) aby si žiaci mohli balík zobrať späť
 
 **Správna odpoveď:** A) aby sa vedelo, ktorá trieda nazbierala najviac  
 **Vysvetlenie:** Výlet vyhrá trieda, ktorá nazbiera najviac kilogramov – preto sa musí vážiť a zapisovať, čo ktorá trieda priniesla.  
@@ -4362,7 +4362,7 @@ uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnos
 
 Na čo pôjdu peniaze za papier?
 
-A) na nové lavičky na školský dvor · B) na výlet do zábavného parku · C) na nové knihy do knižnice · D) na odmenu pre žiacku radu
+A) na nové lavičky na školský dvor · B) na výlet do zábavného parku · C) na nové knihy do školskej knižnice · D) na odmenu pre žiacku radu
 
 **Správna odpoveď:** A) na nové lavičky na školský dvor  
 **Vysvetlenie:** „Peniaze za papier pôjdu na nové lavičky na školský dvor.“ Výlet je odmena pre víťaznú triedu.  
@@ -4442,7 +4442,7 @@ uzavretá · Čítanie s porozumením – Fakt a názor, porovnanie textov · n�
 
 Ktorá veta z textu vyjadruje názor, nie fakt?
 
-A) Myslím si, že naši robotici predviedli skvelý výkon a zaslúžia si veľkú pochvalu. · B) Zo 14 tímov sa naše družstvo umiestnilo na druhom mieste. · C) Tím viedla pani učiteľka informatiky Eva Mrázová. · D) Úlohou tímov bolo postaviť a naprogramovať robota.
+A) Myslím si, že naši robotici predviedli skvelý výkon a zaslúžia si veľkú pochvalu. · B) Robot z našej školy zozbieral jedenásť kociek, víťazný tím z Hôrky o jednu viac. · C) Tím viedla pani učiteľka informatiky Eva Mrázová. · D) Vďaka druhému miestu postupujú do celoslovenského finále, ktoré bude v marci v Žiline.
 
 **Správna odpoveď:** A) Myslím si, že naši robotici predviedli skvelý výkon a zaslúžia si veľkú pochvalu.  
 **Vysvetlenie:** Slová „myslím si“ a hodnotenie „skvelý výkon“ vyjadrujú názor autorky. Ostatné vety sa dajú overiť – sú to fakty.  
@@ -4453,9 +4453,9 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Ktoré tvrdenie je podľa článku pravdivé?
 
-A) Krajské kolo vyhral tím z Bystrice. · B) Robot mal na prejdenie bludiska päť minút. · C) Tím zo školy autorky postúpil do celoslovenského finále vďaka druhému miestu. · D) Celoslovenské finále sa konalo v sobotu 7. novembra.
+A) Krajské kolo vyhral tím z Bystrice, kde sa súťaž konala. · B) Robot mal na prejdenie bludiska až päť minút. · C) Tím zo školy autorky postúpil vďaka druhému miestu do finále. · D) Celoslovenské finále sa konalo v sobotu 7. novembra v Bystrici.
 
-**Správna odpoveď:** C) Tím zo školy autorky postúpil do celoslovenského finále vďaka druhému miestu.  
+**Správna odpoveď:** C) Tím zo školy autorky postúpil vďaka druhému miestu do finále.  
 **Vysvetlenie:** „Vďaka druhému miestu postupujú do celoslovenského finále.“ Krajské kolo sa konalo v Bystrici, ale vyhral tím z Hôrky; robot mal na bludisko tri minúty a 7. novembra bolo krajské kolo, finále bude v marci.  
 **Typická chyba:** Miesto konania súťaže nie je to isté ako odkiaľ je víťaz – čítaj, k čomu sa údaj vzťahuje.
 
@@ -4465,7 +4465,7 @@ uzavretá · Pravopis a zvuková rovina – Interpunkcia, priama reč · nároč
 
 Prečo sú slová „Najťažšie bolo naučiť robota, aby sa nezasekol v rohu bludiska“ v úvodzovkách?
 
-A) Je to priama reč – presné slová Tomáša. · B) Je to názov súťaže. · C) Je to nadpis článku. · D) Je to citát z knihy.
+A) Je to priama reč – presné slová Tomáša. · B) Je to oficiálny názov celej súťaže. · C) Je to nadpis článku v časopise. · D) Je to citát zo známej knihy.
 
 **Správna odpoveď:** A) Je to priama reč – presné slová Tomáša.  
 **Vysvetlenie:** Úvodzovky ohraničujú priamu reč – doslovné slová postavy. Za nimi nasleduje uvádzacia veta „povedal Tomáš“.  
@@ -4521,9 +4521,9 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo autorku recenzie sklamal koniec knihy?
 
-A) Bol pre ňu predvídateľný – uhádla ho už v polovici knihy. · B) Bol príliš smutný. · C) Príbeh sa skončil bez rozuzlenia. · D) Na konci chýbala kresba.
+A) Bol predvídateľný – uhádla ho už v polovici knihy. · B) Bol príliš smutný a pes sa nenašiel. · C) Príbeh sa skončil bez rozuzlenia. · D) Na konci poslednej kapitoly chýbala kresba ilustrátora.
 
-**Správna odpoveď:** A) Bol pre ňu predvídateľný – uhádla ho už v polovici knihy.  
+**Správna odpoveď:** A) Bol predvídateľný – uhádla ho už v polovici knihy.  
 **Vysvetlenie:** Autorka píše, že koniec „uhádla už v polovici knihy“ – nebol pre ňu prekvapením.  
 
 ### Úloha 3 · `sjl-recenzia-3`
@@ -4544,9 +4544,9 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Komu autorka recenzie knihu odporúča?
 
-A) tým, ktorí majú radi dobrodružné príbehy s veselými postavami · B) len dospelým čitateľom · C) tým, ktorí majú radi smutné príbehy · D) tým, ktorí majú doma psa
+A) tým, čo majú radi dobrodružné príbehy s veselými postavami · B) len dospelým čitateľom, ktorí majú radi detektívky a napätie · C) tým, ktorí majú radi smutné a vážne príbehy o zvieratách · D) tým, ktorí majú doma vlastného psa
 
-**Správna odpoveď:** A) tým, ktorí majú radi dobrodružné príbehy s veselými postavami  
+**Správna odpoveď:** A) tým, čo majú radi dobrodružné príbehy s veselými postavami  
 **Vysvetlenie:** „Knihu odporúčam každému, kto má rád dobrodružné príbehy s veselými postavami.“  
 
 ### Úloha 5 · `sjl-recenzia-5`
@@ -4555,7 +4555,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Aký je hlavný cieľ recenzie?
 
-A) zhodnotiť knihu a poradiť čitateľom, či si ju majú prečítať · B) vysvetliť, ako vzniká kniha · C) rozprávať zážitok z prázdnin · D) pozvať čitateľov na besedu s autorkou
+A) zhodnotiť knihu a poradiť čitateľom, či si ju majú prečítať · B) vysvetliť čitateľom, ako vzniká kniha od rukopisu až po tlač · C) rozprávať zážitok z prázdnin u starých rodičov · D) pozvať čitateľov na besedu s autorkou knihy
 
 **Správna odpoveď:** A) zhodnotiť knihu a poradiť čitateľom, či si ju majú prečítať  
 **Vysvetlenie:** Recenzia stručne predstaví knihu, zhodnotí jej silné a slabé stránky a nakoniec ju odporučí (alebo neodporučí).  
@@ -4611,7 +4611,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Prečo nemá byť otvor búdky väčší ako 3 cm?
 
-A) Dnu by sa dostali väčšie vtáky alebo kuny. · B) Do búdky by pršalo. · C) Sýkorky by z nej nevedeli vyletieť. · D) Búdka by sa ťažšie čistila.
+A) Dnu by sa dostali väčšie vtáky alebo kuny. · B) Do búdky by cez veľký otvor pršalo. · C) Sýkorky by z nej nevedeli vyletieť. · D) Búdka by sa na jeseň ťažšie čistila.
 
 **Správna odpoveď:** A) Dnu by sa dostali väčšie vtáky alebo kuny.  
 **Vysvetlenie:** V druhom kroku je uvedené: „Väčší otvor nerob – dnu by sa dostali väčšie vtáky alebo kuny.“  
@@ -4634,7 +4634,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo musí pri pílení a vŕtaní pomáhať dospelý?
 
-A) Práca s pílkou a vŕtačkou môže byť nebezpečná. · B) Dospelý vie lepšie kresliť. · C) Deti nesmú kupovať klince. · D) Búdku musí podpísať dospelý.
+A) Práca s pílkou a vŕtačkou môže byť nebezpečná. · B) Dospelý vie lepšie kresliť a merať diely. · C) Deti nesmú samy kupovať klince v obchode. · D) Hotovú búdku musí podpísať dospelý.
 
 **Správna odpoveď:** A) Práca s pílkou a vŕtačkou môže byť nebezpečná.  
 **Vysvetlenie:** Pílka a vŕtačka sú nástroje, pri ktorých sa dá ľahko zraniť – preto pri nich má byť dospelý.  
@@ -4707,7 +4707,7 @@ uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · s
 
 Ktorý umelecký prostriedok je vo verši „Lístie ako zlaté mince“?
 
-A) prirovnanie · B) metafora · C) hyperbola · D) anafora
+A) prirovnanie · B) metafora · C) hyperbola · D) personifikácia
 
 **Správna odpoveď:** A) prirovnanie  
 **Vysvetlenie:** Lístie je porovnané so zlatými mincami pomocou slova ako – je to prirovnanie.  
@@ -4741,7 +4741,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Čo vyjadruje verš „a v izbe je útulno“?
 
-A) V izbe je teplo a príjemne, kým vonku fúka vietor. · B) V izbe je zima ako vonku. · C) Izba je prázdna a tichá. · D) V izbe je veľa ľudí a hluku.
+A) V izbe je teplo a príjemne, kým vonku fúka vietor. · B) V izbe je zima a fúka tam ako vonku. · C) Izba je prázdna a tichá, nikto v nej nie je. · D) V izbe je veľa ľudí a hluku z osláv.
 
 **Správna odpoveď:** A) V izbe je teplo a príjemne, kým vonku fúka vietor.  
 **Vysvetlenie:** Útulno znamená teplo, príjemne, pohodlne. Verš stavia útulnú izbu do protikladu k vetru vonku.  
@@ -4796,7 +4796,7 @@ uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · s
 
 Ktorý umelecký prostriedok je v spojení „v hlave mi skákali vzorce ako žabky v potoku“?
 
-A) prirovnanie · B) metafora · C) zvukomaľba · D) anafora
+A) prirovnanie · B) metafora · C) zvukomaľba · D) personifikácia
 
 **Správna odpoveď:** A) prirovnanie  
 **Vysvetlenie:** Vzorce sú porovnané so žabkami pomocou slova ako – je to prirovnanie.  
@@ -4807,7 +4807,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Čo chcel otec povedať dedkovým výrokom o tieni?
 
-A) Strach je zvyčajne menší, keď sa mu postavíš. · B) Tma je nebezpečná. · C) V noci treba spať, nie sa učiť. · D) Strachu sa treba vždy vyhnúť.
+A) Strach je zvyčajne menší, keď sa mu postavíš. · B) Tma v noci je nebezpečná a treba sa jej báť. · C) V noci treba spať, nie sa učiť na test. · D) Strachu sa treba vždy a za každú cenu vyhnúť.
 
 **Správna odpoveď:** A) Strach je zvyčajne menší, keď sa mu postavíš.  
 **Vysvetlenie:** Tieň vyzerá veľký, kým sa naň nepozrieš. Podobne strach – keď sa mu človek postaví, zistí, že nie je taký veľký.  
@@ -4883,7 +4883,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Aké ponaučenie vyplýva z textu?
 
-A) Treba myslieť dopredu a pripraviť sa na horšie časy. · B) Kto sa smeje posledný, ten sa smeje najlepšie. · C) Nikdy nepomáhaj tomu, kto sa ti vysmieval. · D) V zime je lepšie spať ako jesť.
+A) Treba myslieť dopredu a pripraviť sa na horšie časy. · B) Kto sa smeje posledný, ten sa smeje najlepšie. · C) Nikdy nepomáhaj tomu, kto sa ti predtým vysmieval. · D) V zime je lepšie spať ako jesť a trápiť sa.
 
 **Správna odpoveď:** A) Treba myslieť dopredu a pripraviť sa na horšie časy.  
 **Vysvetlenie:** Posledná veta „Kto si v dobrých časoch neodloží, v zlých sa načaká“ hovorí, že na horšie časy sa treba pripraviť vopred.  
@@ -4972,9 +4972,9 @@ uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnos
 
 Ktoré tvrdenie je na základe údajov z grafu pravdivé?
 
-A) Na splachovanie záchoda minie človek viac vody ako na pranie a umývanie riadu spolu. · B) Na varenie a pitie pripadá štvrtina dennej spotreby vody. · C) Sprchovanie a kúpanie tvoria viac ako polovicu dennej spotreby vody. · D) Na upratovanie a iné sa spotrebuje viac vody ako na pranie.
+A) Na splachovanie minie človek viac vody ako na pranie a umývanie riadu spolu. · B) Na varenie a pitie pripadá štvrtina celej dennej spotreby vody. · C) Sprchovanie a kúpanie tvoria viac ako polovicu celej dennej spotreby vody v domácnosti. · D) Na upratovanie a iné sa spotrebuje viac vody ako na pranie bielizne.
 
-**Správna odpoveď:** A) Na splachovanie záchoda minie človek viac vody ako na pranie a umývanie riadu spolu.  
+**Správna odpoveď:** A) Na splachovanie minie človek viac vody ako na pranie a umývanie riadu spolu.  
 **Vysvetlenie:** Splachovanie 22 l, pranie a umývanie riadu spolu 10 + 7 = 17 l. Varenie a pitie sú len 4 z 80 l (štvrtina by bola 20 l), sprchovanie 28 z 80 l (polovica by bola 40 l) a upratovanie 9 l je menej ako pranie 10 l.  
 **Typická chyba:** Pri tvrdeniach o polovici či štvrtine si najprv vypočítaj celkovú spotrebu (80 l) a jej polovicu (40 l) či štvrtinu (20 l).
 
@@ -4984,7 +4984,7 @@ uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 Ktoré tvrdenie z ukážky nevyplýva?
 
-A) Kvapkajúci kohútik treba opraviť sám, bez pomoci dospelých. · B) Kúpeľ vo vani minie viac vody ako krátka sprcha. · C) Umývačku riadu sa oplatí zapínať, až keď je plná. · D) Záhradu možno polievať dažďovou vodou zo suda.
+A) Kvapkajúci kohútik treba opraviť sám, bez pomoci dospelých. · B) Kúpeľ vo vani minie oveľa viac vody ako krátka sprcha. · C) Umývačku riadu sa oplatí zapínať, až keď je celkom plná. · D) Záhradu možno v lete polievať dažďovou vodou zo suda.
 
 **Správna odpoveď:** A) Kvapkajúci kohútik treba opraviť sám, bez pomoci dospelých.  
 **Vysvetlenie:** Text radí opak: „Ak doma niečo kvapká, povedz to dospelým.“ Ostatné tri tvrdenia v texte sú.  
@@ -4996,7 +4996,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Čo je hlavným cieľom ukážky?
 
-A) upozorniť, koľko vody spotrebujeme, a poradiť, ako ju šetriť · B) porovnať spotrebu vody v rôznych krajinách sveta · C) vysvetliť, ako sa voda čistí v úpravni vody · D) presvedčiť čitateľov, aby sa už nikdy nekúpali vo vani
+A) upozorniť, koľko vody spotrebujeme, a poradiť, ako ju šetriť · B) porovnať spotrebu vody v rôznych krajinách sveta · C) vysvetliť, ako sa voda čistí v úpravni pitnej vody · D) presvedčiť čitateľov, aby sa už nikdy nekúpali vo vani
 
 **Správna odpoveď:** A) upozorniť, koľko vody spotrebujeme, a poradiť, ako ju šetriť  
 **Vysvetlenie:** Text ukazuje spotrebu vody v domácnosti a dáva rady, ako šetriť. Krajiny neporovnáva, o úpravni vody nehovorí a kúpanie nezakazuje – len radí uprednostniť sprchu.  
@@ -5020,7 +5020,7 @@ uzavretá · Významová rovina – Synonymá, antonymá, homonymá · náročno
 
 Ktorým spojením možno nahradiť slovo „premrhať“ vo vete „kvapkajúci kohútik dokáže za rok premrhať tisíce litrov“ tak, aby sa nezmenil jej význam?
 
-A) zbytočne minúť · B) ušetriť · C) prečistiť · D) zohriať
+A) zbytočne minúť · B) rozumne ušetriť · C) dôkladne prečistiť · D) pomaly zohriať
 
 **Správna odpoveď:** A) zbytočne minúť  
 **Vysvetlenie:** Premrhať znamená zbytočne minúť. Ušetriť má opačný význam.  
@@ -5089,9 +5089,9 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo dostal Starleyho bicykel z roku 1885 názov bezpečný?
 
-A) Mal rovnako veľké kolesá, jazdec sedel nízko a mohol sa nohami zaprieť o zem. · B) Ako prvý mal nafukovacie pneumatiky. · C) Pri šliapaní mu pomáhal malý motor. · D) Jazdec sa na ňom odrážal nohami od zeme.
+A) Mal rovnako veľké kolesá a jazdec sedel nízko pri zemi. · B) Ako prvý mal nafukovacie pneumatiky, ktoré vyvinul Dunlop. · C) Pri šliapaní mu pomáhal malý elektrický motor. · D) Jazdec sa na ňom odrážal nohami priamo od zeme.
 
-**Správna odpoveď:** A) Mal rovnako veľké kolesá, jazdec sedel nízko a mohol sa nohami zaprieť o zem.  
+**Správna odpoveď:** A) Mal rovnako veľké kolesá a jazdec sedel nízko pri zemi.  
 **Vysvetlenie:** Na rozdiel od bicykla s obrovským predným kolesom mal dve rovnako veľké kolesá a jazdec sedel nízko. Pneumatiky prišli až v roku 1888, motor majú dnešné elektrobicykle a odrážal sa jazdec na Draisovom stroji.  
 **Typická chyba:** Porovnaj bicykel s tým, ktorý bol pred ním – v čom bol menej nebezpečný?
 
@@ -5194,7 +5194,7 @@ uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšl
 
 Prečo pán Gašpar oslovil Ninku „slečna trpezlivá“?
 
-A) Ninka čakala na jasnú oblohu, hoci on tvrdil, že nič neuvidia. · B) Ninka prišla neskôr, ako bolo dohodnuté. · C) Ninka mu nechcela uvoľniť miesto pri ďalekohľade. · D) Ninka si chcela Saturn pozrieť ešte raz.
+A) Ninka čakala na jasnú oblohu, hoci on tvrdil, že nič neuvidia. · B) Ninka prišla neskôr, ako bolo dohodnuté, a musel na ňu čakať. · C) Ninka mu nechcela uvoľniť miesto pri ďalekohľade. · D) Ninka si chcela Saturn pozrieť ešte raz a ešte dlhšie.
 
 **Správna odpoveď:** A) Ninka čakala na jasnú oblohu, hoci on tvrdil, že nič neuvidia.  
 **Vysvetlenie:** Pán Gašpar vravel, že pre mraky nič neuvidia, no Ninka povedala „Ja počkám“ a čakala až do desiatej.  
@@ -5299,10 +5299,10 @@ uzavretá · Pravopis a zvuková rovina – Veľké písmená vo vlastných men�
 
 Ktorý názov je napísaný správne?
 
-A) Vysoké tatry · B) Banská bystrica · C) Slovenské národné divadlo · D) rieka dunaj
+A) Vysoké tatry · B) Banská bystrica · C) Slovenské národné divadlo · D) Slovenská Národná galéria
 
 **Správna odpoveď:** C) Slovenské národné divadlo  
-**Vysvetlenie:** V názve inštitúcie píšeme veľké písmeno len v prvom slove: Slovenské národné divadlo. Správne je aj: Vysoké Tatry, Banská Bystrica, rieka Dunaj.  
+**Vysvetlenie:** V názve inštitúcie píšeme veľké písmeno len v prvom slove: Slovenské národné divadlo. Správne je aj: Vysoké Tatry, Banská Bystrica, Slovenská národná galéria.  
 
 ### `sjl-v-ciarka-1`
 
@@ -6821,7 +6821,7 @@ A) Nech sa vám darí! · B) Kniha, ktorú mi požičala Jana, bola napínavá. 
 
 1. V ktorej možnosti sú správne doplnené chýbajúce písmená? {gapped} _(len uzavretá)_
 2. V ktorej vete je pravopisná chyba? _(len uzavretá)_
-3. Napíš všetky {count} vyznačené slová so správne doplnenými písmenami. {gapped} _(len otvorená)_
+3. Napíš {words} so správne doplnenými písmenami. {gapped} _(len otvorená)_
 
 **Príklady úloh:**
 
@@ -6832,17 +6832,17 @@ otvorená · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · 
 Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Hlas_tý v_buch ohňostroja spôsob_l, že sa susedov pes celú noc triasol pod posteľou.
 
 **Správna odpoveď:** Hlasitý, výbuch, spôsobil  
-**Vysvetlenie:** Správne: Hlasitý výbuch ohňostroja spôsobil, že sa susedov pes celú noc triasol pod posteľou. hlasitý – nie je vybrané slovo, píšeme i. výbuch – predpona vý-. spôsobil – spôsobiť nie je vybrané slovo, píšeme i.  
+**Vysvetlenie:** Správne: Hlasitý výbuch ohňostroja spôsobil, že sa susedov pes celú noc triasol pod posteľou. „hlasitý“ – nie je vybrané slovo, píšeme i. „výbuch“ – predpona vý-. „spôsobil“ – spôsobiť nie je vybrané slovo, píšeme i.  
 **Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
 
 #### `sjl-pravopis-vety-vybrane:open:202`
 
 otvorená · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · náročnosť: ťažká · stav: draft
 
-Napíš všetky dve vyznačené slová so správne doplnenými písmenami. Starý otec si pri oprave b_c_kla p_skal obľúbenú pesničku.
+Napíš obe vyznačené slová so správne doplnenými písmenami. Starý otec si pri oprave b_c_kla p_skal obľúbenú pesničku.
 
 **Správna odpoveď:** bicykla, pískal  
-**Vysvetlenie:** Správne: Starý otec si pri oprave bicykla pískal obľúbenú pesničku. bicykla – slovo cudzieho pôvodu, po b píšeme i. bicykla – po c píšeme y. pískal – pískať nie je vybrané slovo, píšeme í.  
+**Vysvetlenie:** Správne: Starý otec si pri oprave bicykla pískal obľúbenú pesničku. „bicykla“ – slovo cudzieho pôvodu (bicykel), po b sa píše i; v slove bicykel sa po c píše y (ako v ďalších cudzích slovách, napr. cyklista). „pískal“ – pískať nie je vybrané slovo, píšeme í.  
 **Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
 
 #### `sjl-pravopis-vety-vybrane:open:303`
@@ -6852,7 +6852,7 @@ otvorená · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · 
 Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Náš t_m zvíťazil v ol_mpiáde z b_ológie a postúpil do celoslovenského kola.
 
 **Správna odpoveď:** tím, olympiáde, biológie  
-**Vysvetlenie:** Správne: Náš tím zvíťazil v olympiáde z biológie a postúpil do celoslovenského kola. tím – slovo cudzieho pôvodu, po slovensky sa píše s í. zvíťazil – víťaziť nie je vybrané slovo, píšeme í. olympiáde – slovo cudzieho pôvodu, píše sa s y. biológie – slovo cudzieho pôvodu, píše sa s i.  
+**Vysvetlenie:** Správne: Náš tím zvíťazil v olympiáde z biológie a postúpil do celoslovenského kola. „tím“ – slovo cudzieho pôvodu, po slovensky sa píše s í. „zvíťazil“ – víťaziť nie je vybrané slovo, píšeme í. „olympiáde“ – slovo cudzieho pôvodu, píše sa s y. „biológie“ – slovo cudzieho pôvodu, píše sa s i.  
 **Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
 
 #### `sjl-pravopis-vety-vybrane:mc:404`
@@ -6864,7 +6864,7 @@ V ktorej možnosti sú správne doplnené chýbajúce písmená? Na hodine hudob
 A) ý, y, y, y · B) í, i, y, y · C) ý, y, i, y · D) ý, i, y, y
 
 **Správna odpoveď:** A) ý, y, y, y  
-**Vysvetlenie:** Správne: Na hodine hudobnej výchovy sme spievali hymnu a učili sa vytlieskať jej rytmus. výchovy – predpona vý-. hymnu – hymna je slovo cudzieho pôvodu, píše sa s y. vytlieskať – predpona vy-. rytmus – slovo cudzieho pôvodu, píše sa s y.  
+**Vysvetlenie:** Správne: Na hodine hudobnej výchovy sme spievali hymnu a učili sa vytlieskať jej rytmus. „výchovy“ – predpona vý-. „hymnu“ – hymna je slovo cudzieho pôvodu, píše sa s y. „vytlieskať“ – predpona vy-. „rytmus“ – slovo cudzieho pôvodu, píše sa s y.  
 **Typická chyba:** Pri každom vynechanom mieste sa pýtaj zvlášť: vybrané slovo? koncovka podľa vzoru? cudzie slovo? vlastné meno?
 
 #### `sjl-pravopis-vety-vybrane:mc:505`
@@ -6876,7 +6876,7 @@ V ktorej možnosti sú správne doplnené chýbajúce písmená? Na hodine hudob
 A) ý, y, y, y · B) ý, y, i, i · C) ý, i, y, y · D) ý, y, i, y
 
 **Správna odpoveď:** A) ý, y, y, y  
-**Vysvetlenie:** Správne: Na hodine hudobnej výchovy sme spievali hymnu a učili sa vytlieskať jej rytmus. výchovy – predpona vý-. hymnu – hymna je slovo cudzieho pôvodu, píše sa s y. vytlieskať – predpona vy-. rytmus – slovo cudzieho pôvodu, píše sa s y.  
+**Vysvetlenie:** Správne: Na hodine hudobnej výchovy sme spievali hymnu a učili sa vytlieskať jej rytmus. „výchovy“ – predpona vý-. „hymnu“ – hymna je slovo cudzieho pôvodu, píše sa s y. „vytlieskať“ – predpona vy-. „rytmus“ – slovo cudzieho pôvodu, píše sa s y.  
 **Typická chyba:** Pri každom vynechanom mieste sa pýtaj zvlášť: vybrané slovo? koncovka podľa vzoru? cudzie slovo? vlastné meno?
 
 #### `sjl-pravopis-vety-vybrane:mc:606`
@@ -6888,7 +6888,7 @@ V ktorej vete je pravopisná chyba?
 A) Brat si pri futbale vitkol členok, a tak sa doma nudil a len zabíjal čas pri počítači. · B) Mladí hokejisti sa tešili z víťazstva nad súperom, ktorý mal oveľa skúsenejších hráčov a vysokých obrancov. · C) Ráno bylo sychravo, a tak sme si na výlet do Žiliny obliekli nepremokavé bundy. · D) Na Veľkú noc sme cestovali z Banskej Bystrice do Starého Smokovca.
 
 **Správna odpoveď:** A) Brat si pri futbale vitkol členok, a tak sa doma nudil a len zabíjal čas pri počítači.  
-**Vysvetlenie:** Chyba je v slove vytkol: vytkol – predpona vy-. Správne: Brat si pri futbale vytkol členok, a tak sa doma nudil a len zabíjal čas pri počítači. vytkol – predpona vy-. zabíjal – od slova biť (udierať), nie byť; píšeme í. počítači – po mäkkej spoluhláske č píšeme vždy í.  
+**Vysvetlenie:** Chyba je v slove „vytkol“: predpona vy-. Správne: Brat si pri futbale vytkol členok, a tak sa doma nudil a len zabíjal čas pri počítači. „vytkol“ – predpona vy-. „zabíjal“ – od slova biť (udierať), nie byť; píšeme í. „počítači“ – po mäkkej spoluhláske č píšeme vždy í.  
 **Typická chyba:** Prejdi vetu slovo po slove: vybrané slovo alebo príbuzné? Koncovka podľa vzoru? Slovo cudzieho pôvodu? Vlastné meno?
 
 ### Pravopis vo vete: koncovky · `sjl-pravopis-vety-koncovky`
@@ -6901,7 +6901,7 @@ A) Brat si pri futbale vitkol členok, a tak sa doma nudil a len zabíjal čas p
 
 1. V ktorej možnosti sú správne doplnené chýbajúce písmená? {gapped} _(len uzavretá)_
 2. V ktorej vete je pravopisná chyba? _(len uzavretá)_
-3. Napíš všetky {count} vyznačené slová so správne doplnenými písmenami. {gapped} _(len otvorená)_
+3. Napíš {words} so správne doplnenými písmenami. {gapped} _(len otvorená)_
 
 **Príklady úloh:**
 
@@ -6912,7 +6912,7 @@ otvorená · Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov · n
 Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Žiac_ deviatej tried_ pripravili pre mladších spolužiakov výstavu o vtáč_ch hniezdach.
 
 **Správna odpoveď:** Žiaci, triedy, vtáčích  
-**Vysvetlenie:** Správne: Žiaci deviatej triedy pripravili pre mladších spolužiakov výstavu o vtáčích hniezdach. žiaci – vzor chlap, nominatív množného čísla -i. triedy – vzor žena, genitív jednotného čísla -y. mladších – 2. stupeň, vzor cudzí, genitív množného čísla -ích. vtáčích – vzor páví, lokál množného čísla -ích.  
+**Vysvetlenie:** Správne: Žiaci deviatej triedy pripravili pre mladších spolužiakov výstavu o vtáčích hniezdach. „žiaci“ – vzor chlap, nominatív množného čísla -i. „triedy“ – vzor žena, genitív jednotného čísla -y. „mladších“ – 2. stupeň, vzor cudzí, genitív množného čísla -ích. „vtáčích“ – vzor páví, lokál množného čísla -ích.  
 **Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
 
 #### `sjl-pravopis-vety-koncovky:open:202`
@@ -6922,7 +6922,7 @@ otvorená · Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov · n
 Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Zahraniční turist_ obdivovali staré hrad_ a fotografovali sa pred zrúcaninam_.
 
 **Správna odpoveď:** turisti, hrady, zrúcaninami  
-**Vysvetlenie:** Správne: Zahraniční turisti obdivovali staré hrady a fotografovali sa pred zrúcaninami. zahraniční – prídavné meno pri mužskom životnom podstatnom mene má v nominatíve množného čísla -í. turisti – vzor hrdina, nominatív množného čísla -i. hrady – vzor dub, akuzatív množného čísla -y. zrúcaninami – inštrumentál množného čísla -ami, vždy s i.  
+**Vysvetlenie:** Správne: Zahraniční turisti obdivovali staré hrady a fotografovali sa pred zrúcaninami. „zahraniční“ – prídavné meno pri mužskom životnom podstatnom mene má v nominatíve množného čísla -í. „turisti“ – vzor hrdina, nominatív množného čísla -i. „hrady“ – vzor dub, akuzatív množného čísla -y. „zrúcaninami“ – inštrumentál množného čísla -ami, vždy s i.  
 **Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
 
 #### `sjl-pravopis-vety-koncovky:open:303`
@@ -6932,7 +6932,7 @@ otvorená · Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov · n
 Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Žiac_ deviatej triedy pripravili pre mladš_ch spolužiakov výstavu o vtáč_ch hniezdach.
 
 **Správna odpoveď:** Žiaci, mladších, vtáčích  
-**Vysvetlenie:** Správne: Žiaci deviatej triedy pripravili pre mladších spolužiakov výstavu o vtáčích hniezdach. žiaci – vzor chlap, nominatív množného čísla -i. triedy – vzor žena, genitív jednotného čísla -y. mladších – 2. stupeň, vzor cudzí, genitív množného čísla -ích. vtáčích – vzor páví, lokál množného čísla -ích.  
+**Vysvetlenie:** Správne: Žiaci deviatej triedy pripravili pre mladších spolužiakov výstavu o vtáčích hniezdach. „žiaci“ – vzor chlap, nominatív množného čísla -i. „triedy“ – vzor žena, genitív jednotného čísla -y. „mladších“ – 2. stupeň, vzor cudzí, genitív množného čísla -ích. „vtáčích“ – vzor páví, lokál množného čísla -ích.  
 **Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
 
 #### `sjl-pravopis-vety-koncovky:mc:404`
@@ -6944,7 +6944,7 @@ V ktorej možnosti sú správne doplnené chýbajúce písmená? Zahraničn_ tur
 A) í, i, y, i · B) ý, y, y, i · C) í, i, i, i · D) í, y, y, i
 
 **Správna odpoveď:** A) í, i, y, i  
-**Vysvetlenie:** Správne: Zahraniční turisti obdivovali staré hrady a fotografovali sa pred zrúcaninami. zahraniční – prídavné meno pri mužskom životnom podstatnom mene má v nominatíve množného čísla -í. turisti – vzor hrdina, nominatív množného čísla -i. hrady – vzor dub, akuzatív množného čísla -y. zrúcaninami – inštrumentál množného čísla -ami, vždy s i.  
+**Vysvetlenie:** Správne: Zahraniční turisti obdivovali staré hrady a fotografovali sa pred zrúcaninami. „zahraniční“ – prídavné meno pri mužskom životnom podstatnom mene má v nominatíve množného čísla -í. „turisti“ – vzor hrdina, nominatív množného čísla -i. „hrady“ – vzor dub, akuzatív množného čísla -y. „zrúcaninami“ – inštrumentál množného čísla -ami, vždy s i.  
 **Typická chyba:** Pri každom vynechanom mieste sa pýtaj zvlášť: vybrané slovo? koncovka podľa vzoru? cudzie slovo? vlastné meno?
 
 #### `sjl-pravopis-vety-koncovky:mc:505`
@@ -6956,7 +6956,7 @@ V ktorej možnosti sú správne doplnené chýbajúce písmená? Zahraničn_ tur
 A) í, i, y, i · B) í, i, i, y · C) í, y, y, i · D) í, i, i, i
 
 **Správna odpoveď:** A) í, i, y, i  
-**Vysvetlenie:** Správne: Zahraniční turisti obdivovali staré hrady a fotografovali sa pred zrúcaninami. zahraniční – prídavné meno pri mužskom životnom podstatnom mene má v nominatíve množného čísla -í. turisti – vzor hrdina, nominatív množného čísla -i. hrady – vzor dub, akuzatív množného čísla -y. zrúcaninami – inštrumentál množného čísla -ami, vždy s i.  
+**Vysvetlenie:** Správne: Zahraniční turisti obdivovali staré hrady a fotografovali sa pred zrúcaninami. „zahraniční“ – prídavné meno pri mužskom životnom podstatnom mene má v nominatíve množného čísla -í. „turisti“ – vzor hrdina, nominatív množného čísla -i. „hrady“ – vzor dub, akuzatív množného čísla -y. „zrúcaninami“ – inštrumentál množného čísla -ami, vždy s i.  
 **Typická chyba:** Pri každom vynechanom mieste sa pýtaj zvlášť: vybrané slovo? koncovka podľa vzoru? cudzie slovo? vlastné meno?
 
 #### `sjl-pravopis-vety-koncovky:mc:606`
@@ -6968,7 +6968,7 @@ V ktorej vete je pravopisná chyba?
 A) Pes zahrabal na dvore dve kosty a potom sa vyvaľoval v tráve pod jabloňami. · B) Chlapci z našej triedy pomáhali starším susedom pri hrabaní lístia, ktoré napadalo pod lipy a gaštany. · C) Ráno bylo sychravo, a tak sme si na výlet do Žiliny obliekli nepremokavé bundy. · D) Na Veľkú noc sme cestovali z Banskej Bystrice do Starého Smokovca.
 
 **Správna odpoveď:** A) Pes zahrabal na dvore dve kosty a potom sa vyvaľoval v tráve pod jabloňami.  
-**Vysvetlenie:** Chyba je v slove kosti: kosti – vzor kosť, akuzatív množného čísla má koncovku -i. Správne: Pes zahrabal na dvore dve kosti a potom sa vyvaľoval v tráve pod jabloňami. kosti – vzor kosť, akuzatív množného čísla má koncovku -i. vyvaľoval – predpona vy-. jabloňami – inštrumentál množného čísla -ami, vždy s i.  
+**Vysvetlenie:** Chyba je v slove „kosti“: vzor kosť, akuzatív množného čísla má koncovku -i. Správne: Pes zahrabal na dvore dve kosti a potom sa vyvaľoval v tráve pod jabloňami. „kosti“ – vzor kosť, akuzatív množného čísla má koncovku -i. „vyvaľoval“ – predpona vy-. „jabloňami“ – inštrumentál množného čísla -ami, vždy s i.  
 **Typická chyba:** Prejdi vetu slovo po slove: vybrané slovo alebo príbuzné? Koncovka podľa vzoru? Slovo cudzieho pôvodu? Vlastné meno?
 
 ### Pravopis vo vete: veľké písmená · `sjl-pravopis-vety-velke`
@@ -6981,7 +6981,7 @@ A) Pes zahrabal na dvore dve kosty a potom sa vyvaľoval v tráve pod jabloňami
 
 1. V ktorej možnosti sú správne doplnené chýbajúce písmená? {gapped} _(len uzavretá)_
 2. V ktorej vete je pravopisná chyba? _(len uzavretá)_
-3. Napíš všetky {count} vyznačené slová so správne doplnenými písmenami. {gapped} _(len otvorená)_
+3. Napíš {words} so správne doplnenými písmenami. {gapped} _(len otvorená)_
 
 **Príklady úloh:**
 
@@ -6992,7 +6992,7 @@ otvorená · Pravopis a zvuková rovina – Veľké písmená vo vlastných men�
 Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Z vrcholu _umbiera v _ízkych Tatrách vidno za pekného počasia aj _ysoké Tatry.
 
 **Správna odpoveď:** Ďumbiera, Nízkych, Vysoké  
-**Vysvetlenie:** Správne: Z vrcholu Ďumbiera v Nízkych Tatrách vidno za pekného počasia aj Vysoké Tatry. Ďumbier – názov vrchu je vlastné meno. Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Vysoké Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Vysoké Tatry – v názve pohoria píšeme veľké písmeno v každom slove.  
+**Vysvetlenie:** Správne: Z vrcholu Ďumbiera v Nízkych Tatrách vidno za pekného počasia aj Vysoké Tatry. „Ďumbier“ – názov vrchu je vlastné meno. „Nízke Tatry“ – v názve pohoria píšeme veľké písmeno v každom slove. „Vysoké Tatry“ – v názve pohoria píšeme veľké písmeno v každom slove.  
 **Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
 
 #### `sjl-pravopis-vety-velke:open:202`
@@ -7002,7 +7002,7 @@ otvorená · Pravopis a zvuková rovina – Veľké písmená vo vlastných men�
 Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Môj ujo pracuje v _emeckej firme v _ratislave a domov sa vracia každý _iatok.
 
 **Správna odpoveď:** nemeckej, Bratislave, piatok  
-**Vysvetlenie:** Správne: Môj ujo pracuje v nemeckej firme v Bratislave a domov sa vracia každý piatok. nemeckej – prídavné meno od názvu štátu píšeme malým písmenom. Bratislava – názov mesta. piatok – názvy dní píšeme malým písmenom.  
+**Vysvetlenie:** Správne: Môj ujo pracuje v nemeckej firme v Bratislave a domov sa vracia každý piatok. „nemeckej“ – prídavné meno od názvu štátu píšeme malým písmenom. „Bratislava“ – názov mesta. „piatok“ – názvy dní píšeme malým písmenom.  
 **Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
 
 #### `sjl-pravopis-vety-velke:open:303`
@@ -7012,7 +7012,7 @@ otvorená · Pravopis a zvuková rovina – Veľké písmená vo vlastných men�
 Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Z vrcholu _umbiera v Nízkych Tatrách vidno za pekného počasia aj _ysoké _atry.
 
 **Správna odpoveď:** Ďumbiera, Vysoké, Tatry  
-**Vysvetlenie:** Správne: Z vrcholu Ďumbiera v Nízkych Tatrách vidno za pekného počasia aj Vysoké Tatry. Ďumbier – názov vrchu je vlastné meno. Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Nízke Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Vysoké Tatry – v názve pohoria píšeme veľké písmeno v každom slove. Vysoké Tatry – v názve pohoria píšeme veľké písmeno v každom slove.  
+**Vysvetlenie:** Správne: Z vrcholu Ďumbiera v Nízkych Tatrách vidno za pekného počasia aj Vysoké Tatry. „Ďumbier“ – názov vrchu je vlastné meno. „Nízke Tatry“ – v názve pohoria píšeme veľké písmeno v každom slove. „Vysoké Tatry“ – v názve pohoria píšeme veľké písmeno v každom slove.  
 **Typická chyba:** Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.
 
 #### `sjl-pravopis-vety-velke:mc:404`
@@ -7024,7 +7024,7 @@ V ktorej možnosti sú správne doplnené chýbajúce písmená? Môj ujo pracuj
 A) n, B, p · B) N, b, p · C) n, b, p · D) n, B, P
 
 **Správna odpoveď:** A) n, B, p  
-**Vysvetlenie:** Správne: Môj ujo pracuje v nemeckej firme v Bratislave a domov sa vracia každý piatok. nemeckej – prídavné meno od názvu štátu píšeme malým písmenom. Bratislava – názov mesta. piatok – názvy dní píšeme malým písmenom.  
+**Vysvetlenie:** Správne: Môj ujo pracuje v nemeckej firme v Bratislave a domov sa vracia každý piatok. „nemeckej“ – prídavné meno od názvu štátu píšeme malým písmenom. „Bratislava“ – názov mesta. „piatok“ – názvy dní píšeme malým písmenom.  
 **Typická chyba:** Pri každom vynechanom mieste sa pýtaj zvlášť: vybrané slovo? koncovka podľa vzoru? cudzie slovo? vlastné meno?
 
 #### `sjl-pravopis-vety-velke:mc:505`
@@ -7036,7 +7036,7 @@ V ktorej možnosti sú správne doplnené chýbajúce písmená? Môj ujo pracuj
 A) n, B, p · B) n, b, P · C) n, b, p · D) n, B, P
 
 **Správna odpoveď:** A) n, B, p  
-**Vysvetlenie:** Správne: Môj ujo pracuje v nemeckej firme v Bratislave a domov sa vracia každý piatok. nemeckej – prídavné meno od názvu štátu píšeme malým písmenom. Bratislava – názov mesta. piatok – názvy dní píšeme malým písmenom.  
+**Vysvetlenie:** Správne: Môj ujo pracuje v nemeckej firme v Bratislave a domov sa vracia každý piatok. „nemeckej“ – prídavné meno od názvu štátu píšeme malým písmenom. „Bratislava“ – názov mesta. „piatok“ – názvy dní píšeme malým písmenom.  
 **Typická chyba:** Pri každom vynechanom mieste sa pýtaj zvlášť: vybrané slovo? koncovka podľa vzoru? cudzie slovo? vlastné meno?
 
 #### `sjl-pravopis-vety-velke:mc:606`
@@ -7048,7 +7048,7 @@ V ktorej vete je pravopisná chyba?
 A) Na vianoce som dostal knihu Malý princ a spoločenskú hru Človeče, nehnevaj sa. · B) Chlapci z našej triedy pomáhali starším susedom pri hrabaní lístia, ktoré napadalo pod lipy a gaštany. · C) Ráno bylo sychravo, a tak sme si na výlet do Žiliny obliekli nepremokavé bundy. · D) Zahraniční turisti obdivovali staré hrady a fotografovali sa pred zrúcaninami.
 
 **Správna odpoveď:** A) Na vianoce som dostal knihu Malý princ a spoločenskú hru Človeče, nehnevaj sa.  
-**Vysvetlenie:** Chyba je v slove Vianoce: Vianoce – názov sviatku. Správne: Na Vianoce som dostal knihu Malý princ a spoločenskú hru Človeče, nehnevaj sa. Vianoce – názov sviatku. Malý princ – v názve knihy je veľké písmeno len na začiatku. princ – ďalšie slová názvu knihy píšeme malým. Človeče, nehnevaj sa – názov hry začína veľkým písmenom.  
+**Vysvetlenie:** Chyba je v slove „Vianoce“: názov sviatku. Správne: Na Vianoce som dostal knihu Malý princ a spoločenskú hru Človeče, nehnevaj sa. „Vianoce“ – názov sviatku. „Malý princ“ – v názve knihy je veľké písmeno len na začiatku. „princ“ – ďalšie slová názvu knihy píšeme malým. „Človeče, nehnevaj sa“ – názov hry začína veľkým písmenom.  
 **Typická chyba:** Prejdi vetu slovo po slove: vybrané slovo alebo príbuzné? Koncovka podľa vzoru? Slovo cudzieho pôvodu? Vlastné meno?
 
 ### Vykanie · `sjl-vykanie`
@@ -7985,7 +7985,7 @@ uzavretá · Skladobná rovina – Vetné členy · náročnosť: ťažká · st
 
 V ktorej možnosti je správne uvedený prisudzovací sklad vety? Na konci rozprávky zvíťazilo dobro.
 
-A) zvíťazilo dobro · B) rozprávky zvíťazilo · C) Na konci rozprávky · D) konci zvíťazilo
+A) zvíťazilo dobro · B) Na konci rozprávky · C) konci zvíťazilo · D) Na konci rozprávky zvíťazilo dobro
 
 **Správna odpoveď:** A) zvíťazilo dobro  
 **Vysvetlenie:** Prisudzovací sklad: zvíťazilo dobro. Prisudzovací sklad tvorí podmet a prísudok. Menný prísudok má dve časti – sponu a meno (je kuchár, bolo daždivé); zvratné sloveso má aj sa (páčila sa).  
@@ -7997,7 +7997,7 @@ uzavretá · Skladobná rovina – Vetné členy · náročnosť: ťažká · st
 
 V ktorej možnosti je správne uvedený prisudzovací sklad vety? Na konci rozprávky zvíťazilo dobro.
 
-A) zvíťazilo dobro · B) rozprávky zvíťazilo · C) Na konci rozprávky · D) konci zvíťazilo
+A) zvíťazilo dobro · B) Na konci rozprávky zvíťazilo dobro · C) Na konci rozprávky · D) rozprávky zvíťazilo
 
 **Správna odpoveď:** A) zvíťazilo dobro  
 **Vysvetlenie:** Prisudzovací sklad: zvíťazilo dobro. Prisudzovací sklad tvorí podmet a prísudok. Menný prísudok má dve časti – sponu a meno (je kuchár, bolo daždivé); zvratné sloveso má aj sa (páčila sa).  
@@ -8009,7 +8009,7 @@ uzavretá · Skladobná rovina – Vetné členy · náročnosť: ťažká · st
 
 Ktoré slová tvoria prisudzovací sklad vety? Moja sestra sa stala lekárkou.
 
-A) sestra sa stala lekárkou · B) sestra sa stala · C) Moja sestra · D) stala lekárkou
+A) sestra sa stala lekárkou · B) Moja sestra · C) stala lekárkou · D) sestra sa stala
 
 **Správna odpoveď:** A) sestra sa stala lekárkou  
 **Vysvetlenie:** Prisudzovací sklad: sestra sa stala lekárkou. Prísudok je menný: stala sa lekárkou. Prisudzovací sklad tvorí podmet a prísudok. Menný prísudok má dve časti – sponu a meno (je kuchár, bolo daždivé); zvratné sloveso má aj sa (páčila sa).  
@@ -8552,7 +8552,7 @@ uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · ná
 
 Kto rozpráva príbeh v ukážke? Celú noc som nemohol zaspať. Vonku hučal vietor a staré hodiny v kuchyni hlasno tikali.
 
-A) Rozpráva ho jedna z postáv v 1. osobe (ich-forma, ja-rozprávanie). · B) Rozpráva ho rozprávač, ktorý nie je postavou, v 3. osobe (er-forma, on-rozprávanie). · C) Rozprávač je postavou príbehu, ale o sebe hovorí v 3. osobe. · D) Príbeh nemá rozprávača, tvoria ho len repliky postáv ako v dráme.
+A) Rozpráva ho jedna z postáv v 1. osobe (ich-forma, ja-rozprávanie). · B) Rozpráva ho rozprávač mimo deja v 3. osobe (er-forma, on-rozprávanie). · C) Rozprávač je jednou z postáv, ale o sebe hovorí v 3. osobe (er-forma). · D) Príbeh nemá rozprávača, tvoria ho len repliky postáv ako v dráme.
 
 **Správna odpoveď:** A) Rozpráva ho jedna z postáv v 1. osobe (ich-forma, ja-rozprávanie).  
 **Vysvetlenie:** Ukážka je napísaná v ich-forme – prezrádza to „som nemohol zaspať“. Spôsob rozprávania určíš podľa rozprávača, nie podľa priamej reči: aj v er-forme môže postava povedať „ja“. Ich-forma: rozprávač je postavou a hovorí o sebe (som dobehol). Er-forma: rozprávač stojí mimo príbehu (Tomáš otvoril).  
@@ -8564,7 +8564,7 @@ uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · ná
 
 Kto rozpráva príbeh v ukážke? Nikdy nezabudnem na deň, keď nám dedko daroval šteniatko. Bolo malé, chlpaté a hneď mi zaspalo v náručí.
 
-A) Rozpráva ho jedna z postáv v 1. osobe (ich-forma, ja-rozprávanie). · B) Rozpráva ho rozprávač, ktorý nie je postavou, v 3. osobe (er-forma, on-rozprávanie). · C) Rozprávač je postavou príbehu, ale o sebe hovorí v 3. osobe. · D) Príbeh nemá rozprávača, tvoria ho len repliky postáv ako v dráme.
+A) Rozpráva ho jedna z postáv v 1. osobe (ich-forma, ja-rozprávanie). · B) Rozpráva ho rozprávač mimo deja v 3. osobe (er-forma, on-rozprávanie). · C) Rozprávač je jednou z postáv, ale o sebe hovorí v 3. osobe (er-forma). · D) Príbeh nemá rozprávača, tvoria ho len repliky postáv ako v dráme.
 
 **Správna odpoveď:** A) Rozpráva ho jedna z postáv v 1. osobe (ich-forma, ja-rozprávanie).  
 **Vysvetlenie:** Ukážka je napísaná v ich-forme – prezrádza to „Nikdy nezabudnem“. Spôsob rozprávania určíš podľa rozprávača, nie podľa priamej reči: aj v er-forme môže postava povedať „ja“. Ich-forma: rozprávač je postavou a hovorí o sebe (som dobehol). Er-forma: rozprávač stojí mimo príbehu (Tomáš otvoril).  
@@ -8576,10 +8576,10 @@ uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · ná
 
 Na základe ktorej časti ukážky sa dá určiť spôsob rozprávania (ich-forma alebo er-forma)? Do školy som dobehol na poslednú chvíľu. Pani učiteľka sa na mňa prísne pozrela, ale nepovedala nič. Sadol som si do lavice a vydýchol si.
 
-A) Do školy som dobehol · B) nepovedala nič · C) prísne pozrela · D) do lavice
+A) som dobehol · B) nepovedala nič · C) prísne pozrela · D) do lavice
 
-**Správna odpoveď:** A) Do školy som dobehol  
-**Vysvetlenie:** Ukážka je napísaná v ich-forme – prezrádza to „Do školy som dobehol“. Spôsob rozprávania určíš podľa rozprávača, nie podľa priamej reči: aj v er-forme môže postava povedať „ja“. Ich-forma: rozprávač je postavou a hovorí o sebe (som dobehol). Er-forma: rozprávač stojí mimo príbehu (Tomáš otvoril).  
+**Správna odpoveď:** A) som dobehol  
+**Vysvetlenie:** Ukážka je napísaná v ich-forme – prezrádza to „som dobehol“. Spôsob rozprávania určíš podľa rozprávača, nie podľa priamej reči: aj v er-forme môže postava povedať „ja“. Ich-forma: rozprávač je postavou a hovorí o sebe (som dobehol). Er-forma: rozprávač stojí mimo príbehu (Tomáš otvoril).  
 **Typická chyba:** Priamu reč (v úvodzovkách) pri určovaní rozprávača vynechaj – rozhoduje, ako sa rozpráva mimo nej.
 
 ### Synonymá, antonymá a význam slov vo vete · `sjl-slova-vo-vete`
@@ -8634,7 +8634,7 @@ uzavretá · Významová rovina – Synonymá, antonymá, homonymá · náročno
 
 Ktoré slovo z vety je slovom s významom „auto poháňané elektrickým motorom“? Na veľtrhu sa predstavili výrobcovia elektromobilov z celej Európy.
 
-A) elektromobilov · B) celej · C) výrobcovia · D) predstavili
+A) elektromobilov · B) výrobcovia · C) veľtrhu · D) predstavili
 
 **Správna odpoveď:** A) elektromobilov  
 **Vysvetlenie:** Slovo vo vete má práve tento význam: elektromobilov – auto poháňané elektrickým motorom.  
@@ -8646,7 +8646,7 @@ uzavretá · Významová rovina – Synonymá, antonymá, homonymá · náročno
 
 Ktoré slovo z vety je slovom s významom „auto poháňané elektrickým motorom“? Na veľtrhu sa predstavili výrobcovia elektromobilov z celej Európy.
 
-A) elektromobilov · B) predstavili · C) celej · D) Európy
+A) elektromobilov · B) veľtrhu · C) predstavili · D) výrobcovia
 
 **Správna odpoveď:** A) elektromobilov  
 **Vysvetlenie:** Slovo vo vete má práve tento význam: elektromobilov – auto poháňané elektrickým motorom.  

@@ -18,6 +18,17 @@ describe('hand-written tasks', () => {
     assert.equal(new Set(ALL.map((t) => t.id)).size, ALL.length);
   });
 
+  test('the right option does not give itself away by being the longest', () => {
+    // Sentence-like options only (single terms such as „prirovnanie“ differ in length by nature).
+    const mc = ALL.flatMap((t) => (t.type === 'mc' && Math.max(...t.options.map((o) => o.length)) >= 25 ? [t] : []));
+    const longest = mc.filter((t) => t.options.every((o) => o === t.correct || o.length < t.correct.length));
+    assert.ok(longest.length / mc.length <= 0.3, `the right option is the longest in ${longest.length} of ${mc.length} tasks`);
+    for (const t of mc) {
+      const wrong = Math.max(...t.options.filter((o) => o !== t.correct).map((o) => o.length));
+      assert.ok(t.correct.length <= wrong * 1.3, `${t.id}: the right option is much longer than the others`);
+    }
+  });
+
   for (const task of ALL) {
     test(`${task.id} is valid`, () => {
       assert.equal(task.area, topicArea(task.subject, task.topic), 'area matches the topic');

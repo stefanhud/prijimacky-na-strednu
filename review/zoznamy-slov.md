@@ -983,7 +983,7 @@ Tučné sú písmená, ktoré žiak dopĺňa (i/y alebo veľké či malé písme
 10. Hlas**i**tý v**ý**buch ohňostroja spôsob**i**l, že sa susedov pes celú noc triasol pod posteľou. – _hlasitý – nie je vybrané slovo, píšeme i; výbuch – predpona vý-; spôsobil – spôsobiť nie je vybrané slovo, píšeme i_
 11. Náš t**í**m zv**í**ťazil v ol**y**mpiáde z b**i**ológie a postúpil do celoslovenského kola. – _tím – slovo cudzieho pôvodu, po slovensky sa píše s í; zvíťazil – víťaziť nie je vybrané slovo, píšeme í; olympiáde – slovo cudzieho pôvodu, píše sa s y; biológie – slovo cudzieho pôvodu, píše sa s i_
 12. Na hodine hudobnej v**ý**chovy sme spievali h**y**mnu a učili sa v**y**tlieskať jej r**y**tmus. – _výchovy – predpona vý-; hymnu – hymna je slovo cudzieho pôvodu, píše sa s y; vytlieskať – predpona vy-; rytmus – slovo cudzieho pôvodu, píše sa s y_
-13. Starý otec si pri oprave b**i**c**y**kla p**í**skal obľúbenú pesničku. – _bicykla – slovo cudzieho pôvodu, po b píšeme i; bicykla – po c píšeme y; pískal – pískať nie je vybrané slovo, píšeme í_
+13. Starý otec si pri oprave b**i**c**y**kla p**í**skal obľúbenú pesničku. – _bicykla – slovo cudzieho pôvodu (bicykel), po b sa píše i; bicykla – v slove bicykel sa po c píše y (ako v ďalších cudzích slovách, napr. cyklista); pískal – pískať nie je vybrané slovo, píšeme í_
 14. Chlapc**i** z našej tried**y** pomáhali starším susedom pri hrabaní lístia, ktoré napadalo pod lip**y** a gaštan**y**. – _chlapci – vzor chlap, nominatív množného čísla má koncovku -i; triedy – vzor žena, genitív jednotného čísla má koncovku -y; lipy – vzor žena, akuzatív množného čísla má koncovku -y; gaštany – vzor dub, akuzatív množného čísla má koncovku -y_
 15. Mlad**í** hokejist**i** sa tešili z víťazstva nad súperom, ktorý mal oveľa skúsenejš**í**ch hráčov a vysok**ý**ch obrancov. – _mladí – prídavné meno pri mužskom životnom podstatnom mene má v nominatíve množného čísla -í; hokejisti – vzor hrdina, nominatív množného čísla má koncovku -i; skúsenejších – 2. stupeň, vzor cudzí, genitív množného čísla -ích; vysokých – vzor pekný, genitív množného čísla -ých_
 16. Deti sa hrali s mal**ý**m**i** mačiatkam**i** a s**ý**ty pes driemal pod star**ý**m stolom. – _malými – vzor pekný, inštrumentál množného čísla -ými; malými – inštrumentál množného čísla sa končí na -mi, vždy s i; mačiatkami – inštrumentál množného čísla -ami, vždy s i; sýty – vybrané slovo; starým – vzor pekný, inštrumentál jednotného čísla -ým_
@@ -1210,16 +1210,16 @@ Nesklonné: finále, menu, alibi, kiwi, taxi, filé, kanoe, tabu. Nesprávne mo�
 
 | veta | prisudzovací sklad | nesprávne možnosti |
 |---|---|---|
-| Naši hokejisti boli najlepší na turnaji. | **hokejisti boli najlepší** | hokejisti boli · Naši hokejisti · boli najlepší na turnaji |
-| Môj starší brat je výborný kuchár. | **brat je kuchár** | brat je · starší brat · je výborný kuchár |
-| V lese rástli vysoké smreky. | **rástli smreky** | vysoké smreky · V lese rástli · rástli vysoké |
-| Dedko bol v mladosti námorníkom. | **Dedko bol námorníkom** | Dedko bol · bol v mladosti · v mladosti námorníkom |
-| Tá kniha sa mi veľmi páčila. | **kniha sa páčila** | kniha páčila · Tá kniha · sa mi páčila |
-| Moja sestra sa stala lekárkou. | **sestra sa stala lekárkou** | sestra sa stala · Moja sestra · stala lekárkou |
-| Žiaci z prvej triedy spievali koledy. | **Žiaci spievali** | Žiaci z prvej triedy · spievali koledy · triedy spievali |
-| Počasie bolo celý týždeň daždivé. | **Počasie bolo daždivé** | Počasie bolo · celý týždeň · bolo daždivé |
-| Na konci rozprávky zvíťazilo dobro. | **zvíťazilo dobro** | rozprávky zvíťazilo · Na konci rozprávky · konci zvíťazilo |
-| Návštevníci múzea obdivovali staré mince. | **Návštevníci obdivovali** | Návštevníci múzea · obdivovali mince · múzea obdivovali |
+| Naši hokejisti boli najlepší na turnaji. | **hokejisti boli najlepší** | hokejisti boli · Naši hokejisti · boli najlepší na turnaji · Naši hokejisti boli najlepší |
+| Môj starší brat je výborný kuchár. | **brat je kuchár** | brat je · starší brat · je výborný kuchár · starší brat je výborný kuchár |
+| V lese rástli vysoké smreky. | **rástli smreky** | vysoké smreky · V lese rástli · rástli vysoké · rástli vysoké smreky |
+| Dedko bol v mladosti námorníkom. | **Dedko bol námorníkom** | Dedko bol · bol v mladosti · v mladosti námorníkom · Dedko bol v mladosti námorníkom |
+| Tá kniha sa mi veľmi páčila. | **kniha sa páčila** | kniha páčila · Tá kniha · sa mi páčila · Tá kniha sa mi veľmi páčila |
+| Moja sestra sa stala lekárkou. | **sestra sa stala lekárkou** | sestra sa stala · Moja sestra · stala lekárkou · Moja sestra sa stala lekárkou |
+| Žiaci z prvej triedy spievali koledy. | **Žiaci spievali** | Žiaci z prvej triedy · spievali koledy · triedy spievali · Žiaci z prvej triedy spievali |
+| Počasie bolo celý týždeň daždivé. | **Počasie bolo daždivé** | Počasie bolo · celý týždeň · bolo daždivé · Počasie bolo celý týždeň daždivé |
+| Na konci rozprávky zvíťazilo dobro. | **zvíťazilo dobro** | rozprávky zvíťazilo · Na konci rozprávky · konci zvíťazilo · Na konci rozprávky zvíťazilo dobro |
+| Návštevníci múzea obdivovali staré mince. | **Návštevníci obdivovali** | Návštevníci múzea · obdivovali mince · múzea obdivovali · Návštevníci múzea obdivovali mince |
 
 ## Prístavok a podobné vety
 
@@ -1397,14 +1397,14 @@ Istota: určite, iste, samozrejme, naozaj. Pochybnosť: možno, azda, hádam. Ve
 
 | ukážka | forma | časť, podľa ktorej to poznáš | nesprávne možnosti |
 |---|---|---|---|
-| Zuzka pribehla k bráne a celá zadýchaná zavolala: „Mami, vyhrala som!“ Mama ju objala a od radosti sa rozplakala. | er-forma | Zuzka pribehla k bráne | vyhrala som · celá zadýchaná · od radosti |
-| Starý rybár sedel na móle a zašíval sieť. „Ja som tu chytal ryby už ako chlapec,“ povedal turistom. Potom sa zahľadel na more a stíchol. | er-forma | Starý rybár sedel na móle | Ja som tu chytal ryby · už ako chlapec · na more |
-| Tomáš otvoril dvere a zbadal na stole obálku. „To je pre mňa?“ spýtal sa nahlas. V izbe však nebol nikto. | er-forma | Tomáš otvoril dvere | To je pre mňa? · na stole · nahlas |
-| Babka položila na stôl misu s pirohmi. „Jedzte, kým sú teplé,“ usmiala sa. Deti sa hneď pustili do jedla. | er-forma | Babka položila na stôl misu | Jedzte, kým sú teplé · s pirohmi · hneď |
-| Do školy som dobehol na poslednú chvíľu. Pani učiteľka sa na mňa prísne pozrela, ale nepovedala nič. Sadol som si do lavice a vydýchol si. | ich-forma | Do školy som dobehol | prísne pozrela · nepovedala nič · do lavice |
-| Keď sme prišli k jazeru, slnko už zapadalo. Rozložila som stan a brat zatiaľ nazbieral drevo na oheň. | ich-forma | Rozložila som stan | slnko už zapadalo · nazbieral drevo · na oheň |
+| Zuzka pribehla k bráne a celá zadýchaná zavolala: „Mami, vyhrala som!“ Mama ju objala a od radosti sa rozplakala. | er-forma | Zuzka pribehla | Mami, vyhrala som! · celá zadýchaná · od radosti |
+| Starý rybár sedel na móle a zašíval sieť. „Ja som tu chytal ryby už ako chlapec,“ povedal turistom. Potom sa zahľadel na more a stíchol. | er-forma | rybár sedel | Ja som tu chytal ryby · už ako chlapec · na more |
+| Tomáš otvoril dvere a zbadal na stole obálku. „To je pre mňa?“ spýtal sa nahlas. V izbe však nebol nikto. | er-forma | Tomáš otvoril | To je pre mňa? · na stole obálku · nahlas |
+| Babka položila na stôl misu s pirohmi. „Jedzte, kým sú teplé,“ usmiala sa. Deti sa hneď pustili do jedla. | er-forma | Babka položila | Jedzte, kým sú teplé · misu s pirohmi · do jedla |
+| Do školy som dobehol na poslednú chvíľu. Pani učiteľka sa na mňa prísne pozrela, ale nepovedala nič. Sadol som si do lavice a vydýchol si. | ich-forma | som dobehol | prísne pozrela · nepovedala nič · do lavice |
+| Keď sme prišli k jazeru, slnko už zapadalo. Rozložila som stan a brat zatiaľ nazbieral drevo na oheň. | ich-forma | Rozložila som | slnko už zapadalo · nazbieral drevo · na oheň |
 | Nikdy nezabudnem na deň, keď nám dedko daroval šteniatko. Bolo malé, chlpaté a hneď mi zaspalo v náručí. | ich-forma | Nikdy nezabudnem | dedko daroval šteniatko · Bolo malé, chlpaté · v náručí |
-| Celú noc som nemohol zaspať. Vonku hučal vietor a staré hodiny v kuchyni hlasno tikali. | ich-forma | som nemohol zaspať | hučal vietor · staré hodiny · hlasno tikali |
+| Celú noc som nemohol zaspať. Vonku hučal vietor a staré hodiny v kuchyni hlasno tikali. | ich-forma | som nemohol zaspať | hučal vietor · staré hodiny v kuchyni · hlasno tikali |
 
 ## Synonymá, antonymá a význam slov vo vete
 

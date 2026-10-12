@@ -80,7 +80,7 @@ export const PRAVOPIS_VETY: GapSentence[] = [
   {
     text: 'Starý otec si pri oprave b[i]c[y]kla p[í]skal obľúbenú pesničku.',
     topic: 'vybrane-slova',
-    why: ['bicykla – slovo cudzieho pôvodu, po b píšeme i', 'bicykla – po c píšeme y', 'pískal – pískať nie je vybrané slovo, píšeme í'],
+    why: ['bicykla – slovo cudzieho pôvodu (bicykel), po b sa píše i', 'bicykla – v slove bicykel sa po c píše y (ako v ďalších cudzích slovách, napr. cyklista)', 'pískal – pískať nie je vybrané slovo, píšeme í'],
   },
   {
     text: 'Chlapc[i] z našej tried[y] pomáhali starším susedom pri hrabaní lístia, ktoré napadalo pod lip[y] a gaštan[y].',

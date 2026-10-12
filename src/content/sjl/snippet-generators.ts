@@ -118,10 +118,10 @@ export const bajkyPrislovia: MathTemplate = {
 
 const FORM_OPTIONS = {
   ich: 'Rozpráva ho jedna z postáv v 1. osobe (ich-forma, ja-rozprávanie).',
-  er: 'Rozpráva ho rozprávač, ktorý nie je postavou, v 3. osobe (er-forma, on-rozprávanie).',
+  er: 'Rozpráva ho rozprávač mimo deja v 3. osobe (er-forma, on-rozprávanie).',
 };
 const FORM_WRONG = [
-  'Rozprávač je postavou príbehu, ale o sebe hovorí v 3. osobe.',
+  'Rozprávač je jednou z postáv, ale o sebe hovorí v 3. osobe (er-forma).',
   'Príbeh nemá rozprávača, tvoria ho len repliky postáv ako v dráme.',
 ];
 const FORM_WHY =
@@ -226,7 +226,9 @@ export const slovaVoVete: MathTemplate = {
       };
     }
     if (variant.id === 'vyber') {
-      return { ...base, prompt: variant.text.replace('{which}', which(w)).replace('{sentence}', w.sentence), correct: w.answer, distractors: rng.shuffle(contentWords(w.sentence, w.answer)), difficulty: 2 };
+      // The longest other words of the sentence, so the answer (often a long foreign word) doesn't stand out.
+      const others = contentWords(w.sentence, w.answer).sort((a, b) => b.length - a.length).slice(0, 3);
+      return { ...base, prompt: variant.text.replace('{which}', which(w)).replace('{sentence}', w.sentence), correct: w.answer, distractors: rng.shuffle(others), difficulty: 2 };
     }
     return {
       ...base,

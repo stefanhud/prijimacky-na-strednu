@@ -313,7 +313,8 @@ export const prisudzovaciSklad: MathTemplate = {
     if (variant.id === 'vypis') {
       return { ...base, prompt: variant.text.replace('{sentence}', s.sentence), correct: s.sklad, distractors: [], difficulty: 3, answerKind: 'text', wordList: 'any' };
     }
-    return { ...base, prompt: variant.text.replace('{sentence}', s.sentence), correct: s.sklad, distractors: s.wrong, difficulty: 3 };
+    // Four typical wrong answers, three of them at random (the long ones with an attribute too).
+    return { ...base, prompt: variant.text.replace('{sentence}', s.sentence), correct: s.sklad, distractors: rng.shuffle(s.wrong), difficulty: 3 };
   },
 };
 
