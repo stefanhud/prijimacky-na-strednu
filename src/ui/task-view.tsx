@@ -4,7 +4,7 @@ import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { findText } from '@/content';
 import { answerPraise } from '@/content/praise';
 import { fmtNum } from '@/content/format';
-import type { GridFigure, Subject, Task, TextChart, TextTable } from '@/content/types';
+import type { GridFigure, NumberLine, Subject, Task, TextChart, TextTable } from '@/content/types';
 import type { CheckResult } from '@/engine/check';
 import type { SessionItem } from '@/engine/session';
 
@@ -41,6 +41,7 @@ export function TaskView({ item, answer, onChange, revealed, result, onSubmitEdi
       {task.table && <DataTable table={task.table} />}
       {task.chart && <BarChart chart={task.chart} subject={task.subject} />}
       {task.grid && <GridDrawing grid={task.grid} subject={task.subject} revealed={revealed} />}
+      {task.numberLine && <NumberLineDrawing line={task.numberLine} subject={task.subject} />}
       {task.type === 'mc' ? (
         <McOptions options={item.options ?? task.options} task={task} answer={answer} onChange={onChange} revealed={revealed} />
       ) : (
@@ -418,6 +419,43 @@ function GridDrawing({ grid, subject, revealed }: { grid: GridFigure; subject: S
   );
 }
 
+/**
+ * A number line drawn with plain views: ticks and numbers positioned in percent of the line, an
+ * arrow at the right end, points as dots with their letter above.
+ */
+function NumberLineDrawing({ line, subject }: { line: NumberLine; subject: Subject }) {
+  const c = useColors();
+  const p = useSubjectPalette(subject);
+  const span = line.max - line.min;
+  const pos = (v: number) => `${((v - line.min) / span) * 100}%` as const;
+  const ticks = Array.from({ length: Math.round(span / line.step) + 1 }, (_, i) => line.min + i * line.step);
+  const label =
+    `Číselná os, dieliky rovnako veľké; čísla pod dielikmi: ${line.labels.map((x) => fmtNum(x)).join(', ')}; ` +
+    `vyznačené body: ${line.points.map((pt) => pt.label).join(', ')}`;
+  return (
+    <View style={styles.numberLine} accessibilityRole="image" accessibilityLabel={label}>
+      <View style={[styles.abs, styles.axis, { backgroundColor: c.text }]} />
+      <View style={[styles.abs, styles.axisArrow, { borderLeftColor: c.text }]} />
+      <View style={styles.axisInner}>
+        {ticks.map((v) => (
+          <View key={`t${v}`} style={[styles.abs, styles.tick, { left: pos(v), backgroundColor: c.text }]} />
+        ))}
+        {line.labels.map((v) => (
+          <Txt key={`l${v}`} variant="small" style={[styles.abs, styles.tickLabel, { left: pos(v) }]}>
+            {fmtNum(v)}
+          </Txt>
+        ))}
+        {line.points.map((pt) => (
+          <View key={`p${pt.label}`} style={[styles.abs, { left: pos(pt.at), top: 0 }]}>
+            <Txt style={[styles.pointLabel, { color: p.main }]}>{pt.label}</Txt>
+            <View style={[styles.linePoint, { backgroundColor: p.main, borderColor: c.surface }]} />
+          </View>
+        ))}
+      </View>
+    </View>
+  );
+}
+
 /** Thickness of a polygon's outline on a grid, in points. */
 const EDGE = 3;
 
@@ -466,6 +504,24 @@ const styles = StyleSheet.create({
   gridPoint: { width: 12, height: 12, borderRadius: 6, marginLeft: -6, marginTop: -6, borderWidth: 2 },
   gridLabel: { fontWeight: '800', fontStyle: 'italic', fontSize: 16 },
   gridEdge: { height: EDGE, borderRadius: EDGE / 2 },
+  numberLine: { height: 76, width: '100%', maxWidth: 420, alignSelf: 'center' },
+  axis: { left: 0, right: 10, top: 37, height: 2 },
+  axisArrow: {
+    right: 0,
+    top: 32,
+    width: 0,
+    height: 0,
+    borderTopWidth: 6,
+    borderBottomWidth: 6,
+    borderLeftWidth: 12,
+    borderTopColor: 'transparent',
+    borderBottomColor: 'transparent',
+  },
+  axisInner: { position: 'absolute', left: 22, right: 34, top: 0, bottom: 0 },
+  tick: { top: 31, width: 2, height: 14, marginLeft: -1 },
+  tickLabel: { top: 48, width: 56, marginLeft: -28, textAlign: 'center', fontVariant: ['tabular-nums'] },
+  pointLabel: { position: 'absolute', top: 2, width: 40, left: -20, textAlign: 'center', fontWeight: '800', fontStyle: 'italic', fontSize: 17 },
+  linePoint: { position: 'absolute', top: 31, left: -7, width: 14, height: 14, borderRadius: 7, borderWidth: 2 },
   gridVertex: { width: EDGE + 3, height: EDGE + 3, borderRadius: (EDGE + 3) / 2, marginLeft: -(EDGE + 3) / 2, marginTop: -(EDGE + 3) / 2 },
   barValue: { minWidth: 30, textAlign: 'right', fontWeight: '700', fontVariant: ['tabular-nums'] },
 });

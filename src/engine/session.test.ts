@@ -104,6 +104,13 @@ describe('mock test plans', () => {
     const counts = Array.from({ length: 40 }, (_, s) => mathMockTest(seeded(s + 1)).filter((i) => i.task.id.startsWith('m-ukazka')).length);
     assert.ok(Math.max(...counts) < 8 && counts.some((c) => c > 0), `samples per test: ${counts}`);
   });
+
+  test('math mock tests lean to harder tasks, like the real test', () => {
+    const difficulty = [0, 0, 0, 0];
+    for (let s = 1; s <= 100; s++) for (const item of mathMockTest(seeded(s))) difficulty[item.task.difficulty]++;
+    const share = (d: number) => difficulty[d] / 3000;
+    assert.ok(share(3) >= 0.28 && share(1) <= 0.18, `easy / medium / hard: ${difficulty.slice(1)}`);
+  });
 });
 
 describe('drills', () => {

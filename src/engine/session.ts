@@ -194,6 +194,13 @@ export const MOCK_AREAS: Record<Subject, Record<string, readonly [open: number, 
 /** Chance that a slot takes a hand-written task when its topic also has a generator. */
 const STATIC_SHARE = 0.25;
 
+/**
+ * Chance that a generated slot draws two tasks and keeps the harder one. Most tasks in the real
+ * test have several steps, so a mock test leans to the harder (multi-step) generators and variants:
+ * about 14 % easy, 54 % medium and 32 % hard tasks instead of 21 / 54 / 25 %.
+ */
+const HARDER_SHARE = 0.5;
+
 const pickOne = <T>(items: readonly T[], random: Random): T => items[Math.floor(random() * items.length)];
 
 /**
@@ -213,10 +220,13 @@ function pickForArea(subject: Subject, area: string, type: TaskType, count: numb
     const topic = pickOne(fresh.length ? fresh : topics, random);
     const statics = free.filter((t) => t.topic === topic);
     const generators = templates.filter((g) => g.topic === topic);
-    const task =
-      statics.length && (!generators.length || random() < STATIC_SHARE)
-        ? pickOne(statics, random)
-        : generateTask(pickOne(generators, random), type, newSeed(random));
+    const generated = () => {
+      const first = generateTask(pickOne(generators, random), type, newSeed(random));
+      if (random() >= HARDER_SHARE) return first;
+      const second = generateTask(pickOne(generators, random), type, newSeed(random));
+      return second.difficulty > first.difficulty ? second : first;
+    };
+    const task = statics.length && (!generators.length || random() < STATIC_SHARE) ? pickOne(statics, random) : generated();
     used.add(task.id);
     used.add(`topic:${topic}`);
     out.push(task);

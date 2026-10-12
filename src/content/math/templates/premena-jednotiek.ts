@@ -1,14 +1,18 @@
 import { decimalsOf, fill, fmtNum, fmtUnit } from '../../format';
+import { UNIT_IN } from '../../forms';
 import { retry, variantsFor, type MathTemplate, type Variant } from '../template';
 
 const VARIANTS: Variant[] = [
   { id: 'premen', text: 'Premeň {value} na {to}.' },
   { id: 'dopln', text: 'Doplň chýbajúce číslo: {value} = ? {to}' },
-  { id: 'vyjadri', text: 'Vyjadri {value} v jednotkách {to}.' },
+  { id: 'vyjadri', text: 'Vyjadri {value} {toIn}.' },
 ];
 
-/** 1 big = factor small. Wrong factors are the typical mistakes for each pair. */
-const CONVERSIONS: { big: string; small: string; factor: number; wrongFactors: number[] }[] = [
+/**
+ * 1 big = factor small. Wrong factors are the typical mistakes for each pair. `maxBig` keeps the
+ * amount realistic in the big unit (no „60,8 h“).
+ */
+const CONVERSIONS: { big: string; small: string; factor: number; wrongFactors: number[]; maxBig?: number }[] = [
   { big: 'km', small: 'm', factor: 1000, wrongFactors: [100, 10] },
   { big: 'm', small: 'cm', factor: 100, wrongFactors: [10, 1000] },
   { big: 'cm', small: 'mm', factor: 10, wrongFactors: [100] },
@@ -16,8 +20,8 @@ const CONVERSIONS: { big: string; small: string; factor: number; wrongFactors: n
   { big: 'dm', small: 'cm', factor: 10, wrongFactors: [100] },
   { big: 't', small: 'kg', factor: 1000, wrongFactors: [100] },
   { big: 'kg', small: 'g', factor: 1000, wrongFactors: [100] },
-  { big: 'h', small: 'min', factor: 60, wrongFactors: [100] },
-  { big: 'min', small: 's', factor: 60, wrongFactors: [100] },
+  { big: 'h', small: 'min', factor: 60, wrongFactors: [100], maxBig: 12 },
+  { big: 'min', small: 's', factor: 60, wrongFactors: [100], maxBig: 30 },
   { big: 'm²', small: 'dm²', factor: 100, wrongFactors: [10, 1000] },
   { big: 'm²', small: 'cm²', factor: 10_000, wrongFactors: [100, 1000] },
   { big: 'ha', small: 'm²', factor: 10_000, wrongFactors: [100, 1000] },
@@ -52,6 +56,7 @@ export const premenaJednotiek: MathTemplate = {
       if (Number.isInteger(value) && Number.isInteger(result) && value === result) return null;
       if (decimalsOf(result) > 3 || result === 0) return null;
       if (conv.factor === 60 && !Number.isInteger(toSmall ? result : value)) return null;
+      if (conv.maxBig !== undefined && (toSmall ? value : result) > conv.maxBig) return null;
       return { conv, toSmall, value, result };
     });
     const from = toSmall ? conv.big : conv.small;
@@ -70,7 +75,7 @@ export const premenaJednotiek: MathTemplate = {
     const variant = rng.pick(variantsFor(VARIANTS, type));
     const relation = `1 ${conv.big} = ${fmtUnit(conv.factor, conv.small)}`;
     return {
-      prompt: fill(variant.text, { value: fmtUnit(value, from), to }),
+      prompt: fill(variant.text, { value: fmtUnit(value, from), to, toIn: UNIT_IN[to] }),
       correct: fmtUnit(result, to),
       distractors: wrong.map((x) => fmtUnit(x, to)),
       explanation: toSmall

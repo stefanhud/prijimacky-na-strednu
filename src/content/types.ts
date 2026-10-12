@@ -33,6 +33,8 @@ interface TaskBase {
   chart?: TextChart;
   /** A figure on a square grid (math: súmernosť). */
   grid?: GridFigure;
+  /** A number line with marked points (math: reading a point, properties of a number). */
+  numberLine?: NumberLine;
   reviewStatus: ReviewStatus;
   /** Set on generated tasks: the template that produced the task. */
   templateId?: string;
@@ -91,6 +93,18 @@ export interface GridFigure {
   solution?: GridCell[];
   /** A polygon outlined through grid points [x, y] (x lines from the left, y from the top), in order. */
   polygon?: [number, number][];
+}
+
+/**
+ * A number line from `min` to `max` with a tick every `step`. Numbers are written under the ticks
+ * in `labels`; `points` are marked on the line with their label above.
+ */
+export interface NumberLine {
+  min: number;
+  max: number;
+  step: number;
+  labels: number[];
+  points: { at: number; label: string }[];
 }
 
 /** Nesúvislý text: a horizontal bar chart. */

@@ -50,6 +50,9 @@ import { umernostDve } from './umernost-dve';
 import { obsahVSieti } from './obsah-v-sieti';
 import { jednotkyVPraxi } from './jednotky-v-praxi';
 import { mierkaObsah } from './mierka-obsah';
+import { ciselnaOs } from './ciselna-os';
+import { postupnosti } from './postupnosti';
+import { najmenejNajviac } from './najmenej-najviac';
 import { telesaVPraxi } from './telesa-v-praxi';
 import { uhlyVPraxi } from './uhly-v-praxi';
 
@@ -115,4 +118,8 @@ export const MATH_TEMPLATES: MathTemplate[] = [
   telesaVPraxi,
   jednotkyVPraxi,
   mierkaObsah,
+  // Reasoning: number line, patterns, least and greatest (batch 4).
+  ciselnaOs,
+  postupnosti,
+  najmenejNajviac,
 ];

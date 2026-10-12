@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
 
 import { checkAnswer, parseFraction, parseNumber } from '../../engine/check';
-import { BAG_ITEMS, MONTHS, POLYGONS_GEN, QUADRANTS, SPORTS, WEEKDAYS } from '../forms';
+import { BAG_ITEMS, BEAD_COLOURS, MONTHS, POLYGONS_GEN, QUADRANTS, SPORTS, UNIT_IN, WEEKDAYS } from '../forms';
 import { findTopic } from '../topics';
 import type { Task, TaskType } from '../types';
 import { createRng, gcd, lcm } from './rng';
@@ -327,12 +327,20 @@ describe('answers re-solved from the prompt – second batch', () => {
       km: 1000, m: 1, dm: 0.1, cm: 0.01, mm: 0.001, t: 1000, kg: 1, g: 0.001, h: 3600, min: 60, s: 1,
       ha: 10000, 'm²': 1, 'dm²': 0.01, 'cm²': 0.0001, 'm³': 1000, l: 1, 'dm³': 1, ml: 0.001, 'cm³': 0.001,
     };
+    const UNIT_OF_PHRASE = Object.fromEntries(Object.entries(UNIT_IN).map(([unit, phrase]) => [phrase, unit]));
     for (const task of allTasks(byId('premena-jednotiek'))) {
-      const m = /(\d[\d\u00a0,]*)\u00a0(\S+?)(?: na | = \? | v jednotkách )(\S+?)\.?$/.exec(task.prompt);
+      const m = /(\d[\d\u00a0,]*)\u00a0(\S+?)(?: na (\S+?)\.| = \? (\S+)| (v [^.]+)\.)$/.exec(task.prompt);
       assert.ok(m, task.prompt);
       const v = parseNumber(m[1])!;
-      const expected = (v * TO_BASE[m[2]]) / TO_BASE[m[3]];
+      const to = m[3] ?? m[4] ?? UNIT_OF_PHRASE[m[5]];
+      assert.ok(to, `${task.id}: unknown unit in "${task.prompt}"`);
+      const expected = (v * TO_BASE[m[2]]) / TO_BASE[to];
       assert.ok(close(value(task), expected), `${task.id}: ${task.prompt} → ${task.correct} ≠ ${expected}`);
+      // Times stay realistic: at most 12 h, at most 30 min.
+      const hours = m[2] === 'h' ? v : to === 'h' ? value(task) : null;
+      const minutes = m[2] === 'min' && to === 's' ? v : m[2] === 's' ? value(task) : null;
+      if (hours !== null) assert.ok(hours <= 12, `${task.id}: ${task.prompt}`);
+      if (minutes !== null) assert.ok(minutes <= 30, `${task.id}: ${task.prompt}`);
     }
   });
 
@@ -1260,3 +1268,121 @@ describe('batch 3 (geometry) – answers re-solved from the prompt and the drawi
 });
 
 const isIntHundredths = (x: number) => Math.abs(x * 100 - Math.round(x * 100)) < 1e-6;
+
+describe('batch 4 (reasoning) – answers re-solved from the prompt, table or number line', () => {
+  test('ciselna-os', () => {
+    const claimFn = (text: string) => {
+      const js = plain(text).replace(/a²/g, '(a*a)').replace(/a³/g, '(a*a*a)').replace(/−/g, '-').replace(/·/g, '*').replace(/:/g, '/');
+      return new Function('a', `return ${js};`) as (a: number) => boolean;
+    };
+    for (const task of allTasks(byId('ciselna-os'))) {
+      const line = task.numberLine;
+      if (/bodu A/.test(task.prompt)) {
+        assert.ok(line, task.id);
+        const tick = (v: number) => (v - line!.min) / line!.step;
+        const isTick = (v: number) => close(tick(v), Math.round(tick(v)));
+        const [l1, l2] = line!.labels;
+        const a = line!.points[0].at;
+        assert.ok(isTick(l1) && isTick(l2) && isTick(a) && isTick(line!.max), task.id);
+        assert.ok(Math.round(tick(l2) - tick(l1)) >= 2, `${task.id}: numbered ticks too close`);
+        assert.ok(!close(a, l1) && !close(a, l2), `${task.id}: A is on a numbered tick`);
+        assert.ok(close(value(task), a), `${task.id}: ${task.correct} ≠ ${a}`);
+      } else if (/obraz čísla a/.test(task.prompt)) {
+        assert.equal(task.type, 'mc', task.id);
+        if (task.type !== 'mc') continue;
+        const a = line!.points[0].at;
+        const lo = Math.floor(a / line!.step) * line!.step;
+        // The answer must not depend on where exactly in its gap between two ticks a lies.
+        const wantTrue = /je pravdivé/.test(task.prompt);
+        for (const x of Array.from({ length: 19 }, (_, i) => lo + ((i + 1) * line!.step) / 20)) {
+          const odd: string[] = task.options.filter((o) => claimFn(o)(x) === wantTrue);
+          assert.deepEqual(odd, [task.correct], `${task.id}: a = ${x}`);
+        }
+      } else {
+        assert.equal(task.type, 'mc', task.id);
+        if (task.type !== 'mc') continue;
+        const valueOf = (s: string) => (s.includes('/') ? fractionValue(s)! : s.includes('%') ? parseNumber(s)! / 100 : parseNumber(s)!);
+        const increasing = (o: string) => {
+          const v = plain(o).split(' < ').map(valueOf);
+          return v.every((x, i) => i === 0 || x > v[i - 1]);
+        };
+        assert.deepEqual(task.options.filter(increasing), [task.correct], task.id);
+      }
+    }
+  });
+
+  test('postupnosti', () => {
+    for (const task of allTasks(byId('postupnosti'))) {
+      const prompt = plain(task.prompt);
+      if (/korálky/.test(prompt)) {
+        const pattern = /poradí: (.+?), potom znova/.exec(prompt)![1].split(', ');
+        const n = Number(/(\d+)\. korálka|prvými (\d+)/.exec(prompt)!.slice(1).find(Boolean));
+        const beads = Array.from({ length: n }, (_, i) => pattern[i % pattern.length]);
+        if (/Akej farby/.test(prompt)) assert.equal(task.correct, beads[n - 1], task.id);
+        else {
+          const colour = BEAD_COLOURS.find((c) => prompt.includes(`Koľko ${c.genPl} korálok`))!.nom;
+          assert.equal(value(task), beads.filter((b) => b === colour).length, task.id);
+        }
+        continue;
+      }
+      const counts = task.table!.rows[0].slice(1).map(Number);
+      if (/schody/.test(prompt)) {
+        assert.deepEqual(counts, [1, 3, 6, 10], task.id);
+        const n = numbersIn(prompt.split('Koľko kartičiek treba na schody s')[1])[0];
+        assert.equal(value(task), (n * (n + 1)) / 2, task.id);
+        continue;
+      }
+      const [a, b, c] = counts;
+      const d = b - a;
+      assert.equal(c - b, d, task.id);
+      const term = (n: number) => a + (n - 1) * d;
+      const question = prompt.split('v tabuľke. ')[1];
+      const x = numbersIn(question)[0];
+      const terms = Array.from({ length: 200 }, (_, i) => term(i + 1));
+      if (/Najviac/.test(question)) assert.equal(value(task), terms.filter((t) => t <= x).length, `${task.id}: ${question}`);
+      else if (/Najmenej/.test(question)) assert.equal(value(task), terms.findIndex((t) => t >= x) + 1, `${task.id}: ${question}`);
+      else if (/presne/.test(question)) assert.equal(term(value(task)), x, task.id);
+      else assert.equal(value(task), term(x), `${task.id}: ${question}`);
+    }
+  });
+
+  test('najmenej-najviac', () => {
+    const TEACHERS: Record<string, number> = { dvaja: 2, traja: 3, štyria: 4 };
+    for (const task of allTasks(byId('najmenej-najviac'))) {
+      const prompt = plain(task.prompt);
+      const x = value(task);
+      if (/V triede/.test(prompt)) {
+        const [n, a, b, c] = numbersIn(prompt);
+        // Every overlap o that the numbers allow: on at least one activity a + b − o pupils.
+        const outside = /nechodí/.test(prompt) ? c : null;
+        const possible = Array.from({ length: Math.min(a, b) + 1 }, (_, o) => o).filter((o) =>
+          outside === null ? a + b - o <= n : a + b - o === n - outside,
+        );
+        if (/Najmenej/.test(prompt)) assert.equal(x, Math.min(...possible), task.id);
+        else if (/Najviac/.test(prompt)) assert.equal(x, Math.max(...possible), task.id);
+        else assert.deepEqual(possible, [x], task.id);
+      } else if (/chatk/.test(prompt)) {
+        const k = numbersIn(prompt)[0];
+        const t = TEACHERS[/sprevádzajú ich (\S+)/.exec(prompt)![1]];
+        const m = numbersIn(prompt.split('chatka má')[1])[0];
+        assert.ok(x * m >= k + t && (x - 1) * m < k + t, task.id);
+      } else {
+        const set = Object.values(BAG_ITEMS.gulicka.kinds) as { one: string; few: string; many: string }[];
+        const list = prompt.split('vrecka ')[1].split('. Najmenej')[0];
+        const counts = new Map<string, number>();
+        for (const k of set) {
+          const m = new RegExp(`(\\d+) (${k.few}|${k.many})(,| a|$)`).exec(list);
+          if (m) counts.set(k.one, Number(m[1]));
+        }
+        const values = [...counts.values()];
+        const total = values.reduce((p, q) => p + q, 0);
+        // The most balls one can draw without reaching the goal, plus one.
+        let worst: number;
+        if (/rovnakej farby/.test(prompt)) worst = counts.size;
+        else if (/každej farby/.test(prompt)) worst = Math.max(...values.map((v) => total - v));
+        else worst = total - counts.get(/aspoň jednu (.+?)\?/.exec(prompt)![1])!;
+        assert.equal(x, worst + 1, `${task.id}: ${prompt}`);
+      }
+    }
+  });
+});

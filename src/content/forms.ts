@@ -68,6 +68,10 @@ export const NOUNS = {
   stvorcek: { one: 'štvorček', few: 'štvorčeky', many: 'štvorčekov' },
   /** akuzatív: má 1 os, 2 osi, 6 osí */
   os: { one: 'os', few: 'osi', many: 'osí' },
+  /** akuzatív: chatka má 1 posteľ, 4 postele, 6 postelí */
+  postel: { one: 'posteľ', few: 'postele', many: 'postelí' },
+  /** akuzatív: rozdelený na 1 dielik, 4 dieliky, 5 dielikov; o 2 dieliky vpravo */
+  dielik: { one: 'dielik', few: 'dieliky', many: 'dielikov' },
   /** nominatív / akuzatív: má 1 možnosť, 3 možnosti, 5 možností */
   moznost: { one: 'možnosť', few: 'možnosti', many: 'možností' },
 } satisfies Record<string, CountForms>;
@@ -190,3 +194,39 @@ export const POLYGONS_GEN: Record<number, string> = {
   10: 'desaťuholníka',
   12: 'dvanásťuholníka',
 };
+
+/** Units with „v“ + lokál plurálu, for „Vyjadri 2,5 h v minútach.“ */
+export const UNIT_IN: Record<string, string> = {
+  km: 'v kilometroch',
+  m: 'v metroch',
+  dm: 'v decimetroch',
+  cm: 'v centimetroch',
+  mm: 'v milimetroch',
+  t: 'v tonách',
+  kg: 'v kilogramoch',
+  g: 'v gramoch',
+  h: 'v hodinách',
+  min: 'v minútach',
+  s: 'v sekundách',
+  ha: 'v hektároch',
+  'm²': 'v metroch štvorcových',
+  'dm²': 'v decimetroch štvorcových',
+  'cm²': 'v centimetroch štvorcových',
+  'm³': 'v metroch kubických',
+  'dm³': 'v decimetroch kubických',
+  'cm³': 'v centimetroch kubických',
+  l: 'v litroch',
+  ml: 'v mililitroch',
+};
+
+/** Bead colours: nominatív singulár („Akej farby je 20. korálka? – modrá“) and genitív plurálu („Koľko modrých korálok …“). */
+export const BEAD_COLOURS: { nom: string; genPl: string }[] = [
+  { nom: 'červená', genPl: 'červených' },
+  { nom: 'modrá', genPl: 'modrých' },
+  { nom: 'žltá', genPl: 'žltých' },
+  { nom: 'zelená', genPl: 'zelených' },
+  { nom: 'biela', genPl: 'bielych' },
+];
+
+/** Teachers as a subject: „Sprevádzajú ich dvaja učitelia.“ */
+export const TEACHERS_NOM: Record<number, string> = { 2: 'dvaja učitelia', 3: 'traja učitelia', 4: 'štyria učitelia' };

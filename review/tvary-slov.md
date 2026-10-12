@@ -23,6 +23,8 @@ Kód nikdy netvorí tvary slov podľa pravidiel – berie ich len z týchto tabu
 | strana | stranu | strany | strán |
 | stvorcek | štvorček | štvorčeky | štvorčekov |
 | os | os | osi | osí |
+| postel | posteľ | postele | postelí |
+| dielik | dielik | dieliky | dielikov |
 | moznost | možnosť | možnosti | možností |
 
 ## Predmety vo vrecku (akuzatív: „vložila do vrecka …“, „vytiahne …“)

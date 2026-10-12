@@ -1697,7 +1697,7 @@ A) 19 cm · B) 33 cm · C) 26 cm · D) 45 cm
 
 1. Premeň {value} na {to}.
 2. Doplň chýbajúce číslo: {value} = ? {to}
-3. Vyjadri {value} v jednotkách {to}.
+3. Vyjadri {value} {toIn}.
 
 **Príklady úloh:**
 
@@ -4919,3 +4919,274 @@ A) 37,5 cm² · B) 7,5 cm² · C) 0,06 cm² · D) 0,3 cm²
 **Správna odpoveď:** A) 37,5 cm²  
 **Vysvetlenie:** Mierka 1 : 5 000 je 5-krát podrobnejšia, preto sú všetky dĺžky na druhej mape 5-krát dlhšie. Obsah sa zmení 5 · 5 = 25-krát: 1,5 · 25 = 37,5 cm².  
 **Typická chyba:** Keď sa dĺžky zmenia 5-krát, obsah sa zmení 25-krát (dĺžka aj šírka), nie 5-krát.
+
+### Číselná os a usporiadanie čísel · `ciselna-os`
+
+- **Parametre:** bod: os so 6–10 dielikmi po 0,1 až 20, očíslované sú len dva dieliky 2–5 dielikov od seba; tvrdenia: os od −2 po 2 s dielikmi po 0,5, číslo a medzi dvoma dielikmi; poradie: desatinné číslo s 2 a s 3 desatinnými miestami, zlomok a percentá medzi 0 a 1
+- **Obmedzenia:** bod A nie je na očíslovanom dieliku; pri tvrdeniach rozhoduje o pravdivosti len úsek, v ktorom a leží (overené pre celý úsek); pri poradí sú čísla navzájom vzdialené aspoň o 0,004 a porovnanie cifier za čiarkou (0,705 > 0,75) dá iné poradie
+- **Nesprávne možnosti z typických chýb:** bod: dielik = 1, počítané čiarky namiesto dielikov, posun o jeden dielik; tvrdenia: a² je vždy väčšie ako a, −a je vždy záporné; poradie: dlhšie desatinné číslo je väčšie, percentá ako celé číslo, zámena dvoch blízkych čísel
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Číselná os je rozdelená na zhodné dieliky. Aké číslo je obrazom bodu A?
+2. Na číselnej osi je vyznačený obraz čísla a. Ktoré z tvrdení je pravdivé? _(len uzavretá)_
+3. Na číselnej osi je vyznačený obraz čísla a. Ktoré z tvrdení je nepravdivé? _(len uzavretá)_
+4. V ktorej možnosti sú čísla usporiadané od najmenšieho po najväčšie? _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `ciselna-os:open:101`
+
+otvorená · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: stredná · stav: draft
+
+**Číselná os:** od 40 po 180, dieliky po 20, čísla pod dielikmi 80; 120; vyznačené body: A = 100
+
+Číselná os je rozdelená na zhodné dieliky. Aké číslo je obrazom bodu A?
+
+**Správna odpoveď:** 100  
+**Vysvetlenie:** Úsek od 80 po 120 je rozdelený na 2 dieliky, jeden dielik je teda (120 − 80) : 2 = 20. Bod A je o 1 dielik vpravo od čísla 80: 80 + 1 · 20 = 100.  
+**Typická chyba:** Počítaj dieliky (medzery medzi čiarkami), nie čiarky – a veľkosť jedného dielika zisti z dvoch očíslovaných čísel.
+
+#### `ciselna-os:open:202`
+
+otvorená · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: stredná · stav: draft
+
+**Číselná os:** od −80 po 60, dieliky po 20, čísla pod dielikmi −60; 0; vyznačené body: A = −20
+
+Číselná os je rozdelená na zhodné dieliky. Aké číslo je obrazom bodu A?
+
+**Správna odpoveď:** −20  
+**Vysvetlenie:** Úsek od −60 po 0 je rozdelený na 3 dieliky, jeden dielik je teda (0 − (−60)) : 3 = 20. Bod A je o 2 dieliky vpravo od čísla −60: −60 + 2 · 20 = −20.  
+**Typická chyba:** Počítaj dieliky (medzery medzi čiarkami), nie čiarky – a veľkosť jedného dielika zisti z dvoch očíslovaných čísel.
+
+#### `ciselna-os:open:303`
+
+otvorená · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: stredná · stav: draft
+
+**Číselná os:** od 15 po 50, dieliky po 5, čísla pod dielikmi 20; 40; vyznačené body: A = 25
+
+Číselná os je rozdelená na zhodné dieliky. Aké číslo je obrazom bodu A?
+
+**Správna odpoveď:** 25  
+**Vysvetlenie:** Úsek od 20 po 40 je rozdelený na 4 dieliky, jeden dielik je teda (40 − 20) : 4 = 5. Bod A je o 1 dielik vpravo od čísla 20: 20 + 1 · 5 = 25.  
+**Typická chyba:** Počítaj dieliky (medzery medzi čiarkami), nie čiarky – a veľkosť jedného dielika zisti z dvoch očíslovaných čísel.
+
+#### `ciselna-os:mc:404`
+
+uzavretá · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: ťažká · stav: draft
+
+**Číselná os:** od −2 po 2, dieliky po 0,5, čísla pod dielikmi −2; −1; 0; 1; 2; vyznačené body: a = 1,7
+
+Na číselnej osi je vyznačený obraz čísla a. Ktoré z tvrdení je pravdivé?
+
+A) a > 0 · B) −a > 1 · C) a² < 1 · D) a < −1
+
+**Správna odpoveď:** A) a > 0  
+**Vysvetlenie:** Číslo a leží medzi 1,5 a 2. Overíme tvrdenia pre číslo z tohto úseku, napríklad a = 1,7 (pre ostatné čísla z úseku vyjde to isté): „a > 0“: 1,7 > 0 platí; „−a > 1“: −1,7 > 1 neplatí; „a² < 1“: 2,89 < 1 neplatí; „a < −1“: 1,7 < −1 neplatí. Pravdivé je tvrdenie „a > 0“.  
+**Typická chyba:** Over každé tvrdenie dosadením čísla z úseku, v ktorom a leží.
+
+#### `ciselna-os:mc:505`
+
+uzavretá · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: stredná · stav: draft
+
+**Číselná os:** od −40 po 0, dieliky po 5, čísla pod dielikmi −10; 0; vyznačené body: A = −20
+
+Číselná os je rozdelená na zhodné dieliky. Aké číslo je obrazom bodu A?
+
+A) −20 · B) −12 · C) −15 · D) −25
+
+**Správna odpoveď:** A) −20  
+**Vysvetlenie:** Úsek od −10 po 0 je rozdelený na 2 dieliky, jeden dielik je teda (0 − (−10)) : 2 = 5. Bod A je o 2 dieliky vľavo od čísla −10: −10 − 2 · 5 = −20.  
+**Typická chyba:** Počítaj dieliky (medzery medzi čiarkami), nie čiarky – a veľkosť jedného dielika zisti z dvoch očíslovaných čísel.
+
+#### `ciselna-os:mc:606`
+
+uzavretá · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: ťažká · stav: draft
+
+V ktorej možnosti sú čísla usporiadané od najmenšieho po najväčšie?
+
+A) 2/5 < 71 % < 0,745 < 0,75 · B) 2/5 < 71 % < 0,75 < 0,745 · C) 2/5 < 0,745 < 0,75 < 71 % · D) 0,75 < 0,745 < 71 % < 2/5
+
+**Správna odpoveď:** A) 2/5 < 71 % < 0,745 < 0,75  
+**Vysvetlenie:** Zlomok a percentá zapíšeme ako desatinné čísla: 2/5 = 0,4; 71 % = 0,71. Desatinné čísla porovnávame rád po ráde: najprv desatiny, potom stotiny, tisíciny. Poradie: 2/5 < 71 % < 0,745 < 0,75.  
+**Typická chyba:** Desatinné číslo s viac ciframi nemusí byť väčšie: 0,705 < 0,75, lebo v stotinách je 0 < 5. Zlomky a percentá najprv zapíš ako desatinné čísla.
+
+### Postupnosti a opakujúce sa vzory · `postupnosti`
+
+- **Parametre:** rad štvorčekov alebo trojuholníkov zo zápaliek, stoly v rade, obrazce z bodiek (prvý 2–7, prírastok 2–6), 10.–60. obrazec; schody s 8–20 schodíkmi; korálky so vzorom zo 3–5 korálok a 2–3 farieb, 20.–100. korálka
+- **Obmedzenia:** tabuľka ukazuje prvé tri obrazce (schody štyri); pri „najmenej“ nevychádza počet presne, takže treba zaokrúhliť nahor, pri „najviac“ zvyšné zápalky nestačia na ďalší obrazec; pri „presne“ obrazec existuje
+- **Nesprávne možnosti z typických chýb:** počet pre n-tý obrazec ako n · (prvý obrazec) alebo prvý + n · prírastok; pri spätnej otázke zabudnutý prvý obrazec alebo zlé zaokrúhlenie; schody ako n · n alebo predĺženie posledného prírastku; korálky: posun o jednu, zvyšok po delení prečítaný od konca
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. {intro} Prvé tri kroky sú v tabuľke. {question}
+2. {intro} Prvé tri kroky sú v tabuľke. {question}
+3. Zo štvorcových kartičiek staviame schody. Tabuľka ukazuje, koľko kartičiek treba na schody s 1 až 4 schodíkmi. Koľko kartičiek treba na schody s {n} schodíkmi?
+4. Ema navlieka na niť korálky stále v rovnakom poradí: {pattern}, potom znova {first} a tak ďalej. Akej farby bude {n}. korálka? _(len uzavretá)_
+5. Ema navlieka na niť korálky stále v rovnakom poradí: {pattern}, potom znova {first} a tak ďalej. Koľko {colour} korálok bude medzi prvými {n} korálkami?
+
+**Príklady úloh:**
+
+#### `postupnosti:open:101`
+
+otvorená · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: stredná · stav: draft
+
+| Počet stolov | 1 | 2 | 3 |
+| --- | --- | --- | --- |
+| Počet miest | 4 | 6 | 8 |
+
+V jedálni zrážame štvorcové stoly do jedného dlhého radu. Pri každej voľnej strane stola môže sedieť jeden človek. Prvé tri kroky sú v tabuľke. Koľko ľudí si môže sadnúť k radu z 29 stolov?
+
+**Správna odpoveď:** 60  
+**Vysvetlenie:** Z tabuľky: na začiatku je 4 a pri každom ďalšom kroku pribudne 2. Pre 29: 4 + (29 − 1) · 2 = 60.  
+**Typická chyba:** Prvý obrazec má 4, ale každý ďalší pridá len 2. Preto to nie je 29 · 4 – a prírastok sa pripočíta (29 − 1)-krát, nie 29-krát.
+
+#### `postupnosti:open:202`
+
+otvorená · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: stredná · stav: draft
+
+| Počet trojuholníkov | 1 | 2 | 3 |
+| --- | --- | --- | --- |
+| Počet zápaliek | 3 | 5 | 7 |
+
+Zo zápaliek skladáme rad trojuholníkov tak, že susedné trojuholníky majú jednu stranu spoločnú. Prvé tri kroky sú v tabuľke. Koľko zápaliek treba na rad s 28 trojuholníkmi?
+
+**Správna odpoveď:** 57  
+**Vysvetlenie:** Z tabuľky: na začiatku je 3 a pri každom ďalšom kroku pribudne 2. Pre 28: 3 + (28 − 1) · 2 = 57.  
+**Typická chyba:** Prvý obrazec má 3, ale každý ďalší pridá len 2. Preto to nie je 28 · 3 – a prírastok sa pripočíta (28 − 1)-krát, nie 28-krát.
+
+#### `postupnosti:open:303`
+
+otvorená · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: ťažká · stav: draft
+
+Ema navlieka na niť korálky stále v rovnakom poradí: žltá, zelená, červená, potom znova žltá a tak ďalej. Koľko červených korálok bude medzi prvými 34 korálkami?
+
+**Správna odpoveď:** 11  
+**Vysvetlenie:** Vzor má dĺžku 3 a stále sa opakuje. 34 = 11 · 3 + 1: vzor sa zopakuje 11-krát celý a potom ešte 1 korálka zo začiatku vzoru. Počet červených korálok v jednom vzore: 1, v zvyšku: 0. Spolu 11 · 1 + 0 = 11.  
+**Typická chyba:** Nezabudni na korálky, ktoré zostanú na konci po posledných celých vzoroch.
+
+#### `postupnosti:mc:404`
+
+uzavretá · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: ťažká · stav: draft
+
+| Počet štvorčekov | 1 | 2 | 3 |
+| --- | --- | --- | --- |
+| Počet zápaliek | 4 | 7 | 10 |
+
+Zo zápaliek skladáme rad štvorčekov tak, že susedné štvorčeky majú jednu stranu spoločnú. Prvé tri kroky sú v tabuľke. Najviac koľko štvorčekov môže mať takýto rad, ak máme 87 zápaliek?
+
+A) 28 · B) 27 · C) 22 · D) 29
+
+**Správna odpoveď:** A) 28  
+**Vysvetlenie:** Na začiatku je 4 a pri každom ďalšom kroku pribudne 3, teda v n-tom kroku je 4 + (n − 1) · 3. Z čísla 87: (87 − 4) : 3 ≐ 27,67. Celých krokov je najviac 27, teda n = 27 + 1 = 28 (na ďalší by už nestačilo).  
+**Typická chyba:** Prvý obrazec má viac ako ostatné prírastky – najprv od počtu odčítaj prvý obrazec, vydeľ prírastkom a nakoniec pripočítaj 1.
+
+#### `postupnosti:mc:505`
+
+uzavretá · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: stredná · stav: draft
+
+| Počet štvorčekov | 1 | 2 | 3 |
+| --- | --- | --- | --- |
+| Počet zápaliek | 4 | 7 | 10 |
+
+Zo zápaliek skladáme rad štvorčekov tak, že susedné štvorčeky majú jednu stranu spoločnú. Prvé tri kroky sú v tabuľke. Koľko zápaliek treba na rad s 54 štvorčekmi?
+
+A) 163 · B) 216 · C) 166 · D) 162
+
+**Správna odpoveď:** A) 163  
+**Vysvetlenie:** Z tabuľky: na začiatku je 4 a pri každom ďalšom kroku pribudne 3. Pre 54: 4 + (54 − 1) · 3 = 163.  
+**Typická chyba:** Prvý obrazec má 4, ale každý ďalší pridá len 3. Preto to nie je 54 · 4 – a prírastok sa pripočíta (54 − 1)-krát, nie 54-krát.
+
+#### `postupnosti:mc:606`
+
+uzavretá · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: ťažká · stav: draft
+
+Ema navlieka na niť korálky stále v rovnakom poradí: modrá, biela, biela, potom znova modrá a tak ďalej. Koľko modrých korálok bude medzi prvými 96 korálkami?
+
+A) 32 · B) 33 · C) 31 · D) 34
+
+**Správna odpoveď:** A) 32  
+**Vysvetlenie:** Vzor má dĺžku 3 a stále sa opakuje. 96 = 32 · 3 + 0: vzor sa zopakuje 32-krát celý a potom už nič. Počet modrých korálok v jednom vzore: 1. Spolu 32 · 1 = 32.  
+**Typická chyba:** Nezabudni na korálky, ktoré zostanú na konci po posledných celých vzoroch.
+
+### Najmenej a najviac: dve aktivity, chatky, istota pri ťahaní · `najmenej-najviac`
+
+- **Parametre:** trieda 20–32 žiakov, na každú aktivitu 8–28 z nich, mimo oboch 5–8; výlet 20–60 žiakov, 2–4 učitelia, chatky so 4–8 posteľami; vrecko s 2–4 farbami guličiek, 2–9 z každej
+- **Obmedzenia:** najmenej: a + b > n, takže niekto chodí na obe; najviac: menší z počtov; chatky: počet osôb nie je násobkom počtu postelí; pri ťahaní je odpoveď najhorší prípad + 1
+- **Nesprávne možnosti z typických chýb:** najmenej: rozdiel počtov, n − a; najviac: a + b − n; chatky: zaokrúhlenie nadol, zabudnutí učitelia; ťahanie: počet farieb bez + 1, počet guličiek danej farby
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. V triede je {n} žiakov. Na {x} chodí {a} z nich a na {y} {b}. Najmenej koľko žiakov chodí na {x} aj na {y}?
+2. V triede je {n} žiakov. Na {x} chodí {a} z nich a na {y} {b}. Najviac koľko žiakov môže chodiť na {x} aj na {y}?
+3. V triede je {n} žiakov. Na {x} chodí {a} z nich a na {y} {b}. Ani na {x}, ani na {y} nechodí {c} žiakov. Koľko žiakov chodí na {x} aj na {y}?
+4. Na výlet ide {k} žiakov a sprevádzajú ich {teachers}. Každá chatka má {beds}. Najmenej koľko chatiek potrebujú, ak má každý spať na vlastnej posteli?
+5. Peter vložil do vrecka {list}. Najmenej koľko guličiek musí potom bez pozerania vytiahnuť, aby mal určite {goal}?
+
+**Príklady úloh:**
+
+#### `najmenej-najviac:open:101`
+
+otvorená · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: ťažká · stav: draft
+
+V triede je 27 žiakov. Na krúžok robotiky chodí 21 z nich a na šachový krúžok 16. Najmenej koľko žiakov chodí na krúžok robotiky aj na šachový krúžok?
+
+**Správna odpoveď:** 10  
+**Vysvetlenie:** Spolu 21 + 16 = 37, ale žiakov je len 27. Aj keby každý žiak chodil aspoň na jednu z aktivít, aspoň 37 − 27 = 10 z nich by sme započítali dvakrát – tí chodia na obe.  
+**Typická chyba:** Najmenej žiakov na oboch je vtedy, keď na žiadnu nechodí čo najmenej žiakov. Počty 21 a 16 spolu presahujú 27 o 10.
+
+#### `najmenej-najviac:open:202`
+
+otvorená · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: ťažká · stav: draft
+
+V triede je 22 žiakov. Na krúžok robotiky chodí 18 z nich a na šachový krúžok 15. Najmenej koľko žiakov chodí na krúžok robotiky aj na šachový krúžok?
+
+**Správna odpoveď:** 11  
+**Vysvetlenie:** Spolu 18 + 15 = 33, ale žiakov je len 22. Aj keby každý žiak chodil aspoň na jednu z aktivít, aspoň 33 − 22 = 11 z nich by sme započítali dvakrát – tí chodia na obe.  
+**Typická chyba:** Najmenej žiakov na oboch je vtedy, keď na žiadnu nechodí čo najmenej žiakov. Počty 18 a 15 spolu presahujú 22 o 11.
+
+#### `najmenej-najviac:open:303`
+
+otvorená · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: ťažká · stav: draft
+
+Peter vložil do vrecka 7 zelených guličiek, 5 červených guličiek a 3 žlté guličky. Najmenej koľko guličiek musí potom bez pozerania vytiahnuť, aby mal určite aspoň jednu guličku z každej farby?
+
+**Správna odpoveď:** 13  
+**Vysvetlenie:** Pri „určite“ rátame s najhorším prípadom. V najhoršom prípade vytiahne najprv všetky guličky okrem farby, ktorej je najmenej (3): 15 − 3 = 12. Ďalšia už je tej farby: 12 + 1 = 13.  
+**Typická chyba:** Otázka „aby mal určite“ znamená, že to musí platiť aj pri najväčšej smole – počítaj s najhorším možným poradím.
+
+#### `najmenej-najviac:mc:404`
+
+uzavretá · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: stredná · stav: draft
+
+V triede je 21 žiakov. Na krúžok robotiky chodí 11 z nich a na šachový krúžok 18. Najviac koľko žiakov môže chodiť na krúžok robotiky aj na šachový krúžok?
+
+A) 11 · B) 8 · C) 18 · D) 3
+
+**Správna odpoveď:** A) 11  
+**Vysvetlenie:** Na obe aktivity môže chodiť najviac toľko žiakov, koľko chodí na tú s menším počtom: 11. To nastane, keď každý z nich chodí aj na druhú.  
+**Typická chyba:** Na obe aktivity nemôže chodiť viac žiakov, ako chodí na tú menej obľúbenú.
+
+#### `najmenej-najviac:mc:505`
+
+uzavretá · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: ťažká · stav: draft
+
+V triede je 22 žiakov. Na krúžok robotiky chodí 11 z nich a na šachový krúžok 20. Najmenej koľko žiakov chodí na krúžok robotiky aj na šachový krúžok?
+
+A) 9 · B) 2 · C) 11 · D) 10
+
+**Správna odpoveď:** A) 9  
+**Vysvetlenie:** Spolu 11 + 20 = 31, ale žiakov je len 22. Aj keby každý žiak chodil aspoň na jednu z aktivít, aspoň 31 − 22 = 9 z nich by sme započítali dvakrát – tí chodia na obe.  
+**Typická chyba:** Najmenej žiakov na oboch je vtedy, keď na žiadnu nechodí čo najmenej žiakov. Počty 11 a 20 spolu presahujú 22 o 9.
+
+#### `najmenej-najviac:mc:606`
+
+uzavretá · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: ťažká · stav: draft
+
+Peter vložil do vrecka 4 modré guličky a 8 bielych guličiek. Najmenej koľko guličiek musí potom bez pozerania vytiahnuť, aby mal určite aspoň jednu bielu guličku?
+
+A) 5 · B) 4 · C) 9 · D) 12
+
+**Správna odpoveď:** A) 5  
+**Vysvetlenie:** Pri „určite“ rátame s najhorším prípadom. V najhoršom prípade vytiahne najprv všetky ostatné guličky: 12 − 8 = 4. Ďalšia už musí byť tej farby: 4 + 1 = 5.  
+**Typická chyba:** Otázka „aby mal určite“ znamená, že to musí platiť aj pri najväčšej smole – počítaj s najhorším možným poradím.
