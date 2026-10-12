@@ -210,6 +210,152 @@ export const MATH_LOGIC: Task[] = [
     reviewStatus: 'draft',
   },
 
+  {
+    id: 'm-vyrok-12',
+    subject: 'math',
+    area: 'logika',
+    topic: 'vyroky',
+    type: 'mc',
+    difficulty: 3,
+    prompt: 'Ktoré tvrdenie je negáciou výroku „V sobotu pôjdeme do kina alebo do divadla.“?',
+    options: [
+      'V sobotu nepôjdeme ani do kina, ani do divadla.',
+      'V sobotu nepôjdeme do kina alebo nepôjdeme do divadla.',
+      'V sobotu pôjdeme do kina aj do divadla.',
+      'V sobotu nepôjdeme do kina, ale pôjdeme do divadla.',
+    ],
+    correct: 'V sobotu nepôjdeme ani do kina, ani do divadla.',
+    explanation:
+      'Výrok s „alebo“ platí, keď pôjdeme aspoň na jedno z miest. Neplatí jedine vtedy, keď nepôjdeme ani na jedno – to je jeho negácia.',
+    commonMistake:
+      '„Nepôjdeme do kina alebo nepôjdeme do divadla“ platí aj vtedy, keď pôjdeme len do kina – vtedy by však platil aj pôvodný výrok. Negácia „alebo“ je „ani – ani“.',
+    reviewStatus: 'draft',
+  },
+  {
+    id: 'm-vyrok-13',
+    subject: 'math',
+    area: 'logika',
+    topic: 'vyroky',
+    type: 'mc',
+    difficulty: 2,
+    prompt: 'Ktoré tvrdenie je negáciou výroku „V našej triede je práve 12 dievčat.“?',
+    options: [
+      'V našej triede je menej ako 12 dievčat alebo viac ako 12 dievčat.',
+      'V našej triede je viac ako 12 dievčat.',
+      'V našej triede je najviac 12 dievčat.',
+      'V našej triede je práve 12 chlapcov.',
+    ],
+    correct: 'V našej triede je menej ako 12 dievčat alebo viac ako 12 dievčat.',
+    explanation:
+      '„Práve 12“ znamená presne 12, ani o jedno menej, ani o jedno viac. Výrok neplatí vo všetkých ostatných prípadoch: keď je dievčat menej ako 12 alebo viac ako 12.',
+    commonMistake: '„Viac ako 12“ vynecháva prípady, keď je dievčat menej. A „najviac 12“ zahŕňa aj prípad presne 12 dievčat, keď platí pôvodný výrok.',
+    reviewStatus: 'draft',
+  },
+  {
+    id: 'm-vyrok-14',
+    subject: 'math',
+    area: 'logika',
+    topic: 'vyroky',
+    type: 'mc',
+    difficulty: 3,
+    prompt:
+      'Martin napísal o čísle 36 štyri tvrdenia:\nT1: Číslo 36 je deliteľné deviatimi.\nT2: Číslo 36 je prvočíslo.\nT3: Číslo 36 má nepárny počet deliteľov.\nT4: Číslo 36 je druhou mocninou nepárneho čísla.\nKtoré dve tvrdenia sú nepravdivé?',
+    options: ['T2 a T4', 'T1 a T2', 'T2 a T3', 'T3 a T4'],
+    correct: 'T2 a T4',
+    explanation:
+      'T1 platí: 36 = 9 · 4. T2 neplatí: 36 má aj iné delitele ako 1 a 36. T3 platí: delitele sú 1, 2, 3, 4, 6, 9, 12, 18 a 36, to je 9 deliteľov. T4 neplatí: 36 = 6² a 6 je párne. Nepravdivé sú T2 a T4.',
+    commonMistake: 'Pri T3 vypíš delitele v dvojiciach (1 a 36, 2 a 18, 3 a 12, 4 a 9) – číslo 6 je v dvojici samo so sebou, preto je deliteľov nepárny počet.',
+    reviewStatus: 'draft',
+  },
+  {
+    id: 'm-vyrok-15',
+    subject: 'math',
+    area: 'logika',
+    topic: 'vyroky',
+    type: 'open',
+    answerKind: 'number',
+    difficulty: 3,
+    prompt:
+      'Je daných päť čísel: 3, 8, 8, 12, 19. Koľko z týchto výrokov je o nich pravdivých?\n(1) Všetky čísla sú menšie ako 20.\n(2) Aspoň dve čísla sú párne.\n(3) Najviac jedno z čísel je prvočíslo.\n(4) Žiadne z čísel nie je deliteľné piatimi.\n(5) Aritmetický priemer čísel je väčší ako ich medián.',
+    correct: '4',
+    explanation:
+      '(1) pravda. (2) pravda, párne sú 8, 8 a 12. (3) nepravda, prvočísla sú dve: 3 a 19. (4) pravda. (5) pravda, priemer je 50 : 5 = 10 a medián (prostredné číslo) je 8. Pravdivé sú 4 výroky.',
+    commonMistake: '„Najviac jedno“ znamená 0 alebo 1 – pri dvoch prvočíslach už výrok neplatí. A „aspoň dve“ platí aj pri troch párnych číslach.',
+    reviewStatus: 'draft',
+  },
+  {
+    id: 'm-vyrok-16',
+    subject: 'math',
+    area: 'logika',
+    topic: 'vyroky',
+    type: 'mc',
+    difficulty: 3,
+    prompt:
+      'Traja kamaráti hádali, koľko kociek cukru je v krabici.\nAdam: „Je ich viac ako 30.“\nBea: „Je ich viac ako 40.“\nCyril: „Je ich menej ako 35.“\nUkázalo sa, že pravdu mal práve jeden z nich. Koľko kociek mohlo byť v krabici?',
+    options: ['37', '32', '43', '34'],
+    correct: '37',
+    explanation:
+      'Pre 37 platí len Adamov výrok (37 nie je viac ako 40 ani menej ako 35). Pre 32 a 34 majú pravdu Adam aj Cyril, pre 43 Adam aj Bea – vtedy by pravdu mali dvaja.',
+    commonMistake: 'Over pri každej možnosti všetky tri výroky a spočítaj, koľko z nich platí. Musí to byť práve jeden, nie aspoň jeden.',
+    reviewStatus: 'draft',
+  },
+  {
+    id: 'm-vyrok-17',
+    subject: 'math',
+    area: 'logika',
+    topic: 'vyroky',
+    type: 'mc',
+    difficulty: 2,
+    prompt:
+      'Rozhodni o pravdivosti dvoch tvrdení.\nT1: Každý kosoštvorec má uhlopriečky na seba kolmé.\nT2: Každý rovnobežník má uhlopriečky na seba kolmé.',
+    options: ['T1 je pravdivé, T2 je nepravdivé.', 'Obe tvrdenia sú pravdivé.', 'Obe tvrdenia sú nepravdivé.', 'T1 je nepravdivé, T2 je pravdivé.'],
+    correct: 'T1 je pravdivé, T2 je nepravdivé.',
+    explanation:
+      'Uhlopriečky kosoštvorca sú vždy na seba kolmé. Obdĺžnik so stranami 3 cm a 2 cm je rovnobežník, ale jeho uhlopriečky na seba kolmé nie sú – tento jeden protipríklad stačí, aby T2 neplatilo.',
+    commonMistake: 'Kosoštvorec je rovnobežník, ale nie každý rovnobežník je kosoštvorec. Vlastnosť kosoštvorca preto nemusí platiť pre všetky rovnobežníky.',
+    reviewStatus: 'draft',
+  },
+  {
+    id: 'm-vyrok-18',
+    subject: 'math',
+    area: 'logika',
+    topic: 'vyroky',
+    type: 'mc',
+    difficulty: 3,
+    prompt: 'Všetci členovia šachového krúžku sú žiaci 7. až 9. ročníka. Lukáš je žiak 8. ročníka. Čo z toho vyplýva?',
+    options: [
+      'Nedá sa rozhodnúť, či Lukáš chodí na šachový krúžok.',
+      'Lukáš chodí na šachový krúžok.',
+      'Lukáš nechodí na šachový krúžok.',
+      'Všetci žiaci 8. ročníka chodia na šachový krúžok.',
+    ],
+    correct: 'Nedá sa rozhodnúť, či Lukáš chodí na šachový krúžok.',
+    explanation:
+      'Výrok hovorí len to, že na krúžok nechodí nikto mladší ako siedmak. Nehovorí, že tam chodia všetci siedmaci, ôsmaci a deviataci. Lukáš na krúžok chodiť môže, ale nemusí.',
+    commonMistake: '„Všetci členovia krúžku sú siedmaci až deviataci“ neznamená „všetci siedmaci až deviataci sú členmi krúžku“ – to je opačný výrok.',
+    reviewStatus: 'draft',
+  },
+  {
+    id: 'm-vyrok-19',
+    subject: 'math',
+    area: 'logika',
+    topic: 'vyroky',
+    type: 'mc',
+    difficulty: 2,
+    prompt: 'Ktoré tvrdenie je negáciou výroku „Existuje štvoruholník, ktorý má všetky strany rovnako dlhé.“?',
+    options: [
+      'Žiadny štvoruholník nemá všetky strany rovnako dlhé.',
+      'Existuje štvoruholník, ktorý nemá všetky strany rovnako dlhé.',
+      'Každý štvoruholník má všetky strany rovnako dlhé.',
+      'Aspoň jeden štvoruholník má dve strany rôzne dlhé.',
+    ],
+    correct: 'Žiadny štvoruholník nemá všetky strany rovnako dlhé.',
+    explanation:
+      '„Existuje“ znamená „aspoň jeden“. Výrok neplatí, len keď nie je ani jeden taký štvoruholník – to je „žiadny štvoruholník nemá všetky strany rovnako dlhé“. (Pôvodný výrok je pravdivý, napríklad štvorec, takže jeho negácia je nepravdivá.)',
+    commonMistake: '„Existuje štvoruholník, ktorý nemá…“ môže platiť zároveň s pôvodným výrokom – negácia však musí mať vždy opačnú pravdivosť.',
+    reviewStatus: 'draft',
+  },
+
   // --- Hľadanie chyby v postupe a logické úlohy ---
   {
     id: 'm-logika-1',

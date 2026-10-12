@@ -4,14 +4,14 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { KeyboardAvoidingView, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { findText } from '@/content';
+import { findTask, findText } from '@/content';
 import { NOUNS, withCount } from '@/content/forms';
 import { resultPraise } from '@/content/praise';
 import { findTopic } from '@/content/topics';
 import type { Subject } from '@/content/types';
 import { celebrations } from '@/engine/celebrate';
 import { checkAnswer, type CheckResult } from '@/engine/check';
-import { hasSimilar, MAX_SIMILAR, mistakesDrill, similarTask, textDrill, topicDrill, type SessionItem } from '@/engine/session';
+import { hasSimilar, MAX_SIMILAR, mistakesDrill, similarTask, textDrill, toItem, topicDrill, type SessionItem } from '@/engine/session';
 import { answeredToday, streak, type Progress } from '@/storage/progress-model';
 import { loadProgress, recordAnswers } from '@/storage/progress';
 import { CelebrationCards, Confetti } from '@/ui/celebration';
@@ -27,11 +27,13 @@ import { space, useColors, useSubjectPalette } from '@/ui/theme';
 /**
  * Practice with instant feedback. Three sources:
  * topic (10 tasks of one topic), text (all tasks of one SJL reading text), mode=mistakes ("Moje chyby").
+ * In development only, task=<id>,<id> opens exactly these tasks (for store screenshots).
  */
 export default function Drill() {
-  const params = useLocalSearchParams<{ subject?: string; topic?: string; text?: string; mode?: string }>();
+  const params = useLocalSearchParams<{ subject?: string; topic?: string; text?: string; mode?: string; task?: string }>();
   const subject: Subject = params.subject === 'sjl' ? 'sjl' : 'math';
   const mistakesMode = params.mode === 'mistakes';
+  const pinned = __DEV__ && params.task ? params.task.split(',').flatMap((id) => findTask(id) ?? []) : null;
   const c = useColors();
   const insets = useSafeAreaInsets();
   const headerHeight = useHeaderHeight();
@@ -53,6 +55,7 @@ export default function Drill() {
     setBefore(null);
     setAfter(null);
     if (mistakesMode) setItems(null);
+    else if (pinned?.length) setItems(pinned.map((t) => toItem(t)));
     else setItems(params.text ? textDrill(params.text) : topicDrill(subject, params.topic ?? ''));
     loadProgress().then((p) => {
       setBefore(p);
@@ -69,7 +72,7 @@ export default function Drill() {
     ? 'Moje chyby'
     : params.text
       ? findText(params.text)?.title
-      : findTopic(subject, params.topic ?? '')?.title;
+      : findTopic(subject, params.topic ?? pinned?.[0]?.topic ?? '')?.title;
   const header = <Stack.Screen options={{ title: title ?? 'Precvičovanie' }} />;
 
   if (items === null) {

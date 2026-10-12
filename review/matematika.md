@@ -239,6 +239,116 @@ A) Ak číslo nie je deliteľné číslom 5, nie je deliteľné ani číslom 10.
 **Vysvetlenie:** Keby bolo číslo deliteľné desiatimi, podľa výroku by bolo deliteľné aj piatimi. Ak teda piatimi deliteľné nie je, nemôže byť deliteľné ani desiatimi.  
 **Typická chyba:** Opačný výrok „ak 5, tak 10“ neplatí: číslo 15 je deliteľné piatimi, ale nie desiatimi. Rovnako 15 vyvráti aj tvrdenie „ak nie 10, tak nie 5“.
 
+### `m-vyrok-12`
+
+uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: ťažká · stav: draft
+
+Ktoré tvrdenie je negáciou výroku „V sobotu pôjdeme do kina alebo do divadla.“?
+
+A) V sobotu nepôjdeme ani do kina, ani do divadla. · B) V sobotu nepôjdeme do kina alebo nepôjdeme do divadla. · C) V sobotu pôjdeme do kina aj do divadla. · D) V sobotu nepôjdeme do kina, ale pôjdeme do divadla.
+
+**Správna odpoveď:** A) V sobotu nepôjdeme ani do kina, ani do divadla.  
+**Vysvetlenie:** Výrok s „alebo“ platí, keď pôjdeme aspoň na jedno z miest. Neplatí jedine vtedy, keď nepôjdeme ani na jedno – to je jeho negácia.  
+**Typická chyba:** „Nepôjdeme do kina alebo nepôjdeme do divadla“ platí aj vtedy, keď pôjdeme len do kina – vtedy by však platil aj pôvodný výrok. Negácia „alebo“ je „ani – ani“.
+
+### `m-vyrok-13`
+
+uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: stredná · stav: draft
+
+Ktoré tvrdenie je negáciou výroku „V našej triede je práve 12 dievčat.“?
+
+A) V našej triede je menej ako 12 dievčat alebo viac ako 12 dievčat. · B) V našej triede je viac ako 12 dievčat. · C) V našej triede je najviac 12 dievčat. · D) V našej triede je práve 12 chlapcov.
+
+**Správna odpoveď:** A) V našej triede je menej ako 12 dievčat alebo viac ako 12 dievčat.  
+**Vysvetlenie:** „Práve 12“ znamená presne 12, ani o jedno menej, ani o jedno viac. Výrok neplatí vo všetkých ostatných prípadoch: keď je dievčat menej ako 12 alebo viac ako 12.  
+**Typická chyba:** „Viac ako 12“ vynecháva prípady, keď je dievčat menej. A „najviac 12“ zahŕňa aj prípad presne 12 dievčat, keď platí pôvodný výrok.
+
+### `m-vyrok-14`
+
+uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: ťažká · stav: draft
+
+Martin napísal o čísle 36 štyri tvrdenia:  
+T1: Číslo 36 je deliteľné deviatimi.  
+T2: Číslo 36 je prvočíslo.  
+T3: Číslo 36 má nepárny počet deliteľov.  
+T4: Číslo 36 je druhou mocninou nepárneho čísla.  
+Ktoré dve tvrdenia sú nepravdivé?
+
+A) T2 a T4 · B) T1 a T2 · C) T2 a T3 · D) T3 a T4
+
+**Správna odpoveď:** A) T2 a T4  
+**Vysvetlenie:** T1 platí: 36 = 9 · 4. T2 neplatí: 36 má aj iné delitele ako 1 a 36. T3 platí: delitele sú 1, 2, 3, 4, 6, 9, 12, 18 a 36, to je 9 deliteľov. T4 neplatí: 36 = 6² a 6 je párne. Nepravdivé sú T2 a T4.  
+**Typická chyba:** Pri T3 vypíš delitele v dvojiciach (1 a 36, 2 a 18, 3 a 12, 4 a 9) – číslo 6 je v dvojici samo so sebou, preto je deliteľov nepárny počet.
+
+### `m-vyrok-15`
+
+otvorená · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: ťažká · stav: draft
+
+Je daných päť čísel: 3, 8, 8, 12, 19. Koľko z týchto výrokov je o nich pravdivých?  
+(1) Všetky čísla sú menšie ako 20.  
+(2) Aspoň dve čísla sú párne.  
+(3) Najviac jedno z čísel je prvočíslo.  
+(4) Žiadne z čísel nie je deliteľné piatimi.  
+(5) Aritmetický priemer čísel je väčší ako ich medián.
+
+**Správna odpoveď:** 4  
+**Vysvetlenie:** (1) pravda. (2) pravda, párne sú 8, 8 a 12. (3) nepravda, prvočísla sú dve: 3 a 19. (4) pravda. (5) pravda, priemer je 50 : 5 = 10 a medián (prostredné číslo) je 8. Pravdivé sú 4 výroky.  
+**Typická chyba:** „Najviac jedno“ znamená 0 alebo 1 – pri dvoch prvočíslach už výrok neplatí. A „aspoň dve“ platí aj pri troch párnych číslach.
+
+### `m-vyrok-16`
+
+uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: ťažká · stav: draft
+
+Traja kamaráti hádali, koľko kociek cukru je v krabici.  
+Adam: „Je ich viac ako 30.“  
+Bea: „Je ich viac ako 40.“  
+Cyril: „Je ich menej ako 35.“  
+Ukázalo sa, že pravdu mal práve jeden z nich. Koľko kociek mohlo byť v krabici?
+
+A) 37 · B) 32 · C) 43 · D) 34
+
+**Správna odpoveď:** A) 37  
+**Vysvetlenie:** Pre 37 platí len Adamov výrok (37 nie je viac ako 40 ani menej ako 35). Pre 32 a 34 majú pravdu Adam aj Cyril, pre 43 Adam aj Bea – vtedy by pravdu mali dvaja.  
+**Typická chyba:** Over pri každej možnosti všetky tri výroky a spočítaj, koľko z nich platí. Musí to byť práve jeden, nie aspoň jeden.
+
+### `m-vyrok-17`
+
+uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: stredná · stav: draft
+
+Rozhodni o pravdivosti dvoch tvrdení.  
+T1: Každý kosoštvorec má uhlopriečky na seba kolmé.  
+T2: Každý rovnobežník má uhlopriečky na seba kolmé.
+
+A) T1 je pravdivé, T2 je nepravdivé. · B) Obe tvrdenia sú pravdivé. · C) Obe tvrdenia sú nepravdivé. · D) T1 je nepravdivé, T2 je pravdivé.
+
+**Správna odpoveď:** A) T1 je pravdivé, T2 je nepravdivé.  
+**Vysvetlenie:** Uhlopriečky kosoštvorca sú vždy na seba kolmé. Obdĺžnik so stranami 3 cm a 2 cm je rovnobežník, ale jeho uhlopriečky na seba kolmé nie sú – tento jeden protipríklad stačí, aby T2 neplatilo.  
+**Typická chyba:** Kosoštvorec je rovnobežník, ale nie každý rovnobežník je kosoštvorec. Vlastnosť kosoštvorca preto nemusí platiť pre všetky rovnobežníky.
+
+### `m-vyrok-18`
+
+uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: ťažká · stav: draft
+
+Všetci členovia šachového krúžku sú žiaci 7. až 9. ročníka. Lukáš je žiak 8. ročníka. Čo z toho vyplýva?
+
+A) Nedá sa rozhodnúť, či Lukáš chodí na šachový krúžok. · B) Lukáš chodí na šachový krúžok. · C) Lukáš nechodí na šachový krúžok. · D) Všetci žiaci 8. ročníka chodia na šachový krúžok.
+
+**Správna odpoveď:** A) Nedá sa rozhodnúť, či Lukáš chodí na šachový krúžok.  
+**Vysvetlenie:** Výrok hovorí len to, že na krúžok nechodí nikto mladší ako siedmak. Nehovorí, že tam chodia všetci siedmaci, ôsmaci a deviataci. Lukáš na krúžok chodiť môže, ale nemusí.  
+**Typická chyba:** „Všetci členovia krúžku sú siedmaci až deviataci“ neznamená „všetci siedmaci až deviataci sú členmi krúžku“ – to je opačný výrok.
+
+### `m-vyrok-19`
+
+uzavretá · Logika, dôvodenie, dôkazy – Pravdivosť a negácia výrokov · náročnosť: stredná · stav: draft
+
+Ktoré tvrdenie je negáciou výroku „Existuje štvoruholník, ktorý má všetky strany rovnako dlhé.“?
+
+A) Žiadny štvoruholník nemá všetky strany rovnako dlhé. · B) Existuje štvoruholník, ktorý nemá všetky strany rovnako dlhé. · C) Každý štvoruholník má všetky strany rovnako dlhé. · D) Aspoň jeden štvoruholník má dve strany rôzne dlhé.
+
+**Správna odpoveď:** A) Žiadny štvoruholník nemá všetky strany rovnako dlhé.  
+**Vysvetlenie:** „Existuje“ znamená „aspoň jeden“. Výrok neplatí, len keď nie je ani jeden taký štvoruholník – to je „žiadny štvoruholník nemá všetky strany rovnako dlhé“. (Pôvodný výrok je pravdivý, napríklad štvorec, takže jeho negácia je nepravdivá.)  
+**Typická chyba:** „Existuje štvoruholník, ktorý nemá…“ môže platiť zároveň s pôvodným výrokom – negácia však musí mať vždy opačnú pravdivosť.
+
 ### `m-logika-1`
 
 uzavretá · Logika, dôvodenie, dôkazy – Hľadanie chyby v postupe a logické úlohy · náročnosť: stredná · stav: draft

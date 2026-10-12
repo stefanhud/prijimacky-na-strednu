@@ -25,17 +25,27 @@ const RAW = path.join(ROOT, 'raw');
 const PURPLE = ['#8E87E6', '#6C64D0'];
 const CORAL = ['#E8794F', '#C24E25'];
 
-/** Store order: the first two or three are what most people see. */
+/**
+ * Store order: the first two or three are what most people see. The App Store takes up to 10,
+ * Google Play up to 8 (the first 8 here).
+ * Task shots are opened in Expo Go with the development-only link drill?task=<id>,… (src/app/drill.tsx):
+ * 02 data-v-praxi:mc:7 (answered), 09 obsah-v-sieti:mc:12, 10 ciselna-os:mc:18 (answered).
+ */
 const SHOTS = [
   { file: '01-domov.png', colors: PURPLE, caption: ['Príprava na Testovanie 9', 'z matematiky a slovenčiny'] },
   { file: '02-uloha.png', colors: PURPLE, caption: ['Okamžitá kontrola', 's vysvetlením riešenia'] },
+  { file: '09-obrazky.png', colors: PURPLE, caption: ['Úlohy s obrázkami,', 'grafmi aj tabuľkami'] },
   { file: '03-obsah.png', colors: PURPLE, caption: ['Všetky témy z testu,', 'v každej zbieraj hviezdy'] },
   { file: '05-ukazka.png', colors: CORAL, caption: ['Vyše 50 ukážok na čítanie', 'vrátane slovenských klasikov'] },
   { file: '07-oslava.png', colors: CORAL, caption: ['Denný cieľ, séria', 'a nové hviezdy'] },
   { file: '04-pripravenost.png', colors: PURPLE, caption: ['Pripravenosť na test', 'a plán do marca'] },
-  { file: '08-odznaky.png', colors: PURPLE, caption: ['Odznaky', 'za pravidelné učenie'] },
   { file: '06-ukazka-uloha.png', colors: CORAL, caption: ['Čítanie s porozumením', 'a vysvetlenie každej odpovede'] },
+  { file: '10-ciselna-os.png', colors: PURPLE, caption: ['Číselná os, postupnosti', 'aj logické úlohy'] },
+  { file: '08-odznaky.png', colors: PURPLE, caption: ['Odznaky', 'za pravidelné učenie'] },
 ];
+
+/** How many screenshots each store takes. */
+const MAX_SHOTS = { 'app-store-1206x2622': 10, 'app-store-1320x2868': 10, 'google-play': 8 };
 
 /** Raw shots copied to the website (in this order). */
 const WEB_SHOTS = ['01-domov', '02-uloha', '05-ukazka', '07-oslava'];
@@ -83,7 +93,8 @@ async function framed(file, size) {
     const out = path.join(ROOT, dir);
     fs.rmSync(out, { recursive: true, force: true }); // no stale files from an older set
     fs.mkdirSync(out, { recursive: true });
-    for (const [i, s] of SHOTS.entries()) {
+    const shots = SHOTS.slice(0, MAX_SHOTS[dir]);
+    for (const [i, s] of shots.entries()) {
       const { shot, shadow, left } = await framed(path.join(RAW, s.file), size);
       const name = `${String(i + 1).padStart(2, '0')}-${s.file.replace(/^\d+-/, '')}`;
       const image = await sharp(background(size, s.colors, s.caption))
@@ -101,7 +112,7 @@ async function framed(file, size) {
         throw new Error(`${dir}/${name}: ${meta.width} × ${meta.height}, alpha ${meta.hasAlpha}`);
       }
     }
-    console.log(`store/screenshots/${dir}: ${SHOTS.length}`);
+    console.log(`store/screenshots/${dir}: ${shots.length}`);
   }
 
   // Small copies of four raw shots for the website's "Ako to vyzerá" strip (shown about 210 px wide).

@@ -172,6 +172,42 @@ describe('logic tasks re-computed', () => {
     assert.match(answer('m-vyrok-11'), /^Ak číslo nie je deliteľné číslom 5/);
   });
 
+  test('výrok 14 – exactly T2 and T4 are false about 36', () => {
+    const divisors = Array.from({ length: 36 }, (_, i) => i + 1).filter((d) => 36 % d === 0);
+    const truths = [36 % 9 === 0, divisors.length === 2, divisors.length % 2 === 1, [1, 3, 5, 7].some((k) => k * k === 36)];
+    const wrong = truths.map((t, i) => (t ? null : `T${i + 1}`)).filter(Boolean);
+    assert.equal(answer('m-vyrok-14'), wrong.join(' a '));
+  });
+
+  test('výrok 15 – count of true statements about 3, 8, 8, 12, 19', () => {
+    const xs = [3, 8, 8, 12, 19];
+    const isPrime = (k: number) => k > 1 && Array.from({ length: k - 2 }, (_, i) => i + 2).every((d) => k % d !== 0);
+    const sorted = [...xs].sort((a, b) => a - b);
+    const truths = [
+      xs.every((x) => x < 20),
+      xs.filter((x) => x % 2 === 0).length >= 2,
+      xs.filter(isPrime).length <= 1,
+      xs.every((x) => x % 5 !== 0),
+      xs.reduce((a, b) => a + b, 0) / xs.length > sorted[2],
+    ];
+    assert.equal(answer('m-vyrok-15'), String(truths.filter(Boolean).length));
+  });
+
+  test('výrok 16 – exactly one option makes exactly one guess true', () => {
+    const task = findTask('m-vyrok-16')!;
+    assert.equal(task.type, 'mc');
+    const fits = (n: number) => [n > 30, n > 40, n < 35].filter(Boolean).length === 1;
+    if (task.type === 'mc') assert.deepEqual(task.options.filter((o) => fits(Number(o))), [task.correct]);
+  });
+
+  test('výrok 17 – a rhombus has perpendicular diagonals, a 3 × 2 rectangle does not', () => {
+    const dot = (p: number[][]) => (p[2][0] - p[0][0]) * (p[3][0] - p[1][0]) + (p[2][1] - p[0][1]) * (p[3][1] - p[1][1]);
+    // rhombus with side 5: (0, 0), (5, 0), (8, 4), (3, 4)
+    assert.equal(dot([[0, 0], [5, 0], [8, 4], [3, 4]]), 0);
+    assert.notEqual(dot([[0, 0], [3, 0], [3, 2], [0, 2]]), 0);
+    assert.equal(answer('m-vyrok-17'), 'T1 je pravdivé, T2 je nepravdivé.');
+  });
+
   test('logika 8 – the only age that fits', () => {
     const fits = [];
     for (let j = 6; j <= 60; j++) if (3 * j - 5 === 4 * (j - 5)) fits.push(j);
