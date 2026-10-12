@@ -47,7 +47,7 @@ This publishes the current code to the `production` channel, which TestFlight bu
 
 An update only reaches builds with the same `version` (`runtimeVersion` policy `appVersion`). After a **native** change – a new package with native code, `npx expo install` of an Expo module, changes to `app.json` (icon, name, plugins, permissions) or an Expo SDK upgrade – raise `version` in `app.json` and make new builds (`npm run build:ios -- --auto-submit`, `npm run build:android-apk`). Otherwise an update with incompatible JS could reach an old binary. Exception: a new icon or splash (images and colours only) changes nothing the JS relies on – make new builds to show it, but keep `version`, so old builds keep getting updates.
 
-TestFlight build 1 and the first APK were made before expo-updates was added and never receive updates; build 2 and later (still version 0.1.0, so no new Beta App Review) do.
+TestFlight build 1 and the first APK were made before expo-updates was added and never receive updates; build 2 and later (still version 0.1.0, so no new Beta App Review) do. Version 1.0.0 (2026-10-12: the rename, tips and the rating dialog are native changes) is a new runtime: updates published from then on reach only 1.0 builds – testers on 0.1.0 builds keep the last 0.1.0 update until they install 1.0. In App Store Connect the version on the version page must be **1.0.0** too (a new app starts with „1.0“ – change it, or the build won't attach).
 
 ## Screenshots (needed for the App Store release, not for TestFlight)
 

@@ -128,7 +128,7 @@ export default function About() {
           napodobňujú formát testu a témy, ktoré sa v ňom objavujú. Ukážky z diel klasikov (napríklad Dobšinského či
           Kukučína) pochádzajú zo starých vydaní, ktoré sú voľným dielom.
         </Txt>
-        <Txt>Úlohy a vlastné texty pripravujeme s pomocou umelej inteligencie a sú kontrolované učiteľkami.</Txt>
+        <Txt>Úlohy a vlastné texty pripravujeme s pomocou umelej inteligencie a postupne ich kontrolujú učiteľky.</Txt>
       </Card>
 
       <SectionTitle>Testy z minulých rokov</SectionTitle>
@@ -175,12 +175,14 @@ export default function About() {
         <Button title="Zásady ochrany súkromia" kind="secondary" onPress={() => openLink(PRIVACY_URL)} />
       </Card>
 
-      <SectionTitle>Testovacia verzia</SectionTitle>
+      <SectionTitle>Chyba v úlohe?</SectionTitle>
       <View style={[styles.note, { backgroundColor: c.surfaceMuted }]}>
         <Txt variant="small" muted>
-          Verzia {version} pre recenzentky. Pod každou úlohou je jej kód (napríklad m-ukazka-3 alebo rovnica:mc:404). Ak v
-          úlohe nájdeš chybu, pošli autorovi kód úlohy spolu s pripomienkou – podľa kódu sa dá presne tá istá úloha znova
-          zobraziť.
+          Pod každou úlohou je odkaz Nahlásiť chybu – otvorí e-mail s kódom úlohy (napríklad rovnica:mc:404), podľa ktorého
+          sa dá presne tá istá úloha znova zobraziť a opraviť. Každé nahlásenie pomáha.
+        </Txt>
+        <Txt variant="caption" muted style={{ marginTop: space.sm }}>
+          Verzia {version}
         </Txt>
       </View>
     </Screen>
