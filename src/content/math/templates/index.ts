@@ -36,6 +36,12 @@ import { zavislosti } from './zavislosti';
 import { zlavaZdrazenie } from './zlava-zdrazenie';
 import { vzorec } from './vzorec';
 import { zlomky } from './zlomky';
+import { delitelnostPravidla } from './delitelnost-pravidla';
+import { percentaVPraxi } from './percenta-v-praxi';
+import { priemerVPraxi } from './priemer-v-praxi';
+import { rovniceZlomky } from './rovnice-zlomky';
+import { vedeckyZapis } from './vedecky-zapis';
+import { zlomkyCelok } from './zlomky-celok';
 
 /**
  * Generator templates. The first 10 are the ones listed in docs/obsah-matematika.md; the next 14
@@ -80,4 +86,11 @@ export const MATH_TEMPLATES: MathTemplate[] = [
   priamaUmernost,
   pohyb,
   vzorec,
+  // 2026-10-12, after comparing with T9 2023–2026: multi-step tasks like the real test's.
+  percentaVPraxi,
+  zlomkyCelok,
+  rovniceZlomky,
+  vedeckyZapis,
+  delitelnostPravidla,
+  priemerVPraxi,
 ];

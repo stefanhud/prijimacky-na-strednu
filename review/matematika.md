@@ -1,6 +1,6 @@
 # Matematika – úlohy na kontrolu
 
-_Vygenerované 10. 10. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
+_Vygenerované 12. 10. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
 
 Pri každej úlohe použite kontrolný zoznam z obsahového plánu. Pripomienky píšte s kódom úlohy (napr. `m-ukazka-3` alebo `rovnica:mc:404`) – ten istý kód vidíte aj v aplikácii pod každou úlohou.
 
@@ -3537,3 +3537,493 @@ A) c = V : (a · b) · B) c = V : a · b · C) c = V − a · 
 **Správna odpoveď:** A) c = V : (a · b)  
 **Vysvetlenie:** Vzorec V = a · b · c: V je objem kvádra, a, b a c sú dĺžky jeho hrán. Vyjadriť c znamená upraviť vzorec tak, aby c zostalo samo na jednej strane – rovnakými krokmi ako pri rovnici: c = V : (a · b).  
 **Typická chyba:** Over si zápis dosadením: vymysli si čísla, pre ktoré vzorec platí, a skontroluj, či z tvojho zápisu vyjde správna hodnota.
+
+### Percentá v praxi: percentuálne body, návrat ceny, rast, „o koľko percent“ · `percenta-v-praxi`
+
+- **Parametre:** obsadenosť: autobus 40–100 miest, parkovisko 200–800 miest, nárast o 5–25 percentuálnych bodov; návrat: zľava 20, 50, 60, 75 alebo 80 %; rast: 1 000–9 000 sledovateľov, +10, +20 alebo +50 % mesačne počas 2–3 mesiacov; sporenie: 1 000–9 000 € (po 100), 2–5 % na 2 roky; zdraženie: 10–40 €, +5 až +50 %
+- **Obmedzenia:** všetky výsledky sú celé čísla, len suma na účte môže mať centy
+- **Nesprávne možnosti z typických chýb:** obsadenosť: počet ľudí vydelený novou alebo pôvodnou obsadenosťou, zabudnuté · 100; návrat: rovnaké percento ako zľava; rast: rovnaký prírastok každý mesiac (bez zloženia), o mesiac menej; sporenie: jednoduchý úrok; zdraženie: rozdiel vydelený novou cenou, rozdiel v eurách
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Autobus bol pri odchode zo stanice obsadený na {p1}. Na prvej zastávke pristúpilo {n} cestujúcich a nikto nevystúpil. Obsadenosť autobusu stúpla na {p2}. Koľko miest má autobus?
+2. O ôsmej ráno bolo parkovisko pri nákupnom centre obsadené na {p1}. Do desiatej prišlo ďalších {n} áut a žiadne neodišlo. Obsadenosť parkoviska stúpla na {p2}. Koľko parkovacích miest má parkovisko?
+3. Lyže stáli {price}. Počas jarnej akcie ich zlacnili o {p}. Po skončení akcie chce obchod vrátiť pôvodnú cenu. O koľko percent musí zvýšiť akciovú cenu?
+4. Školský kanál na sociálnej sieti mal {m1} {a} sledovateľov. Každý mesiac sa počet sledovateľov zvýšil o {p} oproti predchádzajúcemu mesiacu. Koľko sledovateľov mal kanál {m2}?
+5. Babka uložila do banky {deposit} s ročnou úrokovou sadzbou {p}. Úrok sa každý rok pripíše k peniazom na účte a babka nič nevyberá. Koľko eur bude na účte po dvoch rokoch? Daň z úroku neber do úvahy.
+6. Mesačný lístok na mestskú dopravu stál {old}. Od januára stojí {new}. O koľko percent lístok zdražel?
+
+**Príklady úloh:**
+
+#### `percenta-v-praxi:open:101`
+
+otvorená · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ťažká · stav: draft
+
+Autobus bol pri odchode zo stanice obsadený na 60 %. Na prvej zastávke pristúpilo 18 cestujúcich a nikto nevystúpil. Obsadenosť autobusu stúpla na 80 %. Koľko miest má autobus?
+
+**Správna odpoveď:** 90  
+**Vysvetlenie:** Obsadenosť stúpla o 80 − 60 = 20 percentuálnych bodov. Týchto 20 % je 18 miest, teda 1 % je 18 : 20 = 0,9 a všetky miesta (100 %) sú 0,9 · 100 = 90.  
+**Typická chyba:** 18 nových cestujúcich zodpovedá len nárastu o 20 %, nie celej obsadenosti 80 %.
+
+#### `percenta-v-praxi:open:202`
+
+otvorená · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ťažká · stav: draft
+
+Autobus bol pri odchode zo stanice obsadený na 45 %. Na prvej zastávke pristúpilo 15 cestujúcich a nikto nevystúpil. Obsadenosť autobusu stúpla na 60 %. Koľko miest má autobus?
+
+**Správna odpoveď:** 100  
+**Vysvetlenie:** Obsadenosť stúpla o 60 − 45 = 15 percentuálnych bodov. Týchto 15 % je 15 miest, teda 1 % je 15 : 15 = 1 a všetky miesta (100 %) sú 1 · 100 = 100.  
+**Typická chyba:** 15 nových cestujúcich zodpovedá len nárastu o 15 %, nie celej obsadenosti 60 %.
+
+#### `percenta-v-praxi:open:303`
+
+otvorená · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: stredná · stav: draft
+
+Mesačný lístok na mestskú dopravu stál 34,00 €. Od januára stojí 39,10 €. O koľko percent lístok zdražel?
+
+**Správna odpoveď:** 15 %  
+**Vysvetlenie:** Lístok zdražel o 39,10 € − 34,00 € = 5,10 €. To je 5,1 : 34 · 100 = 15 % z pôvodnej ceny.  
+**Typická chyba:** Percentá zdraženia sa počítajú z pôvodnej ceny (34,00 €), nie z novej.
+
+#### `percenta-v-praxi:mc:404`
+
+uzavretá · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ťažká · stav: draft
+
+Lyže stáli 180 €. Počas jarnej akcie ich zlacnili o 80 %. Po skončení akcie chce obchod vrátiť pôvodnú cenu. O koľko percent musí zvýšiť akciovú cenu?
+
+A) 400 % · B) 80 % · C) 20 % · D) 160 %
+
+**Správna odpoveď:** A) 400 %  
+**Vysvetlenie:** Akciová cena je 20 % pôvodnej, teda 36 €. Treba ju zvýšiť o 144 €, čo je 144 : 36 · 100 = 400 % z akciovej ceny.  
+**Typická chyba:** Zvýšenie o 80 % by nestačilo – počíta sa z nižšej, akciovej ceny (36 €), nie z pôvodnej.
+
+#### `percenta-v-praxi:mc:505`
+
+uzavretá · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ťažká · stav: draft
+
+Autobus bol pri odchode zo stanice obsadený na 60 %. Na prvej zastávke pristúpilo 5 cestujúcich a nikto nevystúpil. Obsadenosť autobusu stúpla na 65 %. Koľko miest má autobus?
+
+A) 100 · B) 8 · C) 65 · D) 25
+
+**Správna odpoveď:** A) 100  
+**Vysvetlenie:** Obsadenosť stúpla o 65 − 60 = 5 percentuálnych bodov. Týchto 5 % je 5 miest, teda 1 % je 5 : 5 = 1 a všetky miesta (100 %) sú 1 · 100 = 100.  
+**Typická chyba:** 5 nových cestujúcich zodpovedá len nárastu o 5 %, nie celej obsadenosti 65 %.
+
+#### `percenta-v-praxi:mc:606`
+
+uzavretá · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: stredná · stav: draft
+
+Mesačný lístok na mestskú dopravu stál 27,00 €. Od januára stojí 40,50 €. O koľko percent lístok zdražel?
+
+A) 50 % · B) 33,3 % · C) 13,5 % · D) 150 %
+
+**Správna odpoveď:** A) 50 %  
+**Vysvetlenie:** Lístok zdražel o 40,50 € − 27,00 € = 13,50 €. To je 13,5 : 27 · 100 = 50 % z pôvodnej ceny.  
+**Typická chyba:** Percentá zdraženia sa počítajú z pôvodnej ceny (27,00 €), nie z novej.
+
+### Zlomky: celok z časti, zo zvyšku, dve časti · `zlomky-celok`
+
+- **Parametre:** menovatele 2–10; zbierka 300–3 000 €, súbor 120–1 800 MB, záhrada 120–1 200 m², výplata 900–3 000 €; zlomky vlastné a v základnom tvare
+- **Obmedzenia:** všetky sumy, megabajty a plochy vyjdú v celých číslach; zvyšok je vždy kladný
+- **Nesprávne možnosti z typických chýb:** celok z časti: násobenie zlomkom namiesto delenia; zostáva: zlomok sa vzťahuje na prečítanú (stiahnutú) časť; zo zvyšku: oba zlomky sa odčítajú od celku, zostane len druhý zlomok; dve časti: zvyšok sa vydelí jedným zo zlomkov
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Žiaci vyzbierali na zbierke pre útulok {part}, čo sú {frac} sumy, ktorú si stanovili ako cieľ. Akú sumu si stanovili?
+2. Zo súboru sa už stiahlo {done}. Do konca sťahovania zostávajú ešte {frac} súboru. Koľko megabajtov má celý súbor?
+3. Turisti prešli prvý deň {frac1} trasy. Druhý deň prešli {frac2} zo zvyšku trasy. Aká časť celej trasy im ešte zostala? Výsledok zapíš ako zlomok v základnom tvare. _(len otvorená)_
+4. Turisti prešli prvý deň {frac1} trasy. Druhý deň prešli {frac2} zo zvyšku trasy. Aká časť celej trasy im ešte zostala? _(len uzavretá)_
+5. Záhrada má rozlohu {area}. Na {frac1} záhrady je trávnik a na {frac2} zo zvyšku záhrady sú záhony so zeleninou. Koľko metrov štvorcových zaberajú záhony?
+6. Pani Horváthová minie z výplaty {frac1} na nájom a {frac2} na jedlo. Zostane jej {rest}. Aká je jej výplata?
+
+**Príklady úloh:**
+
+#### `zlomky-celok:open:101`
+
+otvorená · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: stredná · stav: draft
+
+Žiaci vyzbierali na zbierke pre útulok 1 750 €, čo sú 7/8 sumy, ktorú si stanovili ako cieľ. Akú sumu si stanovili?
+
+**Správna odpoveď:** 2 000 €  
+**Vysvetlenie:** 7/8 cieľa je 1 750 €, teda 1/8 je 1 750 : 7 = 250 € a celý cieľ (8/8) je 250 · 8 = 2 000 €.  
+**Typická chyba:** Vyzbieraná suma je len časť cieľa – cieľ musí byť väčší. Výpočet 7/8 z 1 750 € hľadá časť vyzbieranej sumy.
+
+#### `zlomky-celok:open:202`
+
+otvorená · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: stredná · stav: draft
+
+Žiaci vyzbierali na zbierke pre útulok 440 €, čo sú 2/5 sumy, ktorú si stanovili ako cieľ. Akú sumu si stanovili?
+
+**Správna odpoveď:** 1 100 €  
+**Vysvetlenie:** 2/5 cieľa je 440 €, teda 1/5 je 440 : 2 = 220 € a celý cieľ (5/5) je 220 · 5 = 1 100 €.  
+**Typická chyba:** Vyzbieraná suma je len časť cieľa – cieľ musí byť väčší. Výpočet 2/5 z 440 € hľadá časť vyzbieranej sumy.
+
+#### `zlomky-celok:open:303`
+
+otvorená · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: ťažká · stav: draft
+
+Pani Horváthová minie z výplaty 1/3 na nájom a 3/10 na jedlo. Zostane jej 561 €. Aká je jej výplata?
+
+**Správna odpoveď:** 1 530 €  
+**Vysvetlenie:** Na nájom a jedlo minie 1/3 + 3/10 výplaty, zostane jej 11/30 výplaty, čo je 561 €. Výplata je 561 : 11 · 30 = 1 530 €.  
+**Typická chyba:** Zvyšok 561 € nie je 1/3 ani 3/10 výplaty, ale 11/30 – najprv treba zistiť, aká časť výplaty zostane.
+
+#### `zlomky-celok:mc:404`
+
+uzavretá · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: ťažká · stav: draft
+
+Zo súboru sa už stiahlo 350 MB. Do konca sťahovania zostávajú ešte 3/8 súboru. Koľko megabajtov má celý súbor?
+
+A) 560 · B) 933 · C) 481 · D) 210
+
+**Správna odpoveď:** A) 560  
+**Vysvetlenie:** Zostávajú 3/8 súboru, teda stiahnutých je 5/8 súboru, čo je 350 MB. 1/8 súboru je 350 : 5 = 70 MB a celý súbor má 70 · 8 = 560 MB.  
+**Typická chyba:** Zlomok 3/8 patrí k časti, ktorá ešte zostáva – stiahnutá časť je 5/8 súboru.
+
+#### `zlomky-celok:mc:505`
+
+uzavretá · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: stredná · stav: draft
+
+Žiaci vyzbierali na zbierke pre útulok 480 €, čo sú 3/5 sumy, ktorú si stanovili ako cieľ. Akú sumu si stanovili?
+
+A) 800 € · B) 288 € · C) 160 € · D) 640 €
+
+**Správna odpoveď:** A) 800 €  
+**Vysvetlenie:** 3/5 cieľa je 480 €, teda 1/5 je 480 : 3 = 160 € a celý cieľ (5/5) je 160 · 5 = 800 €.  
+**Typická chyba:** Vyzbieraná suma je len časť cieľa – cieľ musí byť väčší. Výpočet 3/5 z 480 € hľadá časť vyzbieranej sumy.
+
+#### `zlomky-celok:mc:606`
+
+uzavretá · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: ťažká · stav: draft
+
+Pani Horváthová minie z výplaty 1/2 na nájom a 3/10 na jedlo. Zostane jej 444 €. Aká je jej výplata?
+
+A) 2 220 € · B) 1 554 € · C) 1 110 € · D) 888 €
+
+**Správna odpoveď:** A) 2 220 €  
+**Vysvetlenie:** Na nájom a jedlo minie 1/2 + 3/10 výplaty, zostane jej 1/5 výplaty, čo je 444 €. Výplata je 444 : 1 · 5 = 2 220 €.  
+**Typická chyba:** Zvyšok 444 € nie je 1/2 ani 3/10 výplaty, ale 1/5 – najprv treba zistiť, aká časť výplaty zostane.
+
+### Rovnice so zlomkom a desatinnými číslami · `rovnice-zlomky`
+
+- **Parametre:** zlomok: (ax + b)/c = dx + e, c = 2–5; desatinné: k · (ax + b) = mx + n, k = 0,1; 0,2; 0,5; súčet: x/p + x/q = r, p < q ≤ 6
+- **Obmedzenia:** riešenie je celé číslo (zlomok a desatinné od −6 do 10, súčet kladné), rovnica má práve jedno riešenie
+- **Nesprávne možnosti z typických chýb:** zlomok: číslom c sa vynásobí len ľavá strana; desatinné: k sa vynásobí len prvý člen v zátvorke; súčet: x/p + x/q = x/(p + q); chyba v znamienku
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Vyrieš rovnicu {eq}. _(len otvorená)_
+2. Ktoré číslo je riešením rovnice {eq}? _(len uzavretá)_
+3. Vyrieš rovnicu {eq}. _(len otvorená)_
+4. Ktoré číslo je riešením rovnice {eq}? _(len uzavretá)_
+5. Nájdi číslo x, pre ktoré platí {eq}.
+
+**Príklady úloh:**
+
+#### `rovnice-zlomky:open:101`
+
+otvorená · Čísla a počtové výkony – Lineárne rovnice · náročnosť: ťažká · stav: draft
+
+Vyrieš rovnicu (7x + 23)/4 = 2x + 4.
+
+**Správna odpoveď:** 7  
+**Vysvetlenie:** Obe strany vynásobíme číslom 4: 7x + 23 = 8x + 16. Potom −1x = −7, teda x = 7.  
+**Typická chyba:** Číslom 4 treba vynásobiť obe strany rovnice – aj 2x + 4, nielen ľavú stranu.
+
+#### `rovnice-zlomky:open:202`
+
+otvorená · Čísla a počtové výkony – Lineárne rovnice · náročnosť: ťažká · stav: draft
+
+Vyrieš rovnicu (5x − 18)/2 = 2x − 4.
+
+**Správna odpoveď:** 10  
+**Vysvetlenie:** Obe strany vynásobíme číslom 2: 5x − 18 = 4x − 8. Potom 1x = 10, teda x = 10.  
+**Typická chyba:** Číslom 2 treba vynásobiť obe strany rovnice – aj 2x − 4, nielen ľavú stranu.
+
+#### `rovnice-zlomky:open:303`
+
+otvorená · Čísla a počtové výkony – Lineárne rovnice · náročnosť: stredná · stav: draft
+
+Nájdi číslo x, pre ktoré platí x/4 + x/5 = 27.
+
+**Správna odpoveď:** 60  
+**Vysvetlenie:** Spoločný menovateľ je 20: 5x/20 + 4x/20 = 27, teda 9x = 540 a x = 60.  
+**Typická chyba:** x/4 + x/5 nie je x/9. Zlomky treba najprv previesť na spoločného menovateľa 20.
+
+#### `rovnice-zlomky:mc:404`
+
+uzavretá · Čísla a počtové výkony – Lineárne rovnice · náročnosť: ťažká · stav: draft
+
+Ktoré číslo je riešením rovnice 0,2 · (4x − 4) = 1,2x − 2,4?
+
+A) 4 · B) −4 · C) Rovnica nemá riešenie. · D) 5
+
+**Správna odpoveď:** A) 4  
+**Vysvetlenie:** Roznásobíme zátvorku: 0,8x − 0,8 = 1,2x − 2,4. Potom −0,4x = −1,6, teda x = 4. (Pomôže aj vynásobiť celú rovnicu číslom 10.)  
+**Typická chyba:** Číslom 0,2 treba vynásobiť oba členy v zátvorke, aj −4.
+
+#### `rovnice-zlomky:mc:505`
+
+uzavretá · Čísla a počtové výkony – Lineárne rovnice · náročnosť: ťažká · stav: draft
+
+Ktoré číslo je riešením rovnice (5x + 3)/3 = 4x − 6?
+
+A) 3 · B) −9 · C) −3 · D) 4
+
+**Správna odpoveď:** A) 3  
+**Vysvetlenie:** Obe strany vynásobíme číslom 3: 5x + 3 = 12x − 18. Potom −7x = −21, teda x = 3.  
+**Typická chyba:** Číslom 3 treba vynásobiť obe strany rovnice – aj 4x − 6, nielen ľavú stranu.
+
+#### `rovnice-zlomky:mc:606`
+
+uzavretá · Čísla a počtové výkony – Lineárne rovnice · náročnosť: stredná · stav: draft
+
+Nájdi číslo x, pre ktoré platí x/4 + x/6 = 5.
+
+A) 12 · B) 50 · C) 120 · D) 25
+
+**Správna odpoveď:** A) 12  
+**Vysvetlenie:** Spoločný menovateľ je 12: 3x/12 + 2x/12 = 5, teda 5x = 60 a x = 12.  
+**Typická chyba:** x/4 + x/6 nie je x/10. Zlomky treba najprv previesť na spoločného menovateľa 12.
+
+### Zápis čísla v tvare a · 10ⁿ · `vedecky-zapis`
+
+- **Parametre:** a s 2–4 platnými ciframi, n = 3–8; „medzi“: hranice 10³ až 10⁸
+- **Obmedzenia:** 1 ≤ a < 10, posledná platná cifra nie je nula; číslo bez mocniny je celé
+- **Nesprávne možnosti z typických chýb:** exponent o jedno menší alebo väčší, exponent = počet núl na konci, k cifrám čísla a sa pripíše n núl
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. {context} Ako zapíšeme číslo {big} v tvare a · 10ⁿ, kde 1 ≤ a < 10? _(len uzavretá)_
+2. {context} Číslo {big} zapíšeme v tvare a · 10ⁿ, kde 1 ≤ a < 10. Aké číslo je exponent n? _(len otvorená)_
+3. Zapíš číslo {sci} bez mocniny desiatich.
+4. Ktoré z čísel je väčšie ako {low} a zároveň menšie ako {high}? _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `vedecky-zapis:open:101`
+
+otvorená · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: stredná · stav: draft
+
+Do mestskej knižnice prišlo za desať rokov 67 800 návštevníkov. Číslo 67 800 zapíšeme v tvare a · 10ⁿ, kde 1 ≤ a < 10. Aké číslo je exponent n?
+
+**Správna odpoveď:** 4  
+**Vysvetlenie:** 67 800 = 6,78 · 10⁴: desatinnú čiarku posunieme o 4 miest doľava, aby pred ňou zostala jedna cifra. Exponent je n = 4.  
+**Typická chyba:** Exponent nie je počet núl na konci čísla (2). Je to počet miest, o ktoré sa posunie desatinná čiarka.
+
+#### `vedecky-zapis:open:202`
+
+otvorená · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: stredná · stav: draft
+
+Do mestskej knižnice prišlo za desať rokov 54 000 návštevníkov. Číslo 54 000 zapíšeme v tvare a · 10ⁿ, kde 1 ≤ a < 10. Aké číslo je exponent n?
+
+**Správna odpoveď:** 4  
+**Vysvetlenie:** 54 000 = 5,4 · 10⁴: desatinnú čiarku posunieme o 4 miest doľava, aby pred ňou zostala jedna cifra. Exponent je n = 4.  
+**Typická chyba:** Exponent nie je počet núl na konci čísla (3). Je to počet miest, o ktoré sa posunie desatinná čiarka.
+
+#### `vedecky-zapis:open:303`
+
+otvorená · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: stredná · stav: draft
+
+Zapíš číslo 3,87 · 10⁵ bez mocniny desiatich.
+
+**Správna odpoveď:** 387 000  
+**Vysvetlenie:** Vynásobiť číslom 10⁵ znamená posunúť desatinnú čiarku o 5 miest doprava: 3,87 → 387 000.  
+**Typická chyba:** K cifrám 387 sa nepripisuje 5 núl – desatinná čiarka sa posúva o 5 miest a 2 z nich zaberú cifry za čiarkou.
+
+#### `vedecky-zapis:mc:404`
+
+uzavretá · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: stredná · stav: draft
+
+Zapíš číslo 2,3 · 10⁵ bez mocniny desiatich.
+
+A) 230 000 · B) 2 300 000 · C) 23 000 · D) 23 000 000
+
+**Správna odpoveď:** A) 230 000  
+**Vysvetlenie:** Vynásobiť číslom 10⁵ znamená posunúť desatinnú čiarku o 5 miest doprava: 2,3 → 230 000.  
+**Typická chyba:** K cifrám 23 sa nepripisuje 5 núl – desatinná čiarka sa posúva o 5 miest a 1 z nich zaberú cifry za čiarkou.
+
+#### `vedecky-zapis:mc:505`
+
+uzavretá · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: stredná · stav: draft
+
+Do mestskej knižnice prišlo za desať rokov 191 000 návštevníkov. Ako zapíšeme číslo 191 000 v tvare a · 10ⁿ, kde 1 ≤ a < 10?
+
+A) 1,91 · 10⁵ · B) 1,91 · 10⁴ · C) 1,91 · 10⁶ · D) 1,91 · 10³
+
+**Správna odpoveď:** A) 1,91 · 10⁵  
+**Vysvetlenie:** 191 000 = 1,91 · 10⁵: desatinnú čiarku posunieme o 5 miest doľava, aby pred ňou zostala jedna cifra (1 ≤ a < 10).  
+**Typická chyba:** Exponent nie je počet núl na konci čísla (3) – je to počet miest, o ktoré sa posunie desatinná čiarka (5).
+
+#### `vedecky-zapis:mc:606`
+
+uzavretá · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: stredná · stav: draft
+
+Ktoré z čísel je väčšie ako 100 tisíc a zároveň menšie ako 1 milión?
+
+A) 9 · 10⁵ · B) 4 · 10⁶ · C) 8 · 10⁷ · D) 4 · 10⁴
+
+**Správna odpoveď:** A) 9 · 10⁵  
+**Vysvetlenie:** 100 tisíc = 10⁵ a 1 milión = 10⁶. Medzi nimi sú čísla s exponentom n = 5, napríklad 9 · 10⁵ = 900 000.  
+**Typická chyba:** Rozhoduje exponent: 10⁵ = 100 000. Číslo a (od 1 do 10) mení hodnotu len v rámci jedného rádu.
+
+### Znaky deliteľnosti a NSN troch čísel · `delitelnost-pravidla`
+
+- **Parametre:** cifra: štvor- až päťciferné číslo s jednou hviezdičkou, deliteľnosť 2 až 3 číslami z {2, 3, 4, 5, 9}; NSN: tri intervaly 5–30 minút
+- **Obmedzenia:** cifra: práve jedna cifra 0–9 vyhovuje (aj nula, ak nie je na začiatku); NSN troch čísel je najviac 360 a líši sa od NSN každých dvoch
+- **Nesprávne možnosti z typických chýb:** cifra: splnená len jedna z podmienok; NSN: súčin čísel, NSN len dvoch z nich, súčet čísel
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Ktorou cifrou treba nahradiť hviezdičku, aby bolo číslo {pattern} deliteľné {divisors} bezo zvyšku?
+2. Kód od trezoru je číslo {pattern}, v ktorom Peter zabudol jednu cifru (hviezdička). Vie, že kód je deliteľný {divisors}. Ktorá cifra chýba?
+3. Traja bežci štartujú naraz zo štartu okruhu. Prvý ho obehne za {a} minút, druhý za {b} minút a tretí za {c} minút. Bežia stále rovnakým tempom. Najskôr o koľko minút budú všetci traja znova naraz na štarte?
+4. Z námestia odchádzajú tri autobusové linky: prvá v intervale {a} minút, druhá {b} minút a tretia {c} minút. O 6.00 odišli všetky tri naraz. Najskôr o koľko minút odídu znova všetky tri naraz?
+
+**Príklady úloh:**
+
+#### `delitelnost-pravidla:open:101`
+
+otvorená · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: stredná · stav: draft
+
+Ktorou cifrou treba nahradiť hviezdičku, aby bolo číslo 60*8 deliteľné štyrmi aj deviatimi bezo zvyšku?
+
+**Správna odpoveď:** 4  
+**Vysvetlenie:** Číslo je deliteľné 4, keď je dvojčíslie na konci deliteľné 4; deliteľné 9, keď je ciferný súčet deliteľný 9. To platí len pre cifru 4: 6 048.  
+**Typická chyba:** Číslo musí spĺňať všetky podmienky naraz – over každú z nich, nielen jednu.
+
+#### `delitelnost-pravidla:open:202`
+
+otvorená · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: stredná · stav: draft
+
+Ktorou cifrou treba nahradiť hviezdičku, aby bolo číslo 70*8 deliteľné dvomi aj deviatimi bezo zvyšku?
+
+**Správna odpoveď:** 3  
+**Vysvetlenie:** Číslo je deliteľné 2, keď je posledná cifra párna; deliteľné 9, keď je ciferný súčet deliteľný 9. To platí len pre cifru 3: 7 038.  
+**Typická chyba:** Číslo musí spĺňať všetky podmienky naraz – over každú z nich, nielen jednu.
+
+#### `delitelnost-pravidla:open:303`
+
+otvorená · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: stredná · stav: draft
+
+Z námestia odchádzajú tri autobusové linky: prvá v intervale 10 minút, druhá 15 minút a tretia 25 minút. O 6.00 odišli všetky tri naraz. Najskôr o koľko minút odídu znova všetky tri naraz?
+
+**Správna odpoveď:** 150  
+**Vysvetlenie:** Hľadáme najmenší spoločný násobok čísel 10, 15 a 25: n(10; 15) = 30 a n(30; 25) = 150.  
+**Typická chyba:** Súčin 10 · 15 · 25 = 3 750 je spoločný násobok, ale nie najmenší. A násobok len dvoch z čísel nestačí.
+
+#### `delitelnost-pravidla:mc:404`
+
+uzavretá · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: stredná · stav: draft
+
+Kód od trezoru je číslo 10*52, v ktorom Peter zabudol jednu cifru (hviezdička). Vie, že kód je deliteľný dvomi aj deviatimi. Ktorá cifra chýba?
+
+A) 1 · B) 7 · C) 2 · D) 3
+
+**Správna odpoveď:** A) 1  
+**Vysvetlenie:** Číslo je deliteľné 2, keď je posledná cifra párna; deliteľné 9, keď je ciferný súčet deliteľný 9. To platí len pre cifru 1: 10 152.  
+**Typická chyba:** Číslo musí spĺňať všetky podmienky naraz – over každú z nich, nielen jednu.
+
+#### `delitelnost-pravidla:mc:505`
+
+uzavretá · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: stredná · stav: draft
+
+Ktorou cifrou treba nahradiť hviezdičku, aby bolo číslo 792* deliteľné štyrmi aj tromi bezo zvyšku?
+
+A) 0 · B) 4 · C) 3 · D) 9
+
+**Správna odpoveď:** A) 0  
+**Vysvetlenie:** Číslo je deliteľné 4, keď je dvojčíslie na konci deliteľné 4; deliteľné 3, keď je ciferný súčet deliteľný 3. To platí len pre cifru 0: 7 920.  
+**Typická chyba:** Číslo musí spĺňať všetky podmienky naraz – over každú z nich, nielen jednu.
+
+#### `delitelnost-pravidla:mc:606`
+
+uzavretá · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: stredná · stav: draft
+
+Z námestia odchádzajú tri autobusové linky: prvá v intervale 6 minút, druhá 14 minút a tretia 16 minút. O 6.00 odišli všetky tri naraz. Najskôr o koľko minút odídu znova všetky tri naraz?
+
+A) 336 · B) 1 344 · C) 42 · D) 112
+
+**Správna odpoveď:** A) 336  
+**Vysvetlenie:** Hľadáme najmenší spoločný násobok čísel 6, 14 a 16: n(6; 14) = 42 a n(42; 16) = 336.  
+**Typická chyba:** Súčin 6 · 14 · 16 = 1 344 je spoločný násobok, ale nie najmenší. A násobok len dvoch z čísel nestačí.
+
+### Priemer v praxi: bez jednej hodnoty, potrebný výsledok, vzťah · `priemer-v-praxi`
+
+- **Parametre:** tábor: 10–30 detí s priemerom 10–14 rokov, vedúci 25–55 rokov; testy: 2–5 testov, priemer 20–40 bodov, maximum 50 bodov; čerešne: priemer 8–20 kg, Dušan 2- alebo 3-krát viac ako Emil
+- **Obmedzenia:** všetky priemery a výsledky sú celé čísla aspoň 5; potrebný výsledok je najviac 50 bodov
+- **Nesprávne možnosti z typických chýb:** tábor: priemer všetkých vrátane vedúceho, odčítanie veku vedúceho od priemeru; testy: chýbajúci rozdiel sa pripočíta raz, cieľový priemer; vzťah: zvyšok vydelený len číslom násobku, súčet Dušana a Emila
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Na tábore je {kids} detí a jeden vedúci. Priemerný vek všetkých {all} účastníkov tábora je {avgAll} rokov. Vedúci má {leader} rokov. Aký je priemerný vek detí?
+2. Mária napísala {tests} s priemerom {avg} bodov. Koľko bodov musí získať v ďalšom teste, aby mala priemer zo všetkých testov {target} bodov?
+3. Päť kamarátov zbieralo čerešne. Každý nazbieral priemerne {avg} kg. Adam nazbieral {x1} kg, Boris {x2} kg a Cyril {x3} kg. Dušan nazbieral {times} viac ako Emil. Koľko kilogramov čerešní nazbieral Emil?
+
+**Príklady úloh:**
+
+#### `priemer-v-praxi:open:101`
+
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: ťažká · stav: draft
+
+Na tábore je 17 detí a jeden vedúci. Priemerný vek všetkých 18 účastníkov tábora je 14 rokov. Vedúci má 31 rokov. Aký je priemerný vek detí?
+
+**Správna odpoveď:** 13  
+**Vysvetlenie:** Súčet vekov všetkých 18 účastníkov je 18 · 14 = 252. Bez vedúceho: 252 − 31 = 221. Priemerný vek detí je 221 : 17 = 13.  
+**Typická chyba:** Priemer 14 rokov zahŕňa aj vedúceho. Po jeho odčítaní treba deliť počtom detí (17), nie počtom všetkých účastníkov.
+
+#### `priemer-v-praxi:open:202`
+
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: ťažká · stav: draft
+
+Na tábore je 21 detí a jeden vedúci. Priemerný vek všetkých 22 účastníkov tábora je 13 rokov. Vedúci má 55 rokov. Aký je priemerný vek detí?
+
+**Správna odpoveď:** 11  
+**Vysvetlenie:** Súčet vekov všetkých 22 účastníkov je 22 · 13 = 286. Bez vedúceho: 286 − 55 = 231. Priemerný vek detí je 231 : 21 = 11.  
+**Typická chyba:** Priemer 13 rokov zahŕňa aj vedúceho. Po jeho odčítaní treba deliť počtom detí (21), nie počtom všetkých účastníkov.
+
+#### `priemer-v-praxi:open:303`
+
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: ťažká · stav: draft
+
+Päť kamarátov zbieralo čerešne. Každý nazbieral priemerne 11 kg. Adam nazbieral 6 kg, Boris 5 kg a Cyril 16 kg. Dušan nazbieral trikrát viac ako Emil. Koľko kilogramov čerešní nazbieral Emil?
+
+**Správna odpoveď:** 7  
+**Vysvetlenie:** Spolu nazbierali 5 · 11 = 55 kg. Dušan a Emil nazbierali 55 − 6 − 5 − 16 = 28 kg. Ak Emil nazbieral x kg, Dušan 3x kg, teda 4x = 28 a x = 7.  
+**Typická chyba:** Zvyšných 28 kg patrí Dušanovi aj Emilovi spolu: to je x + 3x = 4x, nie 3x.
+
+#### `priemer-v-praxi:mc:404`
+
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: ťažká · stav: draft
+
+Mária napísala 5 testov s priemerom 23 bodov. Koľko bodov musí získať v ďalšom teste, aby mala priemer zo všetkých testov 24 bodov?
+
+A) 29 · B) 25 · C) 24 · D) 144
+
+**Správna odpoveď:** A) 29  
+**Vysvetlenie:** Po 6 testoch má byť súčet bodov 6 · 24 = 144. Doteraz má 5 · 23 = 115 bodov, teda potrebuje 144 − 115 = 29 bodov.  
+**Typická chyba:** Nestačí získať o 1 bodov viac, ako je cieľový priemer – rozdiel 1 bodov chýba v každom z 5 doterajších testov.
+
+#### `priemer-v-praxi:mc:505`
+
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: ťažká · stav: draft
+
+Na tábore je 19 detí a jeden vedúci. Priemerný vek všetkých 20 účastníkov tábora je 15 rokov. Vedúci má 53 rokov. Aký je priemerný vek detí?
+
+A) 13 · B) 15 · C) 12,4 · D) 14
+
+**Správna odpoveď:** A) 13  
+**Vysvetlenie:** Súčet vekov všetkých 20 účastníkov je 20 · 15 = 300. Bez vedúceho: 300 − 53 = 247. Priemerný vek detí je 247 : 19 = 13.  
+**Typická chyba:** Priemer 15 rokov zahŕňa aj vedúceho. Po jeho odčítaní treba deliť počtom detí (19), nie počtom všetkých účastníkov.
+
+#### `priemer-v-praxi:mc:606`
+
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: ťažká · stav: draft
+
+Päť kamarátov zbieralo čerešne. Každý nazbieral priemerne 19 kg. Adam nazbieral 24 kg, Boris 20 kg a Cyril 18 kg. Dušan nazbieral dvakrát viac ako Emil. Koľko kilogramov čerešní nazbieral Emil?
+
+A) 11 · B) 16,5 · C) 33 · D) 22
+
+**Správna odpoveď:** A) 11  
+**Vysvetlenie:** Spolu nazbierali 5 · 19 = 95 kg. Dušan a Emil nazbierali 95 − 24 − 20 − 18 = 33 kg. Ak Emil nazbieral x kg, Dušan 2x kg, teda 3x = 33 a x = 11.  
+**Typická chyba:** Zvyšných 33 kg patrí Dušanovi aj Emilovi spolu: to je x + 2x = 3x, nie 2x.

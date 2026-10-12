@@ -61,7 +61,7 @@ describe('all templates', () => {
         }
         // Distractors must not have the same value as the answer (e.g. 45 l vs 45,0 l, 2/4 vs 1/2).
         // Expressions like "4x − 7" and points like "[3; −2]" are not numbers; they are compared as text above.
-        if (task.type === 'mc' && !/x|\[|=/.test(task.correct)) {
+        if (task.type === 'mc' && !/x|\[|=|·/.test(task.correct)) {
           const v = task.correct.includes('/') ? fractionValue(task.correct) : parseNumber(task.correct);
           for (const o of task.options.filter((o) => o !== task.correct)) {
             const ov = o.includes('/') ? fractionValue(o) : parseNumber(o);
@@ -769,6 +769,138 @@ describe('batch 5 – answers re-solved from the prompt', () => {
       const names = Object.keys(given);
       const expected = new Function(...names, `return ${js(rhs)};`)(...names.map((n) => given[n]));
       assert.ok(close(value(task), expected), `${task.id}: ${task.correct} ≠ ${expected}`);
+    }
+  });
+
+  test('percenta-v-praxi', () => {
+    for (const task of allTasks(byId('percenta-v-praxi'))) {
+      const nums = numbersIn(task.prompt);
+      const x = value(task);
+      if (/obsaden/.test(task.prompt)) {
+        const [p1, n, p2] = nums;
+        assert.ok(close(x, (n * 100) / (p2 - p1)) && Number.isInteger(x), task.id);
+        assert.ok(Number.isInteger((x * p1) / 100) && n >= 5, task.id);
+      } else if (/Lyže/.test(task.prompt)) {
+        const [price, p] = nums;
+        const sale = (price * (100 - p)) / 100;
+        assert.ok(close(sale * (1 + x / 100), price), task.id);
+      } else if (/sledovateľov/.test(task.prompt)) {
+        const [a, p] = nums;
+        const steps = { 'v januári v marci': 2, 'v januári v apríli': 3, 'v septembri v novembri': 2, 'v septembri v decembri': 3, 'v marci v máji': 2 }[
+          [...task.prompt.matchAll(/v (januári|marci|apríli|máji|septembri|novembri|decembri)/g)].map((m) => m[0]).join(' ')
+        ]!;
+        assert.ok(steps, task.id);
+        assert.ok(close(x, a * (1 + p / 100) ** steps) && Number.isInteger(x), task.id);
+      } else if (/Babka/.test(task.prompt)) {
+        const [deposit, p] = nums;
+        assert.ok(close(x, Math.round(deposit * (1 + p / 100) ** 2 * 100) / 100), task.id);
+        assert.ok(close(x * 100, Math.round(x * 100)), task.id);
+      } else {
+        const [old, fresh] = nums;
+        assert.ok(close(x, ((fresh - old) / old) * 100), task.id);
+      }
+    }
+  });
+
+  test('zlomky-celok', () => {
+    const fracs = (text: string) => [...text.matchAll(/(\d+)\/(\d+)/g)].map((m) => Number(m[1]) / Number(m[2]));
+    for (const task of allTasks(byId('zlomky-celok'))) {
+      const f = fracs(task.prompt);
+      const nums = numbersIn(task.prompt.replace(/\d+\/\d+/g, ''));
+      if (/útulok/.test(task.prompt)) {
+        assert.ok(close(value(task), nums[0] / f[0]), task.id);
+      } else if (/súboru/.test(task.prompt)) {
+        assert.ok(close(value(task), nums[0] / (1 - f[0])) && Number.isInteger(value(task)), task.id);
+      } else if (/Turisti/.test(task.prompt)) {
+        const expected = (1 - f[0]) * (1 - f[1]);
+        assert.ok(close(fractionValue(task.correct)!, expected), task.id);
+        assert.equal(gcd(...(task.correct.split('/').map(Number) as [number, number])), 1, `${task.id}: not in lowest terms`);
+      } else if (/Záhrada/.test(task.prompt)) {
+        const area = nums[0];
+        assert.ok(close(value(task), area * (1 - f[0]) * f[1]) && Number.isInteger(value(task)), task.id);
+      } else {
+        const rest = nums[0];
+        assert.ok(close(value(task), rest / (1 - f[0] - f[1])) && Number.isInteger(value(task)), task.id);
+      }
+    }
+  });
+
+  test('rovnice-zlomky', () => {
+    for (const task of allTasks(byId('rovnice-zlomky'))) {
+      const eq = /(?:rovnic[ue]|platí) (.+?)[.?]$/.exec(task.prompt.replace(/ /g, ' '))?.[1];
+      assert.ok(eq, task.id);
+      const [lhs, rhs] = eq!.split(' = ').map(toJs);
+      const x = value(task);
+      assert.ok(Number.isInteger(x), task.id);
+      assert.ok(close(lhs(x), rhs(x)), `${task.id}: x = ${x} does not solve ${eq}`);
+      assert.ok(!close(lhs(x + 1), rhs(x + 1)), `${task.id}: ${eq} is not a single-solution equation`);
+    }
+  });
+
+  test('vedecky-zapis', () => {
+    const SUP: Record<string, string> = { '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9' };
+    /** "1,018 · 10⁷" → 10 180 000 */
+    const sciValue = (s: string) => {
+      const m = /(\d+(?:,\d+)?) · 10([⁰¹²³⁴⁵⁶⁷⁸⁹]+)/.exec(s);
+      return m ? parseNumber(m[1])! * 10 ** Number([...m[2]].map((c) => SUP[c]).join('')) : null;
+    };
+    for (const task of allTasks(byId('vedecky-zapis'))) {
+      if (/bez mocniny/.test(task.prompt)) {
+        assert.ok(close(value(task), sciValue(task.prompt)!), task.id);
+      } else if (/väčšie ako/.test(task.prompt)) {
+        const v = sciValue(task.correct)!;
+        const words: Record<string, number> = { tisíc: 1e3, '10 tisíc': 1e4, '100 tisíc': 1e5, '1 milión': 1e6, '10 miliónov': 1e7, '100 miliónov': 1e8 };
+        const [, low, high] = /väčšie ako (.+?) a zároveň menšie ako (.+?)\?/.exec(task.prompt.replace(/ /g, ' '))!;
+        assert.ok(v > words[low] && v < words[high], task.id);
+        for (const o of task.type === 'mc' ? task.options.filter((o) => o !== task.correct) : []) {
+          const ov = sciValue(o)!;
+          assert.ok(!(ov > words[low] && ov < words[high]), `${task.id}: ${o} also fits`);
+        }
+      } else {
+        const big = numbersIn(task.prompt)[0];
+        const [mant, n] = task.type === 'open' ? [big / 10 ** value(task), value(task)] : [parseNumber(task.correct)!, 0];
+        if (task.type === 'open') assert.ok(mant >= 1 && mant < 10, task.id);
+        else {
+          assert.ok(close(sciValue(task.correct)!, big), task.id);
+          for (const o of task.options.filter((o) => o !== task.correct)) assert.ok(!close(sciValue(o)!, big), `${task.id}: ${o}`);
+        }
+        void n;
+      }
+    }
+  });
+
+  test('delitelnost-pravidla', () => {
+    const WORDS: Record<string, number> = { dvomi: 2, tromi: 3, štyrmi: 4, piatimi: 5, deviatimi: 9 };
+    for (const task of allTasks(byId('delitelnost-pravidla'))) {
+      if (/\*/.test(task.prompt)) {
+        const pattern = /(\d*\*\d*)/.exec(task.prompt)![1];
+        const divs = [...task.prompt.matchAll(/(dvomi|tromi|štyrmi|piatimi|deviatimi)/g)].map((m) => WORDS[m[1]]);
+        const fits = Array.from({ length: 10 }, (_, d) => d).filter((d) => divs.every((k) => Number(pattern.replace('*', String(d))) % k === 0));
+        assert.deepEqual(fits, [value(task)], `${task.id}: ${pattern} / ${divs}`);
+      } else {
+        const [a, b, c] = numbersIn(task.prompt.replace(/6\.00/, ''));
+        assert.equal(value(task), lcm(lcm(a, b), c), task.id);
+        assert.ok(a >= 5, task.id);
+      }
+    }
+  });
+
+  test('priemer-v-praxi', () => {
+    for (const task of allTasks(byId('priemer-v-praxi'))) {
+      const nums = numbersIn(task.prompt);
+      const x = value(task);
+      if (/tábore/.test(task.prompt)) {
+        const [kids, all, avgAll, leader] = nums;
+        assert.equal(all, kids + 1, task.id);
+        assert.ok(close(x, (all * avgAll - leader) / kids), task.id);
+      } else if (/Mária/.test(task.prompt)) {
+        const [k, avg, target] = nums;
+        assert.ok(close((k * avg + x) / (k + 1), target) && x <= 50, task.id);
+      } else {
+        const [avg, a, b, c] = nums;
+        const times = /dvakrát/.test(task.prompt) ? 2 : 3;
+        assert.ok(close(a + b + c + x + times * x, 5 * avg) && Number.isInteger(x), task.id);
+      }
     }
   });
 });
