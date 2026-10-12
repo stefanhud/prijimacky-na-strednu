@@ -35,6 +35,12 @@ Everything below is prepared; it can start as soon as Apple confirms the Apple D
    - External testing for the teachers: create a group (e.g. „Učiteľky“), fill in the test information below, add the build and submit it for Beta App Review (usually within 1–2 days). Then add the teachers' e-mails; they get an invitation, install the TestFlight app and then Prijímačky.
    - Every new build (`npm run build:ios` + `npm run submit:ios`) reaches the testers automatically; small updates of an already reviewed version usually skip the review.
 
+## Before a build: the lock file must suit npm 10
+
+EAS Build installs with `npm ci` on Node 22 / **npm 10.9.8**; locally it is npm 11, which writes optional peer dependencies differently. After changing dependencies, check the lock file the way the build server does – otherwise the build fails in „Install dependencies“ (2026-10-12: `npx expo install --fix` left out `react-native-worklets`):
+
+    npx --yes npm@10.9.8 ci --dry-run
+
 ## Updates without a new build (EAS Update)
 
 Content and JavaScript changes (new tasks, text fixes, screens) do not need a new build:
