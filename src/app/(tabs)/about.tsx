@@ -117,20 +117,6 @@ export default function About() {
 
       <ReminderSettings progress={progress} onChange={reload} />
 
-      <SectionTitle>Neoficiálna aplikácia</SectionTitle>
-      <Card>
-        <Txt>
-          Deviatak – Test9 je neoficiálna cvičná aplikácia na prípravu na Testovanie 9 a prijímacie skúšky na strednú
-          školu. Nie je spojená s Národným inštitútom vzdelávania a mládeže (NIVaM) ani s ním nespolupracuje.
-        </Txt>
-        <Txt>
-          Všetky úlohy a vlastné texty v aplikácii sú pôvodné. Nie sú to úlohy z testov NIVaM ani ich upravené verzie – iba
-          napodobňujú formát testu a témy, ktoré sa v ňom objavujú. Ukážky z diel klasikov (napríklad Dobšinského či
-          Kukučína) pochádzajú zo starých vydaní, ktoré sú voľným dielom.
-        </Txt>
-        <Txt>Úlohy a vlastné texty pripravujeme s pomocou umelej inteligencie a postupne ich kontrolujú učiteľky.</Txt>
-      </Card>
-
       <SectionTitle>Testy z minulých rokov</SectionTitle>
       <Card>
         <Txt>
@@ -185,6 +171,20 @@ export default function About() {
           Verzia {version}
         </Txt>
       </View>
+
+      <SectionTitle>Neoficiálna aplikácia</SectionTitle>
+      <Card>
+        <Txt>
+          Deviatak – Test9 je neoficiálna cvičná aplikácia na prípravu na Testovanie 9 a prijímacie skúšky na strednú
+          školu. Nie je spojená s Národným inštitútom vzdelávania a mládeže (NIVaM) ani s ním nespolupracuje.
+        </Txt>
+        <Txt>
+          Všetky úlohy a vlastné texty v aplikácii sú pôvodné. Nie sú to úlohy z testov NIVaM ani ich upravené verzie – iba
+          napodobňujú formát testu a témy, ktoré sa v ňom objavujú. Ukážky z diel klasikov (napríklad Dobšinského či
+          Kukučína) pochádzajú zo starých vydaní, ktoré sú voľným dielom.
+        </Txt>
+        <Txt>Úlohy a vlastné texty pripravujeme s pomocou umelej inteligencie a postupne ich kontrolujú učiteľky.</Txt>
+      </Card>
     </Screen>
   );
 }
