@@ -4027,3 +4027,466 @@ A) 11 · B) 16,5 · C) 33 · D) 22
 **Správna odpoveď:** A) 11  
 **Vysvetlenie:** Spolu nazbierali 5 · 19 = 95 kg. Dušan a Emil nazbierali 95 − 24 − 20 − 18 = 33 kg. Ak Emil nazbieral x kg, Dušan 2x kg, teda 3x = 33 a x = 11.  
 **Typická chyba:** Zvyšných 33 kg patrí Dušanovi aj Emilovi spolu: to je x + 2x = 3x, nie 2x.
+
+### Údaje v diagramoch a tabuľkách: percentá, chýbajúci údaj, rast, pravdivosť tvrdení · `data-v-praxi`
+
+- **Parametre:** knihy: 5 stĺpcov (0 až 4 a viac kníh), 2–30 žiakov v stĺpci; krúžky: 4–5 krúžkov, 120–400 žiakov (po 40), podiely 5–40 % po 2,5 %; návštevnosť: 4 zariadenia, 5 000–60 000 návštevníkov, zmena −10 až +45 %; súťaž: 5 družstiev, 20–90 bodov
+- **Obmedzenia:** percentá na zaokrúhlenie nie sú blízko x,5; počty žiakov v krúžkoch vychádzajú celé; pri „o viac ako p %“ vyhovuje práve jedno zariadenie (ostatné sú aspoň o 3 percentuálne body nižšie) a nie je to zariadenie s najväčším nárastom v počte ľudí; v súťaži je nepravdivé práve jedno zo 4 tvrdení
+- **Nesprávne možnosti z typických chýb:** knihy: bez stĺpca „k kníh“, doplnok do 100 %, počet žiakov namiesto percent, zaokrúhlenie nesprávnym smerom; krúžky: percento namiesto počtu, počet žiakov ostatných krúžkov; rast: nárast vydelený novým počtom, nový počet v percentách starého; súťaž: tvrdenie s posunutým číslom alebo inou dvojicou družstiev
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Diagram ukazuje, koľko kníh prečítali cez leto žiaci 9. ročníka. Koľko percent žiakov prečítalo aspoň {k}? Výsledok zaokrúhli na celé číslo.
+2. Každý z {n} žiakov školy chodí práve na jeden krúžok. Tabuľka ukazuje, aká časť žiakov chodí na ktorý krúžok, jeden údaj však chýba. Koľko žiakov chodí na {club} krúžok?
+3. Tabuľka ukazuje počet návštevníkov mestských zariadení v rokoch 2024 a 2025. O koľko percent stúpol počet návštevníkov {place} v roku 2025 oproti roku 2024? Výsledok zaokrúhli na celé číslo. _(len otvorená)_
+4. Tabuľka ukazuje počet návštevníkov mestských zariadení v rokoch 2024 a 2025. V ktorom zariadení stúpol počet návštevníkov v roku 2025 oproti roku 2024 o viac ako {p}? _(len uzavretá)_
+5. Diagram ukazuje, koľko bodov získali družstvá v školskej súťaži. Ktoré z tvrdení je nepravdivé? _(len uzavretá)_
+
+**Príklady úloh:**
+
+#### `data-v-praxi:open:101`
+
+otvorená · Vzťahy, tabuľky, diagramy – Čítanie údajov z tabuliek a diagramov · náročnosť: ťažká · stav: draft
+
+**Graf: Počet žiakov podľa počtu prečítaných kníh**
+
+| | počet |
+| --- | --- |
+| 0 kníh | 29 |
+| 1 kniha | 8 |
+| 2 knihy | 4 |
+| 3 knihy | 13 |
+| 4 a viac | 25 |
+
+Diagram ukazuje, koľko kníh prečítali cez leto žiaci 9. ročníka. Koľko percent žiakov prečítalo aspoň 2 knihy? Výsledok zaokrúhli na celé číslo.
+
+**Správna odpoveď:** 53 %  
+**Vysvetlenie:** Všetkých žiakov je 29 + 8 + 4 + 13 + 25 = 79. Aspoň 2 knihy prečítalo 4 + 13 + 25 = 42 žiakov. To je 42 : 79 · 100 ≐ 53,2 %, po zaokrúhlení 53 %.  
+**Typická chyba:** „Aspoň 2 knihy“ zahŕňa aj žiakov, ktorí prečítali práve 2 knihy. A pýtame sa na percentá, nie na počet žiakov.
+
+#### `data-v-praxi:open:202`
+
+otvorená · Vzťahy, tabuľky, diagramy – Čítanie údajov z tabuliek a diagramov · náročnosť: ťažká · stav: draft
+
+**Graf: Počet žiakov podľa počtu prečítaných kníh**
+
+| | počet |
+| --- | --- |
+| 0 kníh | 29 |
+| 1 kniha | 8 |
+| 2 knihy | 16 |
+| 3 knihy | 12 |
+| 4 a viac | 10 |
+
+Diagram ukazuje, koľko kníh prečítali cez leto žiaci 9. ročníka. Koľko percent žiakov prečítalo aspoň 2 knihy? Výsledok zaokrúhli na celé číslo.
+
+**Správna odpoveď:** 51 %  
+**Vysvetlenie:** Všetkých žiakov je 29 + 8 + 16 + 12 + 10 = 75. Aspoň 2 knihy prečítalo 16 + 12 + 10 = 38 žiakov. To je 38 : 75 · 100 ≐ 50,7 %, po zaokrúhlení 51 %.  
+**Typická chyba:** „Aspoň 2 knihy“ zahŕňa aj žiakov, ktorí prečítali práve 2 knihy. A pýtame sa na percentá, nie na počet žiakov.
+
+#### `data-v-praxi:open:303`
+
+otvorená · Vzťahy, tabuľky, diagramy – Čítanie údajov z tabuliek a diagramov · náročnosť: ťažká · stav: draft
+
+| Zariadenie | Rok 2024 | Rok 2025 |
+| --- | --- | --- |
+| Múzeum | 41 100 | 47 700 |
+| Mestský bazén | 22 500 | 26 360 |
+| Hvezdáreň | 24 700 | 28 850 |
+| Kino | 14 500 | 20 500 |
+
+Tabuľka ukazuje počet návštevníkov mestských zariadení v rokoch 2024 a 2025. O koľko percent stúpol počet návštevníkov hvezdárne v roku 2025 oproti roku 2024? Výsledok zaokrúhli na celé číslo.
+
+**Správna odpoveď:** 17 %  
+**Vysvetlenie:** Nárast vydelíme počtom z roku 2024: (28 850 − 24 700) : 24 700 · 100 ≐ 16,8 %, po zaokrúhlení 17 %.  
+**Typická chyba:** Percentá nárastu sa počítajú z pôvodného počtu (rok 2024), nie z nového.
+
+#### `data-v-praxi:mc:404`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Čítanie údajov z tabuliek a diagramov · náročnosť: stredná · stav: draft
+
+| Krúžok | Časť žiakov |
+| --- | --- |
+| Robotický | ? |
+| Spevácky | 40 % |
+| Dramatický | 15 % |
+| Výtvarný | 5 % |
+| Športový | 12,5 % |
+
+Každý z 360 žiakov školy chodí práve na jeden krúžok. Tabuľka ukazuje, aká časť žiakov chodí na ktorý krúžok, jeden údaj však chýba. Koľko žiakov chodí na robotický krúžok?
+
+A) 99 · B) 261 · C) 45 · D) 103
+
+**Správna odpoveď:** A) 99  
+**Vysvetlenie:** Všetky časti spolu tvoria 100 %. Na robotický krúžok chodí 100 % − 40 % − 15 % − 5 % − 12,5 % = 27,5 % žiakov. 27,5 % z 360 je 360 · 0,275 = 99.  
+**Typická chyba:** 27,5 % je časť žiakov, nie ich počet – z 360 žiakov ju treba ešte vypočítať.
+
+#### `data-v-praxi:mc:505`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Čítanie údajov z tabuliek a diagramov · náročnosť: ťažká · stav: draft
+
+**Graf: Počet žiakov podľa počtu prečítaných kníh**
+
+| | počet |
+| --- | --- |
+| 0 kníh | 27 |
+| 1 kniha | 17 |
+| 2 knihy | 4 |
+| 3 knihy | 27 |
+| 4 a viac | 12 |
+
+Diagram ukazuje, koľko kníh prečítali cez leto žiaci 9. ročníka. Koľko percent žiakov prečítalo aspoň 3 knihy? Výsledok zaokrúhli na celé číslo.
+
+A) 45 % · B) 14 % · C) 55 % · D) 44 %
+
+**Správna odpoveď:** A) 45 %  
+**Vysvetlenie:** Všetkých žiakov je 27 + 17 + 4 + 27 + 12 = 87. Aspoň 3 knihy prečítalo 27 + 12 = 39 žiakov. To je 39 : 87 · 100 ≐ 44,8 %, po zaokrúhlení 45 %.  
+**Typická chyba:** „Aspoň 3 knihy“ zahŕňa aj žiakov, ktorí prečítali práve 3 knihy. A pýtame sa na percentá, nie na počet žiakov.
+
+#### `data-v-praxi:mc:606`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Čítanie údajov z tabuliek a diagramov · náročnosť: stredná · stav: draft
+
+**Graf: Body družstiev v súťaži**
+
+| | počet |
+| --- | --- |
+| Červení | 61 |
+| Modrí | 83 |
+| Zelení | 25 |
+| Žltí | 52 |
+| Bieli | 35 |
+
+Diagram ukazuje, koľko bodov získali družstvá v školskej súťaži. Ktoré z tvrdení je nepravdivé?
+
+A) Priemerný počet bodov na jedno družstvo je 53,2. · B) Najviac bodov získali Modrí. · C) Červení získali viac ako dvakrát toľko bodov ako Zelení. · D) Všetky družstvá spolu získali 256 bodov.
+
+**Správna odpoveď:** A) Priemerný počet bodov na jedno družstvo je 53,2.  
+**Vysvetlenie:** Overíme každé tvrdenie v diagrame. Najviac bodov (83) získali Modrí. Priemer je 256 : 5 = 51,2. Zelení získali 25 bodov, dvakrát toľko je 50 a Červení získali 61 bodov – to je viac. Spolu získali 61 + 83 + 25 + 52 + 35 = 256 bodov. Nepravdivé je tvrdenie „Priemerný počet bodov na jedno družstvo je 53,2“.  
+**Typická chyba:** Over všetky štyri tvrdenia – nestačí nájsť jedno, ktoré vyzerá podozrivo. Pri „viac ako dvakrát“ porovnaj s dvojnásobkom menšieho čísla.
+
+### Úmernosť v dvoch krokoch: dve veličiny naraz, zmena počtu pracovníkov, najmenší počet · `umernost-dve`
+
+- **Parametre:** tlačiarne: 5–12 tlačiarní, 5–30 minút, 5–20 letákov za minútu na tlačiareň; oprava: 5–15 robotníkov, 6–12 hodín denne, 4–30 dní; maľovanie: 5–12 maliarov, 6–24 dní, zmena po 2 a viac dňoch; brigádnici: 2–12 brigádnikov, 4–20 dní
+- **Obmedzenia:** všetky výsledky sú celé čísla; pri najmenšom počte nevychádza podiel celý, takže treba zaokrúhliť nahor; nový čas sa líši od pôvodného
+- **Nesprávne možnosti z typických chýb:** zmenená len jedna z dvoch veličín, nepriama úmernosť počítaná ako priama, zabudnuté dni pred zmenou, akoby zmena bola od začiatku, zaokrúhlenie nadol
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Za {t1} minút vytlačí {m1} rovnakých tlačiarní spolu {p1} letákov. Koľko letákov vytlačí za {t2} minút {m2} takých tlačiarní?
+2. Keď na oprave cesty pracuje {n1} robotníkov {h1} hodín denne, oprava trvá {t1}. Koľko dní bude oprava trvať, ak na nej bude pracovať {n2} robotníkov {h2} hodín denne?
+3. Vymaľovanie školy malo trvať {t1}, ak na ňom bude pracovať {n1} maliarov. Po {d} dňoch sa počet maliarov {change} na {n2}. Koľko dní trvalo vymaľovanie školy celkovo? Všetci maliari pracujú rovnakým tempom.
+4. Zber jabĺk v sade by {n1} brigádnikom trval {t1}. Najmenej koľko brigádnikov treba, aby zber trval najviac {t2}? Všetci pracujú rovnakým tempom.
+
+**Príklady úloh:**
+
+#### `umernost-dve:open:101`
+
+otvorená · Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť · náročnosť: stredná · stav: draft
+
+Za 20 minút vytlačí 11 rovnakých tlačiarní spolu 3 520 letákov. Koľko letákov vytlačí za 15 minút 9 takých tlačiarní?
+
+**Správna odpoveď:** 2 160  
+**Vysvetlenie:** Jedna tlačiareň vytlačí za 1 minútu 3 520 : (11 · 20) = 16 letákov. 9 tlačiarní za 15 minút vytlačí 16 · 9 · 15 = 2 160 letákov.  
+**Typická chyba:** Menia sa obe veličiny – počet tlačiarní aj čas. Najjednoduchšie je zistiť, koľko vytlačí jedna tlačiareň za jednu minútu.
+
+#### `umernost-dve:open:202`
+
+otvorená · Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť · náročnosť: stredná · stav: draft
+
+Za 15 minút vytlačí 7 rovnakých tlačiarní spolu 630 letákov. Koľko letákov vytlačí za 10 minút 8 takých tlačiarní?
+
+**Správna odpoveď:** 480  
+**Vysvetlenie:** Jedna tlačiareň vytlačí za 1 minútu 630 : (7 · 15) = 6 letákov. 8 tlačiarní za 10 minút vytlačí 6 · 8 · 10 = 480 letákov.  
+**Typická chyba:** Menia sa obe veličiny – počet tlačiarní aj čas. Najjednoduchšie je zistiť, koľko vytlačí jedna tlačiareň za jednu minútu.
+
+#### `umernost-dve:open:303`
+
+otvorená · Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť · náročnosť: ťažká · stav: draft
+
+Zber jabĺk v sade by 5 brigádnikom trval 15 dní. Najmenej koľko brigádnikov treba, aby zber trval najviac 8 dní? Všetci pracujú rovnakým tempom.
+
+**Správna odpoveď:** 10  
+**Vysvetlenie:** Celý zber je 5 · 15 = 75 dní práce jedného brigádnika. Za 8 dní by to zvládlo 75 : 8 ≐ 9,38 brigádnika. Počet ľudí musí byť celé číslo, a s 9 by zber trval dlhšie, preto treba aspoň 10 brigádnikov.  
+**Typická chyba:** Tu sa zaokrúhľuje vždy nahor: s 9 brigádnikmi by zber za 8 dní nestihli.
+
+#### `umernost-dve:mc:404`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť · náročnosť: ťažká · stav: draft
+
+Keď na oprave cesty pracuje 14 robotníkov 6 hodín denne, oprava trvá 20 dní. Koľko dní bude oprava trvať, ak na nej bude pracovať 6 robotníkov 8 hodín denne?
+
+A) 35 · B) 15 · C) 36 · D) 34
+
+**Správna odpoveď:** A) 35  
+**Vysvetlenie:** Celá oprava potrebuje 14 · 6 · 20 = 1 680 hodín práce jedného robotníka. 6 robotníkov odpracuje za deň 6 · 8 = 48 hodín, teda oprava bude trvať 1 680 : 48 = 35 dní.  
+**Typická chyba:** Viac robotníkov a dlhšia pracovná doba znamenajú menej dní – je to nepriama úmernosť, a to pri oboch veličinách naraz.
+
+#### `umernost-dve:mc:505`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť · náročnosť: stredná · stav: draft
+
+Za 5 minút vytlačí 11 rovnakých tlačiarní spolu 550 letákov. Koľko letákov vytlačí za 30 minút 9 takých tlačiarní?
+
+A) 2 700 · B) 450 · C) 3 300 · D) 75
+
+**Správna odpoveď:** A) 2 700  
+**Vysvetlenie:** Jedna tlačiareň vytlačí za 1 minútu 550 : (11 · 5) = 10 letákov. 9 tlačiarní za 30 minút vytlačí 10 · 9 · 30 = 2 700 letákov.  
+**Typická chyba:** Menia sa obe veličiny – počet tlačiarní aj čas. Najjednoduchšie je zistiť, koľko vytlačí jedna tlačiareň za jednu minútu.
+
+#### `umernost-dve:mc:606`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť · náročnosť: ťažká · stav: draft
+
+Zber jabĺk v sade by 8 brigádnikom trval 19 dní. Najmenej koľko brigádnikov treba, aby zber trval najviac 7 dní? Všetci pracujú rovnakým tempom.
+
+A) 22 · B) 21 · C) 3 · D) 20
+
+**Správna odpoveď:** A) 22  
+**Vysvetlenie:** Celý zber je 8 · 19 = 152 dní práce jedného brigádnika. Za 7 dní by to zvládlo 152 : 7 ≐ 21,71 brigádnika. Počet ľudí musí byť celé číslo, a s 21 by zber trval dlhšie, preto treba aspoň 22 brigádnikov.  
+**Typická chyba:** Tu sa zaokrúhľuje vždy nahor: s 21 brigádnikmi by zber za 7 dní nestihli.
+
+### Pravdepodobnosť v dvoch krokoch: po vybratí, pridanie lístkov, kartičky, dve kocky · `pravdepodobnost-viac`
+
+- **Parametre:** po vybratí: 2–3 druhy, 2–9 kusov z každého; tombola: 20–60 lístkov, 5–15 výherných, cieľ 5–50 %; kartičky: 20, 25 alebo 50 kartičiek; kocky: súčet 3–11 alebo väčší ako 6–10
+- **Obmedzenia:** výsledky sú zlomky v základnom tvare alebo celé percentá; počet pridaných lístkov je celé kladné číslo; pri tombole je cieľová pravdepodobnosť iná ako pôvodná
+- **Nesprávne možnosti z typických chýb:** po vybratí: zabudnuté odobratie kusu, odobratý kus iného druhu; tombola: celkový počet lístkov namiesto pridaných, pridané lístky nezvýšia celkový počet; kartičky: 1 ako prvočíslo, dvakrát započítané čísla, počet namiesto percent; kocky: všetky súčty rovnako pravdepodobné, dvojice bez poradia
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Peter má v krabičke {list}. Bez pozerania si vzal {first} a zjedol ho. Aká je pravdepodobnosť, že si potom bez pozerania vezme {target}?
+2. Lukáš vložil do vrecúška {list}. Bez pozerania vytiahol {first} a odložil ho bokom. Aká je pravdepodobnosť, že potom vytiahne {target}?
+3. V tombole je {n} lístkov a {w} z nich vyhráva. Koľko lístkov, ktoré nevyhrávajú, treba do tomboly pridať, aby bola pravdepodobnosť výhry {p}?
+4. V tombole je {n} lístkov a {w} z nich vyhráva. Koľko výherných lístkov treba do tomboly pridať, aby bola pravdepodobnosť výhry {p}?
+5. Na stole leží {n} kartičiek s číslami od 1 do {n}, na každej je iné číslo. Eva bez pozerania otočí jednu kartičku. Aká je pravdepodobnosť, že na nej bude {condition}? Výsledok zapíš v percentách.
+6. Adam hodí naraz dvoma hracími kockami a sčíta čísla, ktoré na nich padli. Aká je pravdepodobnosť, že súčet bude {condition}?
+
+**Príklady úloh:**
+
+#### `pravdepodobnost-viac:open:101`
+
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: ťažká · stav: draft
+
+Peter má v krabičke 7 pomarančových cukríkov, 9 jahodových cukríkov a 4 citrónové cukríky. Bez pozerania si vzal pomarančový cukrík a zjedol ho. Aká je pravdepodobnosť, že si potom bez pozerania vezme pomarančový cukrík? Výsledok zapíš ako zlomok v základnom tvare.
+
+**Správna odpoveď:** 6/19  
+**Vysvetlenie:** Na začiatku ich bolo spolu 7 + 9 + 4 = 20, po prvom ťahu už len 19. Prvý kus bol rovnakého druhu, preto sa počet priaznivých zmenší na 7 − 1 = 6. Pravdepodobnosť je 6/19.  
+**Typická chyba:** Odobratý kus chýba v počte všetkých kusov aj v počte priaznivých, lebo bol rovnakého druhu.
+
+#### `pravdepodobnost-viac:open:202`
+
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: ťažká · stav: draft
+
+Peter má v krabičke 6 malinových cukríkov a 5 mätových cukríkov. Bez pozerania si vzal malinový cukrík a zjedol ho. Aká je pravdepodobnosť, že si potom bez pozerania vezme malinový cukrík? Výsledok zapíš ako zlomok v základnom tvare.
+
+**Správna odpoveď:** 1/2  
+**Vysvetlenie:** Na začiatku ich bolo spolu 6 + 5 = 11, po prvom ťahu už len 10. Prvý kus bol rovnakého druhu, preto sa počet priaznivých zmenší na 6 − 1 = 5. Pravdepodobnosť je 5/10 = 1/2.  
+**Typická chyba:** Odobratý kus chýba v počte všetkých kusov aj v počte priaznivých, lebo bol rovnakého druhu.
+
+#### `pravdepodobnost-viac:open:303`
+
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: stredná · stav: draft
+
+Adam hodí naraz dvoma hracími kockami a sčíta čísla, ktoré na nich padli. Aká je pravdepodobnosť, že súčet bude 6? Výsledok zapíš ako zlomok v základnom tvare.
+
+**Správna odpoveď:** 5/36  
+**Vysvetlenie:** Dve kocky môžu padnúť 6 · 6 = 36 spôsobmi (záleží na tom, ktorá kocka ukáže ktoré číslo). Počet vyhovujúcich možností: 5 (1 + 5, 2 + 4, 3 + 3, 4 + 2, 5 + 1). Pravdepodobnosť je 5/36.  
+**Typická chyba:** Súčty nie sú rovnako pravdepodobné: 7 padne šiestimi spôsobmi, 2 len jedným. A 1 + 3 a 3 + 1 sú dva rôzne spôsoby – na prvej kocke padne niečo iné.
+
+#### `pravdepodobnost-viac:mc:404`
+
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: ťažká · stav: draft
+
+V tombole je 60 lístkov a 6 z nich vyhráva. Koľko lístkov, ktoré nevyhrávajú, treba do tomboly pridať, aby bola pravdepodobnosť výhry 5 %?
+
+A) 60 · B) 120 · C) 114 · D) 66
+
+**Správna odpoveď:** A) 60  
+**Vysvetlenie:** Výherné lístky (6) majú tvoriť 5 % všetkých, teda všetkých lístkov má byť 6 : 0,05 = 120. Pridať ich treba 120 − 60 = 60.  
+**Typická chyba:** Otázka je, koľko lístkov treba pridať – nie koľko ich má byť spolu (120).
+
+#### `pravdepodobnost-viac:mc:505`
+
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: ťažká · stav: draft
+
+Peter má v krabičke 6 mätových cukríkov a 5 citrónových cukríkov. Bez pozerania si vzal mätový cukrík a zjedol ho. Aká je pravdepodobnosť, že si potom bez pozerania vezme mätový cukrík?
+
+A) 1/2 · B) 6/11 · C) 3/5 · D) 5/11
+
+**Správna odpoveď:** A) 1/2  
+**Vysvetlenie:** Na začiatku ich bolo spolu 6 + 5 = 11, po prvom ťahu už len 10. Prvý kus bol rovnakého druhu, preto sa počet priaznivých zmenší na 6 − 1 = 5. Pravdepodobnosť je 5/10 = 1/2.  
+**Typická chyba:** Odobratý kus chýba v počte všetkých kusov aj v počte priaznivých, lebo bol rovnakého druhu.
+
+#### `pravdepodobnost-viac:mc:606`
+
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: stredná · stav: draft
+
+Adam hodí naraz dvoma hracími kockami a sčíta čísla, ktoré na nich padli. Aká je pravdepodobnosť, že súčet bude 11?
+
+A) 1/18 · B) 1/36 · C) 1/11 · D) 1/21
+
+**Správna odpoveď:** A) 1/18  
+**Vysvetlenie:** Dve kocky môžu padnúť 6 · 6 = 36 spôsobmi (záleží na tom, ktorá kocka ukáže ktoré číslo). Počet vyhovujúcich možností: 2 (5 + 6, 6 + 5). Pravdepodobnosť je 2/36 = 1/18.  
+**Typická chyba:** Súčty nie sú rovnako pravdepodobné: 7 padne šiestimi spôsobmi, 2 len jedným. A 1 + 3 a 3 + 1 sú dva rôzne spôsoby – na prvej kocke padne niečo iné.
+
+### Kombinatorika s podmienkou: poradie kníh, vlajky, obed, turnaj · `kombinatorika-podmienky`
+
+- **Parametre:** knihy: 5–7 rôznych kníh; vlajka: 4–6 farieb, 3 pruhy; obed: 2–4 polievky, hlavné jedlá a dezerty; turnaj: 5–12 družstiev
+- **Obmedzenia:** výsledok počíta kód a testy ho overia vypísaním všetkých možností
+- **Nesprávne možnosti z typických chýb:** knihy: podmienka ignorovaná (n!), zabudnuté výmeny dvoch kníh medzi sebou; vlajka: iná podmienka (opakovanie, všetky rôzne); obed: dezert povinný, sčítanie namiesto násobenia; turnaj: každý zápas započítaný dvakrát, n · n
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Tamara chce na poličku postaviť vedľa seba {n} rôznych kníh. Dve z nich sú atlasy a majú stáť na oboch krajoch radu. Koľkými spôsobmi môže knihy zoradiť?
+2. Tamara chce na poličku postaviť vedľa seba {n} rôznych kníh. Dve z nich sú diely jednej encyklopédie a majú stáť hneď vedľa seba, v ľubovoľnom poradí. Koľkými spôsobmi môže knihy zoradiť?
+3. Trieda navrhuje vlajku s tromi vodorovnými pruhmi. Každý pruh bude mať jednu z {k} farieb. Koľko rôznych vlajok môže navrhnúť, ak {condition}?
+4. V jedálni si žiak skladá obed z polievky, hlavného jedla a dezertu. Na výber sú {a} polievky, {b} hlavné jedlá a {c} dezerty. Polievku a hlavné jedlo si dá vždy, dezert si dať nemusí. Koľko rôznych obedov si môže zostaviť?
+5. Na turnaji vo volejbale hrá {n} družstiev. Každé družstvo odohrá s každým iným družstvom práve jeden zápas. Koľko zápasov sa na turnaji odohrá?
+
+**Príklady úloh:**
+
+#### `kombinatorika-podmienky:open:101`
+
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Vypisovanie možností, súčinové pravidlo · náročnosť: ťažká · stav: draft
+
+Tamara chce na poličku postaviť vedľa seba 7 rôznych kníh. Dve z nich sú atlasy a majú stáť na oboch krajoch radu. Koľkými spôsobmi môže knihy zoradiť?
+
+**Správna odpoveď:** 240  
+**Vysvetlenie:** Atlasy môžu stáť na krajoch dvoma spôsobmi (prvý vľavo a druhý vpravo, alebo naopak). Ostatné knihy (5) medzi nimi zoradíme 5 · 4 · 3 · 2 · 1 = 120 spôsobmi. Spolu 2 · 120 = 240.  
+**Typická chyba:** Atlasy si môžu krajné miesta aj vymeniť – preto sa počet poradí ostatných kníh násobí dvomi.
+
+#### `kombinatorika-podmienky:open:202`
+
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Vypisovanie možností, súčinové pravidlo · náročnosť: ťažká · stav: draft
+
+Tamara chce na poličku postaviť vedľa seba 7 rôznych kníh. Dve z nich sú atlasy a majú stáť na oboch krajoch radu. Koľkými spôsobmi môže knihy zoradiť?
+
+**Správna odpoveď:** 240  
+**Vysvetlenie:** Atlasy môžu stáť na krajoch dvoma spôsobmi (prvý vľavo a druhý vpravo, alebo naopak). Ostatné knihy (5) medzi nimi zoradíme 5 · 4 · 3 · 2 · 1 = 120 spôsobmi. Spolu 2 · 120 = 240.  
+**Typická chyba:** Atlasy si môžu krajné miesta aj vymeniť – preto sa počet poradí ostatných kníh násobí dvomi.
+
+#### `kombinatorika-podmienky:open:303`
+
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Vypisovanie možností, súčinové pravidlo · náročnosť: stredná · stav: draft
+
+Na turnaji vo volejbale hrá 11 družstiev. Každé družstvo odohrá s každým iným družstvom práve jeden zápas. Koľko zápasov sa na turnaji odohrá?
+
+**Správna odpoveď:** 55  
+**Vysvetlenie:** Každé z 11 družstiev hrá s 10 ostatnými: 11 · 10 = 110. Každý zápas sme tak počítali dvakrát (pri oboch družstvách), preto zápasov je 110 : 2 = 55.  
+**Typická chyba:** Zápas družstiev A a B je ten istý ako zápas B a A – súčin n · (n − 1) treba vydeliť dvomi.
+
+#### `kombinatorika-podmienky:mc:404`
+
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Vypisovanie možností, súčinové pravidlo · náročnosť: ťažká · stav: draft
+
+Tamara chce na poličku postaviť vedľa seba 7 rôznych kníh. Dve z nich sú diely jednej encyklopédie a majú stáť hneď vedľa seba, v ľubovoľnom poradí. Koľkými spôsobmi môže knihy zoradiť?
+
+A) 1 440 · B) 720 · C) 5 040 · D) 240
+
+**Správna odpoveď:** A) 1 440  
+**Vysvetlenie:** Oba diely si predstavíme ako jednu hrubú knihu. Potom zoraďujeme o jednu knihu menej: 6 · 5 · 4 · 3 · 2 · 1 = 720 spôsobmi. Diely môžu stáť v dvoch poradiach, preto spolu 2 · 720 = 1 440.  
+**Typická chyba:** Dva diely vedľa seba môžu byť v dvoch poradiach (1. a 2. diel, alebo 2. a 1.) – nezabudni násobiť dvomi.
+
+#### `kombinatorika-podmienky:mc:505`
+
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Vypisovanie možností, súčinové pravidlo · náročnosť: ťažká · stav: draft
+
+Tamara chce na poličku postaviť vedľa seba 7 rôznych kníh. Dve z nich sú atlasy a majú stáť na oboch krajoch radu. Koľkými spôsobmi môže knihy zoradiť?
+
+A) 240 · B) 5 040 · C) 120 · D) 1 440
+
+**Správna odpoveď:** A) 240  
+**Vysvetlenie:** Atlasy môžu stáť na krajoch dvoma spôsobmi (prvý vľavo a druhý vpravo, alebo naopak). Ostatné knihy (5) medzi nimi zoradíme 5 · 4 · 3 · 2 · 1 = 120 spôsobmi. Spolu 2 · 120 = 240.  
+**Typická chyba:** Atlasy si môžu krajné miesta aj vymeniť – preto sa počet poradí ostatných kníh násobí dvomi.
+
+#### `kombinatorika-podmienky:mc:606`
+
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Vypisovanie možností, súčinové pravidlo · náročnosť: stredná · stav: draft
+
+Na turnaji vo volejbale hrá 9 družstiev. Každé družstvo odohrá s každým iným družstvom práve jeden zápas. Koľko zápasov sa na turnaji odohrá?
+
+A) 36 · B) 72 · C) 81 · D) 45
+
+**Správna odpoveď:** A) 36  
+**Vysvetlenie:** Každé z 9 družstiev hrá s 8 ostatnými: 9 · 8 = 72. Každý zápas sme tak počítali dvakrát (pri oboch družstvách), preto zápasov je 72 : 2 = 36.  
+**Typická chyba:** Zápas družstiev A a B je ten istý ako zápas B a A – súčin n · (n − 1) treba vydeliť dvomi.
+
+### Číselný automat s podmienkou · `automat`
+
+- **Parametre:** podmienka: párne, deliteľné tromi, väčšie ako 10 (niekedy presne 10), záporné; vetvy: a · x − c, (x + c) : a, (x − c) · a, x : 2 + c (len pre párne), a = 2–5, c = 1–9; vložené číslo 2–40 alebo −15 až 15
+- **Obmedzenia:** všetky medzivýsledky sú celé čísla; pri ceste naspäť je vložené číslo jediné celé číslo od −300 do 300, z ktorého vyjde dané číslo
+- **Nesprávne možnosti z typických chýb:** použitá nesprávna vetva (hlavne pri hraničnom čísle 10), operácie v opačnom poradí, pri dvoch prechodoch druhý raz rovnaká vetva, pri ceste naspäť číslo, ktoré nespĺňa podmienku svojej vetvy
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Číselný automat spracuje každé vložené celé číslo takto: ak je číslo {condition}, {yes}; ak nie je, {no}. Aké číslo vyjde z automatu, ak doň vložíme {x}?
+2. Číselný automat spracuje každé vložené celé číslo takto: ak je číslo {condition}, {yes}; ak nie je, {no}. Do automatu vložíme {x} a číslo, ktoré z neho vyjde, doň vložíme ešte raz. Aké číslo vyjde po druhom prechode?
+3. Číselný automat spracuje každé vložené celé číslo takto: ak je číslo {condition}, {yes}; ak nie je, {no}. Z automatu vyšlo číslo {y}. Aké číslo sme doň vložili?
+
+**Príklady úloh:**
+
+#### `automat:open:101`
+
+otvorená · Čísla a počtové výkony – Výrazy s premennou, úpravy mnohočlenov · náročnosť: stredná · stav: draft
+
+Číselný automat spracuje každé vložené celé číslo takto: ak je číslo záporné, vynásobí ho číslom 3 a od výsledku odčíta 7; ak nie je, odčíta od neho 9 a rozdiel vynásobí číslom 4. Aké číslo vyjde z automatu, ak doň vložíme −8?
+
+**Správna odpoveď:** −31  
+**Vysvetlenie:** Číslo −8 je záporné, preto automat počíta 3 · (−8) − 7 = −31.  
+**Typická chyba:** Najprv over podmienku a potom urob kroky v poradí, v akom sú napísané.
+
+#### `automat:open:202`
+
+otvorená · Čísla a počtové výkony – Výrazy s premennou, úpravy mnohočlenov · náročnosť: stredná · stav: draft
+
+Číselný automat spracuje každé vložené celé číslo takto: ak je číslo párne, odčíta od neho 7 a rozdiel vynásobí číslom 4; ak nie je, vynásobí ho číslom 3 a od výsledku odčíta 5. Aké číslo vyjde z automatu, ak doň vložíme 6?
+
+**Správna odpoveď:** −4  
+**Vysvetlenie:** Číslo 6 je párne, preto automat počíta (6 − 7) · 4 = −4.  
+**Typická chyba:** Najprv over podmienku a potom urob kroky v poradí, v akom sú napísané.
+
+#### `automat:open:303`
+
+otvorená · Čísla a počtové výkony – Výrazy s premennou, úpravy mnohočlenov · náročnosť: ťažká · stav: draft
+
+Číselný automat spracuje každé vložené celé číslo takto: ak je číslo záporné, vynásobí ho číslom 3 a od výsledku odčíta 6; ak nie je, odčíta od neho 4 a rozdiel vynásobí číslom 3. Z automatu vyšlo číslo −36. Aké číslo sme doň vložili?
+
+**Správna odpoveď:** −10  
+**Vysvetlenie:** Vyskúšame obe vetvy. Vetva „ak je“: (−36 + 6) : 3 = −10. Vetva „ak nie je“: (−36) : 3 + 4 = −8. Číslo −8 je záporné, takže z −8 by automat použil inú vetvu a −36 by nevyšlo. Vložili sme −10: číslo −10 je záporné, preto automat počíta 3 · (−10) − 6 = −36.  
+**Typická chyba:** Pri ceste naspäť over, či nájdené číslo naozaj spĺňa podmienku vetvy, ktorou si počítal.
+
+#### `automat:mc:404`
+
+uzavretá · Čísla a počtové výkony – Výrazy s premennou, úpravy mnohočlenov · náročnosť: ťažká · stav: draft
+
+Číselný automat spracuje každé vložené celé číslo takto: ak je číslo deliteľné tromi, vynásobí ho číslom 3 a od výsledku odčíta 3; ak nie je, odčíta od neho 9 a rozdiel vynásobí číslom 3. Do automatu vložíme 35 a číslo, ktoré z neho vyjde, doň vložíme ešte raz. Aké číslo vyjde po druhom prechode?
+
+A) 231 · B) 207 · C) 78 · D) 225
+
+**Správna odpoveď:** A) 231  
+**Vysvetlenie:** Prvý prechod: číslo 35 nie je deliteľné tromi, preto automat počíta (35 − 9) · 3 = 78. Druhý prechod: číslo 78 je deliteľné tromi, preto automat počíta 3 · 78 − 3 = 231.  
+**Typická chyba:** Pri druhom prechode treba podmienku overiť znova – nové číslo môže ísť inou vetvou.
+
+#### `automat:mc:505`
+
+uzavretá · Čísla a počtové výkony – Výrazy s premennou, úpravy mnohočlenov · náročnosť: stredná · stav: draft
+
+Číselný automat spracuje každé vložené celé číslo takto: ak je číslo záporné, odčíta od neho 4 a rozdiel vynásobí číslom 5; ak nie je, vynásobí ho číslom 4 a od výsledku odčíta 4. Aké číslo vyjde z automatu, ak doň vložíme −2?
+
+A) −30 · B) −12 · C) −22 · D) −24
+
+**Správna odpoveď:** A) −30  
+**Vysvetlenie:** Číslo −2 je záporné, preto automat počíta (−2 − 4) · 5 = −30.  
+**Typická chyba:** Najprv over podmienku a potom urob kroky v poradí, v akom sú napísané.
+
+#### `automat:mc:606`
+
+uzavretá · Čísla a počtové výkony – Výrazy s premennou, úpravy mnohočlenov · náročnosť: ťažká · stav: draft
+
+Číselný automat spracuje každé vložené celé číslo takto: ak je číslo väčšie ako 10, odčíta od neho 5 a rozdiel vynásobí číslom 4; ak nie je, pripočíta k nemu 3 a súčet vydelí číslom 2. Z automatu vyšlo číslo 24. Aké číslo sme doň vložili?
+
+A) 11 · B) 45 · C) 4 · D) 24
+
+**Správna odpoveď:** A) 11  
+**Vysvetlenie:** Vyskúšame obe vetvy. Vetva „ak je“: 24 : 4 + 5 = 11. Vetva „ak nie je“: 24 · 2 − 3 = 45. Číslo 45 je väčšie ako 10, takže z 45 by automat použil inú vetvu a 24 by nevyšlo. Vložili sme 11: číslo 11 je väčšie ako 10, preto automat počíta (11 − 5) · 4 = 24.  
+**Typická chyba:** Pri ceste naspäť over, či nájdené číslo naozaj spĺňa podmienku vetvy, ktorou si počítal.

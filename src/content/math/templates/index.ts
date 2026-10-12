@@ -42,6 +42,11 @@ import { priemerVPraxi } from './priemer-v-praxi';
 import { rovniceZlomky } from './rovnice-zlomky';
 import { vedeckyZapis } from './vedecky-zapis';
 import { zlomkyCelok } from './zlomky-celok';
+import { automat } from './automat';
+import { dataVPraxi } from './data-v-praxi';
+import { kombinatorikaPodmienky } from './kombinatorika-podmienky';
+import { pravdepodobnostViac } from './pravdepodobnost-viac';
+import { umernostDve } from './umernost-dve';
 
 /**
  * Generator templates. The first 10 are the ones listed in docs/obsah-matematika.md; the next 14
@@ -93,4 +98,10 @@ export const MATH_TEMPLATES: MathTemplate[] = [
   vedeckyZapis,
   delitelnostPravidla,
   priemerVPraxi,
+  // Data, relations, probability and counting in context (batch 2).
+  dataVPraxi,
+  umernostDve,
+  pravdepodobnostViac,
+  kombinatorikaPodmienky,
+  automat,
 ];

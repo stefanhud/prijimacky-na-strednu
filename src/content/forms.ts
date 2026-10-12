@@ -68,6 +68,8 @@ export const NOUNS = {
   stvorcek: { one: 'štvorček', few: 'štvorčeky', many: 'štvorčekov' },
   /** akuzatív: má 1 os, 2 osi, 6 osí */
   os: { one: 'os', few: 'osi', many: 'osí' },
+  /** nominatív / akuzatív: má 1 možnosť, 3 možnosti, 5 možností */
+  moznost: { one: 'možnosť', few: 'možnosti', many: 'možností' },
 } satisfies Record<string, CountForms>;
 
 /**

@@ -12,6 +12,7 @@ import type { Task, TaskType } from '../types';
 import { createRng, gcd, lcm } from './rng';
 import { generateTask, type MathTemplate } from './template';
 import { MATH_TEMPLATES } from './templates';
+import { PLACES } from './templates/data-v-praxi';
 import { enumerate, explainCount, type CountRules } from './templates/sucinove-pravidlo';
 
 const SEEDS = Array.from({ length: 300 }, (_, i) => i * 7919 + 1);
@@ -60,8 +61,9 @@ describe('all templates', () => {
           assert.ok(checkAnswer(task, task.correct).correct, `${task.id}: own answer "${task.correct}" rejected`);
         }
         // Distractors must not have the same value as the answer (e.g. 45 l vs 45,0 l, 2/4 vs 1/2).
-        // Expressions like "4x − 7" and points like "[3; −2]" are not numbers; they are compared as text above.
-        if (task.type === 'mc' && !/x|\[|=|·/.test(task.correct)) {
+        // Expressions like "4x − 7", points like "[3; −2]" and statements (ending in a full stop) are not
+        // numbers; they are compared as text above.
+        if (task.type === 'mc' && !/x|\[|=|·/.test(task.correct) && !/\.$/.test(task.correct)) {
           const v = task.correct.includes('/') ? fractionValue(task.correct) : parseNumber(task.correct);
           for (const o of task.options.filter((o) => o !== task.correct)) {
             const ov = o.includes('/') ? fractionValue(o) : parseNumber(o);
@@ -901,6 +903,220 @@ describe('batch 5 – answers re-solved from the prompt', () => {
         const times = /dvakrát/.test(task.prompt) ? 2 : 3;
         assert.ok(close(a + b + c + x + times * x, 5 * avg) && Number.isInteger(x), task.id);
       }
+    }
+  });
+});
+
+const sum = (xs: number[]) => xs.reduce((a, b) => a + b, 0);
+const upTo = (n: number) => Array.from({ length: n }, (_, i) => i + 1);
+
+/** Whether a statement about the teams' points (data-v-praxi, „sutaz“) is true. */
+function claimTrue(statement: string, points: Record<string, number>): boolean {
+  const s = plain(statement);
+  const values = Object.values(points);
+  const total = sum(values);
+  let m: RegExpExecArray | null;
+  if ((m = /^Najviac bodov získali (\S+)\.$/.exec(s))) return points[m[1]] === Math.max(...values);
+  if ((m = /^(\S+) získali o (\d+) \S+ viac ako (\S+)\.$/.exec(s))) return points[m[1]] - points[m[3]] === Number(m[2]);
+  if ((m = /^Všetky družstvá spolu získali (\d+) \S+\.$/.exec(s))) return total === Number(m[1]);
+  if ((m = /^(\S+) získali viac ako dvakrát toľko bodov ako (\S+)\.$/.exec(s))) return points[m[1]] > 2 * points[m[2]];
+  if ((m = /^Priemerný počet bodov na jedno družstvo je (.+)\.$/.exec(s))) return close(total / 5, parseNumber(m[1])!);
+  if ((m = /^Rozdiel medzi najvyšším a najnižším počtom bodov je (\d+)\.$/.exec(s))) return Math.max(...values) - Math.min(...values) === Number(m[1]);
+  throw new Error(`Unknown statement: ${s}`);
+}
+
+/** All orders of 0 … n − 1. */
+function permutations(n: number): number[][] {
+  if (n === 0) return [[]];
+  return permutations(n - 1).flatMap((p) => Array.from({ length: n }, (_, i) => [...p.slice(0, i), n - 1, ...p.slice(i)]));
+}
+
+describe('batch 2 (data, relations, probability, counting) – answers re-solved from the prompt', () => {
+  test('data-v-praxi', () => {
+    for (const task of allTasks(byId('data-v-praxi'))) {
+      const prompt = plain(task.prompt);
+      if (/kníh/.test(prompt)) {
+        const k = Number(/aspoň (\d)/.exec(prompt)![1]);
+        const bars = task.chart!.bars;
+        bars.slice(0, 4).forEach((b, i) => assert.ok(plain(b.label).startsWith(`${i} `), `${task.id}: ${b.label}`));
+        const share = (sum(bars.slice(k).map((b) => b.value)) / sum(bars.map((b) => b.value))) * 100;
+        assert.ok(Math.abs((share % 1) - 0.5) > 0.05, `${task.id}: ${share} is too close to x,5`);
+        assert.equal(value(task), Math.round(share), task.id);
+      } else if (/krúžok/.test(prompt)) {
+        const n = numbersIn(prompt)[0];
+        const club = /chodí na (\S+) krúžok\?$/.exec(prompt)![1];
+        const rows = task.table!.rows;
+        assert.equal(rows.filter((r) => r[1] === '?').length, 1, task.id);
+        assert.equal(rows.find((r) => r[1] === '?')![0].toLowerCase(), club, task.id);
+        const known = sum(rows.filter((r) => r[1] !== '?').map((r) => parseNumber(r[1])!));
+        assert.equal(value(task), (n * (100 - known)) / 100, task.id);
+        assert.ok(Number.isInteger(value(task)) && value(task) > 0, task.id);
+      } else if (/návštevníkov/.test(prompt)) {
+        const rows = task.table!.rows;
+        const growth = (r: string[]) => ((parseNumber(r[2])! - parseNumber(r[1])!) / parseNumber(r[1])!) * 100;
+        if (task.type === 'open') {
+          const gen = /stúpol počet návštevníkov (.+?) v roku 2025/.exec(prompt)![1];
+          const row = rows.find((r) => r[0] === PLACES.find((pl) => pl.gen === gen)!.nom)!;
+          assert.ok(Math.abs((growth(row) % 1) - 0.5) > 0.05, task.id);
+          assert.equal(value(task), Math.round(growth(row)), task.id);
+        } else {
+          const p = numbersIn(prompt.split('o viac ako')[1])[0];
+          assert.deepEqual(rows.filter((r) => growth(r) > p).map((r) => r[0]), [task.correct], task.id);
+          const rise = (r: string[]) => parseNumber(r[2])! - parseNumber(r[1])!;
+          const biggest = rows.reduce((a, r) => (rise(r) > rise(a) ? r : a));
+          assert.notEqual(biggest[0], task.correct, `${task.id}: the biggest rise in people gives the answer away`);
+        }
+      } else {
+        assert.equal(task.type, 'mc', task.id);
+        const points = Object.fromEntries(task.chart!.bars.map((b) => [b.label, b.value]));
+        if (task.type === 'mc') {
+          for (const o of task.options) assert.equal(claimTrue(o, points), o !== task.correct, `${task.id}: ${o}`);
+        }
+      }
+    }
+  });
+
+  test('umernost-dve', () => {
+    for (const task of allTasks(byId('umernost-dve'))) {
+      const prompt = plain(task.prompt);
+      const nums = numbersIn(prompt);
+      const x = value(task);
+      assert.ok(Number.isInteger(x) && x > 0, task.id);
+      if (/tlačiarní/.test(prompt)) {
+        const [t1, m1, p1, t2, m2] = nums;
+        assert.ok(close(x, (p1 / (m1 * t1)) * m2 * t2), task.id);
+      } else if (/robotníkov/.test(prompt)) {
+        const [n1, h1, t1, n2, h2] = nums;
+        assert.ok(close(x * n2 * h2, n1 * h1 * t1), task.id);
+      } else if (/maliarov/.test(prompt)) {
+        const [t1, n1, d, n2] = nums;
+        assert.equal(/zvýšil/.test(prompt), n2 > n1, task.id);
+        // The work done before and after the change adds up to the whole job.
+        assert.ok(close(n1 * d + n2 * (x - d), n1 * t1) && x > d, task.id);
+      } else {
+        const [n1, t1, t2] = nums;
+        assert.ok(x * t2 >= n1 * t1 && (x - 1) * t2 < n1 * t1, `${task.id}: ${x}`);
+      }
+    }
+  });
+
+  test('pravdepodobnost-viac', () => {
+    const isPrime = (n: number) => n > 1 && upTo(n - 1).every((d) => d === 1 || n % d !== 0);
+    const CARDS: Record<string, (x: number) => boolean> = {
+      'číslo deliteľné tromi': (x) => x % 3 === 0,
+      'číslo deliteľné štyrmi': (x) => x % 4 === 0,
+      'číslo deliteľné šiestimi': (x) => x % 6 === 0,
+      'číslo deliteľné siedmimi': (x) => x % 7 === 0,
+      'číslo deliteľné deviatimi': (x) => x % 9 === 0,
+      prvočíslo: isPrime,
+      'číslo deliteľné tromi alebo piatimi': (x) => x % 3 === 0 || x % 5 === 0,
+      'dvojciferné číslo s rovnakými ciframi': (x) => x >= 10 && x <= 99 && x % 11 === 0,
+    };
+    const fractionIs = (task: Task, num: number, den: number) => {
+      const f = parseFraction(task.correct)!;
+      assert.equal(gcd(f.num, f.den), 1, `${task.id}: ${task.correct} not in lowest terms`);
+      assert.equal(f.num * den, num * f.den, `${task.id}: ${task.correct} ≠ ${num}/${den}`);
+    };
+    for (const task of allTasks(byId('pravdepodobnost-viac'))) {
+      const prompt = plain(task.prompt);
+      if (/tombol/.test(prompt)) {
+        const [n, w, p] = numbersIn(prompt);
+        const x = value(task);
+        const chance = /výherných lístkov treba/.test(prompt) ? (w + x) / (n + x) : w / (n + x);
+        assert.ok(Number.isInteger(x) && x > 0 && close(chance * 100, p), `${task.id}: ${x}`);
+        assert.ok(!close((w / n) * 100, p), task.id);
+      } else if (/kartičiek/.test(prompt)) {
+        const n = numbersIn(prompt)[0];
+        const fits = CARDS[/bude (.+)\? Výsledok/.exec(prompt)![1]];
+        assert.ok(close(value(task), (upTo(n).filter(fits).length / n) * 100), task.id);
+      } else if (/kockami/.test(prompt)) {
+        const greater = /väčší ako (\d+)/.exec(prompt);
+        const s = Number(greater ? greater[1] : /súčet bude (\d+)\?/.exec(prompt)![1]);
+        const pairs = upTo(6).flatMap((a) => upTo(6).map((b) => a + b));
+        fractionIs(task, pairs.filter((t) => (greater ? t > s : t === s)).length, 36);
+      } else {
+        const [list, rest] = prompt.split('. Bez pozerania');
+        const set = /cukrík/.test(prompt) ? BAG_ITEMS.cukrik : BAG_ITEMS.zeton;
+        const kinds = Object.values(set.kinds) as { one: string; few: string; many: string }[];
+        const counts = new Map<string, number>();
+        for (const k of kinds) {
+          const m = new RegExp(`(\\d+) (${k.few}|${k.many}|${k.one})(,| a|$)`).exec(list);
+          if (m) counts.set(k.one, Number(m[1]));
+        }
+        const first = /(?:vzal|vytiahol) (.+?) a /.exec(rest)![1];
+        const target = /(?:vezme|vytiahne) (.+?)\?/.exec(rest)![1];
+        assert.ok(counts.has(first) && counts.has(target), `${task.id}: ${prompt}`);
+        const total = sum([...counts.values()]);
+        fractionIs(task, counts.get(target)! - (first === target ? 1 : 0), total - 1);
+      }
+    }
+  });
+
+  test('kombinatorika-podmienky: counted by listing every arrangement', () => {
+    for (const task of allTasks(byId('kombinatorika-podmienky'))) {
+      const prompt = plain(task.prompt);
+      const nums = numbersIn(prompt);
+      let count: number;
+      if (/atlasy/.test(prompt)) {
+        const n = nums[0];
+        count = permutations(n).filter((p) => [p[0], p[n - 1]].sort().join() === '0,1').length;
+      } else if (/encyklopédie/.test(prompt)) {
+        count = permutations(nums[0]).filter((p) => Math.abs(p.indexOf(0) - p.indexOf(1)) === 1).length;
+      } else if (/vlajku/.test(prompt)) {
+        const k = nums[0];
+        const flags = upTo(k).flatMap((a) => upTo(k).flatMap((b) => upTo(k).map((c) => [a, b, c])));
+        if (/susedné/.test(prompt)) count = flags.filter(([a, b, c]) => a !== b && b !== c).length;
+        else if (/inú farbu/.test(prompt)) count = flags.filter(([a, b, c]) => new Set([a, b, c]).size === 3).length;
+        else count = flags.length;
+      } else if (/obed/.test(prompt)) {
+        const [a, b, c] = nums;
+        // Dessert 0 = none.
+        count = upTo(a).flatMap(() => upTo(b).flatMap(() => [0, ...upTo(c)])).length;
+      } else {
+        const n = nums[0];
+        count = upTo(n).flatMap((i) => upTo(n).filter((j) => i < j)).length;
+      }
+      assert.equal(value(task), count, `${task.id}: ${prompt}`);
+    }
+  });
+
+  test('automat: the machine is run from its description', () => {
+    const OPS: [RegExp, (a: number, b: number) => (x: number) => number][] = [
+      [/^vynásobí ho číslom (\d+) a od výsledku odčíta (\d+)$/, (a, b) => (x) => a * x - b],
+      [/^pripočíta k nemu (\d+) a súčet vydelí číslom (\d+)$/, (a, b) => (x) => (x + a) / b],
+      [/^odčíta od neho (\d+) a rozdiel vynásobí číslom (\d+)$/, (a, b) => (x) => (x - a) * b],
+      [/^vydelí ho dvomi a k výsledku pripočíta (\d+)$/, (a) => (x) => x / 2 + a],
+    ];
+    const op = (text: string) => {
+      for (const [re, make] of OPS) {
+        const m = re.exec(text);
+        if (m) return make(Number(m[1]), Number(m[2]));
+      }
+      throw new Error(`Unknown step: ${text}`);
+    };
+    const CONDITIONS: Record<string, (x: number) => boolean> = {
+      párne: (x) => x % 2 === 0,
+      'deliteľné tromi': (x) => x % 3 === 0,
+      'väčšie ako 10': (x) => x > 10,
+      záporné: (x) => x < 0,
+    };
+    for (const task of allTasks(byId('automat'))) {
+      const prompt = plain(task.prompt);
+      const [, cond, yes, no] = /ak je číslo (.+?), (.+?); ak nie je, (.+?)\./.exec(prompt)!;
+      const run = (x: number) => (CONDITIONS[cond](x) ? op(yes)(x) : op(no)(x));
+      const after = (phrase: string) => parseNumber(new RegExp(`${phrase} ([−-]?\\d+)`).exec(prompt)![1])!;
+      if (/ešte raz/.test(prompt)) {
+        const x = after('Do automatu vložíme');
+        assert.equal(value(task), run(run(x)), task.id);
+        assert.notEqual(CONDITIONS[cond](x), CONDITIONS[cond](run(x)), `${task.id}: both passes take the same branch`);
+      } else if (/vyšlo číslo/.test(prompt)) {
+        const y = after('vyšlo číslo');
+        const inputs = Array.from({ length: 4001 }, (_, i) => i - 2000).filter((v) => run(v) === y);
+        assert.deepEqual(inputs, [value(task)], task.id);
+      } else {
+        assert.equal(value(task), run(after('ak doň vložíme')), task.id);
+      }
+      assert.ok(Number.isInteger(value(task)), task.id);
     }
   });
 });
