@@ -3,13 +3,29 @@ import { describe, test } from 'node:test';
 
 import { READING_TEXTS, SJL_STANDALONE_MIX, topicsWithContent } from '../content';
 import { createRng } from '../content/math/rng';
-import { DRILL_LENGTH, dropMissingMistakes, MAX_FIXED_IN_DRILL, MOCK_AREAS, MOCK_FORMAT, mathMockTest, mistakesDrill, sjlMockTest, textDrill, topicDrill } from './session';
+import { findTask, staticTasks } from '../content';
+import {
+  DRILL_LENGTH,
+  dropMissingMistakes,
+  hasSimilar,
+  MAX_FIXED_IN_DRILL,
+  MOCK_AREAS,
+  MOCK_FORMAT,
+  mathMockTest,
+  mistakesDrill,
+  similarTask,
+  sjlMockTest,
+  textDrill,
+  topicDrill,
+} from './session';
 import {
   answeredToday,
   applyAnswers,
   applyMock,
   dayKey,
+  dueMistakes,
   emptyProgress,
+  nextReviewDay,
   parseProgress,
   streak,
   successRate,
@@ -215,20 +231,67 @@ describe('streak, daily goal and mistakes', () => {
     assert.equal(streak(p, at(2026, 10, 1)), 2);
   });
 
-  test('wrong answers go to the front of Moje chyby, a correct answer removes them', () => {
-    let p = applyAnswers(emptyProgress(), [answer('a', false), answer('b', false)]);
+  test('wrong answers go to the front of Moje chyby, newest first, without duplicates', () => {
+    let p = applyAnswers(emptyProgress(), [answer('a', false), answer('b', false)], at(2026, 10, 1));
     assert.deepEqual(p.mistakes, ['b', 'a']);
-    p = applyAnswers(p, [answer('a', false)]);
-    assert.deepEqual(p.mistakes, ['a', 'b'], 'no duplicates, newest first');
-    p = applyAnswers(p, [answer('a', true)]);
-    assert.deepEqual(p.mistakes, ['b']);
+    p = applyAnswers(p, [answer('a', false)], at(2026, 10, 1));
+    assert.deepEqual(p.mistakes, ['a', 'b']);
   });
 
-  test('mistakes drill rebuilds generated tasks and skips unknown ids', () => {
-    const items = mistakesDrill(['pomer:mc:404', 'neexistuje', 'm-ukazka-3'], seeded(1));
+  test('a mistake comes back after 1, 3 and 7 days and leaves after the third right review', () => {
+    let p = applyAnswers(emptyProgress(), [answer('a', false)], at(2026, 10, 1));
+    assert.deepEqual(p.reviews.a, { step: 0, due: '2026-10-02' });
+    assert.deepEqual(dueMistakes(p, at(2026, 10, 1)), [], 'not due on the day of the mistake');
+    assert.equal(nextReviewDay(p, at(2026, 10, 1)), '2026-10-02');
+
+    p = applyAnswers(p, [answer('a', true)], at(2026, 10, 1));
+    assert.deepEqual(p.reviews.a, { step: 0, due: '2026-10-02' }, 'right before its day: practice only');
+
+    p = applyAnswers(p, [answer('a', true)], at(2026, 10, 2));
+    assert.deepEqual(p.reviews.a, { step: 1, due: '2026-10-05' });
+    p = applyAnswers(p, [answer('a', true)], at(2026, 10, 6)); // a day late still counts
+    assert.deepEqual(p.reviews.a, { step: 2, due: '2026-10-13' });
+    assert.equal(p.fixedMistakes, 0);
+    p = applyAnswers(p, [answer('a', true)], at(2026, 10, 13));
+    assert.deepEqual(p.mistakes, []);
+    assert.deepEqual(p.reviews, {});
+    assert.equal(p.fixedMistakes, 1, 'counts towards the "Chyby opravené" badge');
+  });
+
+  test('a wrong review starts the mistake over', () => {
+    let p = applyAnswers(emptyProgress(), [answer('a', false)], at(2026, 10, 1));
+    p = applyAnswers(p, [answer('a', true)], at(2026, 10, 2));
+    p = applyAnswers(p, [answer('a', false)], at(2026, 10, 5));
+    assert.deepEqual(p.reviews.a, { step: 0, due: '2026-10-06' });
+  });
+
+  test('mistakes from before the schedule existed are due at once', () => {
+    const p = { ...emptyProgress(), mistakes: ['a', 'b'] };
+    assert.deepEqual(dueMistakes(p, at(2026, 10, 1)), ['a', 'b']);
+    assert.deepEqual(applyAnswers(p, [answer('a', true)], at(2026, 10, 1)).reviews.a, { step: 1, due: '2026-10-04' });
+  });
+
+  test('due mistakes come first, the longest-waiting first', () => {
+    let p = applyAnswers(emptyProgress(), [answer('old', false)], at(2026, 10, 1));
+    p = applyAnswers(p, [answer('new', false)], at(2026, 10, 3));
+    p = applyAnswers(p, [answer('later', false)], at(2026, 10, 9));
+    assert.deepEqual(dueMistakes(p, at(2026, 10, 9)), ['old', 'new']);
+  });
+
+  test('mistakes drill takes the due ones, or all of them when none is due, and skips unknown ids', () => {
+    const now = at(2026, 10, 5);
+    let p = applyAnswers(emptyProgress(), [answer('pomer:mc:404', false), answer('neexistuje', false)], at(2026, 10, 1));
+    p = applyAnswers(p, [answer('m-ukazka-3', false)], now);
     assert.deepEqual(
-      items.map((i) => i.task.id),
-      ['pomer:mc:404', 'm-ukazka-3'],
+      mistakesDrill(p, seeded(1), now).map((i) => i.task.id),
+      ['pomer:mc:404'],
+      'only the due one (m-ukazka-3 comes back tomorrow)',
+    );
+    const none = applyAnswers(emptyProgress(), [answer('m-ukazka-3', false)], now);
+    assert.deepEqual(
+      mistakesDrill(none, seeded(1), now).map((i) => i.task.id),
+      ['m-ukazka-3'],
+      'nothing due: practise the newest mistakes',
     );
   });
 });
@@ -240,5 +303,38 @@ describe('dropMissingMistakes', () => {
     assert.deepEqual(dropMissingMistakes(p).mistakes, ['m-ukazka-1', generated]);
     const clean = { ...emptyProgress(), mistakes: ['m-ukazka-1'] };
     assert.equal(dropMissingMistakes(clean), clean, 'nothing to drop → the same object');
+  });
+});
+
+describe('Skús podobnú', () => {
+  test('a generated task gets a new task from the same generator, of the same type', () => {
+    for (const seed of [1, 2, 3, 4, 5]) {
+      const drill = topicDrill('math', 'percenta', seeded(seed)).map((i) => i.task);
+      const task = drill.find((t) => t.templateId)!;
+      const similar = similarTask(task, drill, seeded(seed + 100))!.task;
+      assert.equal(similar.templateId, task.templateId);
+      assert.equal(similar.type, task.type);
+      assert.ok(!drill.some((t) => t.id === similar.id || t.prompt === similar.prompt), 'nothing already in the drill');
+    }
+  });
+
+  test('a hand-written task gets a generated task of its topic', () => {
+    const task = findTask('m-ukazka-3')!;
+    assert.ok(hasSimilar(task));
+    const similar = similarTask(task, [task], seeded(7))!.task;
+    assert.equal(similar.topic, task.topic);
+    assert.ok(similar.templateId);
+  });
+
+  test('a reading-text task in a topic without a generator gets nothing', () => {
+    const task = staticTasks('sjl').find((t) => t.textId && !hasSimilar(t));
+    assert.ok(task, 'some reading-text tasks have no similar task');
+    assert.equal(similarTask(task!, [task!], seeded(1)), null);
+  });
+
+  test('hasSimilar says yes exactly when similarTask finds something', () => {
+    for (const task of [...staticTasks('math'), ...staticTasks('sjl')]) {
+      assert.equal(similarTask(task, [task], seeded(3)) !== null, hasSimilar(task), task.id);
+    }
   });
 });

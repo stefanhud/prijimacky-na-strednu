@@ -20,7 +20,7 @@ Android build config, store graphics and texts are prepared. You create the acco
    - Google may also ask you to confirm access to an Android phone with the Play Console app.
    - **Public on Google Play:** your legal name, your country and the developer e-mail. If you want a project address instead of your personal one (e.g. a new Gmail), create it before sign-up.
 2. **Create the app:** Play Console → Create app.
-   - Name: Prijímačky na strednú
+   - Name: Prijímačky na strednú (created 2026-10-06; the listing title is „Deviatak – Test9“ since 2026-10-12)
    - Default language: Slovak (sk-SK)
    - App, Free
    - Accept the declarations
@@ -31,7 +31,7 @@ Android build config, store graphics and texts are prepared. You create the acco
    ```
 
 4. **Set up the app** (Dashboard → "Set up your app"). Answers below:
-   - **Privacy policy:** https://prijimacky.stevoserver.work/ochrana-sukromia/
+   - **Privacy policy:** https://test9.stevoserver.work/ochrana-sukromia/
    - **App access:** All functionality is available without any special access.
    - **Ads:** No, the app does not contain ads.
    - **Content rating:** see [Content rating](#content-rating-iarc-questionnaire).
@@ -55,14 +55,14 @@ Android build config, store graphics and texts are prepared. You create the acco
 
 ## Store listing
 
-**App name** (max 30): Prijímačky na strednú
+**App name** (max 30): Deviatak – Test9
 
 **Short description** (max 80, this one has 78): Cvičenia a cvičné testy z matematiky a slovenčiny na Testovanie 9 a prijímačky
 
 **Full description** (copy the text inside the box; Google shows it as plain text, line breaks and • bullets stay):
 
 ```text
-Prijímačky na strednú ti pomôžu pripraviť sa na Testovanie 9 a prijímacie skúšky na strednú školu z matematiky a zo slovenského jazyka a literatúry.
+Deviatak – Test9 ti pomôže pripraviť sa na Testovanie 9 a prijímacie skúšky na strednú školu z matematiky a zo slovenského jazyka a literatúry.
 
 Je to neoficiálna cvičná aplikácia – nie je spojená s NIVaM a neobsahuje úlohy z jeho testov. Všetky úlohy a vlastné texty sú pôvodné.
 
@@ -87,7 +87,7 @@ Testy z minulých rokov nájdeš na webe NIVaM (nucem.sk).
 - **Feature graphic:** `store/google-play/feature-graphic.png`
 - **Phone screenshots:** `store/screenshots/google-play/` – 8 images, 1080 × 1920 (RGB, no transparency), each with a Slovak caption (made by `scripts/make-screenshots.js` from the iPhone simulator shots in `store/screenshots/raw/`). Play accepts them as they are. Phone shots from Android would show its own status bar; worth replacing later, the captions and order can stay.
 - **Category:** Education. **Tags:** e.g. Education, Exam prep.
-- **Contact e-mail:** stefan.hud@gmail.com. **Website:** https://prijimacky.stevoserver.work
+- **Contact e-mail:** stefan.hud@gmail.com. **Website:** https://test9.stevoserver.work
 
 ## Content rating (IARC questionnaire)
 
@@ -109,7 +109,7 @@ Same facts as the App Privacy label in App Store Connect (`docs/testflight.md`):
 
 ## Message for testers (Slovak)
 
-> Ahoj! Pripravujem aplikáciu Prijímačky na strednú – neoficiálne cvičenia a cvičné testy z matematiky a slovenčiny na Testovanie 9. Pred zverejnením na Google Play ju musí aspoň 14 dní testovať 12 ľudí. Pomôžeš mi?
+> Ahoj! Pripravujem aplikáciu Deviatak – Test9 – neoficiálne cvičenia a cvičné testy z matematiky a slovenčiny na Testovanie 9. Pred zverejnením na Google Play ju musí aspoň 14 dní testovať 12 ľudí. Pomôžeš mi?
 >
 > 1. Otvor tento odkaz v telefóne s Androidom, prihlásený/á účtom Google, ktorý si mi poslal/a: <odkaz z Play Console>
 > 2. Klikni na „Stať sa testerom“ a potom nainštaluj aplikáciu z Google Play.
@@ -117,12 +117,16 @@ Same facts as the App Privacy label in App Store Connect (`docs/testflight.md`):
 >
 > Ak nájdeš chybu, ťukni pod úlohou na „Nahlásiť chybu“. Ďakujem!
 
-## Before 1.0: free version + full version for 4,99 €
+## Before 1.0: free, with optional tips
 
-Version 1.0 will be free with a one-time in-app purchase „Plná verzia“ (4,99 €). The test builds stay fully free, so the answers above are correct for them. Before 1.0:
+Decided 2026-10-12: version 1.0 is **free for everyone** (no paid full version – a free competitor, Misia 9, has thousands of users). People can support the project with one-time **tips** in O aplikácii, paid through Google Play Billing (Google allows other ways only for tax-exempt charities). Nothing is unlocked by a tip. The test builds before 1.0 don't contain the payment module and show no tips. Before 1.0:
 
-- Keep the app **„Zadarmo“** in Play Console – a free app can never be changed to paid; the full version is an in-app product (Monetizácia → Produkty → Produkty v aplikácii).
+- Keep the app **„Zadarmo“** in Play Console.
+- **Payments profile:** Play Console → Nastavenia → Platobný profil (a merchant account; needs your bank account and tax details).
+- **Tip products:** Monetizácia → Produkty → Produkty v aplikácii → create three one-time products with exactly these ids (the app looks for them, `src/ui/tips.tsx`): `podpora_mala` (1,99 €), `podpora_stredna` (4,99 €), `podpora_velka` (9,99 €). Name e.g. „Malá podpora“, description „Jednorazový príspevok na vývoj aplikácie. Nič sa ním neodomyká.“ Activate them. The app finishes (consumes) every tip, so it can be given again.
+- **Testing tips:** add your Google account under Nastavenia → Testovanie licencií; testers then pay with test cards that are never charged.
 - **Content rating:** answer „Áno“ to buying digital goods; the listing then shows „Nákupy v aplikácii“.
-- **Data safety / App Privacy:** with Google Play Billing and StoreKit only, the stores process the purchase; with a service like RevenueCat, also declare „História nákupov“ (Purchase history) for App functionality. Update the privacy page (`website/site/ochrana-sukromia/`) to match.
-- **Technical:** in-app purchases need a native module → `version` 1.0.0 and new builds (not an EAS update). Decide whether purchases are verified on the device or by a server (the app has no backend so far). Add „Obnoviť nákup“ (restore purchases) – Apple requires it.
-- **Minors:** parental approval is handled by Family Link / Ask to Buy; show the price clearly and use no pressure tactics (no countdowns, no nagging).
+- **Data safety:** the purchase is processed by Google Play; the app sends nothing about it anywhere. Check the current Play guidance on whether „História nákupov“ must be declared when only Google Play Billing is used, and update the privacy page (`website/site/ochrana-sukromia/`) accordingly.
+- **Rating:** the app asks for Google's in-app review dialog rarely (`src/engine/review-prompt.ts`) and never asks „Páči sa ti aplikácia?“ before it (Google forbids that). Set `STORE_LISTED = true` in `src/ui/store-review.ts` with the public release – it shows „Ohodnotiť v Google Play“ in O aplikácii.
+- **Technical:** the payment and rating modules (`expo-iap`, `expo-store-review`) are native → `version` 1.0.0 and new builds. Their JS checks for the native module first, so the over-the-air updates for the 0.1.0 test builds keep working without them.
+- **Minors:** parental approval is handled by Family Link; prices are shown clearly, no pressure (no countdowns, no nagging, no rewards for tips).

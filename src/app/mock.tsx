@@ -21,6 +21,7 @@ import { Icon } from '@/ui/icon';
 import { KEYBOARD_BEHAVIOR, useScrollToEndOnKeyboard } from '@/ui/keyboard';
 import { TaskView } from '@/ui/task-view';
 import { Stamp } from '@/ui/notebook';
+import { useReviewPrompt } from '@/ui/store-review';
 import { EDGE, radius, roundedFont, space, useColors, useSubjectPalette } from '@/ui/theme';
 
 type Phase = 'intro' | 'running' | 'done';
@@ -56,6 +57,7 @@ export default function Mock() {
   const [showGrid, setShowGrid] = useState(false);
   const [before, setBefore] = useState<Progress | null>(null);
   const [achieved, setAchieved] = useState<Celebration[]>([]);
+  const [after, setAfter] = useState<Progress | null>(null);
 
   const endAt = startedAt + format.minutes * 60_000;
   const answeredCount = answers.filter((a) => a?.trim()).length;
@@ -70,6 +72,7 @@ export default function Mock() {
     setResults([]);
     setShowGrid(false);
     setAchieved([]);
+    setAfter(null);
     setBefore(null);
     loadProgress().then(setBefore, () => undefined);
     setPhase('running');
@@ -100,7 +103,10 @@ export default function Mock() {
         blank: !answers[i]?.trim(),
       })),
     )
-      .then((after) => setAchieved(before ? celebrations(before, after) : []))
+      .then((saved) => {
+        setAfter(saved);
+        setAchieved(before ? celebrations(before, saved) : []);
+      })
       .catch(() => undefined);
     if (timeUp) notify('Čas vypršal', 'Test sa automaticky odovzdal. Pozri si svoj výsledok.');
   };
@@ -170,6 +176,7 @@ export default function Mock() {
         durationMs={finishedAt - startedAt}
         subject={subject}
         achieved={achieved}
+        after={after}
         onRestart={start}
         scroll={scroll}
       />
@@ -292,6 +299,7 @@ function Results({
   durationMs,
   subject,
   achieved,
+  after,
   onRestart,
   scroll,
 }: {
@@ -301,6 +309,7 @@ function Results({
   durationMs: number;
   subject: Subject;
   achieved: Celebration[];
+  after: Progress | null;
   onRestart: () => void;
   scroll: RefObject<ScrollView | null>;
 }) {
@@ -309,6 +318,7 @@ function Results({
   const [open, setOpen] = useState<number | null>(null);
   const score = results.filter((r) => r.correct).length;
   const praise = resultPraise(score, items.length);
+  useReviewPrompt(after, score, items.length);
 
   // Score per topic, in the order the topics first appear in the test.
   const byTopic = new Map<string, { correct: number; total: number }>();

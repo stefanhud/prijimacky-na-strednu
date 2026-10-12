@@ -1,4 +1,4 @@
-# Prijímačky na strednú
+# Deviatak – Test9
 
 Unofficial exam-prep app for Slovak 9th graders (Testovanie 9, 17 March 2027): matematika and slovenský jazyk a literatúra. Expo (React Native) + TypeScript + Expo Router. Project rules and content model: [CLAUDE.md](CLAUDE.md).
 

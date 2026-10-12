@@ -4,6 +4,7 @@ import {
   SJL_MOCK_TEXTS_NEEDED,
   SJL_TASKS,
   findTask,
+  findTemplate,
   findText,
   staticTasks,
   taskExists,
@@ -13,12 +14,14 @@ import { generateTask, type MathTemplate } from '../content/math/template';
 import { MATH_TEMPLATES } from '../content/math/templates';
 import { topicArea } from '../content/topics';
 import type { Subject, Task, TaskType } from '../content/types';
-import type { Progress } from '../storage/progress-model';
+import { dueMistakes, type Progress } from '../storage/progress-model';
 
 export interface SessionItem {
   task: Task;
   /** MC options in the order shown to this student (shuffled at runtime). */
   options?: string[];
+  /** Added by „Skús podobnú“ after a wrong answer to the task with this id. */
+  similarTo?: string;
 }
 
 export type Random = () => number;
@@ -117,16 +120,59 @@ export function textDrill(textId: string, random: Random = Math.random): Session
  */
 export function dropMissingMistakes(progress: Progress): Progress {
   const mistakes = progress.mistakes.filter(taskExists);
-  return mistakes.length === progress.mistakes.length ? progress : { ...progress, mistakes };
+  if (mistakes.length === progress.mistakes.length) return progress;
+  const reviews = Object.fromEntries(Object.entries(progress.reviews).filter(([id]) => mistakes.includes(id)));
+  return { ...progress, mistakes, reviews };
 }
 
-/** "Moje chyby": the most recent wrong answers again (generated tasks are rebuilt from their id). */
-export function mistakesDrill(ids: string[], random: Random = Math.random): SessionItem[] {
-  return ids
+/**
+ * "Moje chyby": the mistakes due today, the longest-waiting first. When none is due, the newest
+ * mistakes as practice (a right answer then doesn't move them on – see REVIEW_DAYS). Generated
+ * tasks are rebuilt from their id.
+ */
+export function mistakesDrill(progress: Progress, random: Random = Math.random, now = new Date()): SessionItem[] {
+  const due = dueMistakes(progress, now);
+  return (due.length ? due : progress.mistakes)
     .map((id) => findTask(id))
     .filter((t): t is Task => !!t)
     .slice(0, DRILL_LENGTH)
     .map((t) => toItem(t, random));
+}
+
+/** At most this many tasks a drill gets from „Skús podobnú“. */
+export const MAX_SIMILAR = 5;
+
+/**
+ * A fresh task like `task` for „Skús podobnú“ after a wrong answer, or null if there is none:
+ * a generated task gets a new one from the same generator (same type when it can); a hand-written
+ * one a generated task of its topic, or another hand-written task of the topic that isn't tied to a
+ * reading text. Nothing already in the drill (`drill`) is asked again.
+ */
+export function similarTask(task: Task, drill: Task[], random: Random = Math.random): SessionItem | null {
+  const used = new Set(drill.flatMap(repeatKeys));
+  const ids = new Set(drill.map((t) => t.id));
+  const isNew = (t: Task) => !ids.has(t.id) && repeatKeys(t).every((k) => !used.has(k));
+  const template = task.templateId ? findTemplate(task.templateId) : undefined;
+  const templates = template ? [template] : templatesForTopic(task.topic);
+  for (const g of shuffle(templates, random)) {
+    const types = g.types ?? ['open', 'mc'];
+    const ordered: TaskType[] = types.includes(task.type) ? [task.type, ...types.filter((t) => t !== task.type)] : [...types];
+    for (const type of ordered) {
+      for (let tries = 0; tries < FRESH_TRIES; tries++) {
+        const fresh = generateTask(g, type, newSeed(random));
+        if (isNew(fresh)) return toItem(fresh, random);
+      }
+    }
+  }
+  if (task.textId) return null;
+  const others = staticTasks(task.subject).filter((t) => t.topic === task.topic && !t.textId && isNew(t));
+  return others.length ? toItem(pickOne(others, random), random) : null;
+}
+
+/** Whether „Skús podobnú“ can offer anything for this task (without generating it yet). */
+export function hasSimilar(task: Task): boolean {
+  if (task.templateId || templatesForTopic(task.topic).length) return true;
+  return !task.textId && staticTasks(task.subject).some((t) => t.topic === task.topic && !t.textId && t.id !== task.id);
 }
 
 /**

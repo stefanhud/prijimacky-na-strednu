@@ -1,4 +1,4 @@
-# Prijímačky na strednú – obsahový plán: matematika
+# Deviatak (Test9) – obsahový plán: matematika
 
 _4. 10. 2026 · @stiu_
 

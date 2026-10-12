@@ -10,12 +10,14 @@ import { Button, Card, Row, Screen, SectionTitle, Txt } from '@/ui/components';
 import { versionLabel } from '@/updates';
 import { tap } from '@/ui/haptics';
 import { ReminderSettings } from '@/ui/reminder-settings';
+import { openStoreRating, STORE_LISTED } from '@/ui/store-review';
+import { SupportSection } from '@/ui/tips';
 import { Icon } from '@/ui/icon';
 import { radius, roundedFont, space, useColors, useSubjectPalette, TAB_BAR_TOP } from '@/ui/theme';
 
 /** NIVaM's Testovanie 9 page; past tests are listed under each school year. */
 const NUCEM_T9_URL = 'https://www2.nucem.sk/sk/merania/narodne-merania/testovanie-9';
-const PRIVACY_URL = 'https://prijimacky.stevoserver.work/ochrana-sukromia/';
+const PRIVACY_URL = 'https://test9.stevoserver.work/ochrana-sukromia/';
 
 function openLink(url: string) {
   // In-app Safari view on the phone, a new tab on web.
@@ -118,7 +120,7 @@ export default function About() {
       <SectionTitle>Neoficiálna aplikácia</SectionTitle>
       <Card>
         <Txt>
-          Prijímačky na strednú je neoficiálna cvičná aplikácia na prípravu na Testovanie 9 a prijímacie skúšky na strednú
+          Deviatak – Test9 je neoficiálna cvičná aplikácia na prípravu na Testovanie 9 a prijímacie skúšky na strednú
           školu. Nie je spojená s Národným inštitútom vzdelávania a mládeže (NIVaM) ani s ním nespolupracuje.
         </Txt>
         <Txt>
@@ -146,6 +148,23 @@ export default function About() {
         </Row>
         <Txt>Matematika: 30 úloh, 90 minút. Slovenský jazyk a literatúra: 30 úloh, 70 minút.</Txt>
       </Card>
+
+      {STORE_LISTED && (
+        <>
+          <SectionTitle>Hodnotenie</SectionTitle>
+          <Card>
+            <Txt>Hodnotenie v obchode pomôže ďalším deviatakom aplikáciu nájsť.</Txt>
+            <Button
+              title={Platform.OS === 'ios' ? 'Ohodnotiť v App Store' : 'Ohodnotiť v Google Play'}
+              kind="secondary"
+              icon={<Icon name="star" color={c.amber} size={18} />}
+              onPress={openStoreRating}
+            />
+          </Card>
+        </>
+      )}
+
+      <SupportSection />
 
       <SectionTitle>Súkromie</SectionTitle>
       <Card>

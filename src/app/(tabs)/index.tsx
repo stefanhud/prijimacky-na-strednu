@@ -11,7 +11,7 @@ import { daysUntilExam, readiness } from '@/engine/readiness';
 import { recommendTopics } from '@/engine/recommend';
 import { formatHour } from '@/notifications/plan';
 import { remindersSupported } from '@/notifications/reminders';
-import { answeredToday, dayKey, streakInfo, totalAnswered, type Progress } from '@/storage/progress-model';
+import { answeredToday, dayKey, daysBetween, dueMistakes, nextReviewDay, streakInfo, totalAnswered, type Progress } from '@/storage/progress-model';
 import { saveProfile, useProgress } from '@/storage/progress';
 import { Button, Card, Chunky, Row, Screen, SectionTitle, Txt } from '@/ui/components';
 import { Icon, type IconName } from '@/ui/icon';
@@ -32,6 +32,9 @@ export default function Home() {
   const { days: series, freeDay } = streakInfo(progress);
   const name = progress.profile.nickname.trim();
   const mistakes = progress.mistakes.length;
+  // Mistakes come back after 1, 3 and 7 days (REVIEW_DAYS); the row says how many are due today.
+  const due = dueMistakes(progress).length;
+  const nextReview = nextReviewDay(progress);
 
   return (
     <Screen statusBarShade contentContainerStyle={{ paddingTop: insets.top + space.lg + TAB_BAR_TOP, gap: space.lg }}>
@@ -103,7 +106,8 @@ export default function Home() {
           icon="mistakes"
           iconColor={sjl.main}
           title="Moje chyby"
-          detail={withCount(Math.min(mistakes, 99), NOUNS.uloha)}
+          subtitle={due > 0 ? 'dnes na zopakovanie' : nextReview ? `ďalšie na zopakovanie ${whenText(nextReview)}` : undefined}
+          detail={withCount(Math.min(due > 0 ? due : mistakes, 99), NOUNS.uloha)}
           onPress={() => router.push({ pathname: '/drill', params: { mode: 'mistakes' } })}
         />
       ) : (
@@ -152,6 +156,12 @@ function GoalBoxes({ done, goal }: { done: number; goal: number }) {
         ))}
     </View>
   );
+}
+
+/** "zajtra", "pozajtra" or "o 5 dní" for a day key in the future. */
+function whenText(day: string): string {
+  const days = daysBetween(new Date(), day);
+  return days <= 1 ? 'zajtra' : days === 2 ? 'pozajtra' : `o ${withCount(days, NOUNS.den)}`;
 }
 
 function yesterdayKey(): string {

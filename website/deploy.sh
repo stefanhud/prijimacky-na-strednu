@@ -1,5 +1,5 @@
 #!/bin/sh
-# Publish the website (prijimacky.stevoserver.work) to the Unraid server.
+# Publish the website (test9.stevoserver.work) to the Unraid server.
 #
 #   ./deploy.sh          copy site/ to the server – live immediately, the container mounts it
 #   ./deploy.sh --setup  first time only: also create the nginx container (port 3090)
@@ -30,7 +30,7 @@ if [ "$1" = "--setup" ]; then
     --name $NAME --restart unless-stopped --memory 64m -p $PORT:3090 \
     -v $DEST/site:/usr/share/nginx/html:ro \
     -v $DEST/nginx.conf:/etc/nginx/conf.d/default.conf:ro \
-    -l net.unraid.docker.webui=https://prijimacky.stevoserver.work \
+    -l net.unraid.docker.webui=https://test9.stevoserver.work \
     nginx:1.27-alpine"
 fi
 

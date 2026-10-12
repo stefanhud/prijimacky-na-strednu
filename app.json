@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Prijímačky",
+    "name": "Deviatak",
     "slug": "prijimacky-na-strednu",
     "version": "0.1.0",
     "orientation": "portrait",
@@ -43,7 +43,8 @@
           }
         }
       ],
-      "expo-mail-composer"
+      "expo-mail-composer",
+      "expo-iap"
     ],
     "experiments": {
       "typedRoutes": true,

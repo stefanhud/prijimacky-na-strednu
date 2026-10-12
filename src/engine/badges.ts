@@ -72,10 +72,11 @@ export const BADGES: Badge[] = [
       }),
   },
   {
+    // A mistake is fixed for good when it leaves "Moje chyby" after its third right review (REVIEW_DAYS).
     id: 'chyby',
     title: 'Chyby opravené',
-    detail: 'Prázdne Moje chyby po aspoň 10 chybách',
-    earned: (p) => p.mistakes.length === 0 && totals(p).wrong >= 10,
+    detail: '10 chýb opravených natrvalo',
+    earned: (p) => p.fixedMistakes >= 10,
   },
   {
     id: 'polovica',

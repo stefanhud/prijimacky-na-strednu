@@ -60,10 +60,10 @@ How they are made: a demo profile („Ema“, 6-day streak, some stars and badge
 
 ## Texts for App Store Connect
 
-**App name:** Prijímačky na strednú (if the name is taken: „Prijímačky na strednú – T9“) · **Subtitle:** Príprava na Testovanie 9
+**App name:** Deviatak – Test9 (since 2026-10-12; before: Prijímačky na strednú – change it on the version page of the next version) · **Subtitle:** Príprava na Testovanie 9
 **Keywords:** testovanie 9,t9,prijímačky,monitor,matematika,slovenčina,sjl,stredná škola,príprava,test
 
-The home-screen name is shorter – „Prijímačky“ (`name` in app.json), because iOS cuts longer names; the App Store and TestFlight show the full name set in App Store Connect.
+The home-screen name is shorter – „Deviatak“ (`name` in app.json), because iOS cuts longer names; the App Store and TestFlight show the full name set in App Store Connect.
 
 Use „Testovanie 9“ only descriptively (subtitle, keywords, description) – never as the app name: it is the official name of NIVaM's test and the app must not look official.
 **Primary language:** Slovak · **Category:** Education · **Price:** free
@@ -91,13 +91,24 @@ Since build 2 the app checks for EAS updates. Expo's update service receives the
 
 **Age rating:** answer „None“ to every question → 4+.
 
+## Before 1.0: tips and the rating dialog
+
+Version 1.0 is free; people can give one-time tips in O aplikácii through Apple's in-app purchase (Apple doesn't allow tips to a developer by other means, guideline 3.1.1). Nothing is unlocked by a tip.
+
+- **Agreements:** App Store Connect → Obchod (Business) → accept the **Paid Apps Agreement** and fill in bank account and tax forms. Until it is active, products can't be bought.
+- **Products:** the app → Monetizácia → Nákupy v aplikácii → three **Consumable** products with exactly these Product IDs (`src/ui/tips.tsx`): `podpora_mala` (1,99 €), `podpora_stredna` (4,99 €), `podpora_velka` (9,99 €). Slovak display name and description (e.g. „Malá podpora“ – „Jednorazový príspevok na vývoj aplikácie. Nič sa ním neodomyká.“), a review screenshot of the O aplikácii section, and add them to the 1.0 version before submitting it for review (a first in-app purchase is reviewed together with an app version).
+- **Testing:** in TestFlight purchases are free (sandbox). Children's accounts get „Požiadať o kúpu“ (Ask to Buy) – the app shows „Platba čaká na schválenie“.
+- **App Privacy:** Apple processes the purchase and the app sends nothing about it anywhere, so the answers below stay the same.
+- **Rating:** the app requests Apple's rating dialog rarely (`src/engine/review-prompt.ts`; iOS itself shows it at most 3 times a year, never in TestFlight) – no custom „Páči sa ti?“ prompt (guideline 5.6.1). With the public release set `STORE_LISTED = true` in `src/ui/store-review.ts` (shows „Ohodnotiť v App Store“ in O aplikácii).
+- **Technical:** `expo-iap` and `expo-store-review` are native modules → `version` 1.0.0 and new builds. Their JS checks for the native module first, so the over-the-air updates for the 0.1.0 test builds keep working without them.
+
 ## Privacy policy (needed for the App Store, recommended for TestFlight)
 
-**URL:** https://prijimacky.stevoserver.work/ochrana-sukromia/ – the website in `website/`, hosted on the Unraid server (see `website/README.md`). The app links to it in „O aplikácii“. Text on the page (same content):
+**URL:** https://test9.stevoserver.work/ochrana-sukromia/ (before 2026-10-12: https://prijimacky.stevoserver.work/ochrana-sukromia/ – keep that hostname working too) – the website in `website/`, hosted on the Unraid server (see `website/README.md`). The app links to it in „O aplikácii“. Text on the page (same content):
 
-> **Ochrana súkromia – Prijímačky na strednú**
+> **Ochrana súkromia – Deviatak – Test9**
 >
-> Aplikácia Prijímačky na strednú nezbiera žiadne osobné údaje. Nevyžaduje registráciu ani prihlásenie a neobsahuje reklamy ani analytické nástroje.
+> Aplikácia Deviatak – Test9 nezbiera žiadne osobné údaje. Nevyžaduje registráciu ani prihlásenie a neobsahuje reklamy ani analytické nástroje.
 >
 > Váš pokrok (vyriešené úlohy, úspešnosť, séria), nepovinná prezývka a nastavenie pripomienok sa ukladajú iba vo vašom zariadení. Ak aplikáciu vymažete, vymažú sa aj tieto údaje. Pripomienky sú miestne upozornenia, ktoré naplánuje samotné zariadenie.
 >

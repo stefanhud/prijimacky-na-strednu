@@ -1,4 +1,4 @@
-# Website – prijimacky.stevoserver.work
+# Website – test9.stevoserver.work
 
 Landing page and privacy policy for the app (the App Store needs a public privacy-policy URL).
 Same „Zošit“ look as the app (ruled paper, serif headings, sticky note, stamp). Plain HTML + CSS, no build step, no cookies, no analytics, no external fonts – the privacy page
@@ -18,7 +18,7 @@ deploy.sh                   rsync to Unraid (/mnt/user/appdata/prijimacky-web), 
 
 First time: `./deploy.sh --setup` – copies the files and starts the container `prijimacky-web` on
 port 3090. Then in Cloudflare (Zero Trust → Networks → Tunnels → the tunnel → Public Hostnames)
-add hostname `prijimacky.stevoserver.work` → service `http://192.168.1.168:3090`.
+add hostname `test9.stevoserver.work` (and keep the old `prijimacky.stevoserver.work` – older builds and store listings link to it) → service `http://192.168.1.168:3090`.
 
 After that, every change: `./deploy.sh` (live immediately, it also bumps the `style.css?v=…`
 stamp because the CSS is cached for a week). A change to `nginx.conf` needs

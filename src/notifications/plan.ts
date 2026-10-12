@@ -9,11 +9,11 @@
  *   so after a week without opening the app, the reminders stop by themselves.
  */
 import { NOUNS, withCount } from '../content/forms';
-import { answeredToday, type Progress } from '../storage/progress-model';
+import { answeredToday, dueMistakes, type Progress } from '../storage/progress-model';
 
 export const REMINDER_HOURS = [16, 18, 20];
 export const REMINDER_DAYS = 7;
-export const REMINDER_TITLE = 'Prijímačky na strednú';
+export const REMINDER_TITLE = 'Deviatak';
 
 const EXAM_DATE = new Date(2027, 2, 17);
 
@@ -36,7 +36,8 @@ const MESSAGES: ((ctx: Context) => string | null)[] = [
     return days > 0 ? `Testovanie 9 je o ${withCount(days, NOUNS.den)}. Dnes stačí pár úloh.` : null;
   },
   () => 'Nepreruš svoju sériu – stačí vyriešiť jednu úlohu.',
-  ({ progress }) => (progress.mistakes.length > 0 ? 'Chyby sú na to, aby sa opravili. Pozri sa do časti Moje chyby.' : null),
+  ({ date, progress }) =>
+    dueMistakes(progress, date).length > 0 ? 'Niektoré tvoje chyby sú dnes na zopakovanie. Nájdeš ich v časti Moje chyby.' : null,
   () => 'Matematika alebo slovenčina? Vyber si a vyrieš pár úloh.',
   () => 'Mozog sa trénuje ako svaly. Dáš si dnes krátky tréning?',
 ];

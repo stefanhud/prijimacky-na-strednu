@@ -148,8 +148,8 @@ function banner(w, h, { title, sub, markScale, markX, textX, titleSize, subSize 
 }
 
 const featureGraphic = banner(1024, 500, {
-  title: ['Prijímačky', 'na strednú'],
-  sub: 'Matematika a slovenčina · Testovanie 9',
+  title: ['Deviatak', 'Test9'],
+  sub: 'Neoficiálna príprava na Testovanie 9',
   markScale: 0.56,
   markX: 245,
   textX: 470,
@@ -157,8 +157,8 @@ const featureGraphic = banner(1024, 500, {
   subSize: 27,
 });
 const ogImage = banner(1200, 630, {
-  title: ['Prijímačky', 'na strednú'],
-  sub: 'Matematika a slovenčina · Testovanie 9',
+  title: ['Deviatak', 'Test9'],
+  sub: 'Neoficiálna príprava na Testovanie 9',
   markScale: 0.7,
   markX: 300,
   textX: 590,

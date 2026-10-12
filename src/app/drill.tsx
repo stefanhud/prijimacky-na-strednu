@@ -11,7 +11,7 @@ import { findTopic } from '@/content/topics';
 import type { Subject } from '@/content/types';
 import { celebrations } from '@/engine/celebrate';
 import { checkAnswer, type CheckResult } from '@/engine/check';
-import { mistakesDrill, textDrill, topicDrill, type SessionItem } from '@/engine/session';
+import { hasSimilar, MAX_SIMILAR, mistakesDrill, similarTask, textDrill, topicDrill, type SessionItem } from '@/engine/session';
 import { answeredToday, streak, type Progress } from '@/storage/progress-model';
 import { loadProgress, recordAnswers } from '@/storage/progress';
 import { CelebrationCards, Confetti } from '@/ui/celebration';
@@ -20,6 +20,7 @@ import { answerFeedback } from '@/ui/haptics';
 import { Icon } from '@/ui/icon';
 import { KEYBOARD_BEHAVIOR, useScrollToEndOnKeyboard } from '@/ui/keyboard';
 import { PenCheck, PenCross, Stamp } from '@/ui/notebook';
+import { useReviewPrompt } from '@/ui/store-review';
 import { TaskView } from '@/ui/task-view';
 import { space, useColors, useSubjectPalette } from '@/ui/theme';
 
@@ -55,7 +56,7 @@ export default function Drill() {
     else setItems(params.text ? textDrill(params.text) : topicDrill(subject, params.topic ?? ''));
     loadProgress().then((p) => {
       setBefore(p);
-      if (mistakesMode) setItems(mistakesDrill(p.mistakes));
+      if (mistakesMode) setItems(mistakesDrill(p));
     });
   };
   // Build the session once on mount.
@@ -119,6 +120,23 @@ export default function Drill() {
     scroll.current?.scrollTo({ y: 0, animated: false });
   };
 
+  // „Skús podobnú“: after a wrong answer, a fresh task of the same kind goes right after this one.
+  const canTrySimilar =
+    revealed &&
+    !result.correct &&
+    items[index + 1]?.similarTo !== item.task.id &&
+    items.filter((i) => i.similarTo).length < MAX_SIMILAR &&
+    hasSimilar(item.task);
+  const trySimilar = () => {
+    const extra = similarTask(
+      item.task,
+      items.map((i) => i.task),
+    );
+    if (!extra) return;
+    setItems([...items.slice(0, index + 1), { ...extra, similarTo: item.task.id }, ...items.slice(index + 1)]);
+    next();
+  };
+
   return (
     <KeyboardAvoidingView
       style={{ flex: 1, backgroundColor: c.background }}
@@ -134,6 +152,7 @@ export default function Drill() {
         </Row>
       </View>
       <Screen ref={scroll} automaticallyAdjustKeyboardInsets={false} contentContainerStyle={{ paddingBottom: space.xl }}>
+        {item.similarTo && <Pill label="Podobná úloha" color={p.main} background="transparent" icon={<Icon name="mistakes" color={p.main} size={14} />} />}
         <TaskView
           key={item.task.id}
           item={item}
@@ -145,7 +164,12 @@ export default function Drill() {
         />
       </Screen>
       <View style={[styles.footer, { borderTopColor: c.border, backgroundColor: c.background, paddingBottom: space.md + insets.bottom }]}>
-        {revealed ? (
+        {canTrySimilar ? (
+          <Row style={{ gap: space.sm }}>
+            <Button title="Skús podobnú" kind="secondary" icon={<Icon name="mistakes" color={p.main} size={18} />} style={{ flex: 1.3 }} onPress={trySimilar} />
+            <Button title={isLast ? 'Výsledok' : 'Pokračovať'} fill={p.main} edge={p.edge} style={{ flex: 1 }} onPress={next} />
+          </Row>
+        ) : revealed ? (
           <Button
             title={isLast ? 'Zobraziť výsledok' : 'Pokračovať'}
             fill={result.correct ? c.success : p.main}
@@ -187,6 +211,7 @@ function Summary({
   const today = after ? answeredToday(after) : 0;
   const goal = after?.profile.dailyGoal ?? 10;
   const achieved = before && after ? celebrations(before, after) : [];
+  useReviewPrompt(after, correct, items.length);
   // Text tasks of different texts often share a prompt („Do ktorého žánru patrí ukážka?“) – the title tells them apart.
   const showTitles = new Set(items.map((i) => i.task.textId).filter(Boolean)).size > 1;
 
@@ -244,7 +269,12 @@ function Summary({
           ))}
         </Card>
 
-        <Button title={mistakesMode ? 'Opakovať zvyšné chyby' : 'Precvičiť znova'} fill={p.main} edge={p.edge} onPress={onAgain} />
+        {mistakesMode && (
+          <Txt variant="small" muted style={{ textAlign: 'center' }}>
+            Správne vyriešené chyby sa vrátia o pár dní – tak sa najlepšie zapamätajú. Nesprávne sa vrátia zajtra.
+          </Txt>
+        )}
+        <Button title={mistakesMode ? 'Precvičiť chyby znova' : 'Precvičiť znova'} fill={p.main} edge={p.edge} onPress={onAgain} />
         <Button title="Hotovo" kind="secondary" onPress={() => router.back()} />
       </Screen>
       <Confetti active={achieved.length > 0 || correct === items.length} />

@@ -27,6 +27,7 @@ import {
   topicKey,
   type AnswerRecord,
   type Progress,
+  dueMistakes,
 } from '../storage/progress-model';
 import { applyBadges, BADGES } from './badges';
 import { celebrations, STREAK_MILESTONES } from './celebrate';
@@ -209,9 +210,11 @@ function simulate(seed: number, seen: Seen) {
           });
           const score = answers.filter((a) => a.correct).length;
           next = applyMock(applyAnswers(p, answers, now), { subject, finishedAt: now.toISOString(), score, total: 30, durationSec: 3000 });
-        } else if ((kind < 0.2 || (tidy && p.mistakes.length > 15)) && p.mistakes.length) {
-          // "Moje chyby": answer up to 10 old mistakes again, most of them right this time
-          answers = p.mistakes.slice(0, 10).map((id) => {
+        } else if ((kind < 0.2 || (tidy && dueMistakes(p, now).length > 0)) && p.mistakes.length) {
+          // "Moje chyby" like the app's drill: the due mistakes (or, when none is due, the newest as
+          // practice), up to 10, most of them right this time
+          const due = dueMistakes(p, now);
+          answers = (due.length ? due : p.mistakes).slice(0, 10).map((id) => {
             const t = pick(ALL_TOPICS);
             return { ...answer(t.subject, t.topic), taskId: id, correct: random() < 0.9 };
           });

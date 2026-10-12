@@ -84,11 +84,9 @@ describe('badges', () => {
     for (const id of ['tri-hviezdy', 'vsetky-temy', 'oblast', 'polovica', 'v-cieli', 'stovka']) assert.ok(p.badges[id], id);
   });
 
-  test('"Chyby opravené" needs an empty mistake list after at least 10 wrong answers', () => {
-    const wrong = { ...emptyProgress(), topics: { 'math/zlomky': { attempts: 12, correct: 2 } } };
-    assert.equal(applyBadges({ ...wrong, mistakes: ['x'] }, NOW).badges.chyby, undefined);
-    assert.ok(applyBadges(wrong, NOW).badges.chyby);
-    assert.equal(applyBadges({ ...emptyProgress(), topics: { 'math/zlomky': { attempts: 5, correct: 0 } } }, NOW).badges.chyby, undefined);
+  test('"Chyby opravené" needs 10 mistakes fixed for good (right at their last review)', () => {
+    assert.equal(applyBadges({ ...emptyProgress(), fixedMistakes: 9 }, NOW).badges.chyby, undefined);
+    assert.ok(applyBadges({ ...emptyProgress(), fixedMistakes: 10 }, NOW).badges.chyby);
   });
 
   test('new badges are celebrated', () => {

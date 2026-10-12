@@ -29,6 +29,14 @@ export interface Profile {
   reminders: ReminderSettings;
   /** The home-screen offer to turn on reminders was declined. */
   reminderPromptDismissed: boolean;
+  /** Days the store's rating dialog was requested ("2026-10-12"), oldest first. */
+  reviewPrompts: string[];
+}
+
+/** Where a mistake is on its way back: `step` into REVIEW_DAYS, `due` the day it comes back. */
+export interface Review {
+  step: number;
+  due: string;
 }
 
 export interface Progress {
@@ -38,8 +46,12 @@ export interface Progress {
   mocks: MockResult[];
   /** Answered tasks per local day, key "2026-10-04". Drives the streak and the daily goal. */
   daily: Record<string, number>;
-  /** Ids of tasks answered wrong, newest first. A correct answer removes the id. */
+  /** Ids of tasks answered wrong, newest first. They come back on a schedule, see `reviews`. */
   mistakes: string[];
+  /** When each mistake comes back. A mistake without an entry (older data) is due at once. */
+  reviews: Record<string, Review>;
+  /** Mistakes that left "Moje chyby" after their last review (the "Chyby opravené" badge). */
+  fixedMistakes: number;
   /** Earned badges: badge id → day earned ("2026-10-05"). A badge once earned is kept. */
   badges: Record<string, string>;
   profile: Profile;
@@ -55,6 +67,13 @@ export interface AnswerRecord {
 }
 
 export const DAILY_GOAL_OPTIONS = [5, 10, 20];
+
+/**
+ * A wrong answer comes back after 1 day, then – each time it is answered right on or after its
+ * day – after 3 and after 7 days; right the third time, it leaves "Moje chyby". A wrong answer
+ * starts it over. Answering it right before its day changes nothing (practice, not a review).
+ */
+export const REVIEW_DAYS = [1, 3, 7];
 const MAX_MISTAKES = 100;
 const MAX_DAYS = 400;
 
@@ -64,8 +83,10 @@ export const emptyProgress = (): Progress => ({
   mocks: [],
   daily: {},
   mistakes: [],
+  reviews: {},
+  fixedMistakes: 0,
   badges: {},
-  profile: { nickname: '', dailyGoal: 10, reminders: { enabled: false, hour: 18 }, reminderPromptDismissed: false },
+  profile: { nickname: '', dailyGoal: 10, reminders: { enabled: false, hour: 18 }, reminderPromptDismissed: false, reviewPrompts: [] },
 });
 
 export const topicKey = (subject: Subject, topic: string) => `${subject}/${topic}`;
@@ -77,23 +98,74 @@ export function dayKey(date: Date): string {
   return `${date.getFullYear()}-${m}-${d}`;
 }
 
+/** The day `days` after `date`, as a day key. */
+export function addDays(date: Date, days: number): string {
+  return dayKey(new Date(date.getFullYear(), date.getMonth(), date.getDate() + days));
+}
+
+/** Whole days from `from` to the day key `to` (negative when `to` is earlier). */
+export function daysBetween(from: Date, to: string): number {
+  const [y, m, d] = to.split('-').map(Number);
+  const start = new Date(from.getFullYear(), from.getMonth(), from.getDate());
+  return Math.round((new Date(y, m - 1, d).getTime() - start.getTime()) / 86_400_000);
+}
+
+/** The mistake's schedule; older data has none, which means "due now, first step". */
+export const reviewOf = (p: Progress, id: string): Review => p.reviews[id] ?? { step: 0, due: '' };
+
+/** Mistakes that are due today (or overdue), the longest-waiting first. */
+export function dueMistakes(p: Progress, now = new Date()): string[] {
+  const today = dayKey(now);
+  return p.mistakes
+    .map((id, i) => ({ id, i, due: reviewOf(p, id).due }))
+    .filter((m) => m.due <= today)
+    .sort((a, b) => (a.due === b.due ? a.i - b.i : a.due < b.due ? -1 : 1))
+    .map((m) => m.id);
+}
+
+/** The next day a mistake comes back (when none is due today), or null. */
+export function nextReviewDay(p: Progress, now = new Date()): string | null {
+  const today = dayKey(now);
+  const later = p.mistakes.map((id) => reviewOf(p, id).due).filter((due) => due > today);
+  return later.length ? later.sort()[0] : null;
+}
+
 export function applyAnswers(progress: Progress, answers: AnswerRecord[], now = new Date()): Progress {
   const topics = { ...progress.topics };
   let mistakes = [...progress.mistakes];
+  const reviews = { ...progress.reviews };
+  let fixedMistakes = progress.fixedMistakes;
+  const today = dayKey(now);
   for (const a of answers) {
     const key = topicKey(a.subject, a.topic);
     const prev = topics[key] ?? { attempts: 0, correct: 0 };
     topics[key] = { attempts: prev.attempts + 1, correct: prev.correct + (a.correct ? 1 : 0) };
-    mistakes = mistakes.filter((id) => id !== a.taskId);
-    if (!a.correct) mistakes.unshift(a.taskId);
+    if (!a.correct) {
+      // Wrong (again): to the top of the list, back tomorrow.
+      mistakes = [a.taskId, ...mistakes.filter((id) => id !== a.taskId)];
+      reviews[a.taskId] = { step: 0, due: addDays(now, REVIEW_DAYS[0]) };
+      continue;
+    }
+    if (!mistakes.includes(a.taskId)) continue;
+    const review = reviews[a.taskId] ?? { step: 0, due: '' };
+    if (review.due > today) continue; // right before its day: practice only
+    const step = review.step + 1;
+    if (step >= REVIEW_DAYS.length) {
+      mistakes = mistakes.filter((id) => id !== a.taskId);
+      delete reviews[a.taskId];
+      fixedMistakes++;
+    } else {
+      reviews[a.taskId] = { step, due: addDays(now, REVIEW_DAYS[step]) };
+    }
   }
-  const today = dayKey(now);
+  mistakes = mistakes.slice(0, MAX_MISTAKES);
+  for (const id of Object.keys(reviews)) if (!mistakes.includes(id)) delete reviews[id];
   const practised = answers.filter((a) => !a.blank).length;
   const daily = practised ? { ...progress.daily, [today]: (progress.daily[today] ?? 0) + practised } : { ...progress.daily };
   // Keep the history bounded.
   const days = Object.keys(daily).sort();
   for (const old of days.slice(0, Math.max(0, days.length - MAX_DAYS))) delete daily[old];
-  return { ...progress, topics, daily, mistakes: mistakes.slice(0, MAX_MISTAKES) };
+  return { ...progress, topics, daily, mistakes, reviews, fixedMistakes };
 }
 
 /** Keeps the last 50 mock results. */
@@ -174,11 +246,14 @@ export function parseProgress(raw: string | null): Progress {
       mocks: data.mocks,
       daily: data.daily ?? {},
       mistakes: Array.isArray(data.mistakes) ? data.mistakes : [],
+      reviews: typeof data.reviews === 'object' && data.reviews ? data.reviews : {},
+      fixedMistakes: typeof data.fixedMistakes === 'number' ? data.fixedMistakes : 0,
       badges: typeof data.badges === 'object' && data.badges ? data.badges : {},
       profile: {
         ...base.profile,
         ...data.profile,
         reminders: { ...base.profile.reminders, ...data.profile?.reminders },
+        reviewPrompts: Array.isArray(data.profile?.reviewPrompts) ? data.profile.reviewPrompts : [],
       },
     };
   } catch {

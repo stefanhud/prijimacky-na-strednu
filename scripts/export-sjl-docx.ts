@@ -159,7 +159,7 @@ function toDocx(blocks: Block[]): (Paragraph | Table)[] {
 
 // ── the documents ───────────────────────────────────────────────────────────
 
-const INTRO = `Prijímačky na strednú – neoficiálna cvičná aplikácia na prípravu na Testovanie 9. Nie je spojená s NIVaM. Stav k {date}.
+const INTRO = `Deviatak – Test9 – neoficiálna cvičná aplikácia na prípravu na Testovanie 9. Nie je spojená s NIVaM. Stav k {date}.
 
 Ďakujeme, že nám pomôžete! Všetky úlohy a vlastné texty sme napísali sami; ukážky z diel klasikov sú zo starých vydaní, pri ktorých je vždy uvedený zdroj a úpravy pravopisu.
 
@@ -184,7 +184,7 @@ async function write(name: string, title: string, extra: string, bodyMd: string)
   // Reviewers do not need the internal status ("stav: draft") in every task header.
   const body = bodyMd.replace(/ · stav: \w+/g, '');
   const doc = new Document({
-    creator: 'Prijímačky na strednú',
+    creator: 'Deviatak – Test9',
     title,
     styles: {
       default: { document: { run: { font: 'Arial', size: 22 } } },

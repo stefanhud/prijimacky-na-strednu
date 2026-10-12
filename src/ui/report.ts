@@ -23,7 +23,7 @@ function reportText(task: Task, answer: string): { subject: string; body: string
     'Čo je podľa teba zle? Napíš to sem:',
     '',
     '',
-    `— Prijímačky na strednú ${version} (${Platform.OS})`,
+    `— Deviatak – Test9 ${version} (${Platform.OS})`,
   ];
   return { subject: `Chyba v úlohe ${task.id}`, body: lines.join('\n') };
 }

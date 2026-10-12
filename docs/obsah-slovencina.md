@@ -1,4 +1,4 @@
-# Prijímačky na strednú – obsahový plán: slovenský jazyk a literatúra
+# Deviatak (Test9) – obsahový plán: slovenský jazyk a literatúra
 
 _4. 10. 2026 · @stiu_
 

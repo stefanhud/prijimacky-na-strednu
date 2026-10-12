@@ -49,13 +49,15 @@ describe('reminder plan', () => {
     assert.ok(new Set(plan.map((r) => r.body)).size >= 4);
   });
 
-  test('the Moje chyby message only appears when there are mistakes', () => {
+  test('the Moje chyby message only appears on days a mistake is due', () => {
     const none = on();
-    const withMistakes = applyAnswers(on(), [{ subject: 'math', topic: 'pomer', taskId: 'x', correct: false }]);
+    // Wrong on the 1st: it comes back on the 2nd.
+    const withMistakes = applyAnswers(on(), [{ subject: 'math', topic: 'pomer', taskId: 'x', correct: false }], at(1, 12));
     for (let d = 1; d <= 30; d++) {
       assert.doesNotMatch(reminderMessage(at(d, 18), none), /Moje chyby/);
     }
-    const all = Array.from({ length: 30 }, (_, i) => reminderMessage(at(i + 1, 18), withMistakes));
+    assert.doesNotMatch(reminderMessage(at(1, 18), withMistakes), /Moje chyby/, 'not due on the day of the mistake');
+    const all = Array.from({ length: 29 }, (_, i) => reminderMessage(at(i + 2, 18), withMistakes));
     assert.ok(all.some((m) => /Moje chyby/.test(m)));
   });
 
