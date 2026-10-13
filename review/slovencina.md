@@ -1,6 +1,6 @@
 # Slovenský jazyk a literatúra – ukážky a úlohy na kontrolu
 
-_Vygenerované 12. 10. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
+_Vygenerované 13. 10. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
 
 Pri každej úlohe použite kontrolný zoznam z obsahového plánu. Pripomienky píšte s kódom úlohy (napr. `m-ukazka-3` alebo `rovnica:mc:404`) – ten istý kód vidíte aj v aplikácii pod každou úlohou.
 
@@ -6885,7 +6885,7 @@ uzavretá · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · 
 
 V ktorej vete je pravopisná chyba?
 
-A) Brat si pri futbale vitkol členok, a tak sa doma nudil a len zabíjal čas pri počítači. · B) Mladí hokejisti sa tešili z víťazstva nad súperom, ktorý mal oveľa skúsenejších hráčov a vysokých obrancov. · C) Ráno bylo sychravo, a tak sme si na výlet do Žiliny obliekli nepremokavé bundy. · D) Na Veľkú noc sme cestovali z Banskej Bystrice do Starého Smokovca.
+A) Brat si pri futbale vitkol členok, a tak sa doma nudil a len zabíjal čas pri počítači. · B) Mladí hokejisti sa tešili z víťazstva nad súperom, ktorý mal oveľa skúsenejších hráčov a vysokých obrancov. · C) Ráno bolo sychravo, a tak sme si na výlet do Žiliny obliekli nepremokavé bundy a obuli vysoké topánky. · D) Na Veľkú noc sme cestovali z Banskej Bystrice do Starého Smokovca.
 
 **Správna odpoveď:** A) Brat si pri futbale vitkol členok, a tak sa doma nudil a len zabíjal čas pri počítači.  
 **Vysvetlenie:** Chyba je v slove „vytkol“: predpona vy-. Správne: Brat si pri futbale vytkol členok, a tak sa doma nudil a len zabíjal čas pri počítači. „vytkol“ – predpona vy-. „zabíjal“ – od slova biť (udierať), nie byť; píšeme í. „počítači“ – po mäkkej spoluhláske č píšeme vždy í.  
@@ -6965,7 +6965,7 @@ uzavretá · Pravopis a zvuková rovina – i/y v koncovkách podľa vzorov · n
 
 V ktorej vete je pravopisná chyba?
 
-A) Pes zahrabal na dvore dve kosty a potom sa vyvaľoval v tráve pod jabloňami. · B) Chlapci z našej triedy pomáhali starším susedom pri hrabaní lístia, ktoré napadalo pod lipy a gaštany. · C) Ráno bylo sychravo, a tak sme si na výlet do Žiliny obliekli nepremokavé bundy. · D) Na Veľkú noc sme cestovali z Banskej Bystrice do Starého Smokovca.
+A) Pes zahrabal na dvore dve kosty a potom sa vyvaľoval v tráve pod jabloňami. · B) Chlapci z našej triedy pomáhali starším susedom pri hrabaní lístia, ktoré napadalo pod lipy a gaštany. · C) Ráno bolo sychravo, a tak sme si na výlet do Žiliny obliekli nepremokavé bundy a obuli vysoké topánky. · D) Na Veľkú noc sme cestovali z Banskej Bystrice do Starého Smokovca.
 
 **Správna odpoveď:** A) Pes zahrabal na dvore dve kosty a potom sa vyvaľoval v tráve pod jabloňami.  
 **Vysvetlenie:** Chyba je v slove „kosti“: vzor kosť, akuzatív množného čísla má koncovku -i. Správne: Pes zahrabal na dvore dve kosti a potom sa vyvaľoval v tráve pod jabloňami. „kosti“ – vzor kosť, akuzatív množného čísla má koncovku -i. „vyvaľoval“ – predpona vy-. „jabloňami“ – inštrumentál množného čísla -ami, vždy s i.  
@@ -7045,7 +7045,7 @@ uzavretá · Pravopis a zvuková rovina – Veľké písmená vo vlastných men�
 
 V ktorej vete je pravopisná chyba?
 
-A) Na vianoce som dostal knihu Malý princ a spoločenskú hru Človeče, nehnevaj sa. · B) Chlapci z našej triedy pomáhali starším susedom pri hrabaní lístia, ktoré napadalo pod lipy a gaštany. · C) Ráno bylo sychravo, a tak sme si na výlet do Žiliny obliekli nepremokavé bundy. · D) Zahraniční turisti obdivovali staré hrady a fotografovali sa pred zrúcaninami.
+A) Na vianoce som dostal knihu Malý princ a spoločenskú hru Človeče, nehnevaj sa. · B) Chlapci z našej triedy pomáhali starším susedom pri hrabaní lístia, ktoré napadalo pod lipy a gaštany. · C) Ráno bolo sychravo, a tak sme si na výlet do Žiliny obliekli nepremokavé bundy a obuli vysoké topánky. · D) Zahraniční turisti obdivovali staré hrady a fotografovali sa pred zrúcaninami.
 
 **Správna odpoveď:** A) Na vianoce som dostal knihu Malý princ a spoločenskú hru Človeče, nehnevaj sa.  
 **Vysvetlenie:** Chyba je v slove „Vianoce“: názov sviatku. Správne: Na Vianoce som dostal knihu Malý princ a spoločenskú hru Človeče, nehnevaj sa. „Vianoce“ – názov sviatku. „Malý princ“ – v názve knihy je veľké písmeno len na začiatku. „princ“ – ďalšie slová názvu knihy píšeme malým. „Človeče, nehnevaj sa“ – názov hry začína veľkým písmenom.  

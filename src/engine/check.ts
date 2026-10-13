@@ -11,12 +11,18 @@ const MINUS_SIGNS = /[−–—]/g;
 const SPACES = /[\s  ]/g;
 
 /**
+ * Letters with accents as one character (NFC), without invisible characters. Phone keyboards
+ * sometimes send „š“ as s + a combining caron, which would not match the stored „š“.
+ */
+const canonical = (input: string) => (typeof input.normalize === 'function' ? input.normalize('NFC') : input).replace(/[\u200B-\u200D\uFEFF\u00AD]/g, '');
+
+/**
  * Reads the first number in the input: comma or dot as decimal separator, spaces between digit
  * groups allowed, anything after the number (a unit) ignored. "x = −3" → −3, "4 500 l" → 4500,
  * "4,8 m2" → 4.8. Returns null if there is no number. A fraction "27/2" is evaluated.
  */
 export function parseNumber(input: string): number | null {
-  const s = input.replace(MINUS_SIGNS, '-');
+  const s = canonical(input).replace(MINUS_SIGNS, '-');
   const match = /-?\s*\d[\d\s  .,]*(\/\s*\d+)?/.exec(s);
   if (!match) return null;
   const token = match[0].replace(SPACES, '').replace(/[.,]+$/, '');
@@ -41,7 +47,7 @@ export function parseFraction(input: string): { num: number; den: number } | nul
 
 /** Trims, collapses spaces, strips quotes and final punctuation; lower-case unless caseSensitive. */
 export function normalizeText(input: string, caseSensitive = false): string {
-  const s = input
+  const s = canonical(input)
     .replace(SPACES, ' ')
     .replace(/["„“”‚‘’'«»]/g, '')
     .trim()

@@ -7,6 +7,10 @@ import { correctText, FORM_GENERATORS, gaps } from './forms-generators';
 import { NEURCITKY, PRAVOPIS_VETY, TVARY, VYKANIE } from './forms-lists';
 
 describe('form lists', () => {
+  test('the sentences are Slovak: no Czech forms such as bylo, byl, byli', () => {
+    for (const x of PRAVOPIS_VETY) assert.doesNotMatch(x.text.replace(/\[(\p{L})\]|\{(\p{L})\}/gu, '$1$2'), /\bby(l|la|lo|li)\b|[řůě]/iu, x.text);
+  });
+
   test('sentences with gaps: one reason per gap, at least 3 gaps, enough sentences per topic', () => {
     for (const s of PRAVOPIS_VETY) {
       const g = gaps(s);

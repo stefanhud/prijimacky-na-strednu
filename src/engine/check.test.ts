@@ -98,4 +98,11 @@ describe('checkAnswer – text', () => {
     assert.ok(!checkAnswer(t, 'vysoké Tatry').correct);
   });
   test('normalizeText', () => assert.equal(normalizeText('  „Zatvorená“! '), 'zatvorená'));
+  test('accents typed as a letter + combining mark, and invisible characters, still match', () => {
+    const t = open({ answerKind: 'text', correct: 'videli, pískanie, svišťa', wordList: 'any' });
+    for (const a of ['videli pískanie svišťa', 'videli pískanie svišťa'.normalize('NFD'), 'videli\u200b pískanie svišťa', 'svišťa, videli, pískanie']) {
+      assert.ok(checkAnswer(t, a).correct, JSON.stringify(a));
+    }
+    assert.ok(!checkAnswer(t, 'videli piskanie svišťa').correct, 'a missing accent is still a mistake');
+  });
 });

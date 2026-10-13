@@ -18,9 +18,9 @@ export interface GapSentence {
 
 export const PRAVOPIS_VETY: GapSentence[] = [
   {
-    text: 'Ráno b[y]lo s[y]chravo, a tak sme si na v[ý]let do Ž[i]liny obliekli nepremokavé bundy.',
+    text: 'Ráno bolo s[y]chravo, a tak sme si na v[ý]let do Ž[i]liny obliekli nepremokavé bundy a obuli v[y]soké topánky.',
     topic: 'vybrane-slova',
-    why: ['bylo – tvar slovesa byť (vybrané slovo)', 'sychravo – príbuzné s vybraným slovom sychravý', 'výlet – predpona vý-', 'Žiliny – po mäkkej spoluhláske ž píšeme vždy i'],
+    why: ['sychravo – príbuzné s vybraným slovom sychravý', 'výlet – predpona vý-', 'Žiliny – po mäkkej spoluhláske ž píšeme vždy i', 'vysoké – vybrané slovo vysoký'],
   },
   {
     text: 'Starý ml[y]nár s[y]pal múku do vriec, kým jeho s[y]n opravoval koleso ml[y]na.',

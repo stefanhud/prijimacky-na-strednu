@@ -971,7 +971,7 @@ Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo 
 
 Tučné sú písmená, ktoré žiak dopĺňa (i/y alebo veľké či malé písmeno); za vetou je vysvetlenie každého z nich v poradí.
 
-1. Ráno b**y**lo s**y**chravo, a tak sme si na v**ý**let do Ž**i**liny obliekli nepremokavé bundy. – _bylo – tvar slovesa byť (vybrané slovo); sychravo – príbuzné s vybraným slovom sychravý; výlet – predpona vý-; Žiliny – po mäkkej spoluhláske ž píšeme vždy i_
+1. Ráno bolo s**y**chravo, a tak sme si na v**ý**let do Ž**i**liny obliekli nepremokavé bundy a obuli v**y**soké topánky. – _sychravo – príbuzné s vybraným slovom sychravý; výlet – predpona vý-; Žiliny – po mäkkej spoluhláske ž píšeme vždy i; vysoké – vybrané slovo vysoký_
 2. Starý ml**y**nár s**y**pal múku do vriec, kým jeho s**y**n opravoval koleso ml**y**na. – _mlynár – príbuzné s vybraným slovom mlyn; sypal – vybrané slovo sypať; syn – vybrané slovo; mlyna – vybrané slovo mlyn_
 3. Kohút sa p**y**šne prechádzal po dvore a s**i**vé mačiatko naňho z**í**zalo spoza vrecia s ob**i**lím. – _pyšne – príbuzné s vybraným slovom pýcha; sivé – sivý nie je vybrané slovo, píšeme i; zízalo – zízať nie je vybrané slovo, píšeme í; obilím – obilie nie je vybrané slovo, píšeme i_
 4. Vo V**y**sokých Tatrách sme v**i**deli kamzíka a počuli p**í**skanie sv**i**šťa. – _Vysokých – príbuzné s vybraným slovom vysoký; videli – vidieť nie je vybrané slovo, píšeme i; pískanie – pískať nie je vybrané slovo, píšeme í; svišťa – svišť nie je vybrané slovo, píšeme i_
