@@ -2,7 +2,7 @@ import * as Notifications from 'expo-notifications';
 import { Platform } from 'react-native';
 
 import type { Progress } from '../storage/progress-model';
-import { planReminders, reminderMessage, REMINDER_TITLE } from './plan';
+import { planReminders, reminderMessage } from './plan';
 
 /**
  * Local reminders on the phone (no server, no push tokens). Works in Expo Go on iPhone.
@@ -55,7 +55,7 @@ export async function requestReminderPermission(): Promise<boolean> {
 export async function sendTestReminder(progress: Progress): Promise<void> {
   if (!remindersSupported) return;
   await Notifications.scheduleNotificationAsync({
-    content: { title: REMINDER_TITLE, body: reminderMessage(new Date(), progress) },
+    content: reminderMessage(new Date(), progress),
     trigger: { type: Notifications.SchedulableTriggerInputTypes.TIME_INTERVAL, seconds: 10, channelId: CHANNEL },
   });
 }
