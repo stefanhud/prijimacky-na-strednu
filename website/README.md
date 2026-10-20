@@ -24,6 +24,12 @@ After that, every change: `./deploy.sh` (live immediately, it also bumps the `st
 stamp because the CSS is cached for a week). A change to `nginx.conf` needs
 `ssh root@192.168.1.168 docker restart prijimacky-web`.
 
+„Ako to funguje“ is an animated phone that plays one practice session in a 25 s loop – plain HTML in
+`index.html` and CSS keyframes at the end of `style.css`, no script (the timeline is explained there).
+Its tasks are real app content (the jacket sample `m-ukazka-1` and an i/y sentence from
+`src/content/sjl/forms-lists.ts`), so change them together with the app. With Reduce Motion, or after
+„Zastaviť animáciu“, it shows the first scene, answered.
+
 `img/screen-*.webp` (the „Ako to vyzerá“ strip) are written by `scripts/make-screenshots.js` from the store's raw
 simulator shots. `og.png` (link preview), `img/icon.png`, `apple-touch-icon.png` and `favicon.png` are rendered from
 the app icon in `assets/images` (see `scripts/make-icons.js` for the drawing).
