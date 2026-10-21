@@ -78,7 +78,7 @@ Je to neoficiálna cvičná aplikácia – nie je spojená s NIVaM a neobsahuje 
 • Nepovinnú pripomienku raz denne
 
 BEZ ÚČTU A BEZ REKLÁM
-Aplikácia nevyžaduje registráciu, neobsahuje reklamy ani nákupy. Tvoj pokrok sa ukladá iba v tvojom telefóne.
+Aplikácia nevyžaduje registráciu a neobsahuje reklamy. Všetko je zadarmo – projekt sa dá dobrovoľne podporiť jednorazovým príspevkom v časti O aplikácii, nič sa ním neodomyká. Tvoj pokrok sa ukladá iba v tvojom telefóne.
 
 Testy z minulých rokov nájdeš na webe NIVaM (nucem.sk).
 ```

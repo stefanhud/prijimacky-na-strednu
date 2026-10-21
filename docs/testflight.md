@@ -73,6 +73,8 @@ The home-screen name is shorter – „Deviatak“ (`name` in app.json), because
 
 Use „Testovanie 9“ only descriptively (subtitle, keywords, description) – never as the app name: it is the official name of NIVaM's test and the app must not look official.
 **Primary language:** Slovak · **Category:** Education · **Price:** free
+**Description (Popis):** the same text as the Play full description (`docs/google-play.md` → Store listing). Since 1.0 it mentions the optional tips – „neobsahuje nákupy“ would contradict the in-app purchases shown on the App Store page.
+**Support URL:** https://test9.stevoserver.work · **Content rights:** contains third-party content – the public-domain Slovak classics (authors died 1955 or earlier, texts from old editions) – with the rights to use it.
 
 **Beta App Description (Popis):**
 
@@ -87,7 +89,7 @@ Use „Testovanie 9“ only descriptively (subtitle, keywords, description) – 
 
 **Review notes for Apple (in English):**
 
-> Unofficial practice app for the Slovak national test for 9th graders (Testovanie 9) in mathematics and Slovak language. All content is in Slovak and written for the app. No account, no backend: progress is stored only on the device; content fixes are delivered with EAS Update (Expo). The optional daily reminder is a local notification. "Nahlásiť chybu" opens the system mail composer with a prefilled report.
+> Unofficial practice app for the Slovak national test for 9th graders (Testovanie 9) in mathematics and Slovak language. All content is in Slovak and written for the app. No account, no backend: progress is stored only on the device; content fixes are delivered with EAS Update (Expo). The optional daily reminder is a local notification. "Nahlásiť chybu" opens the system mail composer with a prefilled report. "Podporiť projekt" in O aplikácii offers optional one-time tips (consumable in-app purchases); nothing is unlocked by a tip.
 
 ## App Privacy (privacy "nutrition label")
 
