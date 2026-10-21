@@ -1386,3 +1386,183 @@ describe('batch 4 (reasoning) – answers re-solved from the prompt, table or nu
     }
   });
 });
+
+/**
+ * Folds a cube net by rolling a cube over it, independently of the generator: the cube stands on the
+ * first face and tips over each shared edge. Returns each face's four cube corners and the corner
+ * that lands on every grid point of the net.
+ */
+function rollNet(cells: [number, number][]): { faces: Map<string, string>; corners: Map<string, number> } {
+  const key = ([x, y]: [number, number]) => `${x},${y}`;
+  const has = new Set(cells.map(key));
+  // Corner i of the cube at [x, y, z] relative to the square it stands on (z = 0 touches the net).
+  type Corners = [number, number, number][];
+  const start: Corners = Array.from({ length: 8 }, (_, i) => [i & 1, (i >> 1) & 1, (i >> 2) & 1]);
+  const rolls: [number, number, (p: [number, number, number]) => [number, number, number]][] = [
+    [1, 0, ([x, y, z]) => [z, y, 1 - x]],
+    [-1, 0, ([x, y, z]) => [1 - z, y, x]],
+    [0, 1, ([x, y, z]) => [x, z, 1 - y]],
+    [0, -1, ([x, y, z]) => [x, 1 - z, y]],
+  ];
+  const placed = new Map<string, Corners>([[key(cells[0]), start]]);
+  const queue = [cells[0]];
+  while (queue.length) {
+    const [cx, cy] = queue.shift()!;
+    for (const [dx, dy, roll] of rolls) {
+      const next: [number, number] = [cx + dx, cy + dy];
+      if (has.has(key(next)) && !placed.has(key(next))) {
+        placed.set(key(next), placed.get(key([cx, cy]))!.map(roll));
+        queue.push(next);
+      }
+    }
+  }
+  const faces = new Map<string, string>();
+  const corners = new Map<string, number>();
+  for (const c of cells) {
+    const down = placed.get(key(c))!.flatMap((p, i) => (p[2] === 0 ? [i] : []));
+    faces.set(key(c), down.join(','));
+    placed.get(key(c))!.forEach(([x, y, z], i) => {
+      if (z !== 0) return;
+      const at = key([c[0] + x, c[1] + y]);
+      assert.ok(!corners.has(at) || corners.get(at) === i, `grid point ${at} folds into two corners`);
+      corners.set(at, i);
+    });
+  }
+  return { faces, corners };
+}
+
+describe('solids and spatial imagination – answers re-computed from the drawing and the prompt', () => {
+  test('siet-kocky: every net folds into a cube, answers checked by rolling a cube over it', () => {
+    for (const task of allTasks(byId('siet-kocky'))) {
+      const grid = task.grid!;
+      assert.equal(grid.cells.length, 6, task.id);
+      const { faces, corners } = rollNet(grid.cells);
+      assert.equal(new Set(faces.values()).size, 6, `${task.id}: the net doesn't fold into a cube`);
+      const faceOf = (cell: [number, number]) => faces.get(`${cell[0]},${cell[1]}`)!;
+      const apart = (a: string, b: string) => !a.split(',').some((v) => b.split(',').includes(v));
+      const answer = task.correct.replace(/^(stena|bod) /, '');
+      if (grid.points) {
+        const corner = (label: string) => {
+          const [x, y] = grid.points!.find((p) => p.label === label)!.at;
+          return corners.get(`${x},${y}`);
+        };
+        const meeting = grid.points.filter((p) => p.label !== 'P' && corner(p.label) === corner('P')).map((p) => p.label);
+        assert.deepEqual(meeting, [answer], `${task.id}: points meeting P`);
+      } else if (/hracej kocky/.test(task.prompt)) {
+        const labels = grid.labels!;
+        const ask = labels.find((l) => l.text === '?')!;
+        const across = labels.find((l) => l !== ask && apart(faceOf(l.cell), faceOf(ask.cell)))!;
+        assert.ok(across, `${task.id}: the face opposite the question mark isn't shown`);
+        assert.equal(value(task), 7 - Number(across.text), task.id);
+        for (const a of labels.filter((l) => l.text !== '?')) {
+          for (const b of labels.filter((l) => l.text !== '?' && l !== a)) {
+            if (apart(faceOf(a.cell), faceOf(b.cell))) assert.equal(Number(a.text) + Number(b.text), 7, `${task.id}: shown opposite faces`);
+          }
+        }
+      } else {
+        const cellOf = (letter: string) => grid.labels!.find((l) => l.text === letter)!.cell;
+        if (/oproti sebe\?/.test(task.prompt)) {
+          const [a, b] = task.correct.split(' a ');
+          assert.ok(apart(faceOf(cellOf(a)), faceOf(cellOf(b))), `${task.id}: ${task.correct} not opposite`);
+          if (task.type === 'mc') {
+            for (const o of task.options.filter((o) => o !== task.correct)) {
+              const [x, y] = o.split(' a ');
+              assert.ok(!apart(faceOf(cellOf(x)), faceOf(cellOf(y))), `${task.id}: wrong pair ${o} is opposite too`);
+            }
+          }
+        } else {
+          const given = /stene (\w)\?|stenou (\w)\./.exec(task.prompt)!.slice(1).find(Boolean)!;
+          assert.ok(apart(faceOf(cellOf(given)), faceOf(cellOf(answer))), `${task.id}: ${answer} not opposite ${given}`);
+        }
+      }
+    }
+  });
+
+  test('stavby-z-kociek: counts and views re-computed from the plan', () => {
+    for (const task of allTasks(byId('stavby-z-kociek'))) {
+      const prompt = plain(task.prompt);
+      if (!task.grid) {
+        const nums = numbersIn(prompt);
+        const expected = /zvyšných/.test(prompt)
+          ? nums[0] * nums[1] ** 3 - nums[2] * nums[3] ** 3 - nums[4] * nums[5] ** 3
+          : nums[0] * (nums[1] / nums[2]) ** 3;
+        assert.ok(expected > 0 && Number.isInteger(expected), task.id);
+        assert.equal(value(task), expected, `${task.id}: ${prompt}`);
+        continue;
+      }
+      // The plan's squares (the arrow beside it is a label on an empty square).
+      const { cells, labels } = task.grid;
+      const x0 = Math.min(...cells.map(([x]) => x));
+      const y0 = Math.min(...cells.map(([, y]) => y));
+      const cols = Math.max(...cells.map(([x]) => x)) - x0 + 1;
+      const rows = Math.max(...cells.map(([, y]) => y)) - y0 + 1;
+      const onPlan = (x: number, y: number) => cells.some(([a, b]) => a === x && b === y);
+      const h = Array.from({ length: rows }, (_, y) =>
+        Array.from({ length: cols }, (_, x) => (onPlan(x + x0, y + y0) ? Number(labels!.find((l) => l.cell[0] === x + x0 && l.cell[1] === y + y0)!.text) : 0)),
+      );
+      const arrow = labels!.find((l) => !onPlan(...l.cell));
+      if (/spredu|sprava/.test(prompt) && !/Z koľkých|pridať/.test(prompt)) {
+        const want = /na stavbu sprava/.test(prompt) ? '←' : '↑';
+        assert.equal(arrow?.text, want, `${task.id}: arrow`);
+        if (want === '↑') assert.equal(arrow!.cell[1], y0 + rows, `${task.id}: the arrow is below the plan`);
+        else assert.equal(arrow!.cell[0], x0 + cols, `${task.id}: the arrow is right of the plan`);
+      }
+      const all = h.flat();
+      const total = all.reduce((s, x) => s + x, 0);
+      const front = h[0].map((_, x) => Math.max(...h.map((r) => r[x])));
+      if (/Z koľkých/.test(prompt)) assert.equal(value(task), total, task.id);
+      else if (/zľava doprava/.test(prompt)) assert.equal(task.correct, front.join(', '), task.id);
+      else if (/pridať/.test(prompt)) assert.equal(value(task), cols * rows * Math.max(...all) - total, task.id);
+      else {
+        const side = /na stavbu (\S+)\?/.exec(prompt)![1];
+        const expected = side === 'zhora' ? all.filter((x) => x > 0).length : (side === 'spredu' ? front : h.map((r) => Math.max(...r))).reduce((s, x) => s + x, 0);
+        assert.equal(value(task), expected, `${task.id}: ${side}`);
+      }
+    }
+  });
+
+  test('hranol: volumes, surface and height re-solved from the prompt', () => {
+    for (const task of allTasks(byId('hranol'))) {
+      const prompt = plain(task.prompt);
+      const n = numbersIn(prompt);
+      const x = value(task);
+      if (/Stan/.test(prompt)) assert.ok(close(x, (n[0] * n[1] * n[2]) / 2), `${task.id}: ${prompt}`);
+      else if (/Priekopa/.test(prompt)) assert.ok(close(x, ((n[1] + n[2]) / 2) * n[3] * n[0]), `${task.id}: ${prompt}`);
+      else if (/rovnobežník/.test(prompt)) {
+        const [a, b, a2, va, h] = n;
+        assert.ok(a === a2 && va < b, task.id);
+        assert.ok(close(x, (a * va * h) / 1000), `${task.id}: ${prompt}`);
+      } else if (/povrch/.test(prompt)) {
+        const [a, b, c, h] = n;
+        assert.ok(close(a * a + b * b, c * c), `${task.id}: not a right triangle`);
+        assert.ok(close(x, a * b + (a + b + c) * h), `${task.id}: ${prompt}`);
+      } else {
+        const [a, b, vol] = n;
+        assert.ok(close(x, vol / ((a * b) / 2)), `${task.id}: ${prompt}`);
+      }
+    }
+  });
+
+  test('zlozene-telesa: surfaces re-solved from the prompt', () => {
+    const surface = (a: number, b: number, c: number) => 2 * (a * b + b * c + a * c);
+    for (const task of allTasks(byId('zlozene-telesa'))) {
+      const prompt = plain(task.prompt);
+      const n = numbersIn(prompt);
+      const x = value(task);
+      if (/Dva rovnaké/.test(prompt)) {
+        const [a, b, c, p, q] = n;
+        assert.ok([a * b, b * c, a * c].some((f) => close(f, p * q)), task.id);
+        assert.ok(close(x, 2 * surface(a, b, c) - 2 * p * q), `${task.id}: ${prompt}`);
+      } else if (/prilepíme kocku/.test(prompt)) {
+        const [a, b, c, k] = n;
+        assert.ok(k < Math.min(a, b), task.id);
+        assert.ok(close(x, surface(a, b, c) + 4 * k * k), `${task.id}: ${prompt}`);
+      } else if (/rozrežeme/.test(prompt)) {
+        assert.ok(close(x, 2 * n[3] * n[4]), `${task.id}: ${prompt}`);
+      } else {
+        const [a, b, c, c2] = n;
+        assert.ok(close(x, 2 * (a + b) * (c - c2)), `${task.id}: ${prompt}`);
+      }
+    }
+  });
+});

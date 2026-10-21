@@ -324,6 +324,8 @@ function BarChart({ chart, subject }: { chart: TextChart; subject: Subject }) {
  * scales with the screen. After the answer is revealed, the cells the student had to add are
  * shown in a pale colour with a dashed edge.
  */
+const ARROW = /^[↑↓←→]$/;
+
 function GridDrawing({ grid, subject, revealed }: { grid: GridFigure; subject: Subject; revealed?: boolean }) {
   const c = useColors();
   const p = useSubjectPalette(subject);
@@ -336,6 +338,13 @@ function GridDrawing({ grid, subject, revealed }: { grid: GridFigure; subject: S
     (grid.polygon
       ? `, mnohouholník s vrcholmi v bodoch siete (stĺpec; riadok): ${grid.polygon.map(([x, y]) => `${x}; ${y}`).join(', ')}`
       : `, vyfarbených štvorčekov: ${grid.cells.length}`) +
+    (grid.labels?.length
+      ? `, v štvorčekoch je napísané: ${[...grid.labels]
+          .sort((a, b) => a.cell[1] - b.cell[1] || a.cell[0] - b.cell[0])
+          .map((l) => `${l.text} (${l.cell[1] + 1}. riadok, ${l.cell[0] + 1}. stĺpec)`)
+          .join(', ')}`
+      : '') +
+    (grid.points?.length ? `, vyznačené body ${grid.points.map((pt) => pt.label).join(', ')}` : '') +
     (grid.axis ? `, ${grid.axis.dir === 'v' ? 'zvislá' : 'vodorovná'} os o` : '') +
     (grid.center ? ', stred súmernosti S' : '');
   const unit = width / grid.cols;
@@ -346,7 +355,10 @@ function GridDrawing({ grid, subject, revealed }: { grid: GridFigure; subject: S
       accessibilityRole="image"
       accessibilityLabel={label}>
       {grid.cells.map((xy) => (
-        <View key={`c${xy}`} style={[styles.abs, cell(xy), { backgroundColor: p.main }]} />
+        <View
+          key={`c${xy}`}
+          style={[styles.abs, cell(xy), grid.outlined ? { backgroundColor: p.soft, borderColor: p.main, borderWidth: 1.5 } : { backgroundColor: p.main }]}
+        />
       ))}
       {revealed &&
         grid.solution?.map((xy) => (
@@ -399,6 +411,22 @@ function GridDrawing({ grid, subject, revealed }: { grid: GridFigure; subject: S
         grid.polygon?.map(([x, y], i) => (
           <View key={`p${i}`} style={[styles.abs, styles.gridVertex, { left: x * unit, top: y * unit, backgroundColor: p.main }]} />
         ))}
+      {grid.labels?.map(({ cell: xy, text }) => (
+        <View key={`l${xy}`} style={[styles.abs, cell(xy), styles.cellLabelBox]}>
+          {/* An arrow beside a building plan shows where we look from – in red pen, like the axis. */}
+          <Txt style={[styles.cellLabel, ARROW.test(text) ? styles.cellArrow : null, { color: ARROW.test(text) ? c.danger : grid.outlined ? c.text : c.onColor }]}>
+            {text}
+          </Txt>
+        </View>
+      ))}
+      {grid.points?.map(({ at, label: name }) => (
+        <View key={`pt${at}`} style={[styles.abs, { left: pct(at[0], grid.cols), top: pct(at[1], grid.rows) }]}>
+          <View style={[styles.gridPoint, { backgroundColor: c.danger, borderColor: c.surface }]} />
+          <Txt variant="small" style={[styles.abs, styles.gridLabel, { left: 5, top: -24, color: c.danger }]}>
+            {name}
+          </Txt>
+        </View>
+      ))}
       {grid.center && (
         <>
           <View
@@ -503,6 +531,9 @@ const styles = StyleSheet.create({
   abs: { position: 'absolute' },
   gridPoint: { width: 12, height: 12, borderRadius: 6, marginLeft: -6, marginTop: -6, borderWidth: 2 },
   gridLabel: { fontWeight: '800', fontStyle: 'italic', fontSize: 16 },
+  cellLabelBox: { alignItems: 'center', justifyContent: 'center' },
+  cellLabel: { fontFamily: roundedFont, fontWeight: '800', fontSize: 18, fontVariant: ['tabular-nums'] },
+  cellArrow: { fontSize: 28 },
   gridEdge: { height: EDGE, borderRadius: EDGE / 2 },
   numberLine: { height: 76, width: '100%', maxWidth: 420, alignSelf: 'center' },
   axis: { left: 0, right: 10, top: 37, height: 2 },

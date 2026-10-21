@@ -23,6 +23,7 @@ export function gridLines(grid: GridFigure): string[] {
     return [`Sieť ${grid.cols} × ${grid.rows} štvorčekov, mnohouholník s vrcholmi ${points} (bod [x; y]: x čiar zľava, y čiar zhora)`];
   }
   const at = (cells: [number, number][] | undefined, x: number, y: number) => cells?.some(([a, b]) => a === x && b === y);
+  const text = (x: number, y: number) => grid.labels?.find(({ cell }) => cell[0] === x && cell[1] === y)?.text;
   const lines: string[] = [];
   for (let y = 0; y < grid.rows; y++) {
     if (grid.axis?.dir === 'h' && grid.axis.at === y) lines.push('─'.repeat(grid.cols * 2 - 1) + ' o');
@@ -30,9 +31,12 @@ export function gridLines(grid: GridFigure): string[] {
     for (let x = 0; x < grid.cols; x++) {
       if (grid.axis?.dir === 'v' && grid.axis.at === x) line += '│ ';
       const centre = grid.center && grid.center[0] === x && grid.center[1] === y;
-      line += (at(grid.cells, x, y) ? '█' : at(grid.solution, x, y) ? '░' : centre ? 'S' : '·') + ' ';
+      line += (text(x, y) ?? (at(grid.cells, x, y) ? '█' : at(grid.solution, x, y) ? '░' : centre ? 'S' : '·')) + ' ';
     }
     lines.push(line.trimEnd());
+  }
+  if (grid.points?.length) {
+    lines.push(`body (x čiar zľava, y čiar zhora): ${grid.points.map(({ at: [x, y], label }) => `${label} [${x}; ${y}]`).join(', ')}`);
   }
   return lines;
 }
@@ -55,7 +59,10 @@ export function dataMarkdown(data: { table?: TextTable; chart?: TextChart; grid?
   if (data.grid?.polygon) {
     out.push('**Obrázok:**', '', ...gridLines(data.grid), '');
   } else if (data.grid) {
-    out.push('**Obrázok** (█ vyfarbené, ░ doplnené v riešení, │ ─ os o, S stred súmernosti – je v ľavom hornom rohu svojho políčka):', '', '```', ...gridLines(data.grid), '```', '');
+    const legend = data.grid.labels?.length
+      ? '(█ štvorček siete, písmeno alebo číslo = čo je v štvorčeku napísané, · prázdne)'
+      : '(█ vyfarbené, ░ doplnené v riešení, │ ─ os o, S stred súmernosti – je v ľavom hornom rohu svojho políčka)';
+    out.push(`**Obrázok** ${legend}:`, '', '```', ...gridLines(data.grid), '```', '');
   }
   return out;
 }

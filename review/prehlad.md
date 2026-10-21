@@ -273,9 +273,27 @@ Kváder má tri dvojice rovnakých stien.
 **V = Sₚ · v**  
 **S = 2 · Sₚ + Sₚₗ**
 
-Sₚ je obsah podstavy, v výška hranola, Sₚₗ obsah plášťa (všetkých bočných stien).
+Sₚ je obsah podstavy, v výška hranola, Sₚₗ obsah plášťa (všetkých bočných stien). Podstavou môže byť trojuholník, rovnobežník aj lichobežník.
 
-> Príklad: Podstava 6 cm², výška 10 cm: V = 6 · 10 = 60 cm³
+> Príklad: Podstava je pravouhlý trojuholník s odvesnami 3 cm a 4 cm, výška hranola 10 cm: Sₚ = 3 · 4 : 2 = 6 cm², V = 6 · 10 = 60 cm³
+
+### Sieť kocky
+
+**6 stien, 12 hrán, 8 vrcholov**  
+**hracia kocka: protiľahlé steny = 7 bodiek**
+
+Sieť kocky je šesť štvorcov, z ktorých sa dá kocka poskladať. Steny, ktoré sa v sieti dotýkajú, budú susediť aj na kocke. Oproti sebe budú napríklad krajné steny v rade troch stien. Pri skladaní si vyber jednu stenu ako dno a ostatné k nej v duchu prihýbaj.
+
+> Príklad: Na hracej kocke je oproti stene s 2 bodkami stena s 7 − 2 = 5 bodkami
+
+### Stavba z kociek
+
+**počet kociek = súčet čísel v pláne**  
+**pohľad spredu: v každom stĺpci najvyššia veža**
+
+Plán stavby ukazuje stavbu zhora: číslo v štvorčeku je počet kociek, ktoré stoja na sebe. Pri pohľade spredu alebo sprava vidíme v každom stĺpci (riadku) len najvyššiu vežu, nižšie kocky sú za ňou schované.
+
+> Príklad: Plán s číslami 3 a 1 vzadu a 2 a 2 vpredu: kociek je 3 + 1 + 2 + 2 = 8, pohľad spredu má zľava stĺpce s 3 a 2 štvorčekmi
 
 ## Jednotky
 

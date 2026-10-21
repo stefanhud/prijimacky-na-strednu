@@ -40,7 +40,7 @@ export const MATH_TOPICS: Topic[] = [
   { id: 'trojuholniky', area: 'geometria', title: 'Trojuholníky a štvoruholníky: obvod a obsah' },
   { id: 'pytagorova-veta', area: 'geometria', title: 'Pytagorova veta' },
   { id: 'kruh', area: 'geometria', title: 'Kruh a kružnica: obvod a obsah' },
-  { id: 'telesa', area: 'geometria', title: 'Kocka, kváder, hranol: povrch a objem' },
+  { id: 'telesa', area: 'geometria', title: 'Kocka, kváder, hranol, siete a stavby z kociek' },
   { id: 'sumernost', area: 'geometria', title: 'Osová a stredová súmernosť' },
   { id: 'kombinatorika', area: 'kombinatorika', title: 'Vypisovanie možností, súčinové pravidlo' },
   { id: 'pravdepodobnost', area: 'kombinatorika', title: 'Pravdepodobnosť jednoduchých javov' },

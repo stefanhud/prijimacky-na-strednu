@@ -100,6 +100,12 @@ export interface GridFigure {
   solution?: GridCell[];
   /** A polygon outlined through grid points [x, y] (x lines from the left, y from the top), in order. */
   polygon?: [number, number][];
+  /** Cells drawn pale with an outline (a cube net, a building plan) instead of filled. */
+  outlined?: boolean;
+  /** Text written in the middle of a cell: a face's letter on a net, the number of cubes on a plan. */
+  labels?: { cell: GridCell; text: string }[];
+  /** Named grid points [x, y] (corners on a cube net), drawn as dots with their letter. */
+  points?: { at: [number, number]; label: string }[];
 }
 
 /**

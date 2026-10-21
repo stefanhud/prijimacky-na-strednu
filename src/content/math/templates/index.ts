@@ -55,6 +55,10 @@ import { postupnosti } from './postupnosti';
 import { najmenejNajviac } from './najmenej-najviac';
 import { telesaVPraxi } from './telesa-v-praxi';
 import { uhlyVPraxi } from './uhly-v-praxi';
+import { sietKocky } from './siet-kocky';
+import { stavbyZKociek } from './stavby-z-kociek';
+import { hranol } from './hranol';
+import { zlozeneTelesa } from './zlozene-telesa';
 
 /**
  * Generator templates. The first 10 are the ones listed in docs/obsah-matematika.md; the next 14
@@ -122,4 +126,9 @@ export const MATH_TEMPLATES: MathTemplate[] = [
   ciselnaOs,
   postupnosti,
   najmenejNajviac,
+  // Spatial imagination and solids (batch 5, 2026-10-21, after NIVaM's analyses of T9 2023–2026).
+  sietKocky,
+  stavbyZKociek,
+  hranol,
+  zlozeneTelesa,
 ];

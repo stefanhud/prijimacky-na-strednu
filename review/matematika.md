@@ -1,6 +1,6 @@
 # Matematika – úlohy na kontrolu
 
-_Vygenerované 13. 10. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
+_Vygenerované 21. 10. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
 
 Pri každej úlohe použite kontrolný zoznam z obsahového plánu. Pripomienky píšte s kódom úlohy (napr. `m-ukazka-3` alebo `rovnica:mc:404`) – ten istý kód vidíte aj v aplikácii pod každou úlohou.
 
@@ -86,7 +86,7 @@ otvorená · Vzťahy, tabuľky, diagramy – Priama a nepriama úmernosť · ná
 
 ### Úloha 8 · `m-ukazka-8`
 
-uzavretá · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ľahká · stav: draft
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ľahká · stav: draft
 
 Akvárium má tvar kvádra. Jeho dno má rozmery 60 cm a 30 cm. Voda v ňom siaha do výšky 25 cm. Koľko litrov vody je v akváriu?
 
@@ -923,7 +923,7 @@ A) 5,6 m · B) 27,72 m · C) 0,8 m · D) 31,36 m
 
 #### `kvader-litre:open:101`
 
-otvorená · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ľahká · stav: draft
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ľahká · stav: draft
 
 Nádoba na dažďovú vodu má tvar kvádra. Jej vnútorné rozmery sú 60 cm, 65 cm a 80 cm. Koľko litrov vody sa do nej zmestí?
 
@@ -933,7 +933,7 @@ Nádoba na dažďovú vodu má tvar kvádra. Jej vnútorné rozmery sú 60 cm, 
 
 #### `kvader-litre:open:202`
 
-otvorená · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ľahká · stav: draft
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ľahká · stav: draft
 
 Nádoba na dažďovú vodu má tvar kvádra. Jej vnútorné rozmery sú 100 cm, 40 cm a 75 cm. Koľko litrov vody sa do nej zmestí?
 
@@ -943,7 +943,7 @@ Nádoba na dažďovú vodu má tvar kvádra. Jej vnútorné rozmery sú 100 cm,
 
 #### `kvader-litre:open:303`
 
-otvorená · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ľahká · stav: draft
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ľahká · stav: draft
 
 Chladiaci box má vnútorný priestor tvaru kvádra s rozmermi 40 cm, 35 cm a 25 cm. Aký je objem tohto priestoru v litroch?
 
@@ -953,7 +953,7 @@ Chladiaci box má vnútorný priestor tvaru kvádra s rozmermi 40 cm, 35 cm a 
 
 #### `kvader-litre:mc:404`
 
-uzavretá · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ľahká · stav: draft
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ľahká · stav: draft
 
 Martin nalial do akvária tvaru kvádra vodu do výšky 20 cm. Dno akvária má rozmery 95 cm a 25 cm. Koľko litrov vody nalial?
 
@@ -965,7 +965,7 @@ A) 47,5 l · B) 4,75 l · C) 475 l · D) 4 750 l
 
 #### `kvader-litre:mc:505`
 
-uzavretá · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ľahká · stav: draft
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ľahká · stav: draft
 
 Nádoba na dažďovú vodu má tvar kvádra. Jej vnútorné rozmery sú 50 cm, 55 cm a 90 cm. Koľko litrov vody sa do nej zmestí?
 
@@ -977,7 +977,7 @@ A) 247,5 l · B) 2 475 l · C) 24,75 l · D) 2,475 l
 
 #### `kvader-litre:mc:606`
 
-uzavretá · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ľahká · stav: draft
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ľahká · stav: draft
 
 Chladiaci box má vnútorný priestor tvaru kvádra s rozmermi 50 cm, 40 cm a 20 cm. Aký je objem tohto priestoru v litroch?
 
@@ -2934,7 +2934,7 @@ A) 41 · B) 3 · C) 38 · D) 38,7
 
 #### `povrch-kvadra:open:101`
 
-otvorená · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: stredná · stav: draft
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
 
 Darčeková krabica má tvar kvádra s rozmermi 34 cm, 20 cm a 14 cm. Koľko cm² baliaceho papiera treba na jej obalenie, ak sa papier nikde neprekrýva?
 
@@ -2944,7 +2944,7 @@ Darčeková krabica má tvar kvádra s rozmermi 34 cm, 20 cm a 14 cm. Koľko 
 
 #### `povrch-kvadra:open:202`
 
-otvorená · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: stredná · stav: draft
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
 
 Darčeková krabica má tvar kvádra s rozmermi 20 cm, 14 cm a 12 cm. Koľko cm² baliaceho papiera treba na jej obalenie, ak sa papier nikde neprekrýva?
 
@@ -2954,7 +2954,7 @@ Darčeková krabica má tvar kvádra s rozmermi 20 cm, 14 cm a 12 cm. Koľko 
 
 #### `povrch-kvadra:open:303`
 
-otvorená · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
 
 Bazén tvaru kvádra je dlhý 22 m, široký 6 m a hlboký 2 m. Koľko m² dlaždíc treba na obloženie dna a stien bazéna?
 
@@ -2964,7 +2964,7 @@ Bazén tvaru kvádra je dlhý 22 m, široký 6 m a hlboký 2 m. Koľko m² dl
 
 #### `povrch-kvadra:mc:404`
 
-uzavretá · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
 
 Krabica tvaru kvádra nemá veko. Jej dno má rozmery 60 cm a 15 cm, výška krabice je 10 cm. Koľko cm² kartónu treba na jej výrobu (bez spojov)?
 
@@ -2976,7 +2976,7 @@ A) 2 400 cm² · B) 9 000 cm² · C) 3 300 cm² · D) 1 650 cm²
 
 #### `povrch-kvadra:mc:505`
 
-uzavretá · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: stredná · stav: draft
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
 
 Darčeková krabica má tvar kvádra s rozmermi 36 cm, 20 cm a 4 cm. Koľko cm² baliaceho papiera treba na jej obalenie, ak sa papier nikde neprekrýva?
 
@@ -2988,7 +2988,7 @@ A) 1 888 cm² · B) 2 880 cm² · C) 944 cm² · D) 448 cm²
 
 #### `povrch-kvadra:mc:606`
 
-uzavretá · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
 
 Bazén tvaru kvádra je dlhý 18 m, široký 10 m a hlboký 1,5 m. Koľko m² dlaždíc treba na obloženie dna a stien bazéna?
 
@@ -4804,7 +4804,7 @@ A) 160° · B) 10° · C) 80° · D) 170°
 
 #### `telesa-v-praxi:open:101`
 
-otvorená · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
 
 Do krabice tvaru kvádra s vnútornými rozmermi 38 cm, 43 cm a 23 cm ukladáme drevené kocky s hranou 7 cm. Najviac koľko kociek sa do krabice zmestí?
 
@@ -4814,7 +4814,7 @@ Do krabice tvaru kvádra s vnútornými rozmermi 38 cm, 43 cm a 23 cm ukladá
 
 #### `telesa-v-praxi:open:202`
 
-otvorená · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
 
 Do krabice tvaru kvádra s vnútornými rozmermi 22 cm, 36 cm a 22 cm ukladáme drevené kocky s hranou 8 cm. Najviac koľko kociek sa do krabice zmestí?
 
@@ -4824,7 +4824,7 @@ Do krabice tvaru kvádra s vnútornými rozmermi 22 cm, 36 cm a 22 cm ukladá
 
 #### `telesa-v-praxi:open:303`
 
-otvorená · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
 
 Akvárium tvaru kvádra má dno s rozmermi 55 cm a 25 cm. O koľko centimetrov stúpne hladina vody, ak doň ponoríme kameň s objemom 2 750 cm³? Voda z akvária nevytečie.
 
@@ -4834,7 +4834,7 @@ Akvárium tvaru kvádra má dno s rozmermi 55 cm a 25 cm. O koľko centimetrov
 
 #### `telesa-v-praxi:mc:404`
 
-uzavretá · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
 
 Z 8 rovnakých kociek s hranou 2 cm zlepíme kváder tak, že ich položíme do radu jednu za druhou. Aký povrch má tento kváder?
 
@@ -4846,7 +4846,7 @@ A) 136 cm² · B) 192 cm² · C) 164 cm² · D) 68 cm²
 
 #### `telesa-v-praxi:mc:505`
 
-uzavretá · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
 
 Do krabice tvaru kvádra s vnútornými rozmermi 37 cm, 16 cm a 37 cm ukladáme drevené kocky s hranou 8 cm. Najviac koľko kociek sa do krabice zmestí?
 
@@ -4858,7 +4858,7 @@ A) 32 · B) 42 · C) 43 · D) 50
 
 #### `telesa-v-praxi:mc:606`
 
-uzavretá · Geometria a meranie – Kocka, kváder, hranol: povrch a objem · náročnosť: ťažká · stav: draft
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
 
 Akvárium tvaru kvádra má dno s rozmermi 45 cm a 40 cm. O koľko centimetrov stúpne hladina vody, ak doň ponoríme kameň s objemom 900 cm³? Voda z akvária nevytečie.
 
@@ -5300,3 +5300,431 @@ A) 5 · B) 4 · C) 9 · D) 12
 **Správna odpoveď:** A) 5  
 **Vysvetlenie:** Pri „určite“ rátame s najhorším prípadom. V najhoršom prípade vytiahne najprv všetky ostatné guličky: 12 − 8 = 4. Ďalšia už musí byť tej farby: 4 + 1 = 5.  
 **Typická chyba:** Otázka „aby mal určite“ znamená, že to musí platiť aj pri najväčšej smole – počítaj s najhorším možným poradím.
+
+### Sieť kocky: protiľahlé steny, hracia kocka, vrcholy · `siet-kocky`
+
+- **Parametre:** 11 sietí kocky, náhodne otočené a prevrátené; steny označené písmenami K, L, M, N, R, S alebo číslami hracej kocky; pri vrcholoch bod P a štyri ďalšie body
+- **Obmedzenia:** čo bude kde, zistí kód poskladaním siete (každá stena dostane svoju polohu na kocke); pri hracej kocke je vždy vidno číslo na stene oproti otázniku; pri bodoch sa s bodom P stretne práve jeden z ponúknutých bodov
+- **Nesprávne možnosti z typických chýb:** stena susedná namiesto protiľahlej; pri hracej kocke číslo na susednej stene; bod, ktorý je blízko bodu P v sieti, ale po zložení leží v inom vrchole
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Na obrázku je sieť kocky. Keď z nej poskladáme kocku, ktorá stena bude oproti stene {face}?
+2. Na obrázku je sieť kocky. Kocku poskladáme a položíme na stôl stenou {face}. Ktorá stena bude hore?
+3. Na obrázku je sieť kocky. Ktoré dve steny budú na poskladanej kocke oproti sebe? _(len uzavretá)_
+4. Na obrázku je sieť hracej kocky. Súčet bodiek na každých dvoch protiľahlých stenách je 7. Koľko bodiek patrí na stenu s otáznikom?
+5. Na obrázku je sieť kocky. Keď z nej poskladáme kocku, ktorý z bodov {others} sa stretne s bodom {point} v jednom vrchole kocky?
+
+**Príklady úloh:**
+
+#### `siet-kocky:open:101`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
+
+**Obrázok** (█ štvorček siete, písmeno alebo číslo = čo je v štvorčeku napísané, · prázdne):
+
+```
+· · · · · ·
+· L · · · ·
+· K R S · ·
+· · · N M ·
+· · · · · ·
+```
+
+Na obrázku je sieť kocky. Keď z nej poskladáme kocku, ktorá stena bude oproti stene L?
+
+**Správna odpoveď:** N  
+**Uznať aj:** stena N  
+**Vysvetlenie:** So stenou L sa po poskladaní dotýkajú hranou štyri steny: K, M, R a S – tie budú po bokoch. Zvyšná stena N bude oproti stene L.  
+**Typická chyba:** Oproti sebe sú steny, ktoré sa nedotýkajú. V sieti to často sú steny v jednom rade s jednou stenou medzi sebou.
+
+#### `siet-kocky:open:202`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
+
+**Obrázok** (█ štvorček siete, písmeno alebo číslo = čo je v štvorčeku napísané, · prázdne):
+
+```
+· · · · · · ·
+· · · S K N ·
+· R L M · · ·
+· · · · · · ·
+```
+
+Na obrázku je sieť kocky. Keď z nej poskladáme kocku, ktorá stena bude oproti stene S?
+
+**Správna odpoveď:** N  
+**Uznať aj:** stena N  
+**Vysvetlenie:** So stenou S sa po poskladaní dotýkajú hranou štyri steny: K, L, M a R – tie budú po bokoch. Zvyšná stena N bude oproti stene S.  
+**Typická chyba:** Oproti sebe sú steny, ktoré sa nedotýkajú. V sieti to často sú steny v jednom rade s jednou stenou medzi sebou.
+
+#### `siet-kocky:open:303`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
+
+**Obrázok** (█ vyfarbené, ░ doplnené v riešení, │ ─ os o, S stred súmernosti – je v ľavom hornom rohu svojho políčka):
+
+```
+· · · · · ·
+· · · █ · ·
+· █ █ █ █ ·
+· █ · · · ·
+· · · · · ·
+body (x čiar zľava, y čiar zhora): P [2; 2], K [5; 2], L [3; 1], M [1; 4], N [4; 3]
+```
+
+Na obrázku je sieť kocky. Keď z nej poskladáme kocku, ktorý z bodov K, L, M alebo N sa stretne s bodom P v jednom vrchole kocky?
+
+**Správna odpoveď:** L  
+**Uznať aj:** bod L  
+**Vysvetlenie:** Keď sieť zložíme, body P a L skončia v tom istom vrchole kocky – v každom vrchole sa stretnú tri steny a ich rohy sa spoja. Body K, M a N ležia v iných vrcholoch.  
+**Typická chyba:** Body, ktoré sú v sieti blízko seba, sa nemusia stretnúť. Poskladaj kocku v duchu: zvoľ si jednu stenu ako dno a ostatné steny k nej postupne prihýbaj.
+
+#### `siet-kocky:mc:404`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
+
+**Obrázok** (█ štvorček siete, písmeno alebo číslo = čo je v štvorčeku napísané, · prázdne):
+
+```
+· · · · · ·
+· · · R K ·
+· · L S · ·
+· N M · · ·
+· · · · · ·
+```
+
+Na obrázku je sieť kocky. Kocku poskladáme a položíme na stôl stenou K. Ktorá stena bude hore?
+
+A) stena L · B) stena N · C) stena S · D) stena R
+
+**Správna odpoveď:** A) stena L  
+**Vysvetlenie:** So stenou K sa po poskladaní dotýkajú hranou štyri steny: M, N, R a S – tie budú po bokoch. Zvyšná stena L bude oproti stene K.  
+**Typická chyba:** Oproti sebe sú steny, ktoré sa nedotýkajú. V sieti to často sú steny v jednom rade s jednou stenou medzi sebou.
+
+#### `siet-kocky:mc:505`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
+
+**Obrázok** (█ štvorček siete, písmeno alebo číslo = čo je v štvorčeku napísané, · prázdne):
+
+```
+· · · · · ·
+· · · N K ·
+· · R M · ·
+· L S · · ·
+· · · · · ·
+```
+
+Na obrázku je sieť kocky. Keď z nej poskladáme kocku, ktorá stena bude oproti stene L?
+
+A) stena M · B) stena S · C) stena R · D) stena K
+
+**Správna odpoveď:** A) stena M  
+**Vysvetlenie:** So stenou L sa po poskladaní dotýkajú hranou štyri steny: K, N, R a S – tie budú po bokoch. Zvyšná stena M bude oproti stene L.  
+**Typická chyba:** Oproti sebe sú steny, ktoré sa nedotýkajú. V sieti to často sú steny v jednom rade s jednou stenou medzi sebou.
+
+#### `siet-kocky:mc:606`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
+
+**Obrázok** (█ vyfarbené, ░ doplnené v riešení, │ ─ os o, S stred súmernosti – je v ľavom hornom rohu svojho políčka):
+
+```
+· · · · · ·
+· · · · █ ·
+· █ █ █ █ ·
+· █ · · · ·
+· · · · · ·
+body (x čiar zľava, y čiar zhora): P [5; 3], K [5; 1], L [3; 2], M [1; 3], N [2; 4]
+```
+
+Na obrázku je sieť kocky. Keď z nej poskladáme kocku, ktorý z bodov K, L, M alebo N sa stretne s bodom P v jednom vrchole kocky?
+
+A) bod M · B) bod K · C) bod L · D) bod N
+
+**Správna odpoveď:** A) bod M  
+**Vysvetlenie:** Keď sieť zložíme, body P a M skončia v tom istom vrchole kocky – v každom vrchole sa stretnú tri steny a ich rohy sa spoja. Body K, L a N ležia v iných vrcholoch.  
+**Typická chyba:** Body, ktoré sú v sieti blízko seba, sa nemusia stretnúť. Poskladaj kocku v duchu: zvoľ si jednu stenu ako dno a ostatné steny k nej postupne prihýbaj.
+
+### Stavby z kociek: plán stavby, pohľady, doplnenie na kváder, prestavba z menších kociek · `stavby-z-kociek`
+
+- **Parametre:** plán 2–4 × 2–3 štvorčeky, na každom 0–4 kocky (spolu 6–30); prestavba: 2–8 kociek s hranou 2–5 cm, menšie kocky s hranou 1–3 cm
+- **Obmedzenia:** v každom riadku aj stĺpci plánu stojí aspoň jedna kocka; pohľady a doplnenie počíta kód z plánu; pri prestavbe zostane na kocky s hranou 1 cm kladný objem
+- **Nesprávne možnosti z typických chýb:** počet štvorčekov plánu namiesto kociek; pohľad spredu len z prednej rady alebo súčtom stĺpca; celý kváder namiesto kociek, ktoré chýbajú; pri prestavbe pomer hrán namiesto pomeru objemov
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Na obrázku je plán stavby z rovnakých kociek. Číslo v štvorčeku udáva, koľko kociek stojí na tom mieste na sebe. Z koľkých kociek je stavba postavená?
+2. Na obrázku je plán stavby z rovnakých kociek. Číslo v štvorčeku udáva, koľko kociek stojí na tom mieste na sebe. Koľko štvorčekov bude mať pohľad na stavbu {side}?{arrow}
+3. Na obrázku je plán stavby z rovnakých kociek. Číslo v štvorčeku udáva, koľko kociek stojí na tom mieste na sebe. Ako bude vyzerať pohľad spredu? Pozeráme sa v smere šípky. Vyber, koľko štvorčekov bude mať pohľad v jednotlivých stĺpcoch zľava doprava. _(len uzavretá)_
+4. Na obrázku je plán stavby z rovnakých kociek. Číslo v štvorčeku udáva, koľko kociek stojí na tom mieste na sebe. Najmenej koľko kociek treba k stavbe pridať, aby vznikol kváder? Žiadnu kocku zo stavby neodoberáme.
+5. Stavba je postavená z {n} kociek s hranou {a}. {rest}
+
+**Príklady úloh:**
+
+#### `stavby-z-kociek:open:101`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ľahká · stav: draft
+
+**Obrázok** (█ štvorček siete, písmeno alebo číslo = čo je v štvorčeku napísané, · prázdne):
+
+```
+· · · · ·
+· 1 4 3 ·
+· 3 · · ·
+· · · · ·
+```
+
+Na obrázku je plán stavby z rovnakých kociek. Číslo v štvorčeku udáva, koľko kociek stojí na tom mieste na sebe. Z koľkých kociek je stavba postavená?
+
+**Správna odpoveď:** 11  
+**Vysvetlenie:** Sčítame čísla vo všetkých štvorčekoch: 1 + 4 + 3 + 3 = 11.  
+**Typická chyba:** Číslo v štvorčeku je počet kociek na sebe – nestačí spočítať štvorčeky plánu.
+
+#### `stavby-z-kociek:open:202`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ľahká · stav: draft
+
+**Obrázok** (█ štvorček siete, písmeno alebo číslo = čo je v štvorčeku napísané, · prázdne):
+
+```
+· · · · · ·
+· 2 2 2 · ·
+· · 3 2 1 ·
+· · · · · ·
+```
+
+Na obrázku je plán stavby z rovnakých kociek. Číslo v štvorčeku udáva, koľko kociek stojí na tom mieste na sebe. Z koľkých kociek je stavba postavená?
+
+**Správna odpoveď:** 12  
+**Vysvetlenie:** Sčítame čísla vo všetkých štvorčekoch: 2 + 2 + 2 + 3 + 2 + 1 = 12.  
+**Typická chyba:** Číslo v štvorčeku je počet kociek na sebe – nestačí spočítať štvorčeky plánu.
+
+#### `stavby-z-kociek:open:303`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
+
+Stavba je postavená z 4 kociek s hranou 4 cm. Rovnaký objem chceme poskladať z 3 kociek s hranou 3 cm, z 2 kociek s hranou 2 cm a zo zvyšných kociek s hranou 1 cm. Koľko kociek s hranou 1 cm budeme potrebovať?
+
+**Správna odpoveď:** 159  
+**Vysvetlenie:** Objem stavby: 4 · 4³ = 4 · 64 = 256 cm³. Kocky s hranou 3 cm: 3 · 27 = 81 cm³, s hranou 2 cm: 2 · 8 = 16 cm³. Zvyšok 256 − 81 − 16 = 159 cm³ vyplnia kocky s hranou 1 cm (každá má 1 cm³).  
+**Typická chyba:** Porovnávaj objemy, nie počty kociek ani dĺžky hrán: kocka s hranou 2 cm má objem 8 cm³, s hranou 3 cm až 27 cm³.
+
+#### `stavby-z-kociek:mc:404`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
+
+**Obrázok** (█ štvorček siete, písmeno alebo číslo = čo je v štvorčeku napísané, · prázdne):
+
+```
+· · · · · ·
+· · 3 2 2 ←
+· 1 2 4 3 ·
+· · · · · ·
+```
+
+Na obrázku je plán stavby z rovnakých kociek. Číslo v štvorčeku udáva, koľko kociek stojí na tom mieste na sebe. Koľko štvorčekov bude mať pohľad na stavbu sprava? Pozeráme sa v smere šípky.
+
+A) 7 · B) 17 · C) 11 · D) 10
+
+**Správna odpoveď:** A) 7  
+**Vysvetlenie:** Sprava vidíme v každom riadku plánu toľko štvorčekov, koľko kociek má najvyššia veža v ňom: 3, 4. Spolu 3 + 4 = 7.  
+**Typická chyba:** Kocky za sebou sa prekrývajú: v jednom smere pohľadu vidíme len najvyššiu vežu, nie súčet všetkých kociek.
+
+#### `stavby-z-kociek:mc:505`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ľahká · stav: draft
+
+**Obrázok** (█ štvorček siete, písmeno alebo číslo = čo je v štvorčeku napísané, · prázdne):
+
+```
+· · · · · ·
+· · 2 2 3 ·
+· · 4 1 · ·
+· 1 1 · 2 ·
+· · · · · ·
+```
+
+Na obrázku je plán stavby z rovnakých kociek. Číslo v štvorčeku udáva, koľko kociek stojí na tom mieste na sebe. Z koľkých kociek je stavba postavená?
+
+A) 16 · B) 8 · C) 17 · D) 15
+
+**Správna odpoveď:** A) 16  
+**Vysvetlenie:** Sčítame čísla vo všetkých štvorčekoch: 2 + 2 + 3 + 4 + 1 + 1 + 1 + 2 = 16.  
+**Typická chyba:** Číslo v štvorčeku je počet kociek na sebe – nestačí spočítať štvorčeky plánu.
+
+#### `stavby-z-kociek:mc:606`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
+
+Stavba je postavená z 2 kociek s hranou 5 cm. Rovnaký objem chceme poskladať z 2 kociek s hranou 4 cm, z 4 kociek s hranou 2 cm a zo zvyšných kociek s hranou 1 cm. Koľko kociek s hranou 1 cm budeme potrebovať?
+
+A) 90 · B) 234 · C) 250 · D) 244
+
+**Správna odpoveď:** A) 90  
+**Vysvetlenie:** Objem stavby: 2 · 5³ = 2 · 125 = 250 cm³. Kocky s hranou 4 cm: 2 · 64 = 128 cm³, s hranou 2 cm: 4 · 8 = 32 cm³. Zvyšok 250 − 128 − 32 = 90 cm³ vyplnia kocky s hranou 1 cm (každá má 1 cm³).  
+**Typická chyba:** Porovnávaj objemy, nie počty kociek ani dĺžky hrán: kocka s hranou 2 cm má objem 8 cm³, s hranou 3 cm až 27 cm³.
+
+### Hranol: stan, priekopa, podstava rovnobežník, povrch, výška z objemu · `hranol`
+
+- **Parametre:** stan: základňa 1,6–2,4 m, výška 1,2–1,8 m, dĺžka 2–3 m; priekopa: 10–40 m, šírka 1–2,4 m, dno 0,4–1,2 m, hĺbka 0,5–1,2 m; rovnobežník: strany 10–40 cm, výška hranola 10–40 cm; povrch a výška: pravouhlé trojuholníky 3-4-5, 6-8-10, 5-12-13, 8-15-17, 9-12-15
+- **Obmedzenia:** výsledky majú najviac 2 desatinné miesta; výška rovnobežníka je kratšia ako jeho druhá strana; výška hranola z objemu vychádza celá
+- **Nesprávne možnosti z typických chýb:** obsah trojuholníka bez delenia dvomi; strana rovnobežníka namiesto výšky; objem v cm³ nepremenený na dm³; povrch bez jednej podstavy alebo len plášť; výška z objemu delená súčinom odvesien
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Stan má tvar trojbokého hranola. Jeho predná stena je trojuholník so základňou {b} a výškou {v}, stan je dlhý {l}. Koľko m³ vzduchu je v stane?
+2. Priekopa dlhá {l} má prierez tvaru lichobežníka: hore je široká {a}, na dne {c} a je hlboká {v}. Koľko m³ zeminy bolo treba vykopať?
+3. Podstavou hranola je rovnobežník so stranami {a} a {b}. Výška rovnobežníka na stranu {a} je {va}. Výška hranola je {h}. Vypočítaj objem hranola v dm³.
+4. Podstavou hranola je pravouhlý trojuholník s odvesnami {a} a {b} a preponou {c}. Výška hranola je {h}. Vypočítaj povrch hranola.
+5. Hranol má podstavu tvaru pravouhlého trojuholníka s odvesnami {a} a {b}. Jeho objem je {vol}. Aká je výška hranola?
+
+**Príklady úloh:**
+
+#### `hranol:open:101`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
+
+Stan má tvar trojbokého hranola. Jeho predná stena je trojuholník so základňou 2,4 m a výškou 1,4 m, stan je dlhý 2 m. Koľko m³ vzduchu je v stane?
+
+**Správna odpoveď:** 3,36  
+**Vysvetlenie:** Podstava hranola je trojuholník: 2,4 · 1,4 : 2 = 1,68 m². Objem = obsah podstavy · dĺžka stanu: 1,68 · 2 = 3,36 m³.  
+**Typická chyba:** Obsah trojuholníka je základňa krát výška delené dvomi. Bez delenia by vyšiel objem kvádra – dvakrát väčší.
+
+#### `hranol:open:202`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
+
+Stan má tvar trojbokého hranola. Jeho predná stena je trojuholník so základňou 1,8 m a výškou 1,4 m, stan je dlhý 2 m. Koľko m³ vzduchu je v stane?
+
+**Správna odpoveď:** 2,52  
+**Vysvetlenie:** Podstava hranola je trojuholník: 1,8 · 1,4 : 2 = 1,26 m². Objem = obsah podstavy · dĺžka stanu: 1,26 · 2 = 2,52 m³.  
+**Typická chyba:** Obsah trojuholníka je základňa krát výška delené dvomi. Bez delenia by vyšiel objem kvádra – dvakrát väčší.
+
+#### `hranol:open:303`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
+
+Hranol má podstavu tvaru pravouhlého trojuholníka s odvesnami 9 cm a 12 cm. Jeho objem je 486 cm³. Aká je výška hranola?
+
+**Správna odpoveď:** 9  
+**Vysvetlenie:** Objem hranola = obsah podstavy · výška. Obsah podstavy: 9 · 12 : 2 = 54 cm². Výška: 486 : 54 = 9 cm.  
+**Typická chyba:** Objem treba deliť obsahom podstavy – pri pravouhlom trojuholníku je to súčin odvesien delený dvomi.
+
+#### `hranol:mc:404`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
+
+Priekopa dlhá 20 m má prierez tvaru lichobežníka: hore je široká 2,4 m, na dne 0,4 m a je hlboká 0,5 m. Koľko m³ zeminy bolo treba vykopať?
+
+A) 14 m³ · B) 28 m³ · C) 24 m³ · D) 0,7 m³
+
+**Správna odpoveď:** A) 14 m³  
+**Vysvetlenie:** Priekopa je hranol, ktorého podstavou je lichobežník: (2,4 + 0,4) · 0,5 : 2 = 0,7 m². Objem = 0,7 · 20 = 14 m³.  
+**Typická chyba:** Obsah lichobežníka je súčet základní krát výška delené dvomi. Hĺbka priekopy je výška lichobežníka, dĺžka priekopy je výška hranola.
+
+#### `hranol:mc:505`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
+
+Stan má tvar trojbokého hranola. Jeho predná stena je trojuholník so základňou 2,4 m a výškou 1,5 m, stan je dlhý 2 m. Koľko m³ vzduchu je v stane?
+
+A) 3,6 m³ · B) 7,2 m³ · C) 1,8 m³ · D) 7,8 m³
+
+**Správna odpoveď:** A) 3,6 m³  
+**Vysvetlenie:** Podstava hranola je trojuholník: 2,4 · 1,5 : 2 = 1,8 m². Objem = obsah podstavy · dĺžka stanu: 1,8 · 2 = 3,6 m³.  
+**Typická chyba:** Obsah trojuholníka je základňa krát výška delené dvomi. Bez delenia by vyšiel objem kvádra – dvakrát väčší.
+
+#### `hranol:mc:606`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
+
+Hranol má podstavu tvaru pravouhlého trojuholníka s odvesnami 10 cm a 24 cm. Jeho objem je 360 cm³. Aká je výška hranola?
+
+A) 3 cm · B) 1,5 cm · C) 6 cm · D) 36 cm
+
+**Správna odpoveď:** A) 3 cm  
+**Vysvetlenie:** Objem hranola = obsah podstavy · výška. Obsah podstavy: 10 · 24 : 2 = 120 cm². Výška: 360 : 120 = 3 cm.  
+**Typická chyba:** Objem treba deliť obsahom podstavy – pri pravouhlom trojuholníku je to súčin odvesien delený dvomi.
+
+### Povrch zložených telies: zlepené kvádre, kocka na kvádri, rozrezaný kváder, nižšia škatuľa · `zlozene-telesa`
+
+- **Parametre:** rozmery 2–10 cm (niekedy s polovicou, napr. 2,5 cm); kocka s hranou do kratšej strany podstavy; nová výška škatule o 1–6 cm nižšia
+- **Obmedzenia:** kocka sa celá zmestí na hornú stenu kvádra; zlepené a rozrezané steny sú celé steny kvádra; výsledky majú najviac 2 desatinné miesta
+- **Nesprávne možnosti z typických chýb:** povrchy sa len sčítajú; pri zlepení sa odčíta len jedna stena (skryjú sa dve); pri reze sa pripočíta len jedna nová stena; pri zmene výšky sa zmenia len dve bočné steny alebo sa počíta s objemom
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Dva rovnaké kvádre s rozmermi {a}, {b} a {c} zlepíme tak, že sa celé prekryjú ich steny s rozmermi {p} a {q}. Aký povrch má vzniknuté teleso?
+2. Kváder má podstavu s rozmermi {a} a {b} a výšku {c}. Na jeho hornú stenu prilepíme kocku s hranou {k}. Aký povrch má vzniknuté teleso?
+3. Kváder s rozmermi {a}, {b} a {c} rozrežeme na dve časti rezom rovnobežným so stenou s rozmermi {p} a {q}. O koľko cm² je súčet povrchov oboch častí väčší ako povrch kvádra?
+4. Škatuľa tvaru kvádra má dno s rozmermi {a} a {b} a výšku {c}. Výrobca zníži jej výšku na {c2}, dno nezmení. O koľko cm² menej kartónu bude treba na jej povrch?
+
+**Príklady úloh:**
+
+#### `zlozene-telesa:open:101`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
+
+Dva rovnaké kvádre s rozmermi 10 cm, 2 cm a 9 cm zlepíme tak, že sa celé prekryjú ich steny s rozmermi 10 cm a 9 cm. Aký povrch má vzniknuté teleso?
+
+**Správna odpoveď:** 332  
+**Vysvetlenie:** Povrch jedného kvádra: 2 · (10 · 2 + 2 · 9 + 10 · 9) = 256 cm², dvoch 512 cm². Zlepením sa skryjú dve steny 10 cm × 9 cm – jedna na každom kvádri: 2 · 90 = 180 cm². Povrch telesa: 512 − 180 = 332 cm².  
+**Typická chyba:** Zlepené steny sú vnútri telesa a do povrchu nepatria. Skryjú sa dve – jedna na každom kvádri.
+
+#### `zlozene-telesa:open:202`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
+
+Dva rovnaké kvádre s rozmermi 10 cm, 6 cm a 4 cm zlepíme tak, že sa celé prekryjú ich steny s rozmermi 6 cm a 4 cm. Aký povrch má vzniknuté teleso?
+
+**Správna odpoveď:** 448  
+**Vysvetlenie:** Povrch jedného kvádra: 2 · (10 · 6 + 6 · 4 + 10 · 4) = 248 cm², dvoch 496 cm². Zlepením sa skryjú dve steny 6 cm × 4 cm – jedna na každom kvádri: 2 · 24 = 48 cm². Povrch telesa: 496 − 48 = 448 cm².  
+**Typická chyba:** Zlepené steny sú vnútri telesa a do povrchu nepatria. Skryjú sa dve – jedna na každom kvádri.
+
+#### `zlozene-telesa:open:303`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
+
+Škatuľa tvaru kvádra má dno s rozmermi 9 cm a 6 cm a výšku 11 cm. Výrobca zníži jej výšku na 9 cm, dno nezmení. O koľko cm² menej kartónu bude treba na jej povrch?
+
+**Správna odpoveď:** 60  
+**Vysvetlenie:** Dno a veko sa nezmenia, znížia sa len štyri bočné steny (plášť). Plášť mal 2 · (9 + 6) · 11 = 330 cm², teraz má 2 · (9 + 6) · 9 = 270 cm². Rozdiel: 330 − 270 = 60 cm².  
+**Typická chyba:** Zníženie výšky sa týka všetkých štyroch bočných stien, nie len dvoch. Dno a veko ostanú rovnaké.
+
+#### `zlozene-telesa:mc:404`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
+
+Kváder má podstavu s rozmermi 4 cm a 10,5 cm a výšku 9 cm. Na jeho hornú stenu prilepíme kocku s hranou 3 cm. Aký povrch má vzniknuté teleso?
+
+A) 381 cm² · B) 399 cm² · C) 390 cm² · D) 372 cm²
+
+**Správna odpoveď:** A) 381 cm²  
+**Vysvetlenie:** Povrch kvádra: 2 · (4 · 10,5 + 10,5 · 9 + 4 · 9) = 345 cm². Povrch kocky: 6 · 3 · 3 = 54 cm². Spodná stena kocky a rovnako veľká časť hornej steny kvádra sú zlepené, do povrchu nepatria: 345 + 54 − 2 · 9 = 381 cm².  
+**Typická chyba:** Kocka zakryje časť hornej steny kvádra a sama tam stratí spodnú stenu – odčítajú sa dva štvorce s hranou kocky.
+
+#### `zlozene-telesa:mc:505`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
+
+Dva rovnaké kvádre s rozmermi 9 cm, 2 cm a 5 cm zlepíme tak, že sa celé prekryjú ich steny s rozmermi 2 cm a 5 cm. Aký povrch má vzniknuté teleso?
+
+A) 272 cm² · B) 292 cm² · C) 282 cm² · D) 256 cm²
+
+**Správna odpoveď:** A) 272 cm²  
+**Vysvetlenie:** Povrch jedného kvádra: 2 · (9 · 2 + 2 · 5 + 9 · 5) = 146 cm², dvoch 292 cm². Zlepením sa skryjú dve steny 2 cm × 5 cm – jedna na každom kvádri: 2 · 10 = 20 cm². Povrch telesa: 292 − 20 = 272 cm².  
+**Typická chyba:** Zlepené steny sú vnútri telesa a do povrchu nepatria. Skryjú sa dve – jedna na každom kvádri.
+
+#### `zlozene-telesa:mc:606`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
+
+Škatuľa tvaru kvádra má dno s rozmermi 7 cm a 2 cm a výšku 6 cm. Výrobca zníži jej výšku na 4 cm, dno nezmení. O koľko cm² menej kartónu bude treba na jej povrch?
+
+A) 36 cm² · B) 18 cm² · C) 28 cm² · D) 72 cm²
+
+**Správna odpoveď:** A) 36 cm²  
+**Vysvetlenie:** Dno a veko sa nezmenia, znížia sa len štyri bočné steny (plášť). Plášť mal 2 · (7 + 2) · 6 = 108 cm², teraz má 2 · (7 + 2) · 4 = 72 cm². Rozdiel: 108 − 72 = 36 cm².  
+**Typická chyba:** Zníženie výšky sa týka všetkých štyroch bočných stien, nie len dvoch. Dno a veko ostanú rovnaké.

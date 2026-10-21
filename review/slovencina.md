@@ -1,6 +1,6 @@
 # Slovenský jazyk a literatúra – ukážky a úlohy na kontrolu
 
-_Vygenerované 13. 10. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
+_Vygenerované 21. 10. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
 
 Pri každej úlohe použite kontrolný zoznam z obsahového plánu. Pripomienky píšte s kódom úlohy (napr. `m-ukazka-3` alebo `rovnica:mc:404`) – ten istý kód vidíte aj v aplikácii pod každou úlohou.
 
@@ -5596,7 +5596,7 @@ A) Cudzý ľudia sa pýtali na cestu. · B) Na koberci spala mačka. · C) Ráno
 
 #### `sjl-spodobovanie:open:101`
 
-otvorená · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
+otvorená · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: ľahká · stav: draft
 
 Slovo „mliečný“ je napísané nesprávne. Napíš ho správne.
 
@@ -5616,7 +5616,7 @@ Slovo „pávi“ je napísané nesprávne. Napíš ho správne.
 
 #### `sjl-spodobovanie:open:303`
 
-otvorená · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
+otvorená · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: ľahká · stav: draft
 
 Slovo „krátký“ je napísané nesprávne. Napíš ho správne.
 
@@ -5626,7 +5626,7 @@ Slovo „krátký“ je napísané nesprávne. Napíš ho správne.
 
 #### `sjl-spodobovanie:mc:404`
 
-uzavretá · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
+uzavretá · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: ľahká · stav: draft
 
 Ktoré slovo je napísané nesprávne?
 
@@ -5638,7 +5638,7 @@ A) riadím · B) prosba · C) mráz · D) podpis
 
 #### `sjl-spodobovanie:mc:505`
 
-uzavretá · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
+uzavretá · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: ľahká · stav: draft
 
 Ktoré slovo je napísané nesprávne?
 
@@ -5650,7 +5650,7 @@ A) chválím · B) krásny · C) ľahký · D) zub
 
 #### `sjl-spodobovanie:mc:606`
 
-uzavretá · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
+uzavretá · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: ľahká · stav: draft
 
 V ktorom slove je pravopisná chyba?
 
@@ -5920,7 +5920,7 @@ A) noc · B) chyba · C) práca · D) víťazstvo
 
 #### `sjl-frazeologizmy:open:101`
 
-otvorená · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
+otvorená · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: ľahká · stav: draft
 
 Doplň chýbajúce slovo do príslovia: „Lepší vrabec v hrsti ako holub na ___.“ Význam: Radšej mať istú menšiu vec ako čakať na neistú väčšiu.
 
@@ -5930,7 +5930,7 @@ Doplň chýbajúce slovo do príslovia: „Lepší vrabec v hrsti ako holub na _
 
 #### `sjl-frazeologizmy:open:202`
 
-otvorená · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
+otvorená · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: ľahká · stav: draft
 
 Doplň chýbajúce slovo do príslovia: „Sýty hladnému ___.“ Význam: Kto nemá starosti, nechápe toho, kto ich má.
 
@@ -5940,7 +5940,7 @@ Doplň chýbajúce slovo do príslovia: „Sýty hladnému ___.“ Význam: Kto 
 
 #### `sjl-frazeologizmy:open:303`
 
-otvorená · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
+otvorená · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: ľahká · stav: draft
 
 Doplň chýbajúce slovo do príslovia: „Trpezlivosť ruže ___.“ Význam: Kto vie trpezlivo čakať, dočká sa dobrého výsledku.
 
@@ -6001,7 +6001,7 @@ A) Jablko nepadá ďaleko od stromu. · B) byť ako ryba vo vode · C) byť na k
 
 #### `sjl-slovna-zasoba:open:101`
 
-otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: ľahká · stav: draft
 
 Nahraď nárečové slovo „krumple“ spisovným slovom.
 
@@ -6011,7 +6011,7 @@ Nahraď nárečové slovo „krumple“ spisovným slovom.
 
 #### `sjl-slovna-zasoba:open:202`
 
-otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: ľahká · stav: draft
 
 Nahraď slangové slovo „lóve“ spisovným slovom.
 
@@ -6021,7 +6021,7 @@ Nahraď slangové slovo „lóve“ spisovným slovom.
 
 #### `sjl-slovna-zasoba:open:303`
 
-otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: ľahká · stav: draft
 
 Nahraď nárečové slovo „bandurky“ spisovným slovom.
 
@@ -6112,7 +6112,7 @@ Napíš celé znenie skratky „hod.“
 
 #### `sjl-tvorenie-slov:mc:404`
 
-uzavretá · Významová rovina – Tvorenie slov · náročnosť: stredná · stav: draft
+uzavretá · Významová rovina – Tvorenie slov · náročnosť: ľahká · stav: draft
 
 Ktoré slovo vzniklo odvodzovaním (pomocou predpony alebo prípony)?
 
@@ -6124,7 +6124,7 @@ A) odísť · B) zverolekár · C) bledomodrý · D) zemepis
 
 #### `sjl-tvorenie-slov:mc:505`
 
-uzavretá · Významová rovina – Tvorenie slov · náročnosť: stredná · stav: draft
+uzavretá · Významová rovina – Tvorenie slov · náročnosť: ľahká · stav: draft
 
 Ktoré slovo vzniklo skladaním (spojením dvoch slov)?
 
@@ -6266,7 +6266,7 @@ Urči pád podstatného mena „garáže“ vo vete: Kľúč od garáže sa stra
 
 #### `sjl-podstatne-mena:open:303`
 
-otvorená · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: ťažká · stav: draft
+otvorená · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft
 
 Podľa ktorého vzoru sa skloňuje podstatné meno „srdce“? Napíš názov vzoru.
 
@@ -6549,7 +6549,7 @@ A) podmieňovací spôsob · B) rozkazovací spôsob · C) oznamovací spôsob, 
 
 #### `sjl-slovesa:mc:606`
 
-uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: ľahká · stav: draft
 
 V ktorej vete je sloveso v rozkazovacom spôsobe?
 
@@ -6576,7 +6576,7 @@ A) Počkajme na Petra pri bráne. · B) Kúpili by sme si psa, keby sme mali zá
 
 #### `sjl-vetne-cleny:open:101`
 
-otvorená · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft
+otvorená · Skladobná rovina – Vetné členy · náročnosť: ľahká · stav: draft
 
 Vypíš z vety podmet: Tomášov bicykel stál pri plote.
 
@@ -6586,7 +6586,7 @@ Vypíš z vety podmet: Tomášov bicykel stál pri plote.
 
 #### `sjl-vetne-cleny:open:202`
 
-otvorená · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft
+otvorená · Skladobná rovina – Vetné členy · náročnosť: ľahká · stav: draft
 
 Vypíš z vety podmet: Kvety v záhrade krásne voňali.
 
@@ -6606,7 +6606,7 @@ Vypíš z vety prísudok: V zime často chodíme na lyžovačku do hôr.
 
 #### `sjl-vetne-cleny:mc:404`
 
-uzavretá · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft
+uzavretá · Skladobná rovina – Vetné členy · náročnosť: ľahká · stav: draft
 
 Čo je podmetom vety: Môj starší brat má dvanásť rokov.
 
@@ -6618,7 +6618,7 @@ A) brat · B) Podmet je nevyjadrený. · C) rokov · D) Môj
 
 #### `sjl-vetne-cleny:mc:505`
 
-uzavretá · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft
+uzavretá · Skladobná rovina – Vetné členy · náročnosť: ľahká · stav: draft
 
 Čo je podmetom vety: Môj starší brat má dvanásť rokov.
 
@@ -6680,7 +6680,7 @@ Urči druh príslovkového určenia „Na stole“ vo vete: Na stole ležala mam
 
 #### `sjl-vetne-cleny-rozvite:open:303`
 
-otvorená · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+otvorená · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft
 
 Urči druh prívlastku „z matematiky“ vo vete: Zajtra napíšeme test z matematiky. Napíš jedno slovo (zhodný alebo nezhodný).
 
@@ -6766,7 +6766,7 @@ Urči druh vety podľa zámeru hovoriaceho: Mama a otec pracujú v nemocnici. Na
 
 #### `sjl-druhy-viet:open:303`
 
-otvorená · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: ťažká · stav: draft
+otvorená · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: stredná · stav: draft
 
 Urči druh súvetia (priraďovacie – podraďovacie): Kniha, ktorú mi požičala Jana, bola napínavá. Napíš jedno slovo.
 
@@ -6837,7 +6837,7 @@ Napíš všetky tri vyznačené slová so správne doplnenými písmenami. Hlas_
 
 #### `sjl-pravopis-vety-vybrane:open:202`
 
-otvorená · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · náročnosť: ťažká · stav: draft
+otvorená · Pravopis a zvuková rovina – Vybrané slová a ich odvodeniny · náročnosť: stredná · stav: draft
 
 Napíš obe vyznačené slová so správne doplnenými písmenami. Starý otec si pri oprave b_c_kla p_skal obľúbenú pesničku.
 
@@ -7578,7 +7578,7 @@ Napíš neurčitok slovesa „stáva sa“.
 
 #### `sjl-neurcitok:mc:404`
 
-uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: ťažká · stav: draft
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
 
 Pri ktorom slovese je nesprávne uvedený neurčitok?
 
@@ -7590,7 +7590,7 @@ A) berie – zobrať · B) vyhral – vyhrať · C) pomáha – pomáhať · D) 
 
 #### `sjl-neurcitok:mc:505`
 
-uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: ťažká · stav: draft
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
 
 Pri ktorom slovese je nesprávne uvedený neurčitok?
 
@@ -7602,7 +7602,7 @@ A) píše – napísať · B) kupuje – kupovať · C) oslavuje – oslavovať 
 
 #### `sjl-neurcitok:mc:606`
 
-uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: ťažká · stav: draft
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft
 
 Pri ktorom slovese je správne uvedený neurčitok?
 
@@ -7961,7 +7961,7 @@ Vypíš z vety prisudzovací sklad: Počasie bolo celý týždeň daždivé.
 
 #### `sjl-prisudzovaci-sklad:open:202`
 
-otvorená · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+otvorená · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft
 
 Vypíš z vety prisudzovací sklad: Návštevníci múzea obdivovali staré mince.
 
@@ -7971,7 +7971,7 @@ Vypíš z vety prisudzovací sklad: Návštevníci múzea obdivovali staré minc
 
 #### `sjl-prisudzovaci-sklad:open:303`
 
-otvorená · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+otvorená · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft
 
 Vypíš z vety prisudzovací sklad: Na konci rozprávky zvíťazilo dobro.
 
@@ -7981,7 +7981,7 @@ Vypíš z vety prisudzovací sklad: Na konci rozprávky zvíťazilo dobro.
 
 #### `sjl-prisudzovaci-sklad:mc:404`
 
-uzavretá · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+uzavretá · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft
 
 V ktorej možnosti je správne uvedený prisudzovací sklad vety? Na konci rozprávky zvíťazilo dobro.
 
@@ -7993,7 +7993,7 @@ A) zvíťazilo dobro · B) Na konci rozprávky · C) konci zvíťazilo · D) Na 
 
 #### `sjl-prisudzovaci-sklad:mc:505`
 
-uzavretá · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+uzavretá · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft
 
 V ktorej možnosti je správne uvedený prisudzovací sklad vety? Na konci rozprávky zvíťazilo dobro.
 
@@ -8031,7 +8031,7 @@ A) sestra sa stala lekárkou · B) Moja sestra · C) stala lekárkou · D) sestr
 
 #### `sjl-pristavok:open:101`
 
-otvorená · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+otvorená · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft
 
 Vypíš z vety prístavok: Lucia, moja najlepšia kamarátka, sa presťahovala do Žiliny.
 
@@ -8041,7 +8041,7 @@ Vypíš z vety prístavok: Lucia, moja najlepšia kamarátka, sa presťahovala d
 
 #### `sjl-pristavok:open:202`
 
-otvorená · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+otvorená · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft
 
 Vypíš z vety prístavok: Dunaj, druhá najdlhšia rieka Európy, preteká aj Bratislavou.
 
@@ -8051,7 +8051,7 @@ Vypíš z vety prístavok: Dunaj, druhá najdlhšia rieka Európy, preteká aj B
 
 #### `sjl-pristavok:open:303`
 
-otvorená · Skladobná rovina – Vetné členy · náročnosť: ťažká · stav: draft
+otvorená · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft
 
 Vypíš z vety prístavok: Lucia, moja najlepšia kamarátka, sa presťahovala do Žiliny.
 
@@ -8194,7 +8194,7 @@ A) Dážď celé popoludnie bubnoval na strechu. · B) V izbe sa rýchlo zotmelo
 
 #### `sjl-zvukova-rovina:open:101`
 
-otvorená · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: ťažká · stav: draft
+otvorená · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
 
 Vypíš z vety slovo, ktoré má dve slabiky, hoci obsahuje len jednu samohlásku: Babka má dobré srdce.
 
@@ -8204,7 +8204,7 @@ Vypíš z vety slovo, ktoré má dve slabiky, hoci obsahuje len jednu samohlásk
 
 #### `sjl-zvukova-rovina:open:202`
 
-otvorená · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: ťažká · stav: draft
+otvorená · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
 
 Vypíš z vety slovo, ktoré má dve slabiky, hoci obsahuje len jednu samohlásku: Pri speve ju bolelo hrdlo.
 
@@ -8214,7 +8214,7 @@ Vypíš z vety slovo, ktoré má dve slabiky, hoci obsahuje len jednu samohlásk
 
 #### `sjl-zvukova-rovina:open:303`
 
-otvorená · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: ťažká · stav: draft
+otvorená · Pravopis a zvuková rovina – Spodobovanie, slabiky, rytmické krátenie · náročnosť: stredná · stav: draft
 
 Vypíš z vety slovo, ktoré má dve slabiky, hoci obsahuje len jednu samohlásku: Babka má dobré srdce.
 
@@ -8355,7 +8355,7 @@ A) naozaj · B) zvládneme · C) problémov · D) Test
 
 #### `sjl-zanre-ukazky:open:101`
 
-otvorená · Literatúra – Literárne žánre · náročnosť: ťažká · stav: draft
+otvorená · Literatúra – Literárne žánre · náročnosť: stredná · stav: draft
 
 Do ktorého literárneho žánru patrí ukážka? Pondelok 3. marca. Dnes sme písali test z matiky. Asi som ho pokazila, lebo som nestihla poslednú úlohu. Večer mi mama povedala, že sa nič nedeje. Uvidíme zajtra. Napíš názov žánru.
 
@@ -8365,7 +8365,7 @@ Do ktorého literárneho žánru patrí ukážka? Pondelok 3. marca. Dnes sme p�
 
 #### `sjl-zanre-ukazky:open:202`
 
-otvorená · Literatúra – Literárne žánre · náročnosť: ťažká · stav: draft
+otvorená · Literatúra – Literárne žánre · náročnosť: stredná · stav: draft
 
 Do ktorého literárneho žánru patrí ukážka? Už nepočuť tvoj smiech v tichej izbe, / tvoja stolička prázdna pri okne stojí, / len fotka na stene mi ešte zostala / a smútok, čo sa v srdci nikdy nezahojí. Napíš názov žánru.
 
@@ -8375,7 +8375,7 @@ Do ktorého literárneho žánru patrí ukážka? Už nepočuť tvoj smiech v ti
 
 #### `sjl-zanre-ukazky:open:303`
 
-otvorená · Literatúra – Literárne žánre · náročnosť: ťažká · stav: draft
+otvorená · Literatúra – Literárne žánre · náročnosť: stredná · stav: draft
 
 Do ktorého literárneho žánru patrí ukážka? Išla Anča po vodu / k hlbokému jazeru, / volal ju hlas spod vody, / nevrátila sa k večeru. / Matka plače pri bráne, / čaká dcéru do rána, / jazero je tiché, / Anča zakliata. Napíš názov žánru.
 
@@ -8409,7 +8409,7 @@ A) ľudová pieseň · B) elégia · C) balada · D) óda
 
 #### `sjl-zanre-ukazky:mc:606`
 
-uzavretá · Literatúra – Literárne žánre · náročnosť: ťažká · stav: draft
+uzavretá · Literatúra – Literárne žánre · náročnosť: stredná · stav: draft
 
 Podľa čoho poznáš, že ukážka je vedecko-fantastická literatúra? Lena si nasadila neurálnu prilbu a o sekundu stála na palube medzihviezdnej lode. Cestovať rýchlosťou svetla bolo v roku 3000 také bežné ako kedysi jazdiť autobusom.
 
@@ -8572,7 +8572,7 @@ A) Rozpráva ho jedna z postáv v 1. osobe (ich-forma, ja-rozprávanie). · B) R
 
 #### `sjl-rozpravac:mc:606`
 
-uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ťažká · stav: draft
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft
 
 Na základe ktorej časti ukážky sa dá určiť spôsob rozprávania (ich-forma alebo er-forma)? Do školy som dobehol na poslednú chvíľu. Pani učiteľka sa na mňa prísne pozrela, ale nepovedala nič. Sadol som si do lavice a vydýchol si.
 
@@ -8598,7 +8598,7 @@ A) som dobehol · B) nepovedala nič · C) prísne pozrela · D) do lavice
 
 #### `sjl-slova-vo-vete:open:101`
 
-otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: ťažká · stav: draft
+otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: stredná · stav: draft
 
 Vypíš z vety antonymum slova „zhovievavá“: Porota súťaže bola prísna, ale spravodlivá.
 
@@ -8609,7 +8609,7 @@ Vypíš z vety antonymum slova „zhovievavá“: Porota súťaže bola prísna,
 
 #### `sjl-slova-vo-vete:open:202`
 
-otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: ťažká · stav: draft
+otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: stredná · stav: draft
 
 Vypíš z vety slovo s významom „prístroj, v ktorom vidíme veľmi malé predmety zväčšené“: Na hodine biológie sme pozorovali bunky cibule pod mikroskopom.
 
@@ -8620,7 +8620,7 @@ Vypíš z vety slovo s významom „prístroj, v ktorom vidíme veľmi malé pre
 
 #### `sjl-slova-vo-vete:open:303`
 
-otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: ťažká · stav: draft
+otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: stredná · stav: draft
 
 Vypíš z vety slovo s významom „svetelné efekty z výbušnín na nočnej oblohe“: Na nádvorí hradu vystúpili šermiari a večer sa začal veľkolepý ohňostroj.
 
@@ -8927,7 +8927,7 @@ A) príbeh podáva rozprávač · B) je určená na predvádzanie na javisku · 
 
 #### `sjl-literarne-zanre:open:101`
 
-otvorená · Literatúra – Literárne žánre · náročnosť: stredná · stav: draft
+otvorená · Literatúra – Literárne žánre · náročnosť: ľahká · stav: draft
 
 Ako sa nazýva lyrická báseň so štrnástimi veršami, ktoré tvoria dve štvorveršia a dve trojveršia? Napíš názov žánru.
 
@@ -8937,7 +8937,7 @@ Ako sa nazýva lyrická báseň so štrnástimi veršami, ktoré tvoria dve štv
 
 #### `sjl-literarne-zanre:open:202`
 
-otvorená · Literatúra – Literárne žánre · náročnosť: stredná · stav: draft
+otvorená · Literatúra – Literárne žánre · náročnosť: ľahká · stav: draft
 
 Ako sa nazýva dramatické dielo určené na vysielanie v rozhlase – poslucháč vníma len hlasy postáv a zvuky? Napíš názov žánru.
 
@@ -8947,7 +8947,7 @@ Ako sa nazýva dramatické dielo určené na vysielanie v rozhlase – posluchá
 
 #### `sjl-literarne-zanre:open:303`
 
-otvorená · Literatúra – Literárne žánre · náročnosť: stredná · stav: draft
+otvorená · Literatúra – Literárne žánre · náročnosť: ľahká · stav: draft
 
 Ako sa nazýva lyrická báseň so štrnástimi veršami, ktoré tvoria dve štvorveršia a dve trojveršia? Napíš názov žánru.
 
@@ -9007,7 +9007,7 @@ A) óda · B) bájka · C) detektívka · D) rozhlasová hra
 
 #### `sjl-metrika:open:101`
 
-otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft
+otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft
 
 Aký rým je v strofe? Na kopci stojí hrad, / v ňom býva kráľ a kráľovná, / majú dcéru, čo je skromná / a pomáha ľuďom rád. Napíš jedno slovo.
 
@@ -9018,7 +9018,7 @@ Aký rým je v strofe? Na kopci stojí hrad, / v ňom býva kráľ a kráľovná
 
 #### `sjl-metrika:open:202`
 
-otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft
+otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft
 
 Aký rým je v strofe? Ide vláčik cez tunel, / píska na celý kraj, / veziem sa k babke na dedinu, / čaká ma tam teplý čaj. Napíš jedno slovo.
 
@@ -9029,7 +9029,7 @@ Aký rým je v strofe? Ide vláčik cez tunel, / píska na celý kraj, / veziem 
 
 #### `sjl-metrika:open:303`
 
-otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft
+otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft
 
 Aký rým je v strofe? Na kopci stojí hrad, / v ňom býva kráľ a kráľovná, / majú dcéru, čo je skromná / a pomáha ľuďom rád. Napíš jedno slovo.
 
@@ -9040,7 +9040,7 @@ Aký rým je v strofe? Na kopci stojí hrad, / v ňom býva kráľ a kráľovná
 
 #### `sjl-metrika:mc:404`
 
-uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft
+uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft
 
 Aký rým je v strofe? Na stole stojí váza, / v nej kytica ruží, / každá kvetinka v nej / po slniečku túži.
 
@@ -9052,7 +9052,7 @@ A) prerývaný (ABCB) · B) striedavý (ABAB) · C) obkročný (ABBA) · D) zdru
 
 #### `sjl-metrika:mc:505`
 
-uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft
+uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft
 
 Aký rým je v strofe? Keď sa večer stmieva, / hviezdy vyjdú nad lúkou, / mama ma pohladí rukou / a potichu mi spieva.
 
@@ -9200,7 +9200,7 @@ Napíš jedným slovom (fakt / názor), čo vyjadruje tvrdenie: Slovensko sused�
 
 #### `sjl-fakt-nazor:mc:404`
 
-uzavretá · Čítanie s porozumením – Fakt a názor, porovnanie textov · náročnosť: stredná · stav: draft
+uzavretá · Čítanie s porozumením – Fakt a názor, porovnanie textov · náročnosť: ľahká · stav: draft
 
 Ktoré tvrdenie je názor?
 
@@ -9212,7 +9212,7 @@ A) Matematika je ťažšia ako slovenčina. · B) Slovensko susedí s Maďarskom
 
 #### `sjl-fakt-nazor:mc:505`
 
-uzavretá · Čítanie s porozumením – Fakt a názor, porovnanie textov · náročnosť: stredná · stav: draft
+uzavretá · Čítanie s porozumením – Fakt a názor, porovnanie textov · náročnosť: ľahká · stav: draft
 
 Ktoré tvrdenie je názor?
 
@@ -9224,7 +9224,7 @@ A) Zimné prázdniny sú príliš krátke. · B) Rok má dvanásť mesiacov. · 
 
 #### `sjl-fakt-nazor:mc:606`
 
-uzavretá · Čítanie s porozumením – Fakt a názor, porovnanie textov · náročnosť: stredná · stav: draft
+uzavretá · Čítanie s porozumením – Fakt a názor, porovnanie textov · náročnosť: ľahká · stav: draft
 
 Ktoré tvrdenie je fakt?
 
