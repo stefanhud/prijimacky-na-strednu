@@ -1,6 +1,6 @@
 /* Deviatak – Test9 – web. Same look as the app („Zošit“, a school exercise book): ruled paper
    with a red margin line, serif headings, ink-blue text, notebook covers in the subject colours, a
-   sticky note and a red stamp. Dark mode is a chalkboard. System fonts only, no scripts. */
+   sticky note and red stamps. Dark mode is a chalkboard. System fonts only, no scripts. */
 :root {
   --paper: #fbf8f1;
   --surface: #fffefa;
@@ -139,21 +139,20 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; font-variant-numeric: 
 .sticky small { display: block; font-size: 13px; }
 .sticky strong { display: block; font-family: var(--serif); font-size: 26px; font-weight: 700; margin: 2px 0; font-variant-numeric: lining-nums; }
 
-/* A red rubber stamp. */
-.stamp {
-  display: inline-block;
-  border: 3px solid var(--red);
-  border-radius: 10px;
-  color: var(--red);
-  font-family: var(--rounded);
-  font-weight: 800;
-  font-size: 19px;
-  padding: 6px 16px;
-  transform: rotate(-6deg);
-  animation: thump 0.45s 0.45s cubic-bezier(0.3, 1.6, 0.6, 1) both;
-}
-.stamp-wrap { text-align: center; }
-.stamp-wrap p { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
+/* The official store badges – Apple's and Google's artwork, unchanged. Google's PNG has transparent
+   space above and below the badge (29 of its 250 px each), so it is drawn taller and pulled in to the
+   same visible height as Apple's; the gap keeps Apple's clear space of a quarter of the height. */
+.badges { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px; }
+.badges a { display: block; line-height: 0; border-radius: 9px; }
+.badges img { display: block; width: auto; height: 48px; }
+.badges .badge-google { height: 62.5px; margin: -7.25px 0; }
+.stores { text-align: center; }
+.stores p { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
+
+/* the closing call to download */
+.get { text-align: center; }
+.get h2 { text-align: left; }
+.get > p { margin: 0 auto 20px; max-width: 560px; color: var(--muted); }
 
 /* sections */
 section { padding: 26px 0; }
@@ -254,12 +253,11 @@ footer {
 }
 footer a { color: inherit; }
 
-@keyframes thump { from { opacity: 0; transform: rotate(-6deg) scale(1.8); } to { opacity: 1; transform: rotate(-6deg) scale(1); } }
 @keyframes drop { from { opacity: 0; transform: rotate(3deg) translateY(-10px); } to { opacity: 1; transform: rotate(3deg) translateY(0); } }
 @keyframes sweep { from { background-size: 0 62%; } to { background-size: 100% 62%; } }
 
 @media (prefers-reduced-motion: reduce) {
-  .marked, .sticky, .stamp { animation: none; }
+  .marked, .sticky { animation: none; }
   .cover { transition: none; }
 }
 
