@@ -4,6 +4,7 @@ import { describe, test } from 'node:test';
 import { READING_TEXTS, SJL_STANDALONE_MIX, topicsWithContent } from '../content';
 import { createRng } from '../content/math/rng';
 import { findTask, staticTasks } from '../content';
+import type { Task } from '../content/types';
 import {
   DRILL_LENGTH,
   dropMissingMistakes,
@@ -15,6 +16,7 @@ import {
   mistakesDrill,
   similarTask,
   sjlMockTest,
+  spreadKinds,
   textDrill,
   topicDrill,
 } from './session';
@@ -159,6 +161,32 @@ describe('drills', () => {
       }
     }
     assert.equal(repeats, 0, 'repeated questions in some drill');
+  });
+
+  test('tasks of one generator are never next to each other when the drill allows it', () => {
+    for (const subject of ['math', 'sjl'] as const) {
+      for (const { topic } of topicsWithContent(subject)) {
+        for (let seed = 1; seed <= 30; seed++) {
+          const tasks = topicDrill(subject, topic.id, seeded(seed)).map((i) => i.task);
+          const kind = (t: Task) => t.templateId ?? t.id;
+          const most = Math.max(...tasks.map((t) => tasks.filter((u) => kind(u) === kind(t)).length));
+          // A generator with more than half of the tasks can't be kept apart everywhere.
+          if (most > Math.ceil(tasks.length / 2)) continue;
+          const i = tasks.findIndex((t, j) => j > 0 && kind(t) === kind(tasks[j - 1]));
+          assert.equal(i, -1, `${topic.id} seed ${seed}: ${tasks.map(kind).join(' ')}`);
+        }
+      }
+    }
+  });
+
+  test('spreadKinds keeps every task and separates a kind that fills half of the drill', () => {
+    const task = (templateId: string, n: number) => ({ ...staticTasks('math')[0], id: `${templateId}:open:${n}`, templateId });
+    const tasks = [...Array.from({ length: 5 }, (_, n) => task('a', n)), ...Array.from({ length: 5 }, (_, n) => task(`b${n}`, n))];
+    for (let s = 1; s <= 50; s++) {
+      const out = spreadKinds(tasks, seeded(s));
+      assert.deepEqual(out.map((t) => t.id).sort(), tasks.map((t) => t.id).sort());
+      assert.ok(out.every((t, j) => j === 0 || t.templateId !== 'a' || out[j - 1].templateId !== 'a'), out.map((t) => t.templateId).join(' '));
+    }
   });
 
   test('text drill keeps the order of the tasks', () => {

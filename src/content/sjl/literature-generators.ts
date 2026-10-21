@@ -156,7 +156,7 @@ export const metrika: MathTemplate = {
         distractors: [],
         explanation: explainStanza(s),
         commonMistake: RHYME_TIP,
-        difficulty: 2,
+        difficulty: 1,
         answerKind: 'text',
         acceptedAnswers: [`${RHYMES[s.scheme].label} rým`, s.scheme],
         item: showStanza(s.verses),
@@ -168,7 +168,7 @@ export const metrika: MathTemplate = {
       distractors: rng.shuffle(keys(RHYMES).filter((k) => k !== s.scheme)).map((k) => `${RHYMES[k].label} (${k})`),
       explanation: explainStanza(s),
       commonMistake: RHYME_TIP,
-      difficulty: 2,
+      difficulty: 1,
       item: showStanza(s.verses),
     };
   },
@@ -307,7 +307,7 @@ export const literarneZanre: MathTemplate = {
     const g = rng.pick(ZANRE);
     const prompt = variant.text.replace('{description}', g.description);
     if (variant.id === 'napis') {
-      return { prompt, correct: g.name, distractors: [], explanation: explainGenre(g), commonMistake: g.tip, difficulty: 2, answerKind: 'text', item: g.name };
+      return { prompt, correct: g.name, distractors: [], explanation: explainGenre(g), commonMistake: g.tip, difficulty: 1, answerKind: 'text', item: g.name };
     }
     const sameKind = ZANRE.filter((x) => x !== g && x.kind === g.kind);
     const rest = ZANRE.filter((x) => x !== g && x.kind !== g.kind);
@@ -459,7 +459,7 @@ export const faktNazor: MathTemplate = {
         distractors: [],
         explanation: explainFact(f),
         commonMistake: 'Fakt sa dá overiť, názor nie. Slovo najvyšší ešte neznamená názor – výšku možno zmerať.',
-        difficulty: f.note ? 3 : 1,
+        difficulty: f.kind === 'fakt' && /naj/i.test(f.text) ? 2 : 1,
         answerKind: 'text',
         item: f.text,
       };
@@ -472,7 +472,7 @@ export const faktNazor: MathTemplate = {
       distractors: rng.shuffle(FAKTY_NAZORY.filter((x) => x.kind !== wanted)).map((x) => x.text),
       explanation: explainFact(f),
       commonMistake: 'Fakt sa dá overiť, názor nie. Slovo najvyšší ešte neznamená názor – výšku možno zmerať.',
-      difficulty: 2,
+      difficulty: 1,
       item: f.text,
     };
   },

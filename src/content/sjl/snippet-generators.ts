@@ -57,11 +57,11 @@ export const zanreUkazky: MathTemplate = {
         prompt: variant.text.replace('{name}', g.name).replace('{text}', u.text),
         correct: g.feature,
         distractors: others.map((k) => GENRES[k].feature),
-        difficulty: 3,
+        difficulty: 2,
       };
     }
     if (variant.id === 'napis') {
-      return { ...base, prompt: variant.text.replace('{text}', u.text), correct: g.name, distractors: [], difficulty: 3, answerKind: 'text', acceptedAnswers: g.also };
+      return { ...base, prompt: variant.text.replace('{text}', u.text), correct: g.name, distractors: [], difficulty: 2, answerKind: 'text', acceptedAnswers: g.also };
     }
     return { ...base, prompt: variant.text.replace('{text}', u.text), correct: g.name, distractors: others.map((k) => GENRES[k].name), difficulty: 2 };
   },
@@ -163,7 +163,7 @@ export const rozpravac: MathTemplate = {
       };
     }
     if (variant.id === 'podla') {
-      return { ...base, prompt: variant.text.replace('{text}', u.text), correct: u.clue, distractors: rng.shuffle(u.others), difficulty: 3 };
+      return { ...base, prompt: variant.text.replace('{text}', u.text), correct: u.clue, distractors: rng.shuffle(u.others), difficulty: 2 };
     }
     return {
       ...base,
@@ -235,7 +235,7 @@ export const slovaVoVete: MathTemplate = {
       prompt: variant.text.replace('{what}', what(w)).replace('{sentence}', w.sentence),
       correct: w.answer,
       distractors: [],
-      difficulty: 3,
+      difficulty: 2,
       answerKind: 'text',
       acceptedAnswers: w.accepted,
     };

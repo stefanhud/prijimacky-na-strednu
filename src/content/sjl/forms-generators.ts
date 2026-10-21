@@ -124,7 +124,7 @@ function pravopisViac(topic: GapSentence['topic'], id: string, title: string): M
           distractors: [],
           explanation: reasons,
           commonMistake: 'Slovo musí byť napísané celé a správne – skontroluj aj ostatné písmená.',
-          difficulty: 3,
+          difficulty: chosen.length >= 3 ? 3 : 2,
           answerKind: 'text',
           caseSensitive: topic === 'velke-pismena',
           wordList: 'any',
@@ -278,7 +278,7 @@ export const neurcitok: MathTemplate = {
     const variant = rng.pick(variantsFor(NEURCITOK_VARIANTS, type));
     const [main, ...others] = rng.shuffle(NEURCITKY).slice(0, 4);
     const explanation = `Tvar „${main.form}“ má neurčitok ${main.infinitive}, nie ${main.wrong}. Neurčitok má rovnaký vid ako tvar slovesa: ${main.form} – ${main.infinitive}.`;
-    const base = { explanation, commonMistake: NEURCITOK_TIP, difficulty: 3 as const, item: main.form };
+    const base = { explanation, commonMistake: NEURCITOK_TIP, difficulty: 2 as const, item: main.form };
     if (variant.id === 'napis') {
       return { ...base, prompt: variant.text.replace('{form}', main.form), correct: main.infinitive, distractors: [], answerKind: 'text', difficulty: 2 };
     }

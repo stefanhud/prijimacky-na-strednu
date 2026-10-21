@@ -90,6 +90,35 @@ function generated(templates: MathTemplate[], count: number, random: Random, use
  */
 export const MAX_FIXED_IN_DRILL = 3;
 
+/** A task's wording without its numbers: „V triede je # žiakov. Na plávanie chodí # z nich…“ */
+const wordingOf = (t: Task) => t.prompt.replace(/[−-]?\d[\d  ,.]*/g, '#').slice(0, 40);
+
+/** Tasks of one generator are one kind (its wordings differ, but the setting repeats); hand-written ones go by wording. */
+const kindOf = (t: Task) => t.templateId ?? `fixed:${wordingOf(t)}`;
+
+/**
+ * Orders a drill so that two tasks of the same kind don't follow each other when the drill allows it
+ * (two „plávanie aj futbal“ tasks in a row felt like a repeat). A kind that fills more than half of
+ * what is left comes next, so it can't pile up at the end; otherwise the next task is a random one of
+ * another kind. When only the same kind is left, another wording is preferred.
+ */
+export function spreadKinds(tasks: readonly Task[], random: Random = Math.random): Task[] {
+  const left = shuffle(tasks, random);
+  const out: Task[] = [];
+  while (left.length) {
+    const prev = out.at(-1);
+    const counts = new Map<string, number>();
+    for (const t of left) counts.set(kindOf(t), (counts.get(kindOf(t)) ?? 0) + 1);
+    const [topKind, topCount] = [...counts].reduce((a, b) => (b[1] > a[1] ? b : a));
+    const fits = (t: Task) =>
+      topCount * 2 > left.length && (!prev || kindOf(prev) !== topKind) ? kindOf(t) === topKind : !prev || kindOf(t) !== kindOf(prev);
+    let i = left.findIndex(fits);
+    if (i < 0) i = Math.max(0, left.findIndex((t) => !prev || wordingOf(t) !== wordingOf(prev)));
+    out.push(...left.splice(i, 1));
+  }
+  return out;
+}
+
 /** Topic drill: up to 10 tasks – hand-written ones of the topic and generated ones, no question twice. */
 export function topicDrill(subject: Subject, topicId: string, random: Random = Math.random): SessionItem[] {
   const fixed = shuffle(
@@ -100,7 +129,7 @@ export function topicDrill(subject: Subject, topicId: string, random: Random = M
   const chosen = fixed.slice(0, templates.length ? MAX_FIXED_IN_DRILL : DRILL_LENGTH);
   const used = new Set(chosen.flatMap(repeatKeys));
   const fill = templates.length ? generated(shuffle(templates, random), DRILL_LENGTH - chosen.length, random, used) : [];
-  return shuffle([...chosen, ...fill], random).map((t) => toItem(t, random));
+  return spreadKinds([...chosen, ...fill], random).map((t) => toItem(t, random));
 }
 
 /** All tasks of one reading text, in their order. */

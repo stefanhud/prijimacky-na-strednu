@@ -167,7 +167,7 @@ export const spodobovanie: MathTemplate = {
         distractors: [],
         explanation,
         commonMistake: 'Nepíš podľa toho, ako slovo počuješ. Pomôže príbuzné slovo alebo iný tvar (chlieb – chleba).',
-        difficulty: 2,
+        difficulty: pair.why.startsWith('Výnimka') ? 2 : 1,
         answerKind: 'text',
       };
     }
@@ -177,7 +177,7 @@ export const spodobovanie: MathTemplate = {
       distractors: pickOthers(rng, SPODOBOVANIE, pair, 3).map((p) => p.correct),
       explanation,
       commonMistake: 'Nepíš podľa toho, ako slovo počuješ. Pomôže príbuzné slovo alebo iný tvar (chlieb – chleba).',
-      difficulty: 2,
+      difficulty: pair.why.startsWith('Výnimka') ? 2 : 1,
     };
   },
 };
@@ -326,7 +326,7 @@ export const tvorenieSlov: MathTemplate = {
         distractors: rng.shuffle(ODVODENE_SLOVA).map((d) => d.word),
         explanation: `Slovo ${c.word} vzniklo spojením dvoch slov: ${c.parts}. To je skladanie. Ostatné slová vznikli odvodzovaním.`,
         commonMistake: 'Pri odvodzovaní sa k slovu pridáva predpona alebo prípona, pri skladaní sa spájajú dve slová.',
-        difficulty: 2,
+        difficulty: 1,
       };
     }
     if (variant.id === 'odvodzovanie') {
@@ -337,7 +337,7 @@ export const tvorenieSlov: MathTemplate = {
         distractors: rng.shuffle(ZLOZENE_SLOVA).map((c) => c.word),
         explanation: `Slovo ${d.word} vzniklo ${d.how}. To je odvodzovanie. Ostatné slová vznikli skladaním dvoch slov.`,
         commonMistake: 'Pri odvodzovaní sa k slovu pridáva predpona alebo prípona, pri skladaní sa spájajú dve slová.',
-        difficulty: 2,
+        difficulty: 1,
       };
     }
     const a = rng.pick(SKRATKY);
@@ -489,7 +489,7 @@ export const vetneCleny: MathTemplate = {
         distractors: [...(subject ? [UNEXPRESSED] : []), ...rng.shuffle(nounsAndPronouns), ...rng.shuffle(otherWords)],
         explanation,
         commonMistake: note,
-        difficulty: subject ? 2 : 3,
+        difficulty: subject ? 1 : 2,
       };
     }
     if (variant.id === 'prisudok') {
@@ -509,7 +509,7 @@ export const vetneCleny: MathTemplate = {
       distractors: [],
       explanation,
       commonMistake: asksSubject ? note : 'Prísudok vyjadruje dej alebo stav podmetu – najčastejšie je to sloveso v určitom tvare.',
-      difficulty: asksSubject ? 2 : 1,
+      difficulty: 1,
       answerKind: 'text',
     };
   },
@@ -766,7 +766,7 @@ export const frazeologizmy: MathTemplate = {
       distractors: [],
       explanation: explainPhrase(p) + (p.accepted ? ` Uznáva sa aj: ${p.accepted.join(', ')}.` : ''),
       commonMistake: PHRASE_TIP[p.kind],
-      difficulty: 2,
+      difficulty: 1,
       answerKind: 'text',
       acceptedAnswers: p.accepted,
     };
@@ -845,7 +845,7 @@ export const slovnaZasoba: MathTemplate = {
       distractors: [],
       explanation: explainLayer(w),
       commonMistake: LAYER_TIP,
-      difficulty: 2,
+      difficulty: 1,
       answerKind: 'text',
       acceptedAnswers: w.neutral!.slice(1),
     };
@@ -912,7 +912,7 @@ export const slovesa: MathTemplate = {
         distractors: rng.shuffle(SLOVESA.filter((x) => x.mood !== mood)).map((x) => x.sentence),
         explanation: explainVerb(v),
         commonMistake: VERB_TIP,
-        difficulty: 2,
+        difficulty: 1,
       };
     }
     const v = rng.pick(SLOVESA);
@@ -1021,7 +1021,7 @@ export const zamenaCislovky: MathTemplate = {
         distractors: [],
         explanation,
         commonMistake,
-        difficulty: 2,
+        difficulty: c.kind === 'zakladna' || c.kind === 'radova' ? 1 : 2,
         answerKind: 'text',
         acceptedAnswers: [NUMERAL_KINDS[c.kind].label],
       };
@@ -1129,7 +1129,7 @@ export const druhyViet: MathTemplate = {
       distractors: [],
       explanation: `Súvetie je ${s.link} – vety: ${clauseList(s)}. ${LINK_WHY[s.link!]}`,
       commonMistake: 'Ak sa na jednu vetu dá opýtať z druhej (Čo myslím? – že zajtra bude pršať), ide o podraďovacie súvetie.',
-      difficulty: 3,
+      difficulty: 2,
       answerKind: 'text',
       acceptedAnswers: [`${s.link} súvetie`],
     };
@@ -1198,7 +1198,7 @@ export const podstatneMena: MathTemplate = {
     if (variant.id === 'vzor') {
       return { ...base, correct: n.pattern, distractors: rng.shuffle(sameGender), explanation, difficulty: 2 };
     }
-    return { ...base, correct: n.pattern, distractors: [], explanation, difficulty: 3, answerKind: 'text' };
+    return { ...base, correct: n.pattern, distractors: [], explanation, difficulty: 2, answerKind: 'text' };
   },
 };
 
@@ -1388,7 +1388,7 @@ export const vetneClenyRozvite: MathTemplate = {
       return { ...base, correct: a.short, distractors: [], difficulty: 2, answerKind: 'text', acceptedAnswers: [a.label] };
     }
     const at = ATTRIBUTES[p.attribute!];
-    return { ...base, correct: at.short, distractors: [], difficulty: 3, answerKind: 'text', acceptedAnswers: [at.label] };
+    return { ...base, correct: at.short, distractors: [], difficulty: 2, answerKind: 'text', acceptedAnswers: [at.label] };
   },
 };
 

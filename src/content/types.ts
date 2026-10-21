@@ -1,7 +1,14 @@
 export type Subject = 'math' | 'sjl';
 export type TaskType = 'open' | 'mc';
 
-/** 1 = ľahká, 2 = stredná, 3 = ťažká */
+/**
+ * 1 = ľahká: one step, or recognising one thing (a term, an antonym, one i/y gap, an obvious genre).
+ * 2 = stredná: two steps, a unit conversion, a common trap, or a rule applied in a sentence (a form in
+ *     context, a word class decided by the sentence, a genre from a snippet).
+ * 3 = ťažká: three or more steps, two ideas combined, or a subtle distinction (several gaps of
+ *     different kinds, prístavok vs. vedľajšia veta, súvetie vs. one sentence with two verbs).
+ * Mock tests lean on it (HARDER_SHARE in src/engine/session.ts). Recalibrated for SJL 2026-10-21.
+ */
 export type Difficulty = 1 | 2 | 3;
 
 /** draft = not yet reviewed by the teacher reviewers */

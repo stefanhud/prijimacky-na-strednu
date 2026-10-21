@@ -311,10 +311,10 @@ export const prisudzovaciSklad: MathTemplate = {
       item: s.sentence,
     };
     if (variant.id === 'vypis') {
-      return { ...base, prompt: variant.text.replace('{sentence}', s.sentence), correct: s.sklad, distractors: [], difficulty: 3, answerKind: 'text', wordList: 'any' };
+      return { ...base, prompt: variant.text.replace('{sentence}', s.sentence), correct: s.sklad, distractors: [], difficulty: s.note ? 3 : 2, answerKind: 'text', wordList: 'any' };
     }
     // Four typical wrong answers, three of them at random (the long ones with an attribute too).
-    return { ...base, prompt: variant.text.replace('{sentence}', s.sentence), correct: s.sklad, distractors: rng.shuffle(s.wrong), difficulty: 3 };
+    return { ...base, prompt: variant.text.replace('{sentence}', s.sentence), correct: s.sklad, distractors: rng.shuffle(s.wrong), difficulty: s.note ? 3 : 2 };
   },
 };
 
@@ -349,7 +349,7 @@ export const pristavok: MathTemplate = {
     const tip = 'Prístavok nemá prísudok (to by bola vedľajšia veta) a nie je to oslovenie. Je to iné pomenovanie toho istého v rovnakom páde.';
     if (variant.id === 'vypis') {
       const s = rng.pick(withP);
-      return { prompt: variant.text.replace('{sentence}', s.sentence), correct: s.part!, distractors: [], explanation: `Prístavok: ${s.part}. ${PRISTAVOK_WHY}`, commonMistake: tip, difficulty: 3, answerKind: 'text', item: s.sentence };
+      return { prompt: variant.text.replace('{sentence}', s.sentence), correct: s.part!, distractors: [], explanation: `Prístavok: ${s.part}. ${PRISTAVOK_WHY}`, commonMistake: tip, difficulty: 2, answerKind: 'text', item: s.sentence };
     }
     if (variant.id === 'nie') {
       const s = rng.pick(without);
@@ -448,7 +448,7 @@ export const zvukovaRovina: MathTemplate = {
         distractors: [],
         explanation: `${s.word}: ${s.split}. ${slabikaWhy}`,
         commonMistake: 'Hľadaj r alebo l medzi dvoma spoluhláskami – vtedy tvoria slabiku samy.',
-        difficulty: 3,
+        difficulty: 2,
         answerKind: 'text',
         item: s.sentence,
       };
