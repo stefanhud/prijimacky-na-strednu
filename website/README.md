@@ -21,7 +21,9 @@ port 3090. Then in Cloudflare (Zero Trust → Networks → Tunnels → the tunne
 add hostname `test9.stevoserver.work` (and keep the old `prijimacky.stevoserver.work` – older builds and store listings link to it) → service `http://192.168.1.168:3090`.
 
 After that, every change: `./deploy.sh` (live immediately, it also bumps the `style.css?v=…`
-stamp because the CSS is cached for a week). A change to `nginx.conf` needs
+stamp because the CSS is cached for a week, and rewrites `site/sitemap.xml` with each page's last commit
+date – commit both afterwards). The sitemap is listed in `robots.txt` and submitted in Google Search
+Console (stevoserver.work property → Sitemaps). A change to `nginx.conf` needs
 `ssh root@192.168.1.168 docker restart prijimacky-web`.
 
 „Ako to funguje“ is an animated phone that plays one practice session in a 25 s loop – plain HTML in

@@ -23,6 +23,16 @@ for f in site/index.html site/ochrana-sukromia/index.html; do
   sed -i '' "s|style\.css?v=[0-9a-z]*|style.css?v=$v|" "$f"
 done
 
+# sitemap.xml: the two pages, each with the date of its last commit (today if it has none yet)
+lastmod() { d=$(git log -1 --format=%cs -- "$1" 2>/dev/null); echo "${d:-$(date +%F)}"; }
+cat > site/sitemap.xml <<EOF
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://test9.stevoserver.work/</loc><lastmod>$(lastmod site/index.html)</lastmod></url>
+  <url><loc>https://test9.stevoserver.work/ochrana-sukromia/</loc><lastmod>$(lastmod site/ochrana-sukromia/index.html)</lastmod></url>
+</urlset>
+EOF
+
 rsync -avz --delete --exclude .DS_Store site nginx.conf "$HOST:$RSYNC_DEST/"
 
 if [ "$1" = "--setup" ]; then
