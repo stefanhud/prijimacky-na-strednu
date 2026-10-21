@@ -7,10 +7,14 @@ import { dayKey, type Progress } from '@/storage/progress-model';
 import { saveProfile } from '@/storage/progress';
 
 /**
- * The store pages are public only from the 1.0 release on (until then the app is in TestFlight and
- * a closed Play test). Set to true with that release; it shows „Ohodnotiť aplikáciu“ in O aplikácii.
+ * Whether the app's store page is public on this platform – until then the app is in TestFlight or
+ * a closed Play test and the rating link would lead nowhere. Each store goes public on its own day:
+ * set its value to true with that release (an over-the-air update); it shows „Ohodnotiť aplikáciu“
+ * in O aplikácii.
  */
-export const STORE_LISTED = false;
+const PUBLIC_IN_STORE = { ios: false, android: false };
+
+export const STORE_LISTED = Platform.OS === 'ios' ? PUBLIC_IN_STORE.ios : Platform.OS === 'android' ? PUBLIC_IN_STORE.android : false;
 
 const APP_STORE_REVIEW_URL = 'https://apps.apple.com/app/id6819262826?action=write-review';
 const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=sk.stefanhudzik.prijimacky';

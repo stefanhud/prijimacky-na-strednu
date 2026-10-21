@@ -2,7 +2,9 @@
  * A vertical promo video (1080 × 1920, 30 fps, H.264, no sound – add music in the social app) from the
  * website's animated phone („Ako to funguje“ in website/site): the same CSS animation, laid out for
  * Reels / TikTok / Shorts with the app name on top, a caption that follows the scenes and the
- * unofficial notice at the bottom. Writes store/promo/deviatak-promo-1080x1920.mp4.
+ * unofficial notice at the bottom. Writes store/promo/deviatak-promo-1080x1920.mp4, which ends on the
+ * website address; with --stores (once the app is in the stores) deviatak-promo-stores-1080x1920.mp4,
+ * which ends on „Zadarmo v App Store a Google Play“.
  *
  * Headless Chrome renders the page (served from website/site) at 540 × 960 CSS px with device scale 2;
  * every frame seeks all CSS animations to its time, so the video doesn't depend on render speed.
@@ -19,7 +21,10 @@ const { spawn } = require('child_process');
 
 const SITE = path.join(__dirname, '..', 'website', 'site');
 const OUT_DIR = path.join(__dirname, '..', 'store', 'promo');
-const OUT = path.join(OUT_DIR, 'deviatak-promo-1080x1920.mp4');
+const STORES = process.argv.includes('--stores');
+const OUT = path.join(OUT_DIR, STORES ? 'deviatak-promo-stores-1080x1920.mp4' : 'deviatak-promo-1080x1920.mp4');
+// The caption under the end card: the website, or the stores once the app is public there.
+const ENDING = STORES ? { text: 'Zadarmo v App Store a Google Play', url: false } : { text: 'test9.stevoserver.work', url: true };
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 
 const FPS = 30;
@@ -105,11 +110,12 @@ async function connect(port) {
 
 // Runs in the page: keeps only the phone and lays the video out around it. The caption shows the
 // title of the step that belongs to the current scene (the steps beside the phone on the website),
-// then the website address with the end card.
+// then the ENDING with the end card.
 const LAYOUT = `(() => {
+  const ending = ${JSON.stringify(ENDING)};
   const phone = document.querySelector('.phone');
   const steps = [...document.querySelectorAll('.promo-steps h3')].map((h) => h.textContent.trim());
-  const captions = [...steps, 'test9.stevoserver.work'];
+  const captions = [...steps, ending.text];
   const icon = document.querySelector('.hero img').getAttribute('src');
   const style = document.createElement('style');
   style.textContent = \`
@@ -121,7 +127,7 @@ const LAYOUT = `(() => {
     .v-caps { position: absolute; top: 198px; left: 20px; right: 20px; height: 40px; }
     .v-caps p { position: absolute; inset: 0; margin: 0; text-align: center; font: 600 23px/40px var(--serif); opacity: 0; }
     .v-caps span { padding: 0 2px; background: linear-gradient(var(--highlight), var(--highlight)) no-repeat 0 75% / 0 55%; }
-    .v-caps p:last-child span { color: var(--math-edge); font-family: var(--sans); font-weight: 700; font-size: 21px; }
+    .v-caps p.url span { color: var(--math-edge); font-family: var(--sans); font-weight: 700; font-size: 21px; }
     .video .phone { position: absolute; top: 254px; left: 120px; }
     .v-note { position: absolute; bottom: 30px; left: 30px; right: 30px; margin: 0; text-align: center; color: var(--muted); font-size: 12px; }
     .v-caps p:nth-child(1) { animation: v-cap1 25s infinite; }
@@ -133,6 +139,7 @@ const LAYOUT = `(() => {
     .v-caps p:nth-child(2) span { animation: v-hl2 25s infinite; }
     .v-caps p:nth-child(3) span { animation: v-hl3 25s infinite; }
     .v-caps p:nth-child(4) span { animation: v-hl4 25s infinite; }
+    .v-caps p:nth-child(5):not(.url) span { animation: v-hl5 25s infinite; }
     @keyframes v-cap1 { 0% { opacity: 1; } 26.4% { opacity: 1; } 28%, 100% { opacity: 0; } }
     @keyframes v-cap2 { 0%, 28% { opacity: 0; } 29.6%, 50.4% { opacity: 1; } 52%, 100% { opacity: 0; } }
     @keyframes v-cap3 { 0%, 52% { opacity: 0; } 53.6%, 70.4% { opacity: 1; } 72%, 100% { opacity: 0; } }
@@ -142,6 +149,7 @@ const LAYOUT = `(() => {
     @keyframes v-hl2 { 0%, 29.6% { background-size: 0 55%; } 32.4%, 100% { background-size: 100% 55%; } }
     @keyframes v-hl3 { 0%, 53.6% { background-size: 0 55%; } 56.4%, 100% { background-size: 100% 55%; } }
     @keyframes v-hl4 { 0%, 73.6% { background-size: 0 55%; } 76.4%, 100% { background-size: 100% 55%; } }
+    @keyframes v-hl5 { 0%, 88.8% { background-size: 0 55%; } 91.6%, 100% { background-size: 100% 55%; } }
   \`;
   document.head.append(style);
   const el = (tag, props = {}, children = []) => {
@@ -154,7 +162,7 @@ const LAYOUT = `(() => {
     el('h1', { textContent: 'Deviatak – Test9' }),
     el('p', { textContent: 'Príprava na Testovanie 9 z matematiky a slovenčiny' }),
   ]);
-  const caps = el('div', { className: 'v-caps' }, captions.map((text) => el('p', {}, [el('span', { textContent: text })])));
+  const caps = el('div', { className: 'v-caps' }, captions.map((text, i) => el('p', { className: i === captions.length - 1 && ending.url ? 'url' : '' }, [el('span', { textContent: text })])));
   const note = el('p', { className: 'v-note', textContent: 'Neoficiálna cvičná aplikácia, nie je spojená s NIVaM.' });
   // .promo holds the loop length the phone's animations use
   const promo = el('div', { className: 'promo' }, [phone]);
