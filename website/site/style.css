@@ -146,6 +146,8 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; font-variant-numeric: 
 .badges a { display: block; line-height: 0; border-radius: 9px; }
 .badges img { display: block; width: auto; height: 48px; }
 .badges .badge-google { height: 62.5px; margin: -7.25px 0; }
+/* Until the Android version is on Google Play: a dashed placeholder as tall as the badge, no Google logo. */
+.badges .soon { display: inline-flex; align-items: center; height: 48px; padding: 0 16px; border: 1.5px dashed var(--edge); border-radius: 9px; color: var(--muted); font-size: 15px; font-weight: 600; }
 .stores { text-align: center; }
 .stores p { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
 
