@@ -25,9 +25,16 @@ export async function fetchUpdateInBackground(now = Date.now()): Promise<void> {
   }
 }
 
-/** "0.1.0" or "0.1.0 · aktualizácia 1a2b3c4d" – shown in O aplikácii and in error reports. */
+/**
+ * "1.0.0 · obsah z 24. 10. 2026", with an over-the-air update also " · aktualizácia 1a2b3c4d" –
+ * shown in O aplikácii and in error reports. The date is when the running content was made: the
+ * build's own or the last update's, so two phones with the same version can still be told apart.
+ */
 export function versionLabel(): string {
   const version = Constants.expoConfig?.version ?? '';
-  if (!updatesActive() || Updates.isEmbeddedLaunch || !Updates.updateId) return version;
-  return `${version} · aktualizácia ${Updates.updateId.slice(0, 8)}`;
+  if (!updatesActive()) return version;
+  const made = Updates.createdAt;
+  const date = made ? ` · obsah z ${made.getDate()}. ${made.getMonth() + 1}. ${made.getFullYear()}` : '';
+  const update = !Updates.isEmbeddedLaunch && Updates.updateId ? ` · aktualizácia ${Updates.updateId.slice(0, 8)}` : '';
+  return `${version}${date}${update}`;
 }
