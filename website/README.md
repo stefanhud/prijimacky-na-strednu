@@ -32,6 +32,10 @@ Its tasks are real app content (the jacket sample `m-ukazka-1` and an i/y senten
 `src/content/sjl/forms-lists.ts`), so change them together with the app. With Reduce Motion, or after
 „Zastaviť animáciu“, it shows the first scene, answered.
 
+`img/badge-app-store.svg` and `img/badge-google-play.png` are Apple's and Google's official Slovak store badges
+(downloaded 2026-10-21 from Apple's badge tool, tools.applemediaservices.com, and play.google.com/intl/en_us/badges) –
+used unchanged, as both companies require.
+
 `img/screen-*.webp` (the „Ako to vyzerá“ strip) are written by `scripts/make-screenshots.js` from the store's raw
 simulator shots. `og.png` (link preview), `img/icon.png`, `apple-touch-icon.png` and `favicon.png` are rendered from
 the app icon in `assets/images` (see `scripts/make-icons.js` for the drawing).
