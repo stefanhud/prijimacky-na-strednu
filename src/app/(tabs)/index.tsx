@@ -130,7 +130,9 @@ function GoalBoxes({ done, goal }: { done: number; goal: number }) {
   const [width, setWidth] = useState(0);
   const perRow = Math.min(goal, 10);
   const gap = 6;
-  const size = width ? Math.min(34, (width - gap * (perRow - 1)) / perRow) : 0;
+  // Rounded down: squares that fill the row exactly could push the last one to a new row after the
+  // layout snaps to pixels (10 squares showed as 9 + 1 on a narrow screen).
+  const size = width ? Math.min(34, Math.floor((width - gap * (perRow - 1)) / perRow)) : 0;
   return (
     <View
       onLayout={(e) => setWidth(e.nativeEvent.layout.width)}
