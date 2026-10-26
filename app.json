@@ -2,7 +2,7 @@
   "expo": {
     "name": "Deviatak",
     "slug": "prijimacky-na-strednu",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "prijimacky",
@@ -57,9 +57,7 @@
       }
     },
     "owner": "stefanhud",
-    "runtimeVersion": {
-      "policy": "appVersion"
-    },
+    "runtimeVersion": "1.0.0",
     "updates": {
       "url": "https://u.expo.dev/2214b979-0553-4edd-9eca-1903f5677375"
     }

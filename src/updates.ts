@@ -1,3 +1,4 @@
+import * as Application from 'expo-application';
 import Constants from 'expo-constants';
 import * as Updates from 'expo-updates';
 import { Platform } from 'react-native';
@@ -29,10 +30,12 @@ export async function fetchUpdateInBackground(now = Date.now()): Promise<void> {
  * "1.0.0 · obsah z 24. 10. 2026", with an over-the-air update also " · aktualizácia 1a2b3c4d" –
  * shown in O aplikácii and in error reports. The date is when the running content was made: the
  * build's own or the last update's, so two phones with the same version can still be told apart.
+ * The version is the installed build's: builds 1.0.0 and 1.0.1 share updates (runtimeVersion
+ * "1.0.0"), and an update carries the app.json `version` it was published with.
  */
 export function versionLabel(): string {
-  const version = Constants.expoConfig?.version ?? '';
-  if (!updatesActive()) return version;
+  if (!updatesActive()) return Constants.expoConfig?.version ?? '';
+  const version = Application.nativeApplicationVersion ?? Constants.expoConfig?.version ?? '';
   const made = Updates.createdAt;
   const date = made ? ` · obsah z ${made.getDate()}. ${made.getMonth() + 1}. ${made.getFullYear()}` : '';
   const update = !Updates.isEmbeddedLaunch && Updates.updateId ? ` · aktualizácia ${Updates.updateId.slice(0, 8)}` : '';

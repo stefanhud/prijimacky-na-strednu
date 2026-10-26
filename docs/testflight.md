@@ -51,9 +51,30 @@ npm run update
 
 This publishes the current code to the `production` channel, which TestFlight builds and the Android APK both read. The app checks on every launch and whenever it returns to the foreground (at most every 30 minutes), downloads quietly and switches to the new version on the next launch – never in the middle of a test. „O aplikácii“ and the error e-mails then show e.g. „0.1.0 · aktualizácia 1a2b3c4d“.
 
-An update only reaches builds with the same `version` (`runtimeVersion` policy `appVersion`). After a **native** change – a new package with native code, `npx expo install` of an Expo module, changes to `app.json` (icon, name, plugins, permissions) or an Expo SDK upgrade – raise `version` in `app.json` and make new builds (`npm run build:ios -- --auto-submit`, `npm run build:android-apk`). Otherwise an update with incompatible JS could reach an old binary. Exception: a new icon or splash (images and colours only) changes nothing the JS relies on – make new builds to show it, but keep `version`, so old builds keep getting updates.
+An update only reaches builds with the same `runtimeVersion`. Until 1.0.0 it followed `version` (policy `appVersion`); since 1.0.1 it is the fixed string `"1.0.0"` in `app.json`, so builds 1.0.0 and 1.0.1 share every update. After a **native** change – a new package with native code, `npx expo install` of an Expo module, changes to `app.json` (icon, name, plugins, permissions) or an Expo SDK upgrade – raise `version` **and** set `runtimeVersion` to the same new value, then make new builds (`npm run build:ios -- --auto-submit`, `npm run build:android`). Otherwise an update with incompatible JS could reach an old binary. A `version` bump without native changes (a new App Store version only for the store page, like 1.0.1) keeps `runtimeVersion`. Exception: a new icon or splash (images and colours only) changes nothing the JS relies on – make new builds to show it, but keep `version`, so old builds keep getting updates.
 
 TestFlight build 1 and the first APK were made before expo-updates was added and never receive updates; build 2 and later (still version 0.1.0, so no new Beta App Review) do. Version 1.0.0 (2026-10-12: the rename, tips and the rating dialog are native changes) is a new runtime: updates published from then on reach only 1.0 builds – testers on 0.1.0 builds keep the last 0.1.0 update until they install 1.0. In App Store Connect the version on the version page must be **1.0.0** too (a new app starts with „1.0“ – change it, or the build won't attach).
+
+## Version 1.0.1: the App Store subtitle (2026-10-26)
+
+The live 1.0 page shows the category (Education) under the name: the subtitle was never saved in App Store Connect. Like the name, the subtitle (and the keywords) can only be changed with a new app version, and a new version needs a new build – so 1.0.1 is the same app with a new version number. It has no native changes and keeps `runtimeVersion` `"1.0.0"`, so over-the-air updates keep reaching the 1.0.0 builds (App Store users who haven't updated, the Android closed test) as well as 1.0.1. „O aplikácii“ shows the installed build's version (`Application.nativeApplicationVersion`), not the one in the update.
+
+1. **Build and upload** (about 15–25 minutes, then 10–30 minutes of processing in App Store Connect):
+
+   ```bash
+   npm run build:ios -- --auto-submit
+   ```
+
+2. **New version:** App Store Connect → the app → next to „iOS App“ the **+** → version **1.0.1**.
+3. **Subtitle:** App Information (*Informácie o aplikácii*) → Slovak → **Subtitle: Príprava na Testovanie 9** → Save. Now that a version is being prepared, the field can be edited.
+4. **The 1.0.1 version page:** check the **Keywords** (the list above – also never seen on the store page, so make sure they are there), fill in **What's New** (*Čo je nové*, below), under **Build** choose 1.0.1, and the release option (automatic is fine). Screenshots, description and in-app purchases carry over from 1.0.
+5. **Add for Review → Submit.** A review usually takes a day or two.
+
+What's New (Slovak):
+
+> Nové úlohy z matematiky na priestorovú predstavivosť: siete kocky, stavby z kociek, hranoly a povrch zložených telies. Úlohy rovnakého druhu už v cvičení nejdú hneď po sebe a náročnosť úloh zo slovenčiny je presnejšia. V časti O aplikácii vidíš, z ktorého dňa je obsah. Drobné opravy.
+
+Android needs nothing now: the closed test stays on 1.0.0 (7), and the next Android build is 1.0.1 by itself (`version` in `app.json`).
 
 ## Screenshots (needed for the App Store release, not for TestFlight)
 
