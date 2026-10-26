@@ -21,6 +21,7 @@ Mobile app that prepares Slovak 9th graders for Testovanie 9 (17 March 2027) and
 - Expo (React Native) + TypeScript + Expo Router.
 - Development: run on a physical iPhone with Expo Go (no Apple Developer account needed yet). Later: EAS Build + TestFlight, then Android.
 - Local persistence: AsyncStorage for the MVP.
+- iOS declares Slovak as the app's only language (since 1.0.1: `ios.infoPlist` `CFBundleDevelopmentRegion` / `CFBundleLocalizations` and `locales.sk` in app.json) – without it the App Store listed English and the system menus inside the app were English.
 - Math notation as plain Unicode text (·, −, ², √, fractions as a/b) unless LaTeX becomes necessary.
 - The developer knows Next.js/React; briefly explain Expo- and iOS-specific steps when they come up.
 - Node ≥ 22.13 is required by Expo SDK 57 (see `.node-version`).

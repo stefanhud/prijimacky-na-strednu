@@ -13,6 +13,10 @@
       "icon": "./assets/expo.icon",
       "config": {
         "usesNonExemptEncryption": false
+      },
+      "infoPlist": {
+        "CFBundleDevelopmentRegion": "sk",
+        "CFBundleLocalizations": ["sk"]
       }
     },
     "android": {
@@ -24,6 +28,9 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false
+    },
+    "locales": {
+      "sk": "./assets/locales/sk.json"
     },
     "web": {
       "output": "single",
