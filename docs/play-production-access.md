@@ -1,6 +1,6 @@
 # Google Play – production access application
 
-Answers for the form „Žiadosť o prístup k produkčnému kanálu“ (Dashboard), available once 12 testers have been opted in for 14 days in a row (from about 21 October 2026). Every text field takes **at most 300 characters**; each answer below fits (counted 2026-10-21). Answers are in English, which Google's reviewers read; Slovak is also accepted.
+Answers for the form „Žiadosť o prístup k produkčnému kanálu“ (Dashboard), available once 12 testers have been opted in for 14 days in a row. First application 2026-10-21, declined 2026-10-23 („needs more testing“ – Play's engagement chart showed testers active only around the releases); second application from 2026-11-07 with the answers below, rewritten to say so honestly and to point to the App Store version. Every text field takes **at most 300 characters**; each answer below fits (counted 2026-10-21). Answers are in English, which Google's reviewers read; Slovak is also accepted.
 
 **Before submitting:** replace every [bracket] with the true fact, or delete it. Google sees installs, sessions and crashes of the closed test, so nothing may be overstated. Check the length again after editing.
 
@@ -10,7 +10,7 @@ Answers for the form „Žiadosť o prístup k produkčnému kanálu“ (Dashboa
 
 ### Ako ste získali používateľov do uzavretého testu?
 
-> Personal network: friends, family and colleagues with Android phones, plus [students preparing for Testovanie 9 and their parents]. I sent them the opt-in link in a message; no paid testing service. All 12 testers were opted in within [2] days.
+> Personal network: friends, family and colleagues with Android phones. I sent them the opt-in link in a message; no paid testing service. All 12 testers were opted in within [2] days.
 
 ### Ako jednoduché bolo získať testerov pre vašu aplikáciu?
 
@@ -18,11 +18,13 @@ Pick the option that is true. 12 testers within a few days from personal contact
 
 ### Opíšte zapojenie testerov počas uzavretého testu
 
-> Testers used the main features: topic drills with instant feedback, timed mock tests, reading texts with questions, Moje chyby (mistakes to review), stars and progress, the formula sheets. Short sessions of 5–20 tasks, as I expect from students; real users will take more mock tests near the exam.
+> Honestly, low. Most testers are adults from my network, not 9th graders, so they opened the app around each new release (10–16 Oct, 24 Oct) to check that it works; I used it daily. Students use the same app on iPhone, live on the App Store since 24 Oct: about 85 downloads in two weeks.
+
+(Google sees the engagement chart – Play Console → Kvalita → Základná hodnota – so this answer must match it. Update the download count from App Store Connect → Analytics.)
 
 ### Uveďte súhrn spätnej väzby, ktorú ste dostali od testerov, a ako ste ju získali
 
-> Via the "Nahlásiť chybu" link under each task (e-mail with the task code), tester messages and two teacher reviewers. Reported: a Czech word in a Slovak spelling task, answers without commas marked wrong, repeated questions in a drill, the Android keyboard over the answer field, clumsy reminders.
+> Via the "Nahlásiť chybu" link under each task (e-mail with the task code), tester messages and two teacher reviewers. Reported: a Czech word in a Slovak spelling task, answers without commas marked wrong, repeated questions in a drill, the Android keyboard over the answer field, dull reminders.
 
 ---
 
@@ -48,17 +50,17 @@ Pick a range. About 40 000 pupils take Testovanie 9 each year (check NIVaM's lat
 
 ### What changes did you make based on what you learned during your closed test?
 
-> Fixed all reported issues: Czech word, answers without commas, repeated questions, Android keyboard, reminder texts. Added tasks closer to the real test (word forms in context, multi-step math, charts), a "try a similar task" button, mistakes returning after 1, 3 and 7 days, a new name and icon.
+> Fixed every reported issue (Czech word, commas, repeated questions, Android keyboard, reminder texts). Added tasks closer to the real test: word forms in context, multi-step math, charts, cube nets and solids; a "try a similar task" button; mistakes returning after 1, 3 and 7 days.
 
 ### How did you decide that your app is ready for production?
 
-> All reported problems are fixed. 818 automated tests (answer checking, every task generator, content rules) run before each release. [Android vitals: no crashes or ANRs.] No accounts, no personal data; privacy policy and Data safety done. Fixes reach users in hours via updates.
+> All reported problems are fixed; 828 automated tests run before each release. Android vitals: no crashes or ANRs. The same app has been on the App Store since 24 Oct (about 85 downloads, [no crashes]). No accounts or personal data; fixes reach users within hours via updates.
 
-(Android vitals: Play Console → Kvalita → Android vitals. If it shows crashes, write what they were and that they are fixed, or delete the bracket.)
+(iOS crashes: App Store Connect → Analytics → Metrics → Crashes, or Xcode → Organizer → Crashes. If there are any, write what they were and that they are fixed, or delete the bracket.)
 
 ---
 
 ## Before production: the right build and the new listing
 
-- **Build:** the production release should be **1.0.0 (6)** (EAS build 41078b01-27f9-478f-b14d-4791ca95f3a1, 2026-10-12): the name „Deviatak“, the Zošit icon, and it receives the over-the-air updates published for runtime 1.0.0. Builds 0.1.0 (3) and (4) receive none of the updates since 12 October. Check the closed track (Testovanie → Uzavreté testovanie → testeri → Vydania); if it still has 0.1.0, upload the 1.0.0 `.aab` there as well.
+- **Build:** the production release takes the newest closed-test build, **1.0.0 (7)** (2026-10-24; its release on the „testeri“ track is named „1.0.1“) – Production → Create new release → **Add from library**. It receives every over-the-air update (runtime 1.0.0), like the iPhone builds 1.0.0 and 1.0.1.
 - **Store listing:** name „Deviatak – Test9“, icon `store/google-play/icon-512.png`, feature graphic `store/google-play/feature-graphic.png`, 8 screenshots from `store/screenshots/google-play/` – texts in `docs/google-play.md` → Store listing. Saved changes go live only after „Odoslať zmeny na kontrolu“ in Prehľad publikovania.
