@@ -9,6 +9,7 @@ Android build config, store graphics and texts are prepared. You create the acco
 - `npm run submit:android` uploads the latest build to the **internal** track as a draft (`eas.json`). It only works from the second upload on (see step 6).
 - Store graphics: `store/google-play/icon-512.png` and `feature-graphic.png`, made by `scripts/make-icons.js`.
 - EAS Update: Play builds use the `production` channel too, so `npm run update` reaches them like the TestFlight builds.
+- Permissions: Expo adds storage (READ/WRITE_EXTERNAL_STORAGE) and „draw over other apps“ (SYSTEM_ALERT_WINDOW) by default; the app uses neither, and Play listed them as „Fotky, médiá, súbory“, so `android.blockedPermissions` removes them (from build 1.0.1 (8), 2026-11-08). What remains: internet and network state (over-the-air updates), vibration (haptics), notifications with start at boot and wake lock (reminders survive a restart), the Firebase receive permission that comes with expo-notifications (no push is used), billing (tips) and Play's licence check, added by one of Google's libraries. Check the list on the Play page after each new build.
 
 ## Steps
 
