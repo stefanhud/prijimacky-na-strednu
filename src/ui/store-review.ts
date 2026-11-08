@@ -12,8 +12,8 @@ import { saveProfile } from '@/storage/progress';
  * set its value to true with that release (an over-the-air update); it shows „Ohodnotiť aplikáciu“
  * in O aplikácii.
  */
-// iOS: on the App Store since 2026-10-24. Android: waiting for Google's production access.
-const PUBLIC_IN_STORE = { ios: true, android: false };
+// iOS: on the App Store since 2026-10-24. Android: on Google Play since 2026-11-08.
+const PUBLIC_IN_STORE = { ios: true, android: true };
 
 export const STORE_LISTED = Platform.OS === 'ios' ? PUBLIC_IN_STORE.ios : Platform.OS === 'android' ? PUBLIC_IN_STORE.android : false;
 

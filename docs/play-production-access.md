@@ -60,6 +60,16 @@ Pick a range. About 40 000 pupils take Testovanie 9 each year (check NIVaM's lat
 
 ---
 
+## Part 4 – Ďalšie testovanie (only on a repeated application)
+
+### Čo ste tentokrát urobili inak?
+
+> Same track and 12 testers, kept 2 more weeks. New build 1.0.0 (7) on 24 Oct with cube nets, solids and fewer repeated tasks in drills. The main difference: the same app went live on the App Store on 24 Oct and has about 100 downloads since; Android runs the same code and gets the same fixes.
+
+(292 characters. If you asked the testers to practise more after the decline, say so instead of „kept 2 more weeks“ – only if it happened.)
+
+---
+
 ## Before production: the right build and the new listing
 
 - **Build:** the production release takes the newest closed-test build, **1.0.0 (7)** (2026-10-24; its release on the „testeri“ track is named „1.0.1“) – Production → Create new release → **Add from library**. It receives every over-the-air update (runtime 1.0.0), like the iPhone builds 1.0.0 and 1.0.1.

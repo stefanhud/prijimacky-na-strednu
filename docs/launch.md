@@ -2,11 +2,11 @@
 
 Prepared 2026-10-21, while Apple reviews iOS 1.0.0 (5) and Google reviews the production-access application. Do the steps for each store when it is approved; the two can go public on different days.
 
-## Status (2026-10-24)
+## Status (2026-11-08)
 
 - **App Store: live since 2026-10-24.** „Ohodnotiť aplikáciu“ is on for iPhone (`PUBLIC_IN_STORE.ios`, published over the air). The website shows the App Store badge and „Android: čoskoro“ in place of the Google Play badge – run `./website/deploy.sh` on the home network.
 - **App Store 1.0.1 (live 2026-10-27):** Slovak instead of English as the app's language. The subtitle „Príprava na Testovanie 9“ was live already – it shows when the store is in Slovak; in English Apple shows the category instead. Details in `docs/testflight.md` → „Version 1.0.1“.
-- **Google Play: production access was declined on 2026-10-23** („needs more testing“): the closed test has to run with at least 12 testers for 14 more days from that review, so apply again on or after **7 November 2026**. Until then: testers use the app (message below), a new build goes to the closed track (below), and the answers in `docs/play-production-access.md` get the facts from these two weeks.
+- **Google Play: live since 2026-11-08** (production access granted the same day after the second application of 2026-11-07; the first was declined on 2026-10-23 with „needs more testing“). The production release is build 1.0.0 (7). „Ohodnotiť v Google Play“ is on (`PUBLIC_IN_STORE.android`, published over the air the same day), and the website shows both store badges again – run `./website/deploy.sh` on the home network.
 
 ## Store links
 
