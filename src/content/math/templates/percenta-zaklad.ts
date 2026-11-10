@@ -68,7 +68,7 @@ export const percentaZaklad: MathTemplate = {
           distractors: [100 - p, part, p * 10, Math.round((total / part) * 10) / 10, p + 5, p - 1].filter((x) => x > 0).map(fmtPercent),
           explanation: `Počet percent = časť : celok · 100 = ${fmtNum(part)} : ${fmtNum(total)} · 100 = ${fmtPercent(p)}.`,
           commonMistake: `Počet vyhrávajúcich lístkov (${fmtNum(part)}) nie je počet percent – treba ho porovnať s celkovým počtom lístkov.`,
-          difficulty: 2,
+          difficulty: 1,
           unit: '%',
         };
       }
@@ -102,7 +102,7 @@ export const percentaZaklad: MathTemplate = {
           distractors: [deposit + interestCents / 100, interestCents / 10, interestCents, interestCents / 1000, (2 * interestCents) / 100].map(fmtMoney),
           explanation: `Úrok za jeden rok je ${fmtPercent(p)} z vkladu: ${fmtNum(deposit)} · ${fmtNum(p / 100)} = ${fmtMoney(interestCents / 100)}.`,
           commonMistake: `Otázka sa pýta len na úrok. ${fmtMoney(deposit + interestCents / 100)} je suma na účte aj s vkladom.`,
-          difficulty: 2,
+          difficulty: 1,
           unit: '€',
         };
       }

@@ -12,6 +12,7 @@ import {
   MAX_FIXED_IN_DRILL,
   MOCK_AREAS,
   MOCK_FORMAT,
+  MOCK_MIX,
   mathMockTest,
   mistakesDrill,
   similarTask,
@@ -107,11 +108,38 @@ describe('mock test plans', () => {
     assert.ok(Math.max(...counts) < 8 && counts.some((c) => c > 0), `samples per test: ${counts}`);
   });
 
-  test('math mock tests lean to harder tasks, like the real test', () => {
-    const difficulty = [0, 0, 0, 0];
-    for (let s = 1; s <= 100; s++) for (const item of mathMockTest(seeded(s))) difficulty[item.task.difficulty]++;
-    const share = (d: number) => difficulty[d] / 3000;
-    assert.ok(share(3) >= 0.28 && share(1) <= 0.18, `easy / medium / hard: ${difficulty.slice(1)}`);
+  test('math mock tests have the mix of the real test: 3 easy, 12 medium and 15 hard tasks', () => {
+    assert.equal(MOCK_MIX[0] + MOCK_MIX[1] + MOCK_MIX[2], MOCK_FORMAT.math.open + MOCK_FORMAT.math.mc);
+    let exact = 0;
+    const TESTS = 200;
+    for (let s = 1; s <= TESTS; s++) {
+      const difficulty = [0, 0, 0];
+      for (const item of mathMockTest(seeded(s))) difficulty[item.task.difficulty - 1]++;
+      if (difficulty.join() === MOCK_MIX.join()) exact++;
+      // A topic sometimes has no task of the dealt difficulty; then the test is off by a task or two, never more.
+      assert.ok(difficulty[0] <= MOCK_MIX[0] + 2 && difficulty[2] >= MOCK_MIX[2] - 2, `seed ${s}: easy / medium / hard = ${difficulty}`);
+    }
+    assert.ok(exact >= TESTS * 0.7, `only ${exact} of ${TESTS} tests have exactly ${MOCK_MIX.join(' / ')}`);
+  });
+
+  test('a math mock test never uses a generator or a hand-written task twice', () => {
+    for (let s = 1; s <= 200; s++) {
+      const keys = mathMockTest(seeded(s)).map((i) => i.task.templateId ?? i.task.id);
+      assert.equal(new Set(keys).size, keys.length, `seed ${s}: ${keys.filter((k, i) => keys.indexOf(k) !== i)}`);
+    }
+  });
+
+  test('extra tasks of an area go to topics with more generators (telesa), not to a topic with one', () => {
+    const perTopic = new Map<string, number>();
+    const TESTS = 200;
+    for (let s = 1; s <= TESTS; s++) {
+      const topics = mathMockTest(seeded(s)).map((i) => i.task.topic);
+      assert.ok(topics.filter((t) => t === 'sumernost').length <= 1, `seed ${s}: súmernosť twice`);
+      for (const t of topics) perTopic.set(t, (perTopic.get(t) ?? 0) + 1);
+    }
+    const average = (topic: string) => (perTopic.get(topic) ?? 0) / TESTS;
+    assert.ok(average('telesa') >= 1.6, `telesa: ${average('telesa')} per test`);
+    for (const topic of perTopic.keys()) assert.ok(average(topic) >= 1, `${topic}: ${average(topic)} per test`);
   });
 });
 

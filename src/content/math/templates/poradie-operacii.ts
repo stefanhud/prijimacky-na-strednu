@@ -102,7 +102,7 @@ function negatives(rng: Rng): Expression {
       `Spolu: ${fmtNum(-a)} ${MINUS} ${b * c} + ${d} = ${fmtNum(value)}.`,
     mistakes: [-a + b * c + d, -a - b * c - d, (-a + b) * -c + d],
     mistakeNote: 'Súčin kladného a záporného čísla je záporný. Mínus pred zátvorkou so záporným číslom dáva plus.',
-    difficulty: 3,
+    difficulty: 2,
   };
 }
 

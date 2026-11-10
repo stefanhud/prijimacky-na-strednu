@@ -26,6 +26,7 @@ Kód nikdy netvorí tvary slov podľa pravidiel – berie ich len z týchto tabu
 | postel | posteľ | postele | postelí |
 | dielik | dielik | dieliky | dielikov |
 | moznost | možnosť | možnosti | možností |
+| diel | diel | diely | dielov |
 
 ## Predmety vo vrecku (akuzatív: „vložila do vrecka …“, „vytiahne …“)
 

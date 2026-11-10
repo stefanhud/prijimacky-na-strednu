@@ -113,7 +113,7 @@ export const uhlyRovnobezky: MathTemplate = {
             wrong: [sum, 360 / n, 180 - 360 / n + 10, 180],
             steps: `Uhlopriečky z jedného vrcholu rozdelia mnohouholník na trojuholníky – je ich o 2 menej ako vrcholov, teda ${n - 2}. Súčet vnútorných uhlov je preto ${n - 2} · 180° = ${deg(sum)}. Pravidelný má všetky uhly rovnaké: ${deg(sum)} : ${n} = ${deg(sum / n)}.`,
             mistakeNote: `${deg(sum)} je súčet všetkých uhlov, ešte ho treba vydeliť počtom uhlov. ${deg(360 / n)} je stredový uhol, nie vnútorný.`,
-            difficulty: 3,
+            difficulty: 2,
           };
         }
       }

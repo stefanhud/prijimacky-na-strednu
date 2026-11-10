@@ -74,7 +74,7 @@ function scientific(rng: Rng): Power {
       steps: `10${sup(n)} = ${fmtNum(10 ** n)}. Násobiť číslom ${fmtNum(10 ** n)} znamená posunúť desatinnú čiarku o ${withCount(n, NOUNS.miesto)} doprava: ${fmtNum(k)} · ${fmtNum(10 ** n)} = ${fmtNum(value)}.`,
       mistakes: [m * 10 ** n, m * 10 ** (n - 2), k * 10 * n],
       mistakeNote: `Desatinnú čiarku posuň o ${withCount(n, NOUNS.miesto)} doprava. Ak k číslu ${m} pripíšeš nuly podľa exponentu, zabudneš, že ${fmtNum(k)} má jedno desatinné miesto.`,
-      difficulty: 2,
+      difficulty: 1,
     };
   });
 }

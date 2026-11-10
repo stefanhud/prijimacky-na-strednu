@@ -68,7 +68,7 @@ export const kvaderLitre: MathTemplate = {
       distractors: [...shifts, litres * 1000, litres / 1000].map(l),
       explanation: `Objem: ${a} · ${b} · ${c} = ${fmtUnit(volume, 'cm³')}. Keďže 1 l = 1 dm³ = ${fmtNum(1000)} cm³, platí ${fmtNum(volume)} : ${fmtNum(1000)} = ${fmtNum(litres)}. Odpoveď: ${l(litres)}.`,
       commonMistake: `Pri premene cm³ na litre deľ číslom ${fmtNum(1000)}, lebo 1 l = ${fmtUnit(1000, 'cm³')}. Pozor na posun desatinnej čiarky.`,
-      difficulty: 1,
+      difficulty: 2,
       unit: 'l',
     };
   },

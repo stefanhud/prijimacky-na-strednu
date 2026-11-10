@@ -150,7 +150,10 @@ export const stavbyZKociek: MathTemplate = {
       return {
         prompt: variant.text.replace('{side}', side).replace('{arrow}', side === 'zhora' ? '' : ` ${ARROW}`),
         correct: fmtNum(answer),
-        distractors: [total, cells, sum(front(h)), sum(right(h)), sum(h[d - 1]), w * Math.max(...h.flat()), answer + 1].filter((x) => x !== answer).map((x) => fmtNum(x)),
+        // The last two only fill up: on a small plan the views and the plan often have the same number of squares.
+        distractors: [total, cells, sum(front(h)), sum(right(h)), sum(h[d - 1]), w * Math.max(...h.flat()), answer + 1, answer - 1, answer + 2]
+          .filter((x) => x > 0 && x !== answer)
+          .map((x) => fmtNum(x)),
         explanation,
         commonMistake:
           side === 'zhora'
@@ -168,7 +171,10 @@ export const stavbyZKociek: MathTemplate = {
       return {
         prompt: variant.text,
         correct: list(answer),
-        distractors: [h[d - 1], columnSums, [...answer].reverse(), h[0], changed].map(list).filter((x) => x !== list(answer)),
+        // The last three only fill up: on a small plan the typical mistakes often give the same row of numbers.
+        distractors: [h[d - 1], columnSums, [...answer].reverse(), h[0], changed, answer.map((v, i) => (i === 0 ? (v > 1 ? v - 1 : v + 1) : v)), answer.map((v) => v + 1), [...changed].reverse()]
+          .map(list)
+          .filter((x) => x !== list(answer)),
         explanation: `V každom stĺpci plánu rozhoduje najvyššia veža, nižšie kocky za ňou nevidno: ${h[0].map((_, x) => `${x + 1}. stĺpec – najviac ${answer[x]}`).join(', ')}. Pohľad spredu má zľava doprava ${list(answer)}.`,
         commonMistake: 'Nepíš len prednú radu plánu ani súčet stĺpca. Spredu vidíme v každom stĺpci najvyššiu vežu, aj keď stojí vzadu.',
         difficulty: 2,

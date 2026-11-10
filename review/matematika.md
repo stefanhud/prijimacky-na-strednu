@@ -1,6 +1,6 @@
 # Matematika – úlohy na kontrolu
 
-_Vygenerované 21. 10. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
+_Vygenerované 10. 11. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
 
 Pri každej úlohe použite kontrolný zoznam z obsahového plánu. Pripomienky píšte s kódom úlohy (napr. `m-ukazka-3` alebo `rovnica:mc:404`) – ten istý kód vidíte aj v aplikácii pod každou úlohou.
 
@@ -501,7 +501,7 @@ Pri šablónach kontrolujte hlavne **znenia situácií** (každá úloha zo šab
 
 ### Zľava a zdraženie · `zlava-zdrazenie`
 
-- **Parametre:** cena 20–300 € (celé eurá), zľava 10–50 % (po 5), zdraženie 5–20 % (po 5)
+- **Parametre:** cena 20–300 € (celé eurá; bicykel od 180 €, tenisky 35–160 €, stolová hra do 80 €, slúchadlá do 250 €), zľava 10–50 % (po 5), zdraženie 5–20 % (po 5)
 - **Obmedzenia:** výsledná cena = cena · (1 − zľava) · (1 + zdraženie) má najviac 2 desatinné miesta
 - **Nesprávne možnosti z typických chýb:** percentá sa len odčítajú (cena · (1 − zľava + zdraženie)); zabudnuté zdraženie; zdraženie počítané ako ďalšia zľava; len zdraženie
 
@@ -528,7 +528,7 @@ Stolová hra stála 58 €. Pred Vianocami ju zlacnili o 40 %. V januári jej 
 
 otvorená · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: stredná · stav: draft
 
-Tenisky stáli 56 €. V máji ich zlacnili o 50 %. V júni ich novú cenu zvýšili o 5 %. Koľko eur stáli tenisky v júni?
+Stolová hra stála 56 €. Pred Vianocami ju zlacnili o 50 %. V januári jej novú cenu zvýšili o 5 %. Koľko eur stála stolová hra v januári?
 
 **Správna odpoveď:** 29,40 €  
 **Vysvetlenie:** Cena po zľave 50 %: 56 · 0,5 = 28,00 €. Cena po zdražení o 5 %: 28,00 · 1,05 = 29,40 €.  
@@ -538,7 +538,7 @@ Tenisky stáli 56 €. V máji ich zlacnili o 50 %. V júni ich novú cenu zv�
 
 otvorená · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: stredná · stav: draft
 
-Stolová hra stála 150 €. Pred Vianocami ju zlacnili o 35 %. V januári jej novú cenu zvýšili o 10 %. Koľko eur stála stolová hra v januári?
+Slúchadlá stáli v internetovom obchode 150 €. Obchod ich zlacnil o 35 %. O týždeň ich novú cenu zvýšil o 10 %. Koľko eur stáli slúchadlá po zdražení?
 
 **Správna odpoveď:** 107,25 €  
 **Vysvetlenie:** Cena po zľave 35 %: 150 · 0,65 = 97,50 €. Cena po zdražení o 10 %: 97,50 · 1,1 = 107,25 €.  
@@ -548,7 +548,7 @@ Stolová hra stála 150 €. Pred Vianocami ju zlacnili o 35 %. V januári jej
 
 uzavretá · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: stredná · stav: draft
 
-Stolová hra stála 62 €. Pred Vianocami ju zlacnili o 30 %. V januári jej novú cenu zvýšili o 15 %. Koľko eur stála stolová hra v januári?
+Slúchadlá stáli v internetovom obchode 62 €. Obchod ich zlacnil o 30 %. O týždeň ich novú cenu zvýšil o 15 %. Koľko eur stáli slúchadlá po zdražení?
 
 A) 49,91 € · B) 52,70 € · C) 43,40 € · D) 36,89 €
 
@@ -597,7 +597,7 @@ A) 233,22 € · B) 254,15 € · C) 194,35 € · D) 155,48 €
 
 #### `pomer:open:101`
 
-otvorená · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: ľahká · stav: draft
+otvorená · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: stredná · stav: draft
 
 Sestry Lucia a Mária si rozdelili 396 € v pomere 7 : 5. Koľko eur dostala Mária?
 
@@ -607,7 +607,7 @@ Sestry Lucia a Mária si rozdelili 396 € v pomere 7 : 5. Koľko eur dostala M
 
 #### `pomer:open:202`
 
-otvorená · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: ľahká · stav: draft
+otvorená · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: stredná · stav: draft
 
 Sestry Lucia a Mária si rozdelili 286 € v pomere 9 : 2. Koľko eur dostala Mária?
 
@@ -617,7 +617,7 @@ Sestry Lucia a Mária si rozdelili 286 € v pomere 9 : 2. Koľko eur dostala M
 
 #### `pomer:open:303`
 
-otvorená · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: ľahká · stav: draft
+otvorená · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: stredná · stav: draft
 
 Adam pripravil 260 ml limonády. Sirup a vodu zmiešal v pomere 3 : 7. Koľko mililitrov sirupu použil?
 
@@ -627,7 +627,7 @@ Adam pripravil 260 ml limonády. Sirup a vodu zmiešal v pomere 3 : 7. Koľko m
 
 #### `pomer:mc:404`
 
-uzavretá · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: ľahká · stav: draft
+uzavretá · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: stredná · stav: draft
 
 Triedy 9. A a 9. B nazbierali spolu 99 kg papiera. Množstvá papiera, ktoré nazbierali, sú v pomere 9 : 2. Koľko kilogramov papiera nazbierala trieda 9. A?
 
@@ -639,7 +639,7 @@ A) 81 kg · B) 18 kg · C) 11 kg · D) 9 kg
 
 #### `pomer:mc:505`
 
-uzavretá · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: ľahká · stav: draft
+uzavretá · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: stredná · stav: draft
 
 Sestry Lucia a Mária si rozdelili 78 € v pomere 8 : 5. Koľko eur dostala Mária?
 
@@ -651,7 +651,7 @@ A) 30 € · B) 48 € · C) 6 € · D) 39 €
 
 #### `pomer:mc:606`
 
-uzavretá · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: ľahká · stav: draft
+uzavretá · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: stredná · stav: draft
 
 Adam pripravil 598 ml limonády. Sirup a vodu zmiešal v pomere 6 : 7. Koľko mililitrov sirupu použil?
 
@@ -923,7 +923,7 @@ A) 5,6 m · B) 27,72 m · C) 0,8 m · D) 31,36 m
 
 #### `kvader-litre:open:101`
 
-otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ľahká · stav: draft
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
 
 Nádoba na dažďovú vodu má tvar kvádra. Jej vnútorné rozmery sú 60 cm, 65 cm a 80 cm. Koľko litrov vody sa do nej zmestí?
 
@@ -933,7 +933,7 @@ Nádoba na dažďovú vodu má tvar kvádra. Jej vnútorné rozmery sú 60 cm, 
 
 #### `kvader-litre:open:202`
 
-otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ľahká · stav: draft
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
 
 Nádoba na dažďovú vodu má tvar kvádra. Jej vnútorné rozmery sú 100 cm, 40 cm a 75 cm. Koľko litrov vody sa do nej zmestí?
 
@@ -943,7 +943,7 @@ Nádoba na dažďovú vodu má tvar kvádra. Jej vnútorné rozmery sú 100 cm,
 
 #### `kvader-litre:open:303`
 
-otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ľahká · stav: draft
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
 
 Chladiaci box má vnútorný priestor tvaru kvádra s rozmermi 40 cm, 35 cm a 25 cm. Aký je objem tohto priestoru v litroch?
 
@@ -953,7 +953,7 @@ Chladiaci box má vnútorný priestor tvaru kvádra s rozmermi 40 cm, 35 cm a 
 
 #### `kvader-litre:mc:404`
 
-uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ľahká · stav: draft
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
 
 Martin nalial do akvária tvaru kvádra vodu do výšky 20 cm. Dno akvária má rozmery 95 cm a 25 cm. Koľko litrov vody nalial?
 
@@ -965,7 +965,7 @@ A) 47,5 l · B) 4,75 l · C) 475 l · D) 4 750 l
 
 #### `kvader-litre:mc:505`
 
-uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ľahká · stav: draft
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
 
 Nádoba na dažďovú vodu má tvar kvádra. Jej vnútorné rozmery sú 50 cm, 55 cm a 90 cm. Koľko litrov vody sa do nej zmestí?
 
@@ -977,7 +977,7 @@ A) 247,5 l · B) 2 475 l · C) 24,75 l · D) 2,475 l
 
 #### `kvader-litre:mc:606`
 
-uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ľahká · stav: draft
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
 
 Chladiaci box má vnútorný priestor tvaru kvádra s rozmermi 50 cm, 40 cm a 20 cm. Aký je objem tohto priestoru v litroch?
 
@@ -1024,7 +1024,7 @@ Jana mala po 4 písomkách z matematiky priemer 2. Po ďalšej písomke sa jej p
 
 #### `priemer:open:303`
 
-otvorená · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: ťažká · stav: draft
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: stredná · stav: draft
 
 Priemerná ranná teplota v prvých 4 dňoch týždňa bola −3 °C. Po ďalšom dni sa priemerná ranná teplota za všetky tieto dni zmenila na −2 °C. Aká bola ranná teplota v tento ďalší deň?
 
@@ -1058,7 +1058,7 @@ A) 3 · B) 2,7 · C) 4 · D) 2
 
 #### `priemer:mc:606`
 
-uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: ťažká · stav: draft
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: stredná · stav: draft
 
 Priemerná ranná teplota v prvých 5 dňoch týždňa bola −0,8 °C. Po ďalšom dni sa priemerná ranná teplota za všetky tieto dni zmenila na 0,5 °C. Aká bola ranná teplota v tento ďalší deň?
 
@@ -1084,7 +1084,7 @@ A) 7 °C · B) 1,8 °C · C) 1 °C · D) 8 °C
 
 #### `pravdepodobnost:open:101`
 
-otvorená · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: stredná · stav: draft
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: ľahká · stav: draft
 
 Mária vložila do vrecka 8 červených guličiek, 12 žltých guličiek, 3 modré guličky a 1 bielu guličku. Bez pozerania z neho vytiahne jednu guličku. Aká je pravdepodobnosť, že vytiahne žltú guličku? Výsledok zapíš ako zlomok v základnom tvare.
 
@@ -1094,7 +1094,7 @@ Mária vložila do vrecka 8 červených guličiek, 12 žltých guličiek, 3 m
 
 #### `pravdepodobnost:open:202`
 
-otvorená · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: stredná · stav: draft
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: ľahká · stav: draft
 
 Mária vložila do vrecka 6 zelených guličiek, 5 červených guličiek, 4 žlté guličky a 2 biele guličky. Bez pozerania z neho vytiahne jednu guličku. Aká je pravdepodobnosť, že vytiahne zelenú guličku? Výsledok zapíš ako zlomok v základnom tvare.
 
@@ -1104,7 +1104,7 @@ Mária vložila do vrecka 6 zelených guličiek, 5 červených guličiek, 4 �
 
 #### `pravdepodobnost:open:303`
 
-otvorená · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: stredná · stav: draft
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: ľahká · stav: draft
 
 Lukáš vložil do vrecúška na spoločenskú hru 4 červené žetóny, 5 žltých žetónov, 3 čierne žetóny a 6 zelených žetónov. Náhodne z neho vytiahne jeden žetón. Aká je pravdepodobnosť, že vytiahne čierny žetón? Výsledok zapíš ako zlomok v základnom tvare.
 
@@ -1114,7 +1114,7 @@ Lukáš vložil do vrecúška na spoločenskú hru 4 červené žetóny, 5 žl
 
 #### `pravdepodobnost:mc:404`
 
-uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: stredná · stav: draft
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: ľahká · stav: draft
 
 Peter má v krabičke 9 mätových cukríkov, 5 malinových cukríkov, 4 citrónové cukríky a 4 pomarančové cukríky. Bez pozerania si z nej vezme jeden cukrík. Aká je pravdepodobnosť, že si vezme pomarančový cukrík?
 
@@ -1126,7 +1126,7 @@ A) 2/11 · B) 2/9 · C) 9/11 · D) 1/4
 
 #### `pravdepodobnost:mc:505`
 
-uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: stredná · stav: draft
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: ľahká · stav: draft
 
 Mária vložila do vrecka 7 modrých guličiek, 5 žltých guličiek, 6 bielych guličiek a 9 červených guličiek. Bez pozerania z neho vytiahne jednu guličku. Aká je pravdepodobnosť, že vytiahne modrú guličku?
 
@@ -1299,7 +1299,7 @@ A) 120 · B) 240 · C) 2 · D) 34
 
 #### `spolocny-odchod:mc:606`
 
-uzavretá · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: ťažká · stav: draft
+uzavretá · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: stredná · stav: draft
 
 Električky linky 3 odchádzajú zo zastávky v intervale 20 minút a električky linky 7 v intervale 28 minút. O 6.05 odišli obe naraz. O koľkej najskôr znova odídu zo zastávky naraz?
 
@@ -1346,7 +1346,7 @@ Vypočítaj hodnotu výrazu 29 + 3 · 5 − 11.
 
 #### `poradie-operacii:open:303`
 
-otvorená · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: ťažká · stav: draft
+otvorená · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: stredná · stav: draft
 
 Aká je hodnota výrazu −17 + 4 · (−6) − (−8)?
 
@@ -1380,7 +1380,7 @@ A) 12 · B) 39 · C) 66 · D) 8
 
 #### `poradie-operacii:mc:606`
 
-uzavretá · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: ťažká · stav: draft
+uzavretá · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: stredná · stav: draft
 
 Ktoré číslo je výsledkom výpočtu −13 + 9 · (−2) − (−10)?
 
@@ -1460,7 +1460,7 @@ A) 8 847 · B) 8 846 · C) 8 846,6 · D) 8 850
 
 #### `zaokruhlovanie:mc:606`
 
-uzavretá · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: stredná · stav: draft
+uzavretá · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: ľahká · stav: draft
 
 Na počítadle kilometrov bicykla je údaj 6 215,358 km. Zaokrúhli ho na stotiny.
 
@@ -1519,7 +1519,7 @@ Cesta na chatu meria 287 km. Prvý deň prešli 3/7 cesty. Koľko kilometrov pr
 
 #### `zlomky:mc:404`
 
-uzavretá · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: ťažká · stav: draft
+uzavretá · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: stredná · stav: draft
 
 Koľko je 1/3 : 2/3?
 
@@ -1531,7 +1531,7 @@ A) 1/2 · B) 2/9 · C) 4/5 · D) 1/3
 
 #### `zlomky:mc:505`
 
-uzavretá · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: ťažká · stav: draft
+uzavretá · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: stredná · stav: draft
 
 Ktorý zlomok je výsledkom 6/7 : 1/3?
 
@@ -1591,7 +1591,7 @@ Vypočítaj: 12² + 2³ − √49
 
 #### `mocniny:open:303`
 
-otvorená · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: stredná · stav: draft
+otvorená · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: ľahká · stav: draft
 
 Zapíš číslo 8,2 · 10³ bez použitia mocniny.
 
@@ -1625,7 +1625,7 @@ A) 182 · B) 31 · C) 134 · D) 183
 
 #### `mocniny:mc:606`
 
-uzavretá · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: stredná · stav: draft
+uzavretá · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: ľahká · stav: draft
 
 Ktoré číslo sa rovná 6,2 · 10⁵?
 
@@ -2630,7 +2630,7 @@ Do školy chodí 880 žiakov. 10 % z nich prichádza do školy na bicykli. Koľ
 
 #### `percenta-zaklad:open:303`
 
-otvorená · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: stredná · stav: draft
+otvorená · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ľahká · stav: draft
 
 Pán Kováč uložil do banky 16 500 € s ročnou úrokovou sadzbou 2 %. Koľko eur úroku mu banka pripíše po jednom roku? Daň z úroku neber do úvahy.
 
@@ -2640,7 +2640,7 @@ Pán Kováč uložil do banky 16 500 € s ročnou úrokovou sadzbou 2 %. Ko�
 
 #### `percenta-zaklad:mc:404`
 
-uzavretá · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: stredná · stav: draft
+uzavretá · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ľahká · stav: draft
 
 V tombole bolo 200 lístkov a 42 z nich vyhrávalo. Koľko percent lístkov vyhrávalo?
 
@@ -2664,7 +2664,7 @@ A) 205 · B) 615 · C) 2 050 · D) 20,5
 
 #### `percenta-zaklad:mc:606`
 
-uzavretá · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: stredná · stav: draft
+uzavretá · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ľahká · stav: draft
 
 Pán Kováč uložil do banky 12 000 € s ročnou úrokovou sadzbou 4 %. Koľko eur úroku mu banka pripíše po jednom roku? Daň z úroku neber do úvahy.
 
@@ -2711,7 +2711,7 @@ Kvetinárka má 36 ruží a 60 tulipánov. Chce z nich uviazať čo najviac rovn
 
 #### `nsd:open:303`
 
-otvorená · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: ťažká · stav: draft
+otvorená · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: stredná · stav: draft
 
 Na školský výlet kúpili 42 jabĺk a 24 hrušiek. Rozdelia ich do čo najväčšieho počtu rovnakých balíčkov tak, aby nič nezostalo. Koľko jabĺk bude v jednom balíčku?
 
@@ -2745,7 +2745,7 @@ A) 6 · B) 210 · C) 3 · D) 12
 
 #### `nsd:mc:606`
 
-uzavretá · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: ťažká · stav: draft
+uzavretá · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: stredná · stav: draft
 
 Na školský výlet kúpili 72 jabĺk a 16 hrušiek. Rozdelia ich do čo najväčšieho počtu rovnakých balíčkov tak, aby nič nezostalo. Koľko jabĺk bude v jednom balíčku?
 
@@ -2792,7 +2792,7 @@ Mama kúpila 10 rožkov po 0,12 € a mlieko za 1,09 €. Zaplatila bankovkou 
 
 #### `desatinne-operacie:open:303`
 
-otvorená · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: stredná · stav: draft
+otvorená · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: ľahká · stav: draft
 
 Meter látky stojí 20,60 €. Koľko eur stojí kus látky dlhý 0,9 m?
 
@@ -2802,7 +2802,7 @@ Meter látky stojí 20,60 €. Koľko eur stojí kus látky dlhý 0,9 m?
 
 #### `desatinne-operacie:mc:404`
 
-uzavretá · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: stredná · stav: draft
+uzavretá · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: ľahká · stav: draft
 
 Pri skoku do diaľky skočila Sára 3,65 m a Lea 3,3 m. O koľko metrov skočila Sára ďalej ako Lea?
 
@@ -2826,7 +2826,7 @@ A) 7,51 € · B) 2,49 € · C) 9,04 € · D) 0,40 €
 
 #### `desatinne-operacie:mc:606`
 
-uzavretá · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: stredná · stav: draft
+uzavretá · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: ľahká · stav: draft
 
 Meter látky stojí 16,40 €. Koľko eur stojí kus látky dlhý 2,2 m?
 
@@ -2873,7 +2873,7 @@ otvorená · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priem
 
 #### `modus-median:open:303`
 
-otvorená · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: stredná · stav: draft
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: ľahká · stav: draft
 
 Žiaci jednej triedy nosia topánky týchto veľkostí: 38, 40, 38, 41, 38, 38, 36, 39, 40, 39, 41 a 39. Ktorá veľkosť je modus?
 
@@ -2883,7 +2883,7 @@ otvorená · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priem
 
 #### `modus-median:mc:404`
 
-uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: ťažká · stav: draft
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: stredná · stav: draft
 
 Ranné teploty v °C počas niekoľkých dní boli: −4, −4, 1, 3, 4, −1, −3 a −2. Aký je medián ranných teplôt v °C?
 
@@ -2907,7 +2907,7 @@ A) 2 · B) 1 · C) 2,3 · D) 3
 
 #### `modus-median:mc:606`
 
-uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: stredná · stav: draft
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: ľahká · stav: draft
 
 Žiaci jednej triedy nosia topánky týchto veľkostí: 35, 36, 44, 41, 37, 39, 35, 42, 36, 41, 37 a 41. Ktorá veľkosť je modus?
 
@@ -3036,7 +3036,7 @@ Rovnobežné priamky p a q pretína priamka r. Pri priamke p vznikol uhol α s v
 
 #### `uhly-rovnobezky:open:303`
 
-otvorená · Geometria a meranie – Uhly · náročnosť: ťažká · stav: draft
+otvorená · Geometria a meranie – Uhly · náročnosť: stredná · stav: draft
 
 Aký veľký je vnútorný uhol pravidelného desaťuholníka?
 
@@ -3070,7 +3070,7 @@ A) 139° · B) 41° · C) 49° · D) 221°
 
 #### `uhly-rovnobezky:mc:606`
 
-uzavretá · Geometria a meranie – Uhly · náročnosť: ťažká · stav: draft
+uzavretá · Geometria a meranie – Uhly · náročnosť: stredná · stav: draft
 
 Aký veľký je vnútorný uhol pravidelného deväťuholníka?
 
@@ -3459,7 +3459,7 @@ Na 20 palaciniek treba 250 ml mlieka. Koľko mililitrov mlieka treba na 6 palac
 A) 75 ml · B) 833 ml · C) 236 ml · D) 1 500 ml
 
 **Správna odpoveď:** A) 75 ml  
-**Vysvetlenie:** Na jednu palacinku treba 250 : 20 = 12,5 ml mlieka, na 6 palaciniek 6 · 12,5 = 75 ml. (Alebo: 6 : 20 = 0,3-krát viac palaciniek, teda aj 0,3-krát viac mlieka.)  
+**Vysvetlenie:** Na jednu palacinku treba 250 : 20 = 12,5 ml mlieka, na 6 palaciniek 6 · 12,5 = 75 ml.  
 **Typická chyba:** Pri priamej úmernosti sa obe veličiny zväčšujú (alebo zmenšujú) rovnako veľa krát: dvakrát viac kilogramov – dvakrát vyššia cena. Pri nepriamej úmernosti je to naopak.
 
 #### `priama-umernost:mc:505`
@@ -3564,7 +3564,7 @@ Z dvoch obcí vzdialených 22 km vyrazili v rovnakom čase oproti sebe dvaja cy
 A) 40 min · B) 264 min · C) 69,5 min · D) 0,7 min
 
 **Správna odpoveď:** A) 40 min  
-**Vysvetlenie:** Cyklisti idú oproti sebe, takže sa za hodinu priblížia o 19 + 14 = 33 km. Čas t = 22 : 33 = 0,666666667 h = 40 min.  
+**Vysvetlenie:** Cyklisti idú oproti sebe, takže sa za hodinu priblížia o 19 + 14 = 33 km. Čas t = 22 : 33 h, v minútach 22 : 33 · 60 = 40 min.  
 **Typická chyba:** Keď idú dvaja oproti sebe, ich rýchlosti sa sčítajú. Rozdiel rýchlostí sa počíta, keď jeden dobieha druhého.
 
 ### Vyjadrenie neznámej zo vzorca · `vzorec`
@@ -3780,7 +3780,7 @@ Pani Horváthová minie z výplaty 1/3 na nájom a 3/10 na jedlo. Zostane jej 56
 
 #### `zlomky-celok:mc:404`
 
-uzavretá · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: ťažká · stav: draft
+uzavretá · Čísla a počtové výkony – Zlomky a zmiešané čísla · náročnosť: stredná · stav: draft
 
 Zo súboru sa už stiahlo 350 MB. Do konca sťahovania zostávajú ešte 3/8 súboru. Koľko megabajtov má celý súbor?
 
@@ -3913,7 +3913,7 @@ A) 12 · B) 50 · C) 120 · D) 25
 
 #### `vedecky-zapis:open:101`
 
-otvorená · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: stredná · stav: draft
+otvorená · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: ľahká · stav: draft
 
 Do mestskej knižnice prišlo za desať rokov 67 800 návštevníkov. Číslo 67 800 zapíšeme v tvare a · 10ⁿ, kde 1 ≤ a < 10. Aké číslo je exponent n?
 
@@ -3923,7 +3923,7 @@ Do mestskej knižnice prišlo za desať rokov 67 800 návštevníkov. Číslo 6
 
 #### `vedecky-zapis:open:202`
 
-otvorená · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: stredná · stav: draft
+otvorená · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: ľahká · stav: draft
 
 Do mestskej knižnice prišlo za desať rokov 54 000 návštevníkov. Číslo 54 000 zapíšeme v tvare a · 10ⁿ, kde 1 ≤ a < 10. Aké číslo je exponent n?
 
@@ -3933,7 +3933,7 @@ Do mestskej knižnice prišlo za desať rokov 54 000 návštevníkov. Číslo 5
 
 #### `vedecky-zapis:open:303`
 
-otvorená · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: stredná · stav: draft
+otvorená · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: ľahká · stav: draft
 
 Zapíš číslo 3,87 · 10⁵ bez mocniny desiatich.
 
@@ -3943,7 +3943,7 @@ Zapíš číslo 3,87 · 10⁵ bez mocniny desiatich.
 
 #### `vedecky-zapis:mc:404`
 
-uzavretá · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: stredná · stav: draft
+uzavretá · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: ľahká · stav: draft
 
 Zapíš číslo 2,3 · 10⁵ bez mocniny desiatich.
 
@@ -3955,7 +3955,7 @@ A) 230 000 · B) 2 300 000 · C) 23 000 · D) 23 000 000
 
 #### `vedecky-zapis:mc:505`
 
-uzavretá · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: stredná · stav: draft
+uzavretá · Čísla a počtové výkony – Mocniny a odmocniny · náročnosť: ľahká · stav: draft
 
 Do mestskej knižnice prišlo za desať rokov 191 000 návštevníkov. Ako zapíšeme číslo 191 000 v tvare a · 10ⁿ, kde 1 ≤ a < 10?
 
@@ -4104,7 +4104,7 @@ Päť kamarátov zbieralo čerešne. Každý nazbieral priemerne 11 kg. Adam naz
 
 #### `priemer-v-praxi:mc:404`
 
-uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: ťažká · stav: draft
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: stredná · stav: draft
 
 Mária napísala 5 testov s priemerom 23 bodov. Koľko bodov musí získať v ďalšom teste, aby mala priemer zo všetkých testov 24 bodov?
 
@@ -5728,3 +5728,495 @@ A) 36 cm² · B) 18 cm² · C) 28 cm² · D) 72 cm²
 **Správna odpoveď:** A) 36 cm²  
 **Vysvetlenie:** Dno a veko sa nezmenia, znížia sa len štyri bočné steny (plášť). Plášť mal 2 · (7 + 2) · 6 = 108 cm², teraz má 2 · (7 + 2) · 4 = 72 cm². Rozdiel: 108 − 72 = 36 cm².  
 **Typická chyba:** Zníženie výšky sa týka všetkých štyroch bočných stien, nie len dvoch. Dno a veko ostanú rovnaké.
+
+### Pytagorova veta v dvoch krokoch: kosoštvorec, štít, rebrík, lichobežník, cyklisti, skratka · `pytagoras-v-praxi`
+
+- **Parametre:** pravouhlé trojuholníky s celočíselnými stranami (3-4-5, 5-12-13, 8-15-17, 7-24-25, 20-21-29, 12-35-37), ich násobky a polovice; rebríky 2,5 m, 5 m, 6,5 m a 8,5 m; parky 30–160 m; cyklisti 9–30 km/h, 2 alebo 3 hodiny
+- **Obmedzenia:** všetky odmocniny vychádzajú presne; kosoštvorec má uhlopriečky 3–32 m, štít základňu najviac 30 m a výšku aspoň 2,5 m (najviac 0,8 základne); rebrík má pri oboch polohách spodný koniec bližšie k stene, ako je vysoko horný koniec
+- **Nesprávne možnosti z typických chýb:** kosoštvorec: celé uhlopriečky namiesto polovíc, zabudnuté násobenie štyrmi; štít: rameno použité ako výška, zabudnuté delenie dvomi; rebrík: posun spodného konca namiesto poklesu horného, výsledok v decimetroch; lichobežník: výška namiesto ramena, len jedno rameno; cyklisti: súčet dráh, vzdialenosť po jednej hodine; skratka: dĺžka uhlopriečky namiesto rozdielu
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Záhon má tvar kosoštvorca s uhlopriečkami dlhými {e} a {f}. Koľko metrov obrubníka treba okolo celého záhona?
+2. Štít domu má tvar rovnoramenného trojuholníka so základňou {z} a ramenami dlhými {r}. Aký obsah má štít?
+3. Rebrík dlhý {l} je opretý o zvislú stenu. Jeho spodný koniec je od steny vzdialený {a1}. Spodný koniec potom odtiahneme tak, že je od steny vzdialený {a2}. O koľko centimetrov klesne horný koniec rebríka?
+4. Rovnoramenný lichobežník má základne dlhé {a} a {c} a výšku {v}. Vypočítaj jeho obvod.
+5. Z križovatky vyrazili v rovnakom čase dvaja cyklisti po dvoch cestách, ktoré sú na seba kolmé. Prvý ide rýchlosťou {v1}, druhý rýchlosťou {v2}. Ako ďaleko od seba budú vzdušnou čiarou po {t} hodinách jazdy?
+6. Park má tvar obdĺžnika s rozmermi {a} a {b}. Chodník vedie z jedného rohu parku do protiľahlého po dvoch jeho stranách. Mesto postaví nový chodník priamo po uhlopriečke. O koľko metrov bude nový chodník kratší?
+
+**Príklady úloh:**
+
+#### `pytagoras-v-praxi:open:101`
+
+otvorená · Geometria a meranie – Pytagorova veta · náročnosť: ťažká · stav: draft
+
+Záhon má tvar kosoštvorca s uhlopriečkami dlhými 9 m a 12 m. Koľko metrov obrubníka treba okolo celého záhona?
+
+**Správna odpoveď:** 30 m  
+**Vysvetlenie:** Uhlopriečky kosoštvorca sú na seba kolmé a navzájom sa rozpoľujú, takže záhon delia na štyri pravouhlé trojuholníky s odvesnami 4,5 m a 6 m. Strana kosoštvorca je ich prepona: √(4,5² + 6²) = √56,25 = 7,5 m. Obvod: 4 · 7,5 = 30 m.  
+**Typická chyba:** Do Pytagorovej vety patria polovice uhlopriečok (4,5 m a 6 m), nie celé uhlopriečky. Strana 7,5 m ešte nie je obvod – kosoštvorec má štyri rovnaké strany.
+
+#### `pytagoras-v-praxi:open:202`
+
+otvorená · Geometria a meranie – Pytagorova veta · náročnosť: ťažká · stav: draft
+
+Záhon má tvar kosoštvorca s uhlopriečkami dlhými 30 m a 16 m. Koľko metrov obrubníka treba okolo celého záhona?
+
+**Správna odpoveď:** 68 m  
+**Vysvetlenie:** Uhlopriečky kosoštvorca sú na seba kolmé a navzájom sa rozpoľujú, takže záhon delia na štyri pravouhlé trojuholníky s odvesnami 15 m a 8 m. Strana kosoštvorca je ich prepona: √(15² + 8²) = √289 = 17 m. Obvod: 4 · 17 = 68 m.  
+**Typická chyba:** Do Pytagorovej vety patria polovice uhlopriečok (15 m a 8 m), nie celé uhlopriečky. Strana 17 m ešte nie je obvod – kosoštvorec má štyri rovnaké strany.
+
+#### `pytagoras-v-praxi:open:303`
+
+otvorená · Geometria a meranie – Pytagorova veta · náročnosť: stredná · stav: draft
+
+Park má tvar obdĺžnika s rozmermi 120 m a 35 m. Chodník vedie z jedného rohu parku do protiľahlého po dvoch jeho stranách. Mesto postaví nový chodník priamo po uhlopriečke. O koľko metrov bude nový chodník kratší?
+
+**Správna odpoveď:** 30 m  
+**Vysvetlenie:** Starý chodník meria 120 + 35 = 155 m. Nový chodník je uhlopriečka obdĺžnika, teda prepona pravouhlého trojuholníka s odvesnami 120 m a 35 m: √(120² + 35²) = √15 625 = 125 m. Rozdiel: 155 − 125 = 30 m.  
+**Typická chyba:** 125 m je dĺžka nového chodníka. Otázka sa pýta, o koľko je kratší ako starý chodník po dvoch stranách.
+
+#### `pytagoras-v-praxi:mc:404`
+
+uzavretá · Geometria a meranie – Pytagorova veta · náročnosť: ťažká · stav: draft
+
+Rebrík dlhý 8,5 m je opretý o zvislú stenu. Jeho spodný koniec je od steny vzdialený 3,6 m. Spodný koniec potom odtiahneme tak, že je od steny vzdialený 4 m. O koľko centimetrov klesne horný koniec rebríka?
+
+A) 20 cm · B) 40 cm · C) 750 cm · D) 2 cm
+
+**Správna odpoveď:** A) 20 cm  
+**Vysvetlenie:** Rebrík, stena a zem tvoria pravouhlý trojuholník s preponou 8,5 m. Na začiatku siaha rebrík do výšky √(8,5² − 3,6²) = √59,29 = 7,7 m, po odtiahnutí do výšky √(8,5² − 4²) = √56,25 = 7,5 m. Horný koniec klesne o 7,7 − 7,5 = 0,2 m = 20 cm.  
+**Typická chyba:** Horný koniec neklesne o toľko, o koľko sa posunie spodný (40 cm). Obe výšky treba vypočítať Pytagorovou vetou a odčítať.
+
+#### `pytagoras-v-praxi:mc:505`
+
+uzavretá · Geometria a meranie – Pytagorova veta · náročnosť: ťažká · stav: draft
+
+Záhon má tvar kosoštvorca s uhlopriečkami dlhými 32 m a 24 m. Koľko metrov obrubníka treba okolo celého záhona?
+
+A) 80 m · B) 160 m · C) 20 m · D) 40 m
+
+**Správna odpoveď:** A) 80 m  
+**Vysvetlenie:** Uhlopriečky kosoštvorca sú na seba kolmé a navzájom sa rozpoľujú, takže záhon delia na štyri pravouhlé trojuholníky s odvesnami 16 m a 12 m. Strana kosoštvorca je ich prepona: √(16² + 12²) = √400 = 20 m. Obvod: 4 · 20 = 80 m.  
+**Typická chyba:** Do Pytagorovej vety patria polovice uhlopriečok (16 m a 12 m), nie celé uhlopriečky. Strana 20 m ešte nie je obvod – kosoštvorec má štyri rovnaké strany.
+
+#### `pytagoras-v-praxi:mc:606`
+
+uzavretá · Geometria a meranie – Pytagorova veta · náročnosť: stredná · stav: draft
+
+Park má tvar obdĺžnika s rozmermi 50 m a 120 m. Chodník vedie z jedného rohu parku do protiľahlého po dvoch jeho stranách. Mesto postaví nový chodník priamo po uhlopriečke. O koľko metrov bude nový chodník kratší?
+
+A) 40 m · B) 130 m · C) 170 m · D) 70 m
+
+**Správna odpoveď:** A) 40 m  
+**Vysvetlenie:** Starý chodník meria 50 + 120 = 170 m. Nový chodník je uhlopriečka obdĺžnika, teda prepona pravouhlého trojuholníka s odvesnami 50 m a 120 m: √(50² + 120²) = √16 900 = 130 m. Rozdiel: 170 − 130 = 40 m.  
+**Typická chyba:** 130 m je dĺžka nového chodníka. Otázka sa pýta, o koľko je kratší ako starý chodník po dvoch stranách.
+
+### Pomer v praxi: tri časti, známy rozdiel, celok z časti, zmena pomeru, pomer strán a uhlov · `pomer-v-praxi`
+
+- **Parametre:** betón: pomery ako 1 : 2 : 4, 60–800 kg; odmena: pomer a : b z čísel 2–9 s rozdielom aspoň 2 dielov, diel 5–40 €; oriešky: pomer z čísel 2–7, diel 10–50 g; nápoj: 1 : 3 až 1 : 6, sirupu 50–250 ml; obdĺžnik: pomer z čísel 1–7, diel 2–9 cm; uhly: 15 pomerov, ktorých súčet delí 180
+- **Obmedzenia:** všetky diely vychádzajú celé; pri odmene sa časti líšia aspoň o 2 diely (rozdiel nie je jeden diel); pri uhloch je najväčší aj najmenší uhol jediný
+- **Nesprávne možnosti z typických chýb:** betón: iná zložka, jeden diel, tretina; odmena: rozdiel braný ako jeden diel, časť jednej sestry; oriešky: len arašidy, mandle vynásobené počtom dielov; nápoj: všetka voda namiesto doliatej, rozdiel pomerov bez sirupu; obdĺžnik: celý obvod namiesto polovice, súčet strán; uhly: iný uhol, jeden diel, súčet 360°
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Betón sa mieša z cementu, piesku a štrku v pomere {a} : {b} : {c} (podľa hmotnosti). Koľko kilogramov {what} treba na {total} betónu?
+2. Sestry Ema a Nina si rozdelili odmenu za brigádu v pomere {a} : {b}. Nina dostala o {diff} viac ako Ema. Koľko eur dostali spolu?
+3. Zmes orieškov obsahuje arašidy a mandle v pomere {a} : {b} (podľa hmotnosti). V balíčku je {x} mandlí. Koľko gramov váži obsah celého balíčka?
+4. Jana zmiešala sirup a vodu v pomere 1 : {b1} a pripravila tak {total} nápoja. Zdal sa jej príliš sladký. Koľko mililitrov vody má doliať, aby bol pomer sirupu a vody 1 : {b2}?
+5. Obdĺžnik má obvod {o} a dĺžky jeho strán sú v pomere {a} : {b}. Aký obsah má tento obdĺžnik?
+6. Veľkosti vnútorných uhlov trojuholníka sú v pomere {a} : {b} : {c}. Akú veľkosť má {which} z nich?
+
+**Príklady úloh:**
+
+#### `pomer-v-praxi:open:101`
+
+otvorená · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: stredná · stav: draft
+
+Betón sa mieša z cementu, piesku a štrku v pomere 1 : 3 : 6 (podľa hmotnosti). Koľko kilogramov piesku treba na 300 kg betónu?
+
+**Správna odpoveď:** 90 kg  
+**Vysvetlenie:** Počet dielov: 1 + 3 + 6 = 10. Jeden diel: 300 : 10 = 30 kg. Piesok tvorí 3 diely: 3 · 30 = 90 kg.  
+**Typická chyba:** Čísla v pomere sú v rovnakom poradí ako zložky v zadaní: cement, piesok, štrk. Jeden diel (30 kg) ešte nie je odpoveď, ak zložka tvorí viac dielov.
+
+#### `pomer-v-praxi:open:202`
+
+otvorená · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: stredná · stav: draft
+
+Betón sa mieša z cementu, piesku a štrku v pomere 2 : 5 : 8 (podľa hmotnosti). Koľko kilogramov piesku treba na 300 kg betónu?
+
+**Správna odpoveď:** 100 kg  
+**Vysvetlenie:** Počet dielov: 2 + 5 + 8 = 15. Jeden diel: 300 : 15 = 20 kg. Piesok tvorí 5 dielov: 5 · 20 = 100 kg.  
+**Typická chyba:** Čísla v pomere sú v rovnakom poradí ako zložky v zadaní: cement, piesok, štrk. Jeden diel (20 kg) ešte nie je odpoveď, ak zložka tvorí viac dielov.
+
+#### `pomer-v-praxi:open:303`
+
+otvorená · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: stredná · stav: draft
+
+Veľkosti vnútorných uhlov trojuholníka sú v pomere 8 : 3 : 7. Akú veľkosť má najväčší z nich?
+
+**Správna odpoveď:** 80°  
+**Vysvetlenie:** Súčet vnútorných uhlov trojuholníka je 180°. Počet dielov: 8 + 3 + 7 = 18, jeden diel je 180° : 18 = 10°. Najväčší uhol má 8 dielov: 8 · 10° = 80°.  
+**Typická chyba:** V pomere sa delí súčet uhlov trojuholníka, teda 180°, nie 360°. A 10° je len jeden diel – najväčší uhol má 8 dielov.
+
+#### `pomer-v-praxi:mc:404`
+
+uzavretá · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: stredná · stav: draft
+
+Zmes orieškov obsahuje arašidy a mandle v pomere 7 : 2 (podľa hmotnosti). V balíčku je 30 g mandlí. Koľko gramov váži obsah celého balíčka?
+
+A) 135 g · B) 105 g · C) 270 g · D) 210 g
+
+**Správna odpoveď:** A) 135 g  
+**Vysvetlenie:** Mandle tvoria 2 diely zmesi a vážia 30 g, teda jeden diel je 30 : 2 = 15 g. Celá zmes má 7 + 2 = 9 dielov: 9 · 15 = 135 g.  
+**Typická chyba:** K mandliam patrí druhé číslo pomeru (2), lebo sú v zadaní uvedené ako druhé. 105 g je len hmotnosť arašidov – pýtame sa na celý balíček.
+
+#### `pomer-v-praxi:mc:505`
+
+uzavretá · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: stredná · stav: draft
+
+Betón sa mieša z cementu, piesku a štrku v pomere 2 : 5 : 8 (podľa hmotnosti). Koľko kilogramov cementu treba na 450 kg betónu?
+
+A) 60 kg · B) 150 kg · C) 240 kg · D) 30 kg
+
+**Správna odpoveď:** A) 60 kg  
+**Vysvetlenie:** Počet dielov: 2 + 5 + 8 = 15. Jeden diel: 450 : 15 = 30 kg. Cement tvorí 2 diely: 2 · 30 = 60 kg.  
+**Typická chyba:** Čísla v pomere sú v rovnakom poradí ako zložky v zadaní: cement, piesok, štrk. Jeden diel (30 kg) ešte nie je odpoveď, ak zložka tvorí viac dielov.
+
+#### `pomer-v-praxi:mc:606`
+
+uzavretá · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť: stredná · stav: draft
+
+Veľkosti vnútorných uhlov trojuholníka sú v pomere 5 : 6 : 4. Akú veľkosť má najmenší z nich?
+
+A) 48° · B) 60° · C) 72° · D) 12°
+
+**Správna odpoveď:** A) 48°  
+**Vysvetlenie:** Súčet vnútorných uhlov trojuholníka je 180°. Počet dielov: 5 + 6 + 4 = 15, jeden diel je 180° : 15 = 12°. Najmenší uhol má 4 diely: 4 · 12° = 48°.  
+**Typická chyba:** V pomere sa delí súčet uhlov trojuholníka, teda 180°, nie 360°. A 12° je len jeden diel – najmenší uhol má 4 diely.
+
+### Slovné úlohy: vstupenky, tri skupiny, myslené číslo, čísla po sebe, spoločná práca, vek · `slovne-ulohy-viac`
+
+- **Parametre:** vstupenky: 60–200 kusov, dospelý 4–8 €, dieťa 2–4 €; skupiny: prvá 20–80 kg, rozdiel 5–30 kg, tretia dvakrát alebo trikrát toľko; myslené číslo 3–30, násobenie 2–6, delenie 2–5; čísla po sebe: prostredné 10–60; traktory: 3–30 hodín; vek: dcéra 5–16 rokov, otec o 20–32 rokov starší
+- **Obmedzenia:** všetky výsledky sú celé čísla; pri vstupenkách sa predalo aspoň 20 vstupeniek každého druhu; spoločný čas traktorov vychádza v celých hodinách; otec bude dvakrát (trikrát) starší najskôr o 2 roky
+- **Nesprávne možnosti z typických chýb:** vstupenky: počet vstupeniek pre dospelých, tržba vydelená jednou cenou; skupiny: množstvo inej skupiny, tretina súčtu; myslené číslo: kroky v pôvodnom poradí, nesprávne obrátené sčítanie; čísla po sebe: prostredné číslo, krok 1 pri párnych a nepárnych číslach; traktory: priemer alebo súčet časov; vek: dnešný rozdiel vekov, rovnica bez pripočítania rokov dcére
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Na školské divadelné predstavenie sa predalo {n} vstupeniek spolu za {total}. Vstupenka pre dospelého stála {p1}, pre dieťa {p2}. Koľko detských vstupeniek sa predalo?
+2. Na brigáde v sade nazbierali tri skupiny spolu {total} jabĺk. Druhá skupina nazbierala o {d} viac ako prvá a tretia {times} toľko ako prvá. Koľko kilogramov jabĺk nazbierala {which} skupina?
+3. Myslím si číslo. Keď ho vynásobím číslom {a}, {step} a výsledok vydelím číslom {c}, dostanem {r}. Ktoré číslo si myslím?
+4. Súčet troch po sebe idúcich {numbers} čísel je {sum}. Ktoré z týchto čísel je {which}?
+5. Starší traktor by celé pole zoral za {a}, novší za {b}. Za koľko hodín zorú pole, ak budú pracovať oba traktory naraz?
+6. Otec má {a} a jeho dcéra {b}. O koľko rokov bude otec {times} starší ako dcéra?
+
+**Príklady úloh:**
+
+#### `slovne-ulohy-viac:open:101`
+
+otvorená · Čísla a počtové výkony – Slovné úlohy riešené rovnicou · náročnosť: ťažká · stav: draft
+
+Na školské divadelné predstavenie sa predalo 150 vstupeniek spolu za 900 €. Vstupenka pre dospelého stála 8 €, pre dieťa 3 €. Koľko detských vstupeniek sa predalo?
+
+**Správna odpoveď:** 60  
+**Vysvetlenie:** Ak sa predalo x detských vstupeniek, vstupeniek pre dospelých bolo 150 − x. Tržba: 3 · x + 8 · (150 − x) = 900. Po roznásobení 1 200 − 5x = 900, teda 5x = 300 a x = 60. Skúška: 60 · 3 + 90 · 8 = 180 + 720 = 900 €.  
+**Typická chyba:** 90 je počet vstupeniek pre dospelých. Označ si neznámou to, na čo sa úloha pýta, a na konci urob skúšku s tržbou.
+
+#### `slovne-ulohy-viac:open:202`
+
+otvorená · Čísla a počtové výkony – Slovné úlohy riešené rovnicou · náročnosť: ťažká · stav: draft
+
+Na školské divadelné predstavenie sa predalo 120 vstupeniek spolu za 660 €. Vstupenka pre dospelého stála 8 €, pre dieťa 2 €. Koľko detských vstupeniek sa predalo?
+
+**Správna odpoveď:** 50  
+**Vysvetlenie:** Ak sa predalo x detských vstupeniek, vstupeniek pre dospelých bolo 120 − x. Tržba: 2 · x + 8 · (120 − x) = 660. Po roznásobení 960 − 6x = 660, teda 6x = 300 a x = 50. Skúška: 50 · 2 + 70 · 8 = 100 + 560 = 660 €.  
+**Typická chyba:** 70 je počet vstupeniek pre dospelých. Označ si neznámou to, na čo sa úloha pýta, a na konci urob skúšku s tržbou.
+
+#### `slovne-ulohy-viac:open:303`
+
+otvorená · Čísla a počtové výkony – Slovné úlohy riešené rovnicou · náročnosť: ťažká · stav: draft
+
+Otec má 41 rokov a jeho dcéra 9 rokov. O koľko rokov bude otec trikrát starší ako dcéra?
+
+**Správna odpoveď:** 7  
+**Vysvetlenie:** O x rokov bude mať otec 41 + x a dcéra 9 + x rokov. Má platiť 41 + x = 3 · (9 + x), teda 41 + x = 27 + 3x. Odtiaľ 2x = 41 − 27 = 14 a x = 7. Skúška: otec bude mať 48 a dcéra 16 rokov, 3 · 16 = 48.  
+**Typická chyba:** Starnú obaja – roky treba pripočítať otcovi aj dcére. Výpočet 41 + x = 3 · 9 zabúda, že aj dcéra bude staršia.
+
+#### `slovne-ulohy-viac:mc:404`
+
+uzavretá · Čísla a počtové výkony – Slovné úlohy riešené rovnicou · náročnosť: stredná · stav: draft
+
+Myslím si číslo. Keď ho vynásobím číslom 3, k súčinu pripočítam 9 a výsledok vydelím číslom 5, dostanem 15. Ktoré číslo si myslím?
+
+A) 22 · B) 28 · C) 66 · D) 25
+
+**Správna odpoveď:** A) 22  
+**Vysvetlenie:** Postupuj od konca a každý krok obráť. Pred delením bolo 15 · 5 = 75. Pred pripočítaním čísla 9 bolo 75 − 9 = 66. Pred násobením: 66 : 3 = 22. Skúška: (3 · 22 + 9) : 5 = 75 : 5 = 15.  
+**Typická chyba:** Kroky treba obrátiť v opačnom poradí a s opačnou operáciou: namiesto delenia násobiť, namiesto pripočítania odčítať, namiesto násobenia deliť.
+
+#### `slovne-ulohy-viac:mc:505`
+
+uzavretá · Čísla a počtové výkony – Slovné úlohy riešené rovnicou · náročnosť: ťažká · stav: draft
+
+Na školské divadelné predstavenie sa predalo 60 vstupeniek spolu za 280 €. Vstupenka pre dospelého stála 8 €, pre dieťa 3 €. Koľko detských vstupeniek sa predalo?
+
+A) 40 · B) 20 · C) 25 · D) 30
+
+**Správna odpoveď:** A) 40  
+**Vysvetlenie:** Ak sa predalo x detských vstupeniek, vstupeniek pre dospelých bolo 60 − x. Tržba: 3 · x + 8 · (60 − x) = 280. Po roznásobení 480 − 5x = 280, teda 5x = 200 a x = 40. Skúška: 40 · 3 + 20 · 8 = 120 + 160 = 280 €.  
+**Typická chyba:** 20 je počet vstupeniek pre dospelých. Označ si neznámou to, na čo sa úloha pýta, a na konci urob skúšku s tržbou.
+
+#### `slovne-ulohy-viac:mc:606`
+
+uzavretá · Čísla a počtové výkony – Slovné úlohy riešené rovnicou · náročnosť: ťažká · stav: draft
+
+Otec má 36 rokov a jeho dcéra 10 rokov. O koľko rokov bude otec trikrát starší ako dcéra?
+
+A) 3 · B) 26 · C) 6 · D) 2
+
+**Správna odpoveď:** A) 3  
+**Vysvetlenie:** O x rokov bude mať otec 36 + x a dcéra 10 + x rokov. Má platiť 36 + x = 3 · (10 + x), teda 36 + x = 30 + 3x. Odtiaľ 2x = 36 − 30 = 6 a x = 3. Skúška: otec bude mať 39 a dcéra 13 rokov, 3 · 13 = 39.  
+**Typická chyba:** Starnú obaja – roky treba pripočítať otcovi aj dcére. Výpočet 36 + x = 3 · 10 zabúda, že aj dcéra bude staršia.
+
+### Útvary v súradnicovej sústave: obdĺžnik, trojuholník, stred úsečky · `suradnice-utvary`
+
+- **Parametre:** súradnice celé čísla od −9 po 9; obdĺžnik so stranami 3–14 jednotiek rovnobežnými s osami; trojuholník so stranou rovnobežnou s osou x; stred úsečky s celočíselnými súradnicami; pravouhlý trojuholník s odvesnami 3-4, 6-8, 5-12, 8-15
+- **Obmedzenia:** obdĺžnik aj základňa trojuholníka pretínajú aspoň jednu os (dĺžka strany je rozdiel kladnej a zápornej súradnice); obsah trojuholníka vychádza celý; stred úsečky nie je jeden z daných bodov
+- **Nesprávne možnosti z typických chýb:** dĺžka strany ako rozdiel bez ohľadu na znamienko (4 − 3 namiesto 4 − (−3)); obsah namiesto obvodu a naopak; zámena súradníc x a y; pri trojuholníku zabudnuté delenie dvomi alebo výška meraná od osi x; pri strede súčet bez delenia alebo polovica rozdielu; obvod bez prepony
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Body A{a}, B{b}, C{c} a D{d} sú vrcholy obdĺžnika ABCD. Jednotka na oboch osiach má dĺžku 1 cm. {question}
+2. Body A{a}, B{b} a C{c} sú tri vrcholy obdĺžnika ABCD, ktorého strany sú rovnobežné s osami súradnicovej sústavy. {question}
+3. Body A{a}, B{b} a C{c} sú vrcholy trojuholníka ABC. Jednotka na oboch osiach má dĺžku 1 cm. Aký obsah má trojuholník ABC?
+4. {given} {question}
+5. Body A{a}, B{b} a C{c} sú vrcholy pravouhlého trojuholníka ABC s pravým uhlom pri vrchole A. Jednotka na oboch osiach má dĺžku 1 cm. Aký obvod má trojuholník ABC?
+
+**Príklady úloh:**
+
+#### `suradnice-utvary:open:101`
+
+otvorená · Vzťahy, tabuľky, diagramy – Pravouhlá súradnicová sústava · náročnosť: stredná · stav: draft
+
+Body A[−9; −3], B[4; −3], C[4; 5] a D[−9; 5] sú vrcholy obdĺžnika ABCD. Jednotka na oboch osiach má dĺžku 1 cm. Aký obvod má obdĺžnik ABCD?
+
+**Správna odpoveď:** 42 cm  
+**Vysvetlenie:** Strana AB je rovnobežná s osou x (body A a B majú rovnakú y-ovú súradnicu) a meria 4 − (−9) = 13 cm. Strana BC je rovnobežná s osou y a meria 5 − (−3) = 8 cm. Obvod: 2 · (13 + 8) = 42 cm.  
+**Typická chyba:** Keď strana pretína os, jej dĺžka je súčet vzdialeností oboch koncov od osi: od zápornej súradnice po nulu a od nuly po kladnú. Pomôže náčrt.
+
+#### `suradnice-utvary:open:202`
+
+otvorená · Vzťahy, tabuľky, diagramy – Pravouhlá súradnicová sústava · náročnosť: stredná · stav: draft
+
+Body A[−6; −2], B[1; −2], C[1; 4] a D[−6; 4] sú vrcholy obdĺžnika ABCD. Jednotka na oboch osiach má dĺžku 1 cm. Aký obsah má obdĺžnik ABCD?
+
+**Správna odpoveď:** 42 cm²  
+**Vysvetlenie:** Strana AB je rovnobežná s osou x (body A a B majú rovnakú y-ovú súradnicu) a meria 1 − (−6) = 7 cm. Strana BC je rovnobežná s osou y a meria 4 − (−2) = 6 cm. Obsah: 7 · 6 = 42 cm².  
+**Typická chyba:** Keď strana pretína os, jej dĺžka je súčet vzdialeností oboch koncov od osi: od zápornej súradnice po nulu a od nuly po kladnú. Pomôže náčrt.
+
+#### `suradnice-utvary:open:303`
+
+otvorená · Vzťahy, tabuľky, diagramy – Pravouhlá súradnicová sústava · náročnosť: ťažká · stav: draft
+
+Body A[3; −3], B[−3; −3] a C[3; 5] sú vrcholy pravouhlého trojuholníka ABC s pravým uhlom pri vrchole A. Jednotka na oboch osiach má dĺžku 1 cm. Aký obvod má trojuholník ABC?
+
+**Správna odpoveď:** 24 cm  
+**Vysvetlenie:** Odvesna AB je rovnobežná s osou x a meria 3 − (−3) = 6 cm, odvesna AC je rovnobežná s osou y a meria 5 − (−3) = 8 cm. Prepona BC: √(6² + 8²) = √100 = 10 cm. Obvod: 6 + 8 + 10 = 24 cm.  
+**Typická chyba:** Obvod tvoria všetky tri strany. Dĺžky odvesien sa dajú odčítať zo súradníc, preponu BC treba dopočítať Pytagorovou vetou – nie je to 6 + 8.
+
+#### `suradnice-utvary:mc:404`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Pravouhlá súradnicová sústava · náročnosť: stredná · stav: draft
+
+Body A[1; 3], B[−7; 3] a C[−7; −7] sú tri vrcholy obdĺžnika ABCD, ktorého strany sú rovnobežné s osami súradnicovej sústavy. Aké súradnice má vrchol D?
+
+A) [1; −7] · B) [−7; 1] · C) [−1; −7] · D) [1; 7]
+
+**Správna odpoveď:** A) [1; −7]  
+**Vysvetlenie:** Strany obdĺžnika sú rovnobežné s osami, takže jeho vrcholy majú len dve rôzne x-ové súradnice (−7 a 1) a dve rôzne y-ové (−7 a 3). Vrchol D leží oproti vrcholu B[−7; 3], má teda tú druhú x-ovú aj tú druhú y-ovú súradnicu: D[1; −7].  
+**Typická chyba:** Vrchol D je oproti vrcholu B: s vrcholom A má spoločnú jednu súradnicu a s vrcholom C druhú. Náčrt v súradnicovej sústave to ukáže hneď.
+
+#### `suradnice-utvary:mc:505`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Pravouhlá súradnicová sústava · náročnosť: stredná · stav: draft
+
+Body A[−1; −3], B[7; −3], C[7; 8] a D[−1; 8] sú vrcholy obdĺžnika ABCD. Jednotka na oboch osiach má dĺžku 1 cm. Aký obsah má obdĺžnik ABCD?
+
+A) 88 cm² · B) 38 cm² · C) 30 cm² · D) 40 cm²
+
+**Správna odpoveď:** A) 88 cm²  
+**Vysvetlenie:** Strana AB je rovnobežná s osou x (body A a B majú rovnakú y-ovú súradnicu) a meria 7 − (−1) = 8 cm. Strana BC je rovnobežná s osou y a meria 8 − (−3) = 11 cm. Obsah: 8 · 11 = 88 cm².  
+**Typická chyba:** Keď strana pretína os, jej dĺžka je súčet vzdialeností oboch koncov od osi: od zápornej súradnice po nulu a od nuly po kladnú. Pomôže náčrt.
+
+#### `suradnice-utvary:mc:606`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Pravouhlá súradnicová sústava · náročnosť: ťažká · stav: draft
+
+Body A[−8; 8], B[0; 8] a C[−8; −7] sú vrcholy pravouhlého trojuholníka ABC s pravým uhlom pri vrchole A. Jednotka na oboch osiach má dĺžku 1 cm. Aký obvod má trojuholník ABC?
+
+A) 40 cm · B) 23 cm · C) 60 cm · D) 46 cm
+
+**Správna odpoveď:** A) 40 cm  
+**Vysvetlenie:** Odvesna AB je rovnobežná s osou x a meria 0 − (−8) = 8 cm, odvesna AC je rovnobežná s osou y a meria 8 − (−7) = 15 cm. Prepona BC: √(8² + 15²) = √289 = 17 cm. Obvod: 8 + 15 + 17 = 40 cm.  
+**Typická chyba:** Obvod tvoria všetky tri strany. Dĺžky odvesien sa dajú odčítať zo súradníc, preponu BC treba dopočítať Pytagorovou vetou – nie je to 8 + 15.
+
+### Celé čísla: porovnanie výrazov, zmeny teploty, súčin a súčet, stav účtu · `cele-cisla-uvahy`
+
+- **Parametre:** výrazy so základom 2–5: (−n)², −n², (−n)³, −(−n), −n · (−m), −n − m, −n + m, n · (−m); teploty −12 až −2 °C a zmeny o 2–15 °C; dve celé čísla od −12 po 12; účet: stav −400 až −50 €, výplata 600–1 500 €, 2–6 splátok
+- **Obmedzenia:** štyri výrazy majú rôzne hodnoty a vždy sú medzi nimi (−n)² aj −n²; pri súčine a súčte je aspoň jedno číslo záporné a dvojica je jediná; splátka vychádza v celých desiatkach eur
+- **Nesprávne možnosti z typických chýb:** výrazy: −n² počítané ako (−n)², mínus krát mínus ako mínus; teplota: zmeny sčítané bez znamienok, len posledná zmena; súčin a súčet: druhé číslo z dvojice, dvojica s opačnými znamienkami; účet: záporný stav pripočítaný ako kladný, konečný stav vynechaný
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Ktorý z výrazov má {which} hodnotu? _(len uzavretá)_
+2. Ráno o šiestej bola teplota {t0}. Do obeda stúpla o {up}, do večera klesla o {down1} a v noci klesla o ďalších {down2}. {question}
+3. Súčin dvoch celých čísel je {product} a ich súčet je {sum}. Ktoré z týchto dvoch čísel je {which}?
+4. Stav účtu pána Kováča bol {start}. Na účet mu prišla výplata {pay}. Potom z účtu zaplatil {payments} a stav účtu bol {end}. Koľko eur mala jedna splátka?
+
+**Príklady úloh:**
+
+#### `cele-cisla-uvahy:open:101`
+
+otvorená · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: stredná · stav: draft
+
+Ráno o šiestej bola teplota −9 °C. Do obeda stúpla o 11 °C, do večera klesla o 10 °C a v noci klesla o ďalších 3 °C. Aká bola teplota v noci?
+
+**Správna odpoveď:** −11 °C  
+**Vysvetlenie:** Na obed: −9 + 11 = 2 °C. Večer: 2 − 10 = −8 °C. V noci: −8 − 3 = −11 °C.  
+**Typická chyba:** Keď teplota stúpa, pripočítavaš, keď klesá, odčítavaš – aj keď je východisková teplota záporná. Pomôže teplomer (číselná os): stúpanie je pohyb nahor, klesanie nadol.
+
+#### `cele-cisla-uvahy:open:202`
+
+otvorená · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: stredná · stav: draft
+
+Ráno o šiestej bola teplota −12 °C. Do obeda stúpla o 7 °C, do večera klesla o 6 °C a v noci klesla o ďalších 4 °C. Aká bola teplota v noci?
+
+**Správna odpoveď:** −15 °C  
+**Vysvetlenie:** Na obed: −12 + 7 = −5 °C. Večer: −5 − 6 = −11 °C. V noci: −11 − 4 = −15 °C.  
+**Typická chyba:** Keď teplota stúpa, pripočítavaš, keď klesá, odčítavaš – aj keď je východisková teplota záporná. Pomôže teplomer (číselná os): stúpanie je pohyb nahor, klesanie nadol.
+
+#### `cele-cisla-uvahy:open:303`
+
+otvorená · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: ťažká · stav: draft
+
+Stav účtu pána Kováča bol −330 €. Na účet mu prišla výplata 900 €. Potom z účtu zaplatil štyri rovnaké splátky a stav účtu bol 10 €. Koľko eur mala jedna splátka?
+
+**Správna odpoveď:** 140 €  
+**Vysvetlenie:** Po výplate bol stav účtu −330 + 900 = 570 €. Po splátkach bol 10 €, splátky teda spolu stáli 570 − 10 = 560 €. Jedna splátka: 560 : 4 = 140 €.  
+**Typická chyba:** Záporný stav účtu je dlh: z výplaty sa najprv vyrovná, preto −330 + 900 = 570, nie 1 230. Nezabudni ani na to, čo na účte zostalo.
+
+#### `cele-cisla-uvahy:mc:404`
+
+uzavretá · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: stredná · stav: draft
+
+Ráno o šiestej bola teplota −11 °C. Do obeda stúpla o 6 °C, do večera klesla o 4 °C a v noci klesla o ďalších 5 °C. O koľko stupňov Celzia bola teplota v noci nižšia ako ráno?
+
+A) 3 °C · B) 15 °C · C) 9 °C · D) 14 °C
+
+**Správna odpoveď:** A) 3 °C  
+**Vysvetlenie:** Na obed: −11 + 6 = −5 °C. Večer: −5 − 4 = −9 °C. V noci: −9 − 5 = −14 °C. Oproti ránu: −11 − (−14) = 3, v noci bolo o 3 °C chladnejšie. (Alebo: 4 + 5 − 6 = 3.)  
+**Typická chyba:** Keď teplota stúpa, pripočítavaš, keď klesá, odčítavaš – aj keď je východisková teplota záporná. Pomôže teplomer (číselná os): stúpanie je pohyb nahor, klesanie nadol.
+
+#### `cele-cisla-uvahy:mc:505`
+
+uzavretá · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: ťažká · stav: draft
+
+Ktorý z výrazov má najmenšiu hodnotu?
+
+A) (−4)³ · B) −4² · C) (−4)² · D) −4 − 2
+
+**Správna odpoveď:** A) (−4)³  
+**Vysvetlenie:** (−4)³ = −64; −4² = −16; (−4)² = 16; −4 − 2 = −6. Najmenšiu hodnotu má výraz (−4)³.  
+**Typická chyba:** Bez zátvorky sa umocňuje len samotné číslo a mínus zostáva pred výsledkom: −3² = −9, ale (−3)² = 9. Súčin dvoch záporných čísel je kladný, tretia mocnina záporného čísla je záporná.
+
+#### `cele-cisla-uvahy:mc:606`
+
+uzavretá · Čísla a počtové výkony – Prirodzené a celé čísla, poradie operácií · náročnosť: ťažká · stav: draft
+
+Stav účtu pána Kováča bol −120 €. Na účet mu prišla výplata 800 €. Potom z účtu zaplatil päť rovnakých splátok a stav účtu bol −20 €. Koľko eur mala jedna splátka?
+
+A) 140 € · B) 136 € · C) 188 € · D) 132 €
+
+**Správna odpoveď:** A) 140 €  
+**Vysvetlenie:** Po výplate bol stav účtu −120 + 800 = 680 €. Po splátkach bol −20 €, splátky teda spolu stáli 680 − (−20) = 700 €. Jedna splátka: 700 : 5 = 140 €.  
+**Typická chyba:** Záporný stav účtu je dlh: z výplaty sa najprv vyrovná, preto −120 + 800 = 680, nie 920. Nezabudni ani na to, čo na účte zostalo (znova dlh).
+
+### Najmenší spoločný násobok v úlohách: koľkokrát naraz, rovnaký zvyšok · `delitelnost-v-praxi`
+
+- **Parametre:** svetlá: intervaly 6–45 sekúnd, 5–30 minút; autobusy: intervaly 8–45 minút, od 6.00 do 9.00–18.00; krúžok: skupiny po 3–10, navyše 1–3 žiaci, 13–45 žiakov
+- **Obmedzenia:** žiadny interval nie je násobkom druhého a intervaly majú spoločného deliteľa (násobok nie je ich súčin); koniec sledovaného času nepadne presne na spoločný okamih (nedá sa pomýliť o jedno); počet žiakov je v danom rozmedzí jediný a väčší ako obe veľkosti skupín
+- **Nesprávne možnosti z typických chýb:** súčin intervalov namiesto najmenšieho spoločného násobku; započítaný aj začiatok; nepremenené minúty na sekundy alebo hodiny na minúty; pri krúžku násobok bez žiakov navyše alebo číslo, ktoré spĺňa len jednu podmienku
+
+**Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
+
+1. Na výstražnom zariadení blikajú dve svetlá: prvé blikne každých {a} sekúnd, druhé každých {b} sekúnd. Práve teraz blikli obe naraz. Koľkokrát ešte bliknú obe naraz počas nasledujúcich {m} minút?
+2. Z konečnej zastávky odchádza autobus linky 1 každých {a} minút a autobus linky 2 každých {b} minút. O 6.00 odišli oba naraz. Koľkokrát ešte odídu oba naraz do {end}?
+3. Na krúžok chodí viac ako {lo} a menej ako {hi} žiakov. Keď ich vedúci rozdelí do skupín po {a}, {rest}. Keď ich rozdelí do skupín po {b}, znova {rest}. Koľko žiakov chodí na krúžok?
+
+**Príklady úloh:**
+
+#### `delitelnost-v-praxi:open:101`
+
+otvorená · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: ťažká · stav: draft
+
+Na výstražnom zariadení blikajú dve svetlá: prvé blikne každých 9 sekúnd, druhé každých 30 sekúnd. Práve teraz blikli obe naraz. Koľkokrát ešte bliknú obe naraz počas nasledujúcich 10 minút?
+
+**Správna odpoveď:** 6  
+**Vysvetlenie:** Obe svetlá bliknú naraz vždy po n(9; 30) = 90 sekundách. 10 minút je 10 · 60 = 600 sekúnd. 600 : 90 = 6, zvyšok 60 – naraz bliknú ešte 6-krát, naposledy po 540 sekundách.  
+**Typická chyba:** Spoločné bliknutie neprichádza po 9 · 30 = 270 sekundách, ale už po najmenšom spoločnom násobku (90 s). Terajšie bliknutie sa nepočíta – pýtame sa, koľkokrát bliknú ešte.
+
+#### `delitelnost-v-praxi:open:202`
+
+otvorená · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: ťažká · stav: draft
+
+Na výstražnom zariadení blikajú dve svetlá: prvé blikne každých 12 sekúnd, druhé každých 18 sekúnd. Práve teraz blikli obe naraz. Koľkokrát ešte bliknú obe naraz počas nasledujúcich 10 minút?
+
+**Správna odpoveď:** 16  
+**Vysvetlenie:** Obe svetlá bliknú naraz vždy po n(12; 18) = 36 sekundách. 10 minút je 10 · 60 = 600 sekúnd. 600 : 36 = 16, zvyšok 24 – naraz bliknú ešte 16-krát, naposledy po 576 sekundách.  
+**Typická chyba:** Spoločné bliknutie neprichádza po 12 · 18 = 216 sekundách, ale už po najmenšom spoločnom násobku (36 s). Terajšie bliknutie sa nepočíta – pýtame sa, koľkokrát bliknú ešte.
+
+#### `delitelnost-v-praxi:open:303`
+
+otvorená · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: ťažká · stav: draft
+
+Na krúžok chodí viac ako 10 a menej ako 25 žiakov. Keď ich vedúci rozdelí do skupín po 4, zostanú dvaja žiaci navyše. Keď ich rozdelí do skupín po 6, znova zostanú dvaja žiaci navyše. Koľko žiakov chodí na krúžok?
+
+**Správna odpoveď:** 14  
+**Vysvetlenie:** Bez žiakov, ktorí zostali navyše, by sa počet dal rozdeliť po 4 aj po 6, bol by teda násobkom čísla n(4; 6) = 12: 12, 24, 36, … Skutočný počet je o 2 väčší: 14, 26, 38, … Medzi 10 a 25 leží len 14.  
+**Typická chyba:** 12 sa dá rozdeliť do skupín po 4 aj po 6 bezo zvyšku – žiaci navyše by nezostali. A číslo, ktoré vyhovuje len jednej veľkosti skupín, nestačí.
+
+#### `delitelnost-v-praxi:mc:404`
+
+uzavretá · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: ťažká · stav: draft
+
+Z konečnej zastávky odchádza autobus linky 1 každých 18 minút a autobus linky 2 každých 30 minút. O 6.00 odišli oba naraz. Koľkokrát ešte odídu oba naraz do 16.00?
+
+A) 6 · B) 7 · C) 1 · D) 20
+
+**Správna odpoveď:** A) 6  
+**Vysvetlenie:** Oba autobusy odídu naraz vždy po n(18; 30) = 90 minútach. Od 6.00 do 16.00 je to 10 · 60 = 600 minút. 600 : 90 = 6, zvyšok 60 – naraz odídu ešte 6-krát, naposledy o 15.00.  
+**Typická chyba:** Spoločný odchod neprichádza po 18 · 30 = 540 minútach, ale už po najmenšom spoločnom násobku (90 min). Odchod o 6.00 sa nepočíta – pýtame sa, koľkokrát odídu ešte.
+
+#### `delitelnost-v-praxi:mc:505`
+
+uzavretá · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: ťažká · stav: draft
+
+Na výstražnom zariadení blikajú dve svetlá: prvé blikne každých 30 sekúnd, druhé každých 45 sekúnd. Práve teraz blikli obe naraz. Koľkokrát ešte bliknú obe naraz počas nasledujúcich 5 minút?
+
+A) 3 · B) 4 · C) 6 · D) 10
+
+**Správna odpoveď:** A) 3  
+**Vysvetlenie:** Obe svetlá bliknú naraz vždy po n(30; 45) = 90 sekundách. 5 minút je 5 · 60 = 300 sekúnd. 300 : 90 = 3, zvyšok 30 – naraz bliknú ešte 3-krát, naposledy po 270 sekundách.  
+**Typická chyba:** Spoločné bliknutie neprichádza po 30 · 45 = 1 350 sekundách, ale už po najmenšom spoločnom násobku (90 s). Terajšie bliknutie sa nepočíta – pýtame sa, koľkokrát bliknú ešte.
+
+#### `delitelnost-v-praxi:mc:606`
+
+uzavretá · Čísla a počtové výkony – Deliteľnosť: násobok, deliteľ, NSD, NSN · náročnosť: ťažká · stav: draft
+
+Na krúžok chodí viac ako 20 a menej ako 30 žiakov. Keď ich vedúci rozdelí do skupín po 6, zostanú traja žiaci navyše. Keď ich rozdelí do skupín po 9, znova zostanú traja žiaci navyše. Koľko žiakov chodí na krúžok?
+
+A) 21 · B) 18 · C) 27 · D) 22
+
+**Správna odpoveď:** A) 21  
+**Vysvetlenie:** Bez žiakov, ktorí zostali navyše, by sa počet dal rozdeliť po 6 aj po 9, bol by teda násobkom čísla n(6; 9) = 18: 18, 36, 54, … Skutočný počet je o 3 väčší: 21, 39, 57, … Medzi 20 a 30 leží len 21.  
+**Typická chyba:** 18 sa dá rozdeliť do skupín po 6 aj po 9 bezo zvyšku – žiaci navyše by nezostali. A číslo, ktoré vyhovuje len jednej veľkosti skupín, nestačí.

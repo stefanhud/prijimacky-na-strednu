@@ -118,7 +118,7 @@ export const kombinatorikaPodmienky: MathTemplate = {
             rule.condition === 'susedné pruhy nesmú mať rovnakú farbu'
               ? 'Dolný pruh sa musí líšiť len od stredného – rovnakú farbu ako horný mať môže.'
               : 'Pozorne si prečítaj podmienku: rozhoduje, koľko farieb zostáva pre ďalší pruh.',
-          difficulty: 2,
+          difficulty: rule.condition === 'farby sa môžu opakovať' ? 1 : 2,
         };
       }
       case 'obed': {

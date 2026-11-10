@@ -80,7 +80,7 @@ export const priemer: MathTemplate = {
       commonMistake:
         `Nový priemer nie je priemerom starého priemeru a novej hodnoty. ` +
         `Výpočet (${fmtNum(avg1)} + x) : 2 = ${fmtNum(avg2)} dá nesprávne x = ${fmtNum(Math.round(twoAverages * 10) / 10)}.`,
-      difficulty: variant.min < 0 ? 3 : 2,
+      difficulty: 2,
       unit: variant.unit,
     };
   },

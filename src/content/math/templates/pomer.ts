@@ -84,7 +84,7 @@ export const pomer: MathTemplate = {
       commonMistake:
         `Prvé číslo pomeru patrí k tomu, čo je v zadaní uvedené ako prvé, druhé číslo k tomu, čo je uvedené ako druhé. ` +
         `Ak ich vymeníš, vyjde ${u(other)}.`,
-      difficulty: 1,
+      difficulty: 2,
       unit: variant.unit,
     };
   },

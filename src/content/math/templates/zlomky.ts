@@ -82,7 +82,7 @@ function arithmetic(rng: Rng): {
       wrong = [reduce(a * c, b * d), reduce(b * c, a * d), reduce(a + d, b + c)];
       mistake = 'Pri delení prevráť druhý zlomok (deliteľa), nie prvý, a potom násob.';
     }
-    const difficulty: Difficulty = op === '·' ? 1 : op === ':' ? 3 : 2;
+    const difficulty: Difficulty = op === '·' ? 1 : 2;
     return { expr, result, wrong, steps, mistake, difficulty };
   });
 }

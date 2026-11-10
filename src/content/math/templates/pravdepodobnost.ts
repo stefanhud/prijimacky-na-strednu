@@ -95,7 +95,7 @@ export const pravdepodobnost: MathTemplate = {
       commonMistake:
         `Pravdepodobnosť je počet priaznivých možností delený počtom všetkých možností, nie počtom ostatných. ` +
         `Zlomok vždy skráť na základný tvar.`,
-      difficulty: kindCount === 4 ? 2 : 1,
+      difficulty: 1,
       answerKind: 'fraction',
     };
   },

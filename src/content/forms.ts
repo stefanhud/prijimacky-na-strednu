@@ -74,6 +74,8 @@ export const NOUNS = {
   dielik: { one: 'dielik', few: 'dieliky', many: 'dielikov' },
   /** nominatív / akuzatív: má 1 možnosť, 3 možnosti, 5 možností */
   moznost: { one: 'možnosť', few: 'možnosti', many: 'možností' },
+  /** nominatív / akuzatív: tvorí 1 diel, 2 diely, 5 dielov; o 3 diely viac */
+  diel: { one: 'diel', few: 'diely', many: 'dielov' },
 } satisfies Record<string, CountForms>;
 
 /**

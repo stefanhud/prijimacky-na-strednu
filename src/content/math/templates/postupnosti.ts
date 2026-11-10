@@ -138,7 +138,8 @@ export const postupnosti: MathTemplate = {
         return {
           prompt: fill(variant.text, { intro: p.intro, question: fill(p.back.text, { x }) }),
           correct: String(answer),
-          distractors: [rounded, Math.round(x / p.a), Math.floor(x / p.d), answer + 1, answer - 1, exact ? answer + 2 : p.back.kind === 'najviac' ? Math.ceil(steps) + 1 : Math.floor(steps) + 1]
+          // The last three only fill up: with a small answer the typical mistakes often give the same number.
+          distractors: [rounded, Math.round(x / p.a), Math.floor(x / p.d), answer + 1, answer - 1, exact ? answer + 2 : p.back.kind === 'najviac' ? Math.ceil(steps) + 1 : Math.floor(steps) + 1, answer + 2, answer - 2, answer + 3]
             .filter((v) => v > 0 && v !== answer)
             .map(String),
           explanation:

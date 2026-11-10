@@ -145,7 +145,7 @@ export const percentaVPraxi: MathTemplate = {
           distractors: [simple, deposit * (1 + p / 100), after - deposit, deposit * (1 + p / 100) ** 3].map((x) => fmtMoney(Math.round(x * 100) / 100)),
           explanation: `Po prvom roku je na účte ${fmtNum(deposit)} · ${fmtNum(1 + p / 100)} = ${fmtMoney(deposit * (1 + p / 100))}, po druhom roku ${fmtMoney(deposit * (1 + p / 100))} · ${fmtNum(1 + p / 100)} = ${fmtMoney(after)}.`,
           commonMistake: `V druhom roku sa úrok počíta aj z úroku z prvého roka. Dvakrát ${fmtPercent(p)} z pôvodného vkladu dáva len ${fmtMoney(simple)}.`,
-          difficulty: 3,
+          difficulty: 2,
           unit: '€',
         };
       }

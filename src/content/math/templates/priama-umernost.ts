@@ -81,7 +81,12 @@ export const priamaUmernost: MathTemplate = {
             answer: m2,
             show: ml,
             wrong: [(m1 * n1) / n2, m1 + (n2 - n1), m1 * n2, m1 / n1].map((x) => Math.round(x)),
-            steps: `Na jednu palacinku treba ${m1} : ${n1} = ${fmtNum(m1 / n1)} ml mlieka, na ${n2} palaciniek ${n2} · ${fmtNum(m1 / n1)} = ${fmtNum(m2)} ml. (Alebo: ${n2} : ${n1} = ${fmtNum(n2 / n1)}-krát viac palaciniek, teda aj ${fmtNum(n2 / n1)}-krát viac mlieka.)`,
+            // Numbers are printed only when they are short decimals: not 250 : 12 = 20,8333… and not 1,666…-krát.
+            steps:
+              (Number.isInteger((m1 * 100) / n1)
+                ? `Na jednu palacinku treba ${m1} : ${n1} = ${fmtNum(m1 / n1)} ml mlieka, na ${n2} palaciniek ${n2} · ${fmtNum(m1 / n1)} = ${fmtNum(m2)} ml.`
+                : `Na jednu palacinku treba ${m1} : ${n1} ml mlieka, na ${n2} palaciniek ${n2}-krát viac: ${m1} : ${n1} · ${n2} = ${fmtNum(m2)} ml.`) +
+              (n2 > n1 && Number.isInteger((n2 * 100) / n1) ? ` (Alebo: ${n2} : ${n1} = ${fmtNum(n2 / n1)}-krát viac palaciniek, teda aj ${fmtNum(n2 / n1)}-krát viac mlieka.)` : ''),
             difficulty: 2,
             unit: 'ml',
           };

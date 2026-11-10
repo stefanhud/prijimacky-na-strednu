@@ -162,7 +162,12 @@ export const dataVPraxi: MathTemplate = {
             otherRounding,
             atLeast,
             Math.round(share) + 5,
-          ].map(fmtPercent),
+            // Fill-ins for the rare chart where the mistakes above give the same number.
+            Math.round(share) - 5,
+            Math.round(share) + 10,
+          ]
+            .filter((x) => x > 0 && x < 100)
+            .map(fmtPercent),
           explanation: `Všetkých žiakov je ${counts.join(' + ')} = ${total}. Aspoň ${books} prečítalo ${counts.slice(k).join(' + ')} = ${atLeast} žiakov. To je ${atLeast} : ${total} · 100 ≐ ${oneDecimal(share)} %, po zaokrúhlení ${fmtPercent(Math.round(share))}.`,
           commonMistake: `„Aspoň ${books}“ zahŕňa aj žiakov, ktorí prečítali práve ${books}. A pýtame sa na percentá, nie na počet žiakov.`,
           difficulty: 3,

@@ -105,7 +105,8 @@ function twoBrackets(rng: Parameters<MathTemplate['generate']>[0]): Equation {
     const rest = a * (x - p);
     if (rest % c !== 0) return null;
     const q = x - rest / c;
-    if (q === 0 || Math.abs(q) > 12) return null;
+    // q = p would put the same bracket on both sides (7 · (x − 3) = 6 · (x − 3)): solved at a glance.
+    if (q === 0 || q === p || Math.abs(q) > 12) return null;
     const k = a - c;
     const ap = a * p;
     const cq = c * q;

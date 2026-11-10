@@ -115,7 +115,7 @@ export const zlomkyCelok: MathTemplate = {
             .map((x) => fmtNum(x)),
           explanation: `Zostávajú ${show(f)} súboru, teda stiahnutých je ${f.d - f.n}/${f.d} súboru, čo je ${mb(done)}. 1/${f.d} súboru je ${fmtNum(done)} : ${f.d - f.n} = ${mb(done / (f.d - f.n))} a celý súbor má ${fmtNum(done / (f.d - f.n))} · ${f.d} = ${mb(whole)}.`,
           commonMistake: `Zlomok ${show(f)} patrí k časti, ktorá ešte zostáva – stiahnutá časť je ${f.d - f.n}/${f.d} súboru.`,
-          difficulty: 3,
+          difficulty: 2,
           unit: 'MB',
         };
       }

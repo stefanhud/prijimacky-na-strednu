@@ -80,7 +80,7 @@ export const vedeckyZapis: MathTemplate = {
         distractors: [appended, big * 10, big / 10, big * 100].map((x) => fmtNum(x)),
         explanation: `Vynásobiť číslom 10${sup(n)} znamená posunúť desatinnú čiarku o ${n} miest doprava: ${fmtNum(a)} → ${fmtNum(big)}.`,
         commonMistake: `K cifrám ${m} sa nepripisuje ${n} núl – desatinná čiarka sa posúva o ${n} miest a ${digits - 1} z nich zaberú cifry za čiarkou.`,
-        difficulty: 2,
+        difficulty: 1,
       };
     }
     const context = fill(ctx.text, { big: fmtNum(big) });
@@ -91,7 +91,7 @@ export const vedeckyZapis: MathTemplate = {
         distractors: [n - 1, n + 1, zeros, n + 2, n - 2].filter((x) => x > 0).map(String),
         explanation: `${fmtNum(big)} = ${sci(a, n)}: desatinnú čiarku posunieme o ${n} miest doľava, aby pred ňou zostala jedna cifra. Exponent je n = ${n}.`,
         commonMistake: `Exponent nie je počet núl na konci čísla (${zeros}). Je to počet miest, o ktoré sa posunie desatinná čiarka.`,
-        difficulty: 2,
+        difficulty: 1,
       };
     }
     return {
@@ -100,7 +100,7 @@ export const vedeckyZapis: MathTemplate = {
       distractors: [sci(a, n - 1), sci(a, n + 1), sci(a, zeros), sci(a, n - 2), sci(a, n + 2)],
       explanation: `${fmtNum(big)} = ${sci(a, n)}: desatinnú čiarku posunieme o ${n} miest doľava, aby pred ňou zostala jedna cifra (1 ≤ a < 10).`,
       commonMistake: `Exponent nie je počet núl na konci čísla (${zeros}) – je to počet miest, o ktoré sa posunie desatinná čiarka (${n}).`,
-      difficulty: 2,
+      difficulty: 1,
     };
   },
 };

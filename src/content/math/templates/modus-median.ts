@@ -117,7 +117,7 @@ export const modusMedian: MathTemplate = {
         variant.ask === 'median'
           ? `Medián je prostredná hodnota až po usporiadaní podľa veľkosti. Prostredné číslo neusporiadaného zoznamu (${fmtNum(unsortedMiddle)}) nie je medián.`
           : `Modus je hodnota, ktorá sa vyskytuje najčastejšie, nie počet jej výskytov (${occurrences}).`,
-      difficulty: variant.ask === 'median' && n % 2 === 0 ? 3 : 2,
+      difficulty: variant.ask === 'median' ? 2 : 1,
     };
   },
 };

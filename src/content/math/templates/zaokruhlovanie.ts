@@ -80,7 +80,7 @@ export const zaokruhlovanie: MathTemplate = {
       distractors: candidates,
       explanation: `Rozhoduje prvá cifra za miestom, na ktoré zaokrúhľuješ: ${digit}. ${direction}: ${show(rounded, place.decimals)}.`,
       commonMistake: 'Zaokrúhľovanie nie je odseknutie čísla. Ak je prvá cifra za daným miestom 5 alebo viac, zaokrúhli nahor.',
-      difficulty: place.decimals > 0 ? 2 : 1,
+      difficulty: 1,
       unit: variant.unit,
     };
   },

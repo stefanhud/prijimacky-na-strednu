@@ -74,7 +74,7 @@ export const priemerVPraxi: MathTemplate = {
         distractors: [2 * target - avg, target + (target - avg), target, (k + 1) * target, need + k].map((x) => fmtNum(x)),
         explanation: `Po ${k + 1} testoch má byť súčet bodov ${k + 1} · ${target} = ${(k + 1) * target}. Doteraz má ${k} · ${avg} = ${k * avg} bodov, teda potrebuje ${(k + 1) * target} − ${k * avg} = ${need} bodov.`,
         commonMistake: `Nestačí získať o ${target - avg} bodov viac, ako je cieľový priemer – rozdiel ${target - avg} bodov chýba v každom z ${k} doterajších testov.`,
-        difficulty: 3,
+        difficulty: 2,
       };
     }
     const { avg, x, times, emil } = retry(() => {

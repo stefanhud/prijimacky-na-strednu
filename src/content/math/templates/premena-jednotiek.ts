@@ -87,7 +87,7 @@ export const premenaJednotiek: MathTemplate = {
           : conv.big.includes('²') || conv.big === 'ha'
             ? 'Pri jednotkách obsahu je prevodové číslo väčšie ako pri dĺžke: 1 m² = 100 dm², lebo 1 m = 10 dm a 10 · 10 = 100.'
             : 'Pri premene na menšiu jednotku násob, pri premene na väčšiu jednotku deľ.',
-      difficulty: conv.factor === 60 || conv.big.includes('²') || conv.big === 'ha' ? 2 : 1,
+      difficulty: conv.big.includes('²') || conv.big === 'ha' ? 2 : 1,
       unit: to,
     };
   },

@@ -31,7 +31,29 @@ function allTasks(template: MathTemplate): Task[] {
   return TYPES.flatMap((type) => SEEDS.map((seed) => generateTask(template, type, seed)));
 }
 
+/**
+ * Seeds spread over everything the app can draw (0 … 999 999), not only the small ones above: a
+ * generator must never throw. In November 2026 three generators failed for one seed in a few
+ * thousand (too few different wrong options), which the 300 seeds above never met.
+ */
+const WIDE_SEEDS = Array.from({ length: 1500 }, (_, i) => (i * 666_667 + 12_345) % 1_000_000);
+
 describe('all templates', () => {
+  for (const template of MATH_TEMPLATES) {
+    test(`${template.id}: generates for seeds from the whole range, without long decimals`, () => {
+      for (const type of TYPES) {
+        for (const seed of WIDE_SEEDS) {
+          const task = generateTask(template, type, seed);
+          if (task.type === 'mc') assert.equal(new Set(task.options).size, 4, `${task.id}: ${task.options.join(' | ')}`);
+          // 0,833333333 h in an explanation: the number should have been rounded or written another way.
+          for (const text of [task.prompt, task.correct, task.explanation, task.commonMistake ?? '']) {
+            assert.doesNotMatch(text, /,\d{5,}/, `${task.id}: "${text}"`);
+          }
+        }
+      }
+    });
+  }
+
   test('unique ids, 3–6 wording variants each, every generated topic exists in the plan', () => {
     assert.equal(new Set(MATH_TEMPLATES.map((t) => t.id)).size, MATH_TEMPLATES.length);
     assert.ok(new Set(MATH_TEMPLATES.map((t) => t.topic)).size >= 24);
@@ -1564,5 +1586,299 @@ describe('solids and spatial imagination – answers re-computed from the drawin
         assert.ok(close(x, 2 * (a + b) * (c - c2)), `${task.id}: ${prompt}`);
       }
     }
+  });
+});
+
+describe('batch 6 (2026-11-10, harder tasks for one-step topics) – answers re-solved from the prompt', () => {
+  test('pytagoras-v-praxi: every length re-computed with the Pythagorean theorem', () => {
+    const kinds = new Set<string>();
+    for (const task of allTasks(byId('pytagoras-v-praxi'))) {
+      const prompt = plain(task.prompt);
+      const n = numbersIn(prompt);
+      const x = value(task);
+      if (/kosoštvorca/.test(prompt)) {
+        kinds.add('kosostvorec');
+        assert.ok(close(x, 4 * Math.hypot(n[0] / 2, n[1] / 2)), `${task.id}: ${prompt}`);
+      } else if (/Štít/.test(prompt)) {
+        kinds.add('stit');
+        const [z, r] = n;
+        const v = Math.sqrt(r * r - (z / 2) ** 2);
+        assert.ok(v >= 2.5 && v <= 0.8 * z, `${task.id}: a gable ${z} m wide and ${v} m high`);
+        assert.ok(close(x, (z * v) / 2), `${task.id}: ${prompt}`);
+      } else if (/Rebrík/.test(prompt)) {
+        kinds.add('rebrik');
+        const [l, a1, a2] = n;
+        const [h1, h2] = [Math.sqrt(l * l - a1 * a1), Math.sqrt(l * l - a2 * a2)];
+        assert.ok(a1 < a2 && a2 < h2, `${task.id}: the foot must stay closer to the wall than the top is high`);
+        assert.ok(close(x, (h1 - h2) * 100) && x > 0, `${task.id}: ${prompt}`);
+      } else if (/lichobežník/.test(prompt)) {
+        kinds.add('lichobeznik');
+        const [a, c, v] = n;
+        assert.ok(a > c, task.id);
+        assert.ok(close(x, a + c + 2 * Math.hypot((a - c) / 2, v)), `${task.id}: ${prompt}`);
+      } else if (/cyklisti/.test(prompt)) {
+        kinds.add('cyklisti');
+        const [v1, v2, t] = n;
+        assert.ok(close(x, Math.hypot(v1 * t, v2 * t)), `${task.id}: ${prompt}`);
+      } else {
+        kinds.add('skratka');
+        const [a, b] = n;
+        assert.ok(close(x, a + b - Math.hypot(a, b)), `${task.id}: ${prompt}`);
+      }
+      // Whole triples: every root in the explanation is exact.
+      for (const [, radicand] of plain(task.explanation).matchAll(/√(\d+(?: \d{3})*(?:,\d+)?)/g)) {
+        const r = Math.sqrt(parseNumber(radicand)!);
+        assert.ok(close(r * 10, Math.round(r * 10)), `${task.id}: √${radicand} is not exact`);
+      }
+    }
+    assert.equal(kinds.size, 6);
+  });
+
+  test('pomer-v-praxi: parts re-computed from the ratio', () => {
+    const kinds = new Set<string>();
+    for (const task of allTasks(byId('pomer-v-praxi'))) {
+      const prompt = plain(task.prompt);
+      const n = numbersIn(prompt);
+      const x = value(task);
+      if (/Betón/.test(prompt)) {
+        kinds.add('beton');
+        const [a, b, c, total] = n;
+        const i = ['cementu', 'piesku', 'štrku'].findIndex((w) => prompt.includes(`kilogramov ${w}`));
+        assert.ok(i >= 0 && close(x, (total / (a + b + c)) * [a, b, c][i]), `${task.id}: ${prompt}`);
+      } else if (/Sestry/.test(prompt)) {
+        kinds.add('brigada');
+        const [a, b, diff] = n;
+        assert.ok(b - a >= 2, `${task.id}: the difference must not be one part`);
+        assert.ok(close(x, (diff / (b - a)) * (a + b)), `${task.id}: ${prompt}`);
+      } else if (/orieškov/.test(prompt)) {
+        kinds.add('oriesky');
+        const [a, b, almonds] = n;
+        assert.ok(close(x, (almonds / b) * (a + b)), `${task.id}: ${prompt}`);
+      } else if (/sirup/.test(prompt)) {
+        kinds.add('sirup');
+        const [one, b1, total, , b2] = n;
+        const syrup = total / (one + b1);
+        assert.ok(b2 > b1 && Number.isInteger(syrup), task.id);
+        // After adding the answer the ratio of syrup to water is 1 : b2.
+        assert.ok(close((b1 * syrup + x) / syrup, b2), `${task.id}: ${prompt}`);
+      } else if (/Obdĺžnik/.test(prompt)) {
+        kinds.add('obdlznik');
+        const [o, a, b] = n;
+        const k = o / 2 / (a + b);
+        assert.ok(close(x, a * k * b * k) && close(2 * (a * k + b * k), o), `${task.id}: ${prompt}`);
+      } else {
+        kinds.add('uhly');
+        const [a, b, c] = n;
+        const unit = 180 / (a + b + c);
+        assert.ok(Number.isInteger(unit), task.id);
+        assert.ok(close(x, unit * (/najväčší/.test(prompt) ? Math.max(a, b, c) : Math.min(a, b, c))), `${task.id}: ${prompt}`);
+      }
+    }
+    assert.equal(kinds.size, 6);
+  });
+
+  test('slovne-ulohy-viac: the answer satisfies the conditions of the text', () => {
+    const kinds = new Set<string>();
+    const times = (text: string) => (/dvakrát/.test(text) ? 2 : /trikrát/.test(text) ? 3 : NaN);
+    for (const task of allTasks(byId('slovne-ulohy-viac'))) {
+      const prompt = plain(task.prompt);
+      const n = numbersIn(prompt);
+      const x = value(task);
+      assert.ok(Number.isInteger(x) && x > 0, `${task.id}: ${task.correct}`);
+      if (/vstupeniek/.test(prompt)) {
+        kinds.add('vstupenky');
+        const [count, total, p1, p2] = n;
+        assert.ok(p2 < p1 && x >= 20 && count - x >= 20, task.id);
+        assert.equal(x * p2 + (count - x) * p1, total, `${task.id}: ${prompt}`);
+      } else if (/skupiny/.test(prompt)) {
+        kinds.add('skupiny');
+        const [total, d] = n;
+        const m = times(prompt);
+        const first = (total - d) / (m + 2);
+        const i = ['prvá', 'druhá', 'tretia'].findIndex((w) => prompt.includes(`nazbierala ${w} skupina`));
+        assert.ok(Number.isInteger(first) && i >= 0, task.id);
+        assert.equal(x, [first, first + d, m * first][i], `${task.id}: ${prompt}`);
+      } else if (/Myslím/.test(prompt)) {
+        kinds.add('myslene');
+        const [a, b, c, r] = n;
+        assert.equal((a * x + (/pripočítam/.test(prompt) ? b : -b)) / c, r, `${task.id}: ${prompt}`);
+      } else if (/po sebe idúcich/.test(prompt)) {
+        kinds.add('po-sebe');
+        const sum = n[n.length - 1];
+        const step = /prirodzených/.test(prompt) ? 1 : 2;
+        const middle = sum / 3;
+        assert.ok(Number.isInteger(middle), task.id);
+        if (/ párnych/.test(prompt)) assert.equal(middle % 2, 0, task.id);
+        if (/nepárnych/.test(prompt)) assert.equal(middle % 2, 1, task.id);
+        assert.equal(x, /najväčšie/.test(prompt) ? middle + step : middle - step, `${task.id}: ${prompt}`);
+      } else if (/traktor/.test(prompt)) {
+        kinds.add('praca');
+        const [a, b] = n;
+        assert.ok(a > b, `${task.id}: the older tractor is the slower one`);
+        assert.ok(close(1 / a + 1 / b, 1 / x), `${task.id}: ${prompt}`);
+      } else {
+        kinds.add('vek');
+        const [a, b] = n;
+        const m = times(prompt);
+        assert.ok(x >= 2 && a - b >= 20, task.id);
+        assert.equal(a + x, m * (b + x), `${task.id}: ${prompt}`);
+      }
+    }
+    assert.equal(kinds.size, 6);
+  });
+
+  test('suradnice-utvary: lengths, areas and points re-computed from the coordinates', () => {
+    type P = [number, number];
+    const pointsIn = (text: string): P[] => [...text.matchAll(/\[(−?\d+); (−?\d+)\]/g)].map((m) => [parseNumber(m[1])!, parseNumber(m[2])!]);
+    /** A point answer: the whole point in an MC task, the asked coordinate in an open one. */
+    const assertPoint = (task: Task, prompt: string, expected: P) => {
+      if (task.type === 'mc') assert.deepEqual(pointsIn(plain(task.correct))[0], expected, `${task.id}: ${prompt}`);
+      else assert.equal(value(task), expected[/x-ovú/.test(prompt) ? 0 : 1], `${task.id}: ${prompt}`);
+    };
+    const kinds = new Set<string>();
+    for (const task of allTasks(byId('suradnice-utvary'))) {
+      const prompt = plain(task.prompt);
+      const pts = pointsIn(prompt);
+      for (const [px, py] of pts) assert.ok(Math.abs(px) <= 9 && Math.abs(py) <= 9, `${task.id}: point outside the grid`);
+      if (/vrcholy obdĺžnika ABCD\./.test(prompt)) {
+        kinds.add('obdlznik');
+        const [a, b, c, d] = pts;
+        assert.ok(a[1] === b[1] && b[0] === c[0] && c[1] === d[1] && d[0] === a[0], `${task.id}: not a rectangle`);
+        const [w, h] = [Math.abs(b[0] - a[0]), Math.abs(c[1] - b[1])];
+        assert.ok(a[0] * b[0] < 0 || b[1] * c[1] < 0, `${task.id}: the rectangle should cross an axis`);
+        assert.equal(value(task), /obsah/.test(prompt) ? w * h : 2 * (w + h), `${task.id}: ${prompt}`);
+      } else if (/tri vrcholy obdĺžnika/.test(prompt)) {
+        kinds.add('vrchol');
+        const [a, b, c] = pts;
+        // B is the corner between A and C: the sides AB and BC are parallel to the axes.
+        assert.ok((a[0] === b[0] && b[1] === c[1]) || (a[1] === b[1] && b[0] === c[0]), `${task.id}: ${prompt}`);
+        assertPoint(task, prompt, [a[0] + c[0] - b[0], a[1] + c[1] - b[1]]);
+      } else if (/Aký obsah má trojuholník/.test(prompt)) {
+        kinds.add('trojuholnik');
+        const [a, b, c] = pts;
+        assert.equal(a[1], b[1], task.id);
+        // The shoelace formula – independent of „base times height“.
+        const shoelace = Math.abs(a[0] * (b[1] - c[1]) + b[0] * (c[1] - a[1]) + c[0] * (a[1] - b[1])) / 2;
+        assert.ok(Number.isInteger(shoelace) && shoelace > 0, task.id);
+        assert.equal(value(task), shoelace, `${task.id}: ${prompt}`);
+      } else if (/stred úsečky/.test(prompt)) {
+        kinds.add(/Bod S je stred/.test(prompt) ? 'stred' : 'stred-spat');
+        if (/Bod S je stred/.test(prompt)) {
+          const [a, b] = pts;
+          assertPoint(task, prompt, [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]);
+        } else {
+          const [s, a] = pts;
+          assertPoint(task, prompt, [2 * s[0] - a[0], 2 * s[1] - a[1]]);
+        }
+      } else {
+        kinds.add('obvod');
+        const [a, b, c] = pts;
+        assert.ok(a[1] === b[1] && a[0] === c[0], `${task.id}: the right angle must be at A`);
+        const [p, q] = [Math.abs(b[0] - a[0]), Math.abs(c[1] - a[1])];
+        assert.ok(close(value(task), p + q + Math.hypot(p, q)), `${task.id}: ${prompt}`);
+      }
+      if (task.type === 'mc' && task.correct.startsWith('[')) {
+        // No wrong option is a point the task itself names.
+        const named = pts.map((q) => q.join(';'));
+        for (const o of task.options.filter((o) => o !== task.correct)) assert.ok(!named.includes(pointsIn(plain(o))[0].join(';')), `${task.id}: option ${o} is a given point`);
+      }
+    }
+    assert.equal(kinds.size, 6);
+  });
+
+  test('cele-cisla-uvahy: expressions evaluated again, numbers found by brute force', async () => {
+    const { PAYMENTS } = await import('./templates/cele-cisla-uvahy');
+    /** The value of „(−3)²“, „−3²“, „−(−3)“, „−3 · (−2)“, „−3 − 2“, „−3 + 2“ or „3 · (−2)“ – written here once more, independently. */
+    const evaluate = (text: string): number => {
+      const shapes: [RegExp, (n: number, m: number) => number][] = [
+        [/^\(−(\d)\)²$/, (n) => n * n],
+        [/^\(−(\d)\)³$/, (n) => -n * n * n],
+        [/^−(\d)²$/, (n) => -(n * n)],
+        [/^−\(−(\d)\)$/, (n) => n],
+        [/^−(\d) · \(−(\d)\)$/, (n, m) => n * m],
+        [/^−(\d) − (\d)$/, (n, m) => -n - m],
+        [/^−(\d) \+ (\d)$/, (n, m) => -n + m],
+        [/^(\d) · \(−(\d)\)$/, (n, m) => -(n * m)],
+      ];
+      for (const [shape, f] of shapes) {
+        const m = shape.exec(text);
+        if (m) return f(Number(m[1]), Number(m[2]));
+      }
+      throw new Error(`unknown expression "${text}"`);
+    };
+    const kinds = new Set<string>();
+    for (const task of allTasks(byId('cele-cisla-uvahy'))) {
+      const prompt = plain(task.prompt);
+      const n = numbersIn(prompt);
+      if (/Ktorý z výrazov/.test(prompt)) {
+        kinds.add('najvacsi');
+        assert.equal(task.type, 'mc');
+        if (task.type !== 'mc') continue;
+        const values = task.options.map((o) => evaluate(plain(o)));
+        assert.equal(new Set(values).size, 4, `${task.id}: two expressions with the same value`);
+        assert.ok(task.options.some((o) => /^\(−\d\)²$/.test(plain(o))) && task.options.some((o) => /^−\d²$/.test(plain(o))), `${task.id}: the pair (−n)² and −n² is missing`);
+        const wanted = /najväčšiu/.test(prompt) ? Math.max(...values) : Math.min(...values);
+        assert.equal(evaluate(plain(task.correct)), wanted, `${task.id}: ${task.options.join(' | ')}`);
+        // The explanation gives the value of every option.
+        for (const [i, o] of task.options.entries()) assert.ok(plain(task.explanation).includes(`${plain(o)} = ${values[i] < 0 ? '−' : ''}${Math.abs(values[i])}`), `${task.id}: ${o}`);
+      } else if (/teplota/.test(prompt)) {
+        kinds.add('zmeny');
+        const [t0, up, d1, d2] = n;
+        const night = t0 + up - d1 - d2;
+        assert.ok(t0 < 0 && night < t0, task.id);
+        assert.equal(value(task), /Aká bola teplota v noci/.test(prompt) ? night : t0 - night, `${task.id}: ${prompt}`);
+      } else if (/Súčin dvoch/.test(prompt)) {
+        kinds.add('sucin-sucet');
+        const [product, sum] = n;
+        const pairs: [number, number][] = [];
+        for (let a = -200; a <= 200; a++) for (let b = a; b <= 200; b++) if (a * b === product && a + b === sum) pairs.push([a, b]);
+        assert.equal(pairs.length, 1, `${task.id}: ${pairs.length} pairs with product ${product} and sum ${sum}`);
+        assert.ok(pairs[0][0] < 0, `${task.id}: at least one number should be negative`);
+        assert.equal(value(task), /menšie/.test(prompt) ? pairs[0][0] : pairs[0][1], `${task.id}: ${prompt}`);
+      } else {
+        kinds.add('ucet');
+        const [start, pay, end] = n;
+        const k = Number(Object.entries(PAYMENTS).find(([, words]) => prompt.includes(words))![0]);
+        assert.ok(start < 0 && end !== 0, task.id);
+        assert.equal(start + pay - k * value(task), end, `${task.id}: ${prompt}`);
+      }
+    }
+    assert.equal(kinds.size, 4);
+  });
+
+  test('delitelnost-v-praxi: meetings counted one by one, the club size found by trying every number', async () => {
+    const { LEFT_OVER } = await import('./templates/delitelnost-v-praxi');
+    const kinds = new Set<string>();
+    for (const task of allTasks(byId('delitelnost-v-praxi'))) {
+      const prompt = plain(task.prompt);
+      const x = value(task);
+      /** Moments (after the start, up to `total`) when both periods meet – counted by walking through the time. */
+      const meetings = (a: number, b: number, total: number) => {
+        let count = 0;
+        for (let t = 1; t <= total; t++) if (t % a === 0 && t % b === 0) count++;
+        return count;
+      };
+      if (/svetlá/.test(prompt)) {
+        kinds.add('svetla');
+        const [a, b, m] = numbersIn(prompt);
+        assert.ok(b % a !== 0 && lcm(a, b) !== a * b && (m * 60) % lcm(a, b) !== 0, `${task.id}: ${prompt}`);
+        assert.equal(x, meetings(a, b, m * 60), `${task.id}: ${prompt}`);
+      } else if (/autobus/.test(prompt)) {
+        kinds.add('linky');
+        const [, a, b] = /každých (\d+) minút a autobus linky 2 každých (\d+) minút/.exec(prompt)!.map(Number);
+        const total = (Number(/do (\d+)\.00\?/.exec(prompt)![1]) - 6) * 60;
+        assert.ok(b % a !== 0 && lcm(a, b) !== a * b && total % lcm(a, b) !== 0, `${task.id}: ${prompt}`);
+        assert.equal(x, meetings(a, b, total), `${task.id}: ${prompt}`);
+      } else {
+        kinds.add('kruzok');
+        const [lo, hi, a, b] = numbersIn(prompt);
+        const r = Number(Object.entries(LEFT_OVER).find(([, words]) => prompt.includes(words))![0]);
+        const fits: number[] = [];
+        for (let n = lo + 1; n < hi; n++) if (n % a === r && n % b === r) fits.push(n);
+        assert.deepEqual(fits, [x], `${task.id}: ${prompt}`);
+        assert.ok(x > a && x > b && r < a && r < b, task.id);
+      }
+    }
+    assert.equal(kinds.size, 3);
   });
 });

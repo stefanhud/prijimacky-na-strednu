@@ -61,7 +61,7 @@ export const nsd: MathTemplate = {
         distractors: [g, y, a / smaller, x + 1, x - 1].filter((v) => v > 0).map((v) => fmtNum(v)),
         explanation: `Najväčší počet balíčkov je NSD(${a}, ${b}) = ${g}. Počet jabĺk v jednom balíčku: ${a} : ${g} = ${x} (počet hrušiek: ${b} : ${g} = ${y}).`,
         commonMistake: `NSD(${a}, ${b}) = ${g} je počet balíčkov. Otázka sa pýta, koľko jabĺk bude v jednom balíčku: ${a} : ${g}.`,
-        difficulty: 3,
+        difficulty: 2,
       };
     }
     const show = variant.id === 'kytice' ? (v: number) => fmtNum(v) : cm;

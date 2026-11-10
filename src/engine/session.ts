@@ -13,7 +13,7 @@ import {
 import { generateTask, type MathTemplate } from '../content/math/template';
 import { MATH_TEMPLATES } from '../content/math/templates';
 import { topicArea } from '../content/topics';
-import type { Subject, Task, TaskType } from '../content/types';
+import type { Difficulty, Subject, Task, TaskType } from '../content/types';
 import { dueMistakes, type Progress } from '../storage/progress-model';
 
 export interface SessionItem {
@@ -224,18 +224,33 @@ export const MOCK_AREAS: Record<Subject, Record<string, readonly [open: number, 
 const STATIC_SHARE = 0.25;
 
 /**
- * Chance that a generated slot draws two tasks and keeps the harder one. Most tasks in the real
- * test have several steps, so a mock test leans to the harder (multi-step) generators and variants:
- * about 14 % easy, 54 % medium and 32 % hard tasks instead of 21 / 54 / 25 %.
+ * SJL free tasks: chance that a generated slot draws two tasks and keeps the harder one, so a mock
+ * test leans to the harder generators and variants. (Math has a fixed mix instead – see MOCK_MIX.)
  */
 const HARDER_SHARE = 0.5;
+
+/**
+ * How many easy, medium and hard tasks a math mock test has (the scale is at `Difficulty`).
+ *
+ * T9 2026 rated by the same scale had 3 one-step tasks, 10 two-step ones and 17 with three or more
+ * steps or two ideas combined; by NIVaM's own analysis pupils solved 58 % of it on average, single
+ * tasks between 34 % and 81 %. Our hard generators sit at the hard end of the real hard tasks (the
+ * real ones include easy-to-guess MC puzzles), so a test takes two less of them.
+ *
+ * Before 2026-11-10 a test only leaned to harder tasks (two draws, keep the harder): about 5 easy,
+ * 16 medium and 9 hard ones, and two of the easy generators could meet in one test.
+ */
+export const MOCK_MIX: readonly [easy: number, medium: number, hard: number] = [3, 12, 15];
+
+/** Tasks drawn from each generator of a slot's topic; the wanted difficulty is chosen among them. */
+const DRAWS_PER_GENERATOR = 3;
 
 const pickOne = <T>(items: readonly T[], random: Random): T => items[Math.floor(random() * items.length)];
 
 /**
- * `count` tasks of one type from one area, each from a topic not used yet in this test (when
- * possible). Hand-written free tasks (math samples and logic, SJL standalone tasks) are mixed in
- * now and then, so a test is not the same samples every time. `used` collects task ids and topics.
+ * SJL: `count` tasks of one type from one area, each from a topic not used yet in this test (when
+ * possible). Hand-written standalone tasks are mixed in now and then, so a test is not the same
+ * samples every time. `used` collects task ids and topics.
  */
 function pickForArea(subject: Subject, area: string, type: TaskType, count: number, used: Set<string>, random: Random): Task[] {
   const templates = (subject === 'math' ? MATH_TEMPLATES : SJL_GENERATORS).filter((g) => topicArea(subject, g.topic) === area);
@@ -272,10 +287,103 @@ function byPlan(subject: Subject, type: TaskType, used: Set<string>, random: Ran
   );
 }
 
-/** Math mock test in the official format: 15 open tasks, then 15 MC tasks, areas as in MOCK_AREAS. */
+/** One of `items`, with a chance proportional to its weight (any of them when all weights are 0). */
+function pickWeighted<T>(items: readonly T[], weight: (item: T) => number, random: Random): T {
+  const total = items.reduce((sum, item) => sum + weight(item), 0);
+  if (total <= 0) return pickOne(items, random);
+  let r = random() * total;
+  for (const item of items) {
+    r -= weight(item);
+    if (r < 0) return item;
+  }
+  return items[items.length - 1];
+}
+
+interface Slot {
+  type: TaskType;
+  topic: string;
+}
+
+/**
+ * The topics of a math mock test: areas as in MOCK_AREAS, every topic of an area once before any
+ * repeats. An area with more tasks than topics (geometria 9 / 7, kombinatorika 4 / 3, logika 3 / 2)
+ * gives the extra tasks to topics that still have another generator – mostly telesa, as in the real
+ * test, never a second task of a topic's only generator.
+ */
+function mathSlots(type: TaskType, perTopic: Map<string, number>, random: Random): Slot[] {
+  const slots: Slot[] = [];
+  for (const [area, [open, mc]] of Object.entries(MOCK_AREAS.math)) {
+    const generators = MATH_TEMPLATES.filter((g) => topicArea('math', g.topic) === area);
+    const fixed = staticTasks('math').filter((t) => t.area === area && t.type === type);
+    const topics = [...new Set([...generators.map((g) => g.topic), ...fixed.map((t) => t.topic)])];
+    if (!topics.length) throw new Error(`No ${type} tasks for the math area ${area}`);
+    /** How many more different tasks the topic can give: one per generator, hand-written ones as one more. */
+    const room = (topic: string) => {
+      const own = generators.filter((g) => g.topic === topic).length;
+      const written = fixed.filter((t) => t.topic === topic).length;
+      return (own ? own + Math.min(written, 1) : Math.min(written, 3)) - (perTopic.get(topic) ?? 0);
+    };
+    for (let i = 0; i < (type === 'open' ? open : mc); i++) {
+      const fresh = topics.filter((t) => !perTopic.has(t));
+      const topic = fresh.length ? pickOne(fresh, random) : pickWeighted(topics, (t) => Math.max(room(t), 0), random);
+      perTopic.set(topic, (perTopic.get(topic) ?? 0) + 1);
+      slots.push({ type, topic });
+    }
+  }
+  return slots;
+}
+
+/**
+ * Math mock test in the official format: 15 open tasks, then 15 MC tasks, areas as in MOCK_AREAS and
+ * difficulties as in MOCK_MIX.
+ *
+ * Every slot first draws a few tasks from each generator of its topic (and takes the topic's
+ * hand-written tasks). The difficulties are then dealt like cards from a deck of 3 easy, 12 medium
+ * and 15 hard ones – topics with the least choice first, so that a topic which only has easy and
+ * medium tasks doesn't end up with a hard card. No generator and no hand-written task is used twice.
+ */
 export function mathMockTest(random: Random = Math.random): SessionItem[] {
+  const perTopic = new Map<string, number>();
+  const slots = [...mathSlots('open', perTopic, random), ...mathSlots('mc', perTopic, random)].map((slot) => {
+    const drawn = templatesForTopic(slot.topic).flatMap((g) =>
+      Array.from({ length: DRAWS_PER_GENERATOR }, () => generateTask(g, slot.type, newSeed(random))),
+    );
+    const fixed = staticTasks('math').filter((t) => t.topic === slot.topic && t.type === slot.type);
+    const candidates = [...drawn, ...fixed];
+    return { ...slot, candidates, levels: new Set(candidates.map((t) => t.difficulty)).size, task: undefined as Task | undefined };
+  });
+
+  const left = [...MOCK_MIX];
   const used = new Set<string>();
-  return [...byPlan('math', 'open', used, random), ...byPlan('math', 'mc', used, random)].map((t) => toItem(t, random));
+  const keyOf = (t: Task) => t.templateId ?? t.id;
+  /** The difficulty for a slot that can give these ones: a card that is left; otherwise the nearest. */
+  const deal = (have: Difficulty[]): Difficulty => {
+    const cards = ([1, 2, 3] as const).filter((d) => left[d - 1] > 0);
+    const fitting = cards.filter((d) => have.includes(d));
+    if (fitting.length) {
+      const level = pickWeighted(fitting, (d) => left[d - 1], random);
+      left[level - 1]--;
+      return level;
+    }
+    const pairs = have.flatMap((h) => cards.map((c) => ({ h, c })));
+    const best = pairs.reduce((a, b) => (Math.abs(b.h - b.c) < Math.abs(a.h - a.c) || (Math.abs(b.h - b.c) === Math.abs(a.h - a.c) && b.h > a.h) ? b : a));
+    left[best.c - 1]--;
+    return best.h;
+  };
+  // A stable sort of a shuffled list: the least choice first, ties in random order.
+  for (const slot of shuffle(slots, random).sort((a, b) => a.levels - b.levels)) {
+    const unused = slot.candidates.filter((t) => !used.has(keyOf(t)));
+    const candidates = unused.length ? unused : slot.candidates;
+    const level = deal([...new Set(candidates.map((t) => t.difficulty))]);
+    const pool = candidates.filter((t) => t.difficulty === level);
+    const written = pool.filter((t) => !t.templateId);
+    const generated = pool.filter((t) => t.templateId);
+    slot.task = written.length && (!generated.length || random() < STATIC_SHARE) ? pickOne(written, random) : pickOne(generated, random);
+    used.add(keyOf(slot.task));
+  }
+
+  const tasks = (type: TaskType) => shuffle(slots.filter((s) => s.type === type).map((s) => s.task!), random);
+  return [...tasks('open'), ...tasks('mc')].map((t) => toItem(t, random));
 }
 
 /**

@@ -100,7 +100,7 @@ export const spolocnyOdchod: MathTemplate = {
         distractors: wrong.map((w) => clock(start + w)),
         explanation: `${explanation} Od ${clock(start)} uplynie ${withCount(n, NOUNS.minuta)}, teda odídu znova naraz o ${clock(start + n)}.`,
         commonMistake,
-        difficulty: 3,
+        difficulty: 2,
       };
     }
     return {

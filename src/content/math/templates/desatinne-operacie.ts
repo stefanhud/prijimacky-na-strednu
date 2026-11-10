@@ -76,7 +76,7 @@ export const desatinneOperacie: MathTemplate = {
             .map((x) => fmtUnit(Math.round(x * 100) / 100, 'm')),
           explanation: `Odčítame pod sebou desatinnú čiarku pod desatinnou čiarkou: ${fmtNum(a / 100)} − ${fmtNum(b / 100, 2)} = ${fmtNum((a - b) / 100)}.`,
           commonMistake: `Čísla sa nesmú zarovnať sprava. ${fmtNum(b / 100)} je to isté ako ${fmtNum(b / 100, 2)}, nie ${fmtNum(b / 1000, 2)}.`,
-          difficulty: 2,
+          difficulty: 1,
           unit: 'm',
         };
       }
@@ -98,7 +98,7 @@ export const desatinneOperacie: MathTemplate = {
             .map(eur),
           explanation: `Cena = cena za 1 ${unit} · množstvo = ${fmtNum(cents / 100, 2)} · ${fmtNum(hundredths / 100)} = ${eur(price)}.`,
           commonMistake: `Pri násobení desatinných čísel má výsledok toľko desatinných miest, koľko majú oba činitele spolu. Odhad pomôže: ${fmtNum(hundredths / 100)} ${unit} je ${hundredths < 100 ? 'menej' : 'viac'} ako 1 ${unit}, takže cena je ${hundredths < 100 ? 'nižšia' : 'vyššia'} ako ${eur(cents)}.`,
-          difficulty: 2,
+          difficulty: 1,
           unit: '€',
         };
       }

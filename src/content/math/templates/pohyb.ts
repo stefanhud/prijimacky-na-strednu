@@ -33,6 +33,9 @@ interface Problem {
   difficulty: 1 | 2 | 3;
 }
 
+/** Whether a number has at most two decimal places (so it can be printed in an explanation). */
+const twoDecimals = (x: number) => Math.abs(x * 100 - Math.round(x * 100)) < 1e-9;
+
 /** "2 hodiny 30 minút", "1 hodinu", "45 minút" – word forms from the reviewed table. */
 function duration(minutes: number): string {
   const h = Math.floor(minutes / 60);
@@ -95,15 +98,20 @@ export const pohyb: MathTemplate = {
           const s = rng.pick([5, 6, 8, 10, 12, 15, 21]);
           const minutes = rng.pick(range(25, 150, 5));
           const v = (s * 60) / minutes;
-          if (v * 10 !== Math.round(v * 10) || v < 6 || v > 18) return null;
+          // Whole hours would make it one division (15 km za 1 hodinu), so the time always has minutes.
+          if (v * 10 !== Math.round(v * 10) || v < 6 || v > 18 || minutes % 60 === 0) return null;
+          const perMinute = `Za 1 minútu prebehla ${s} : ${minutes} km, za hodinu (60 minút) 60-krát viac: ${s} : ${minutes} · 60 = ${fmtNum(v)} km/h.`;
           return {
             vars: { s: km(s), time: duration(minutes) },
             answer: v,
             unit: 'km/h',
             wrong: [s / minutes, minutes / s, (s * 100) / minutes, s * (minutes / 60)].map((x) => Math.round(x * 100) / 100),
-            steps: `${duration(minutes)} = ${fmtNum(minutes / 60)} h. Rýchlosť v = s : t = ${s} : ${fmtNum(minutes / 60)} = ${fmtNum(v)} km/h. (Alebo: za 1 minútu ${s} : ${minutes} km, za 60 minút 60-krát viac.)`,
+            // The time in hours is shown only when it is a short decimal (75 min = 1,25 h, but 50 min = 0,8333… h).
+            steps: twoDecimals(minutes / 60)
+              ? `${duration(minutes)} = ${fmtNum(minutes / 60)} h. Rýchlosť v = s : t = ${s} : ${fmtNum(minutes / 60)} = ${fmtNum(v)} km/h. (Alebo: za 1 minútu ${s} : ${minutes} km, za 60 minút 60-krát viac.)`
+              : perMinute,
             mistakeNote: `Ak vydelíš kilometre minútami (${s} : ${minutes}), dostaneš rýchlosť v km za minútu, nie v km/h.`,
-            difficulty: 3,
+            difficulty: 2,
           };
         }
         default: {
@@ -117,7 +125,11 @@ export const pohyb: MathTemplate = {
             answer: minutes,
             unit: 'min',
             wrong: [(s * 60) / Math.abs(v1 - v2), (s * 60) / v1, s / (v1 + v2), (s * 30) / (v1 + v2)].map((x) => Math.round(x * 10) / 10),
-            steps: `Cyklisti idú oproti sebe, takže sa za hodinu priblížia o ${v1} + ${v2} = ${v1 + v2} km. Čas t = ${s} : ${v1 + v2} = ${fmtNum(s / (v1 + v2))} h = ${fmtNum(minutes)} min.`,
+            steps:
+              `Cyklisti idú oproti sebe, takže sa za hodinu priblížia o ${v1} + ${v2} = ${v1 + v2} km. ` +
+              (twoDecimals(s / (v1 + v2))
+                ? `Čas t = ${s} : ${v1 + v2} = ${fmtNum(s / (v1 + v2))} h = ${fmtNum(minutes)} min.`
+                : `Čas t = ${s} : ${v1 + v2} h, v minútach ${s} : ${v1 + v2} · 60 = ${fmtNum(minutes)} min.`),
             mistakeNote: 'Keď idú dvaja oproti sebe, ich rýchlosti sa sčítajú. Rozdiel rýchlostí sa počíta, keď jeden dobieha druhého.',
             difficulty: 3,
           };

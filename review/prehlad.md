@@ -66,6 +66,14 @@ Koľkokrát sa jedna veličina zväčší, toľkokrát sa druhá zmenší.
 
 > Príklad: 4 robotníci za 6 dní, 3 robotníci za 4 · 6 : 3 = 8 dní
 
+### Spoločná práca
+
+**1/a + 1/b = 1/t**
+
+Ak jeden urobí celú prácu za a hodín a druhý za b hodín, za hodinu urobia 1/a a 1/b práce. Časy sa nesčítajú – sčítajú sa časti práce za jednu hodinu.
+
+> Príklad: Jeden za 6 h, druhý za 3 h: 1/6 + 1/3 = 1/2 práce za hodinu, spolu im to trvá 2 hodiny
+
 ## Čísla a výrazy
 
 ### Poradie počtových výkonov
@@ -214,6 +222,15 @@ a a c sú rovnobežné strany (základne), v je vzdialenosť medzi nimi.
 
 > Príklad: a = 10 cm, c = 6 cm, v = 4 cm: S = (10 + 6) · 4 : 2 = 32 cm²
 
+### Kosoštvorec
+
+**o = 4 · a**  
+**S = e · f : 2**
+
+Uhlopriečky e a f sú na seba kolmé a navzájom sa rozpoľujú. Stranu a vypočítaš Pytagorovou vetou z polovíc uhlopriečok.
+
+> Príklad: e = 6 cm, f = 8 cm: S = 6 · 8 : 2 = 24 cm²; a² = 3² + 4² = 25, a = √25 = 5 cm, o = 4 · 5 = 20 cm
+
 ### Kruh a kružnica
 
 **o = 2 · π · r = π · d**  
@@ -247,6 +264,15 @@ Súčet vnútorných uhlov každého trojuholníka je 180°, v štvoruholníku 3
 Vedľajšie uhly ležia vedľa seba na priamke, vrcholové oproti sebe pri pretnutí dvoch priamok.
 
 > Príklad: Uhol 130°: vedľajší má 180° − 130° = 50°, vrcholový 130°
+
+### Body v súradnicovej sústave
+
+**A[x; y]**  
+**stred úsečky: priemer súradníc**
+
+Prvá súradnica je x (vodorovná os), druhá y (zvislá os). Dĺžka úsečky rovnobežnej s osou je rozdiel súradníc: od väčšej odčítaj menšiu, aj keď je záporná.
+
+> Príklad: A[−3; 2], B[5; 2]: dĺžka AB = 5 − (−3) = 8; stred úsečky AB má x = (−3 + 5) : 2 = 1 a y = 2
 
 ## Telesá
 

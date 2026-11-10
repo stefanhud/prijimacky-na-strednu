@@ -59,6 +59,12 @@ import { sietKocky } from './siet-kocky';
 import { stavbyZKociek } from './stavby-z-kociek';
 import { hranol } from './hranol';
 import { zlozeneTelesa } from './zlozene-telesa';
+import { pytagorasVPraxi } from './pytagoras-v-praxi';
+import { pomerVPraxi } from './pomer-v-praxi';
+import { slovneUlohyViac } from './slovne-ulohy-viac';
+import { suradniceUtvary } from './suradnice-utvary';
+import { celeCislaUvahy } from './cele-cisla-uvahy';
+import { delitelnostVPraxi } from './delitelnost-v-praxi';
 
 /**
  * Generator templates. The first 10 are the ones listed in docs/obsah-matematika.md; the next 14
@@ -131,4 +137,11 @@ export const MATH_TEMPLATES: MathTemplate[] = [
   stavbyZKociek,
   hranol,
   zlozeneTelesa,
+  // Harder tasks for topics that only had one-step generators (2026-11-10, after NIVaM's analysis of T9 2026).
+  pytagorasVPraxi,
+  pomerVPraxi,
+  slovneUlohyViac,
+  suradniceUtvary,
+  celeCislaUvahy,
+  delitelnostVPraxi,
 ];
