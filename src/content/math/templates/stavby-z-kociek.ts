@@ -35,7 +35,7 @@ const REBUILD_MIXED = 'Rovnaký objem chceme poskladať z {p} kociek s hranou {b
 const cm = (x: number) => fmtUnit(x, 'cm');
 
 /** Heights by row (from the back, the top of the plan) and column; 0 = no cube. */
-function randomPlan(rng: Rng, minCols: number): number[][] {
+export function randomPlan(rng: Rng, minCols: number): number[][] {
   return retry(() => {
     const w = rng.int(minCols, 4);
     const d = rng.int(2, 3);
@@ -51,7 +51,7 @@ function randomPlan(rng: Rng, minCols: number): number[][] {
  * The plan with an empty square around it, and an arrow for the view asked about: below the plan
  * pointing up (from the front), or right of it pointing left (from the right).
  */
-function planGrid(h: number[][], view?: 'spredu' | 'sprava'): GridFigure {
+export function planGrid(h: number[][], view?: 'spredu' | 'sprava'): GridFigure {
   const w = h[0].length;
   const d = h.length;
   const cells: GridCell[] = h.flatMap((row, y) => row.flatMap((n, x) => (n > 0 ? [[x + 1, y + 1] as GridCell] : [])));
@@ -61,7 +61,7 @@ function planGrid(h: number[][], view?: 'spredu' | 'sprava'): GridFigure {
   return { cols: w + 2, rows: d + 2, cells, outlined: true, labels };
 }
 
-const front = (h: number[][]) => h[0].map((_, x) => Math.max(...h.map((row) => row[x])));
+export const front = (h: number[][]) => h[0].map((_, x) => Math.max(...h.map((row) => row[x])));
 const right = (h: number[][]) => h.map((row) => Math.max(...row));
 const sum = (xs: number[]) => xs.reduce((s, x) => s + x, 0);
 const list = (xs: number[]) => xs.join(', ');

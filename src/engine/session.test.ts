@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
 
-import { READING_TEXTS, SJL_STANDALONE_MIX, topicsWithContent } from '../content';
+import { MATH_SETS, READING_TEXTS, SJL_STANDALONE_MIX, topicsWithContent } from '../content';
+import { topicArea } from '../content/topics';
 import { createRng } from '../content/math/rng';
 import { findTask, staticTasks } from '../content';
 import type { Task } from '../content/types';
@@ -13,11 +14,14 @@ import {
   MOCK_AREAS,
   MOCK_FORMAT,
   MOCK_MIX,
+  MOCK_SET_TASKS,
   mathMockTest,
   mistakesDrill,
+  setDrill,
   similarTask,
   sjlMockTest,
   spreadKinds,
+  stimulusNote,
   textDrill,
   topicDrill,
 } from './session';
@@ -139,7 +143,88 @@ describe('mock test plans', () => {
     }
     const average = (topic: string) => (perTopic.get(topic) ?? 0) / TESTS;
     assert.ok(average('telesa') >= 1.6, `telesa: ${average('telesa')} per test`);
-    for (const topic of perTopic.keys()) assert.ok(average(topic) >= 1, `${topic}: ${average(topic)} per test`);
+    // A set can bring a topic twice (two tariff tasks); then another topic of that area has to wait for the next test.
+    for (const topic of perTopic.keys()) assert.ok(average(topic) >= 0.85, `${topic}: ${average(topic)} per test`);
+  });
+
+  test('a math mock test has two sets – three tasks and two tasks to one „zadanie“ – kept together', () => {
+    const seen = new Set<string>();
+    for (let s = 1; s <= 200; s++) {
+      const items = mathMockTest(seeded(s));
+      const keys = items.map((i) => i.task.stimulus?.key);
+      const sets = [...new Set(keys.filter((k): k is string => !!k))];
+      assert.equal(sets.length, MOCK_SET_TASKS.length, `seed ${s}: ${sets}`);
+      const sizes = sets.map((key) => keys.filter((k) => k === key).length).sort((a, b) => b - a);
+      assert.deepEqual(sizes, [...MOCK_SET_TASKS], `seed ${s}`);
+      const types = new Set<string>();
+      for (const key of sets) {
+        const at = keys.flatMap((k, i) => (k === key ? [i] : []));
+        assert.equal(at[at.length - 1] - at[0], at.length - 1, `seed ${s}: the tasks of ${key} are not next to each other`);
+        const tasks = at.map((i) => items[i].task);
+        assert.equal(new Set(tasks.map((t) => t.type)).size, 1, `seed ${s}: ${key} mixes open and MC tasks`);
+        // In the order of the set, and all with the same „zadanie“.
+        assert.deepEqual(tasks.map((t) => t.templateId), [...tasks.map((t) => t.templateId)].sort(), `seed ${s}: ${key}`);
+        for (const t of tasks) assert.deepEqual(t.stimulus, tasks[0].stimulus);
+        types.add(tasks[0].type);
+        seen.add(key.split(':')[0]);
+      }
+      assert.equal(types.size, 2, `seed ${s}: one set among the open tasks, the other among the MC tasks`);
+    }
+    assert.equal(seen.size, MATH_SETS.length, 'every set shows up in some test');
+  });
+
+  test('every set fits the plan of a test, as open tasks and as MC tasks', () => {
+    for (const set of MATH_SETS) {
+      const perArea = new Map<string, number>();
+      for (const task of set.tasks) perArea.set(topicArea('math', task.topic), (perArea.get(topicArea('math', task.topic)) ?? 0) + 1);
+      for (const [area, count] of perArea) {
+        const [open, mc] = MOCK_AREAS.math[area];
+        assert.ok(count <= Math.min(open, mc), `${set.id}: ${count} tasks of ${area}, but a test has only ${Math.min(open, mc)} of one type`);
+      }
+    }
+  });
+
+  test('stimulusNote names the tasks of a set: „úlohy 4 – 6“, „úlohy 20 a 21“', () => {
+    const items = mathMockTest(seeded(7));
+    const keys = items.map((i) => i.task.stimulus?.key);
+    for (const [i, key] of keys.entries()) {
+      const note = stimulusNote(items, i);
+      if (!key) {
+        assert.equal(note, undefined);
+        continue;
+      }
+      const [first, last] = [keys.indexOf(key) + 1, keys.lastIndexOf(key) + 1];
+      assert.equal(note, `K tomuto zadaniu patria úlohy ${first}${last - first === 1 ? ' a ' : ' – '}${last}.`);
+    }
+    // A set task on its own (in „Moje chyby“) gets no note.
+    assert.equal(stimulusNote(setDrill(MATH_SETS[0].id, seeded(1)).slice(0, 1), 0), undefined);
+  });
+});
+
+describe('set drills', () => {
+  test('a set drill is the three tasks of the set with one „zadanie“, open and MC mixed, new numbers every time', () => {
+    for (const set of MATH_SETS) {
+      const first = setDrill(set.id, seeded(1));
+      assert.deepEqual(first.map((i) => i.task.templateId), [1, 2, 3].map((n) => `${set.id}-${n}`));
+      assert.equal(new Set(first.map((i) => i.task.type)).size, 2, set.id);
+      for (const item of first) {
+        assert.deepEqual(item.task.stimulus, first[0].task.stimulus);
+        assert.equal(item.task.subject, 'math');
+        // A set task can be found again from its id („Moje chyby“ and the task code).
+        assert.deepEqual(findTask(item.task.id), item.task);
+        assert.ok(hasSimilar(item.task));
+      }
+      assert.notEqual(setDrill(set.id, seeded(2))[0].task.stimulus!.key, first[0].task.stimulus!.key);
+    }
+    assert.deepEqual(setDrill('zadanie-nie-je', seeded(1)), []);
+  });
+
+  test('set tasks stay out of topic drills', () => {
+    for (const set of MATH_SETS) {
+      for (const { topic } of set.tasks) {
+        for (const item of topicDrill('math', topic, seeded(3))) assert.equal(item.task.stimulus, undefined, `${topic}: ${item.task.id}`);
+      }
+    }
   });
 });
 

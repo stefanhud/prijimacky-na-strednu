@@ -10,6 +10,7 @@ import { BAG_ITEMS, BEAD_COLOURS, MONTHS, POLYGONS_GEN, QUADRANTS, SPORTS, UNIT_
 import { findTopic } from '../topics';
 import type { Task, TaskType } from '../types';
 import { createRng, gcd, lcm } from './rng';
+import { MATH_SETS, SET_TEMPLATES, templatesOfSet } from './sets';
 import { generateTask, type MathTemplate } from './template';
 import { MATH_TEMPLATES } from './templates';
 import { PLACES } from './templates/data-v-praxi';
@@ -38,8 +39,11 @@ function allTasks(template: MathTemplate): Task[] {
  */
 const WIDE_SEEDS = Array.from({ length: 1500 }, (_, i) => (i * 666_667 + 12_345) % 1_000_000);
 
+/** The topic generators and the generators of the set tasks („zadanie-cyklotrasa-2“). */
+const ALL_TEMPLATES = [...MATH_TEMPLATES, ...SET_TEMPLATES];
+
 describe('all templates', () => {
-  for (const template of MATH_TEMPLATES) {
+  for (const template of ALL_TEMPLATES) {
     test(`${template.id}: generates for seeds from the whole range, without long decimals`, () => {
       for (const type of TYPES) {
         for (const seed of WIDE_SEEDS) {
@@ -63,10 +67,10 @@ describe('all templates', () => {
     }
   });
 
-  for (const template of MATH_TEMPLATES) {
+  for (const template of ALL_TEMPLATES) {
     test(`${template.id}: well-formed tasks`, () => {
       for (const task of allTasks(template)) {
-        const texts = [task.prompt, task.correct, task.explanation, task.commonMistake ?? ''];
+        const texts = [task.prompt, task.correct, task.explanation, task.commonMistake ?? '', ...(task.stimulus ? [task.stimulus.title, ...task.stimulus.body] : [])];
         if (task.type === 'mc') texts.push(...task.options);
         for (const text of texts) {
           assert.doesNotMatch(text, /\{|\}|NaN|undefined|Infinity|null/, `${task.id}: "${text}"`);
@@ -1880,5 +1884,161 @@ describe('batch 6 (2026-11-10, harder tasks for one-step topics) – answers re-
       }
     }
     assert.equal(kinds.size, 3);
+  });
+});
+
+describe('sets: a „zadanie“ with three tasks', () => {
+  /** The tasks of a set for one seed, with the given types. */
+  const setTasks = (setId: string, seed: number, types: TaskType[]) => templatesOfSet(setId).map((t, i) => generateTask(t, types[i % types.length], seed));
+  /** „1 h 12 min“, „48 min“, „2 h“ → minutes. */
+  const minutesOf = (text: string) => Number(/(\d+) h/.exec(text)?.[1] ?? 0) * 60 + Number(/(\d+) min/.exec(text)?.[1] ?? 0);
+  const total = (xs: number[]) => xs.reduce((a, b) => a + b, 0);
+
+  test('six sets of three tasks, ids like zadanie-…-2, topics from the plan', () => {
+    assert.ok(MATH_SETS.length >= 6);
+    assert.equal(new Set(ALL_TEMPLATES.map((t) => t.id)).size, ALL_TEMPLATES.length, 'a set task has the id of another generator');
+    for (const set of MATH_SETS) {
+      assert.match(set.id, /^zadanie-[a-z]+$/);
+      assert.equal(set.tasks.length, 3, set.id);
+      assert.deepEqual(templatesOfSet(set.id).map((t) => t.id), [1, 2, 3].map((n) => `${set.id}-${n}`));
+      for (const task of set.tasks) assert.ok(findTopic('math', task.topic), `${set.id}: unknown topic ${task.topic}`);
+      assert.ok(set.about.length > 10 && set.params && set.constraints && set.mistakes, set.id);
+    }
+  });
+
+  test('one seed gives one „zadanie“: the same for all tasks of the set and for both task types', () => {
+    for (const set of MATH_SETS) {
+      for (const seed of SEEDS.slice(0, 150)) {
+        const tasks = [...setTasks(set.id, seed, ['open']), ...setTasks(set.id, seed, ['mc'])];
+        const first = tasks[0].stimulus!;
+        assert.equal(first.key, `${set.id}:${seed}`);
+        assert.equal(first.title, set.title);
+        assert.ok(first.body.length >= 1 && (first.table || first.chart || first.grid), `${set.id}: a „zadanie“ needs a text and a table, chart or figure`);
+        for (const task of tasks) assert.deepEqual(task.stimulus, first, `${task.id}: another „zadanie“ than ${tasks[0].id}`);
+        // The open and the MC version of a task ask the same and have the same answer.
+        for (let i = 0; i < 3; i++) assert.equal(tasks[i].correct, tasks[i + 3].correct, tasks[i].id);
+        assert.deepEqual(tasks.slice(0, 3).map((t) => t.topic), set.tasks.map((t) => t.topic));
+      }
+    }
+  });
+
+  test('zadanie-cyklotrasa: speed, share and time re-computed from the table', () => {
+    const routes = new Set<string>();
+    for (const seed of SEEDS) {
+      const [speed, share, time] = setTasks('zadanie-cyklotrasa', seed, ['open', 'mc']);
+      const rows = speed.stimulus!.table!.rows.map((r) => ({ km: parseNumber(r[1])!, min: minutesOf(r[2]) }));
+      routes.add(speed.stimulus!.table!.rows[0][0]);
+      assert.equal(rows.length, 3);
+      const asked = Number(/na (\d)\. úseku/.exec(speed.prompt)![1]) - 1;
+      assert.ok(rows[asked].min % 60 !== 0, `${speed.id}: whole hours make the speed one division`);
+      assert.ok(close(value(speed), rows[asked].km / (rows[asked].min / 60)), speed.id);
+      const longest = Math.max(...rows.map((r) => r.km));
+      const exact = (longest / total(rows.map((r) => r.km))) * 100;
+      assert.ok(!Number.isInteger(exact) && Math.abs((exact % 1) - 0.5) > 0.1, `${share.id}: ${exact} % does not round clearly`);
+      assert.equal(value(share), Math.round(exact), share.id);
+      const pause = numbersIn(plain(time.prompt))[0];
+      assert.equal(value(time), total(rows.map((r) => r.min)) + 2 * pause, time.id);
+    }
+    assert.equal(routes.size, 3, 'all three routes appear');
+  });
+
+  test('zadanie-beh: kilometres, mean and missing laps re-computed from the chart', () => {
+    for (const seed of SEEDS) {
+      const [km, mean, missing] = setTasks('zadanie-beh', seed, ['mc', 'open']);
+      const st = km.stimulus!;
+      const bars = st.chart!.bars;
+      const lap = numbersIn(plain(st.body[0]))[1];
+      const rate = parseNumber(/kolo (\d+,\d+)/.exec(plain(st.body[1]))![1])!;
+      const cls = /trieda (9\. [A-D])\?/.exec(plain(km.prompt))![1];
+      assert.ok(close(value(km), (bars.find((b) => plain(b.label) === cls)!.value * lap) / 1000), km.id);
+      const sum = total(bars.map((b) => b.value));
+      assert.ok(close(value(mean), sum / 4) && Number.isInteger(sum / 4), mean.id);
+      const target = numbersIn(plain(missing.prompt))[0];
+      assert.ok(value(missing) > 0 && close((sum + value(missing)) * rate, target), `${missing.id}: ${sum} + ${missing.correct} laps at ${rate} € ≠ ${target} €`);
+    }
+  });
+
+  test('zadanie-klubovna: area, perimeter and price re-computed from the polygon', () => {
+    for (const seed of SEEDS) {
+      const [area, strip, carpet] = setTasks('zadanie-klubovna', seed, ['open', 'mc']);
+      const grid = area.stimulus!.grid!;
+      const points = grid.polygon!;
+      assert.equal(points.length, 6, area.id);
+      // Shoelace formula and the sum of the edges; every edge follows a grid line.
+      let twice = 0;
+      let around = 0;
+      points.forEach(([x1, y1], i) => {
+        const [x2, y2] = points[(i + 1) % points.length];
+        assert.ok(x1 === x2 || y1 === y2, `${area.id}: a slanted wall`);
+        assert.ok([x1, x2].every((x) => x >= 1 && x <= grid.cols - 1) && [y1, y2].every((y) => y >= 1 && y <= grid.rows - 1), `${area.id}: the plan touches the edge of the grid`);
+        twice += x1 * y2 - x2 * y1;
+        around += Math.abs(x2 - x1) + Math.abs(y2 - y1);
+      });
+      const floor = Math.abs(twice) / 2;
+      assert.equal(value(area), floor, area.id);
+      assert.equal(value(strip), around, strip.id);
+      const [price, , , discount] = numbersIn(plain(carpet.prompt));
+      assert.ok(floor * price > 200, `${carpet.id}: the discount must apply`);
+      assert.ok(close(value(carpet), (floor * price * (100 - discount)) / 100), `${carpet.id}: ${carpet.prompt}`);
+    }
+  });
+
+  test('zadanie-stavba: volume, front view and missing cubes re-computed from the plan', () => {
+    for (const seed of SEEDS) {
+      const [volume, view, missing] = setTasks('zadanie-stavba', seed, ['mc', 'open']);
+      const grid = volume.stimulus!.grid!;
+      const [cols, rows] = [grid.cols - 2, grid.rows - 2];
+      const h = Array.from({ length: rows }, () => Array.from({ length: cols }, () => 0));
+      for (const { cell, text } of grid.labels!) if (/^\d+$/.test(text)) h[cell[1] - 1][cell[0] - 1] = Number(text);
+      assert.ok(grid.labels!.some((l) => l.text === '↑'), `${volume.id}: the arrow of the front view is missing`);
+      const all = h.flat();
+      const edge = numbersIn(plain(volume.stimulus!.body[0]))[0];
+      assert.equal(value(volume), total(all) * edge ** 3, volume.id);
+      assert.equal(value(view), total(h[0].map((_, x) => Math.max(...h.map((r) => r[x])))), view.id);
+      assert.equal(value(missing), cols * rows * Math.max(...all) - total(all), missing.id);
+      assert.ok(value(missing) > 0, `${missing.id}: the building is already a cuboid`);
+    }
+  });
+
+  test('zadanie-klzisko: prices re-computed from the price list', async () => {
+    const { ADULTS, CHILDREN } = await import('./sets/klzisko');
+    const count = (words: Record<number, string>, text: string) => Number(Object.entries(words).find(([, w]) => text.includes(w))![0]);
+    for (const seed of SEEDS) {
+      const [group, saving, school] = setTasks('zadanie-klzisko', seed, ['open', 'mc']);
+      const st = group.stimulus!;
+      // First row: weekend prices, second row: weekday prices.
+      const [[, A, K], [, a, k]] = st.table!.rows.map((r) => r.map((cell) => parseNumber(cell)!));
+      const family = parseNumber(/stojí (\d+,\d+)/.exec(plain(st.body[0]))![1])!;
+      const discount = numbersIn(plain(st.body[1]))[1];
+      assert.ok(a < A && k < K && K < A && k < a && k > 0, `${group.id}: prices out of order`);
+      const prompt = plain(group.prompt);
+      assert.ok(count(ADULTS, prompt) + count(CHILDREN, prompt) <= 20, `${group.id}: the group discount would apply`);
+      assert.ok(close(value(group), count(ADULTS, prompt) * a + count(CHILDREN, prompt) * k), group.id);
+      assert.ok(value(saving) > 0 && close(value(saving), 2 * A + 2 * K - family), saving.id);
+      const pupils = numbersIn(plain(school.prompt)).find((x) => x > 20 && x < 40)!;
+      assert.ok(close(value(school), ((pupils * k + 2 * a) * (100 - discount)) / 100), `${school.id}: ${school.prompt}`);
+    }
+  });
+
+  test('zadanie-volby: share, lead and chance re-computed from the table', async () => {
+    const { CANDIDATES } = await import('./sets/volby');
+    for (const seed of SEEDS) {
+      const [share, lead, chance] = setTasks('zadanie-volby', seed, ['mc', 'open']);
+      const table = share.stimulus!.table!;
+      const votes = table.rows.map((r) => r.slice(1).map(Number));
+      assert.equal(votes.length, 4);
+      const sums = votes.map(total).sort((x, y) => y - x);
+      assert.equal(new Set(sums).size, 4, `${share.id}: two candidates with the same number of votes`);
+      for (let c = 0; c < 3; c++) assert.ok([20, 25].includes(total(votes.map((r) => r[c]))), `${share.id}: a class of ${total(votes.map((r) => r[c]))}`);
+      const exact = (sums[0] / total(sums)) * 100;
+      assert.ok(!Number.isInteger(exact) && Math.abs((exact % 1) - 0.5) > 0.1, `${share.id}: ${exact} %`);
+      assert.equal(value(share), Math.round(exact), share.id);
+      assert.equal(value(lead), sums[0] - sums[1], lead.id);
+      const prompt = plain(chance.prompt);
+      const cls = table.header.findIndex((head) => prompt.includes(`triedy ${plain(head)}`)) - 1;
+      const who = table.rows.findIndex((r) => prompt.includes(`hlas pre ${CANDIDATES.find((c) => c.nom === r[0])!.acc}?`));
+      assert.ok(cls >= 0 && who >= 0, chance.id);
+      assert.ok(close(value(chance), (votes[who][cls] / total(votes.map((r) => r[cls]))) * 100) && Number.isInteger(value(chance)), chance.id);
+    }
   });
 });

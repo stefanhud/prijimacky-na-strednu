@@ -2,7 +2,7 @@ import { router, Stack, useLocalSearchParams } from 'expo-router';
 import type { ReactNode } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 
-import { mockTestAvailable, READING_TEXTS, SJL_MOCK_TEXTS_NEEDED, topicsWithContent } from '@/content';
+import { MATH_SETS, mockTestAvailable, READING_TEXTS, SJL_MOCK_TEXTS_NEEDED, topicsWithContent } from '@/content';
 import { NOUNS, withCount } from '@/content/forms';
 import { areasOf, SUBJECT_TITLES } from '@/content/topics';
 import type { Subject } from '@/content/types';
@@ -102,6 +102,36 @@ export default function SubjectScreen() {
             </Card>
           );
         })}
+
+      {subject === 'math' && MATH_SETS.length > 0 && (
+        <View style={{ gap: space.md }}>
+          <SectionTitle>Zadania s viacerými úlohami</SectionTitle>
+          <Txt variant="small" muted style={{ marginTop: -space.xs }}>
+            Jedno zadanie s tabuľkou alebo obrázkom a k nemu tri úlohy – ako v skutočnom teste. Zakaždým s novými číslami.
+          </Txt>
+          <Card style={{ gap: 0, paddingVertical: space.xs }}>
+            {MATH_SETS.map((set, i) => (
+              <PressRow
+                key={set.id}
+                last={i === MATH_SETS.length - 1}
+                onPress={() => router.push({ pathname: '/drill', params: { subject, set: set.id } })}
+                accessibilityLabel={`Zadanie ${set.title}`}>
+                <LeaderRow
+                  title={<Txt variant="bodyStrong">{set.title}</Txt>}
+                  right={
+                    <Txt variant="small" muted>
+                      {withCount(set.tasks.length, NOUNS.uloha)}
+                    </Txt>
+                  }
+                />
+                <Txt variant="caption" muted>
+                  {set.about}
+                </Txt>
+              </PressRow>
+            ))}
+          </Card>
+        </View>
+      )}
 
       {subject === 'sjl' &&
         // The classics (public-domain excerpts) first, then our own texts.

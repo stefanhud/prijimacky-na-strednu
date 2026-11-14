@@ -11,7 +11,7 @@ import { findTopic } from '@/content/topics';
 import type { Subject } from '@/content/types';
 import { celebrations } from '@/engine/celebrate';
 import { checkAnswer, type CheckResult } from '@/engine/check';
-import { hasSimilar, MAX_SIMILAR, mistakesDrill, similarTask, textDrill, toItem, topicDrill, type SessionItem } from '@/engine/session';
+import { hasSimilar, MAX_SIMILAR, mistakesDrill, setDrill, similarTask, textDrill, toItem, topicDrill, type SessionItem } from '@/engine/session';
 import { answeredToday, streak, type Progress } from '@/storage/progress-model';
 import { loadProgress, recordAnswers } from '@/storage/progress';
 import { CelebrationCards, Confetti } from '@/ui/celebration';
@@ -25,12 +25,13 @@ import { TaskView } from '@/ui/task-view';
 import { space, useColors, useSubjectPalette } from '@/ui/theme';
 
 /**
- * Practice with instant feedback. Three sources:
- * topic (10 tasks of one topic), text (all tasks of one SJL reading text), mode=mistakes ("Moje chyby").
+ * Practice with instant feedback. Four sources:
+ * topic (10 tasks of one topic), text (all tasks of one SJL reading text), set (a math „zadanie“ with
+ * its tasks, new numbers every time), mode=mistakes ("Moje chyby").
  * In development only, task=<id>,<id> opens exactly these tasks (for store screenshots).
  */
 export default function Drill() {
-  const params = useLocalSearchParams<{ subject?: string; topic?: string; text?: string; mode?: string; task?: string }>();
+  const params = useLocalSearchParams<{ subject?: string; topic?: string; text?: string; set?: string; mode?: string; task?: string }>();
   const subject: Subject = params.subject === 'sjl' ? 'sjl' : 'math';
   const mistakesMode = params.mode === 'mistakes';
   const pinned = __DEV__ && params.task ? params.task.split(',').flatMap((id) => findTask(id) ?? []) : null;
@@ -56,7 +57,7 @@ export default function Drill() {
     setAfter(null);
     if (mistakesMode) setItems(null);
     else if (pinned?.length) setItems(pinned.map((t) => toItem(t)));
-    else setItems(params.text ? textDrill(params.text) : topicDrill(subject, params.topic ?? ''));
+    else setItems(params.text ? textDrill(params.text) : params.set ? setDrill(params.set) : topicDrill(subject, params.topic ?? ''));
     loadProgress().then((p) => {
       setBefore(p);
       if (mistakesMode) setItems(mistakesDrill(p));
@@ -72,7 +73,9 @@ export default function Drill() {
     ? 'Moje chyby'
     : params.text
       ? findText(params.text)?.title
-      : findTopic(subject, params.topic ?? pinned?.[0]?.topic ?? '')?.title;
+      : params.set
+        ? items?.[0]?.task.stimulus && `Zadanie ${items[0].task.stimulus.title}`
+        : findTopic(subject, params.topic ?? pinned?.[0]?.topic ?? '')?.title;
   const header = <Stack.Screen options={{ title: title ?? 'Precvičovanie' }} />;
 
   if (items === null) {
@@ -217,6 +220,8 @@ function Summary({
   useReviewPrompt(after, correct, items.length);
   // Text tasks of different texts often share a prompt („Do ktorého žánru patrí ukážka?“) – the title tells them apart.
   const showTitles = new Set(items.map((i) => i.task.textId).filter(Boolean)).size > 1;
+  // The same for tasks of math sets when the drill is not one set („Moje chyby“): „Zadanie Cyklotrasa“.
+  const showSets = new Set(items.map((i) => i.task.stimulus?.key)).size > 1;
 
   return (
     <View style={{ flex: 1 }}>
@@ -265,6 +270,11 @@ function Summary({
                 {showTitles && item.task.textId && (
                   <Txt variant="caption" muted numberOfLines={1}>
                     {findText(item.task.textId)?.title}
+                  </Txt>
+                )}
+                {showSets && item.task.stimulus && (
+                  <Txt variant="caption" muted numberOfLines={1}>
+                    Zadanie {item.task.stimulus.title}
                   </Txt>
                 )}
               </View>

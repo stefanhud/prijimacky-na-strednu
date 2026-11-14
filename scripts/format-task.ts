@@ -1,7 +1,7 @@
 import { findText } from '../src/content';
 import { findTopic, areasOf } from '../src/content/topics';
 import { fmtNum } from '../src/content/format';
-import type { GridFigure, NumberLine, Task, TextChart, TextTable } from '../src/content/types';
+import type { GridFigure, NumberLine, Stimulus, Task, TextChart, TextTable } from '../src/content/types';
 
 export const LETTERS = ['A', 'B', 'C', 'D'];
 export const DIFFICULTY = { 1: 'ľahká', 2: 'stredná', 3: 'ťažká' } as const;
@@ -76,14 +76,28 @@ export function dataText(data: { table?: TextTable; chart?: TextChart; grid?: Gr
   return '';
 }
 
-/** One task as a Markdown block for the review sheet. */
-export function taskMarkdown(task: Task, heading = `#### ${task.id}`): string {
+/** The „zadanie“ of a math set as Markdown: its title, text and table, chart or figure. */
+export function stimulusMarkdown(stimulus: Stimulus): string[] {
+  return [`**Zadanie ${stimulus.title}**`, '', ...stimulus.body.flatMap((p) => [p, '']), ...dataMarkdown(stimulus)];
+}
+
+/** The same as plain text (for the CSV). */
+export function stimulusText(stimulus: Stimulus): string {
+  return [`Zadanie ${stimulus.title}`, ...stimulus.body, dataText(stimulus)].filter(Boolean).join('\n');
+}
+
+/**
+ * One task as a Markdown block for the review sheet. A task of a math set comes with its „zadanie“,
+ * unless the sheet has already printed it above the set's tasks (`withStimulus: false`).
+ */
+export function taskMarkdown(task: Task, heading = `#### ${task.id}`, withStimulus = true): string {
   const lines = [
     heading,
     '',
     `${TYPE[task.type]} · ${topicLabel(task)} · náročnosť: ${DIFFICULTY[task.difficulty]} · stav: ${task.reviewStatus}` +
       (task.textId ? ` · ukážka: ${findText(task.textId)?.title ?? task.textId}` : ''),
     '',
+    ...(task.stimulus && withStimulus ? stimulusMarkdown(task.stimulus) : []),
     ...dataMarkdown(task),
     task.prompt.replace(/\n/g, '  \n'),
     '',

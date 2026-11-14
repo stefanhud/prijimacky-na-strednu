@@ -10,7 +10,7 @@ import { findTopic, SUBJECT_TITLES } from '@/content/topics';
 import type { Subject } from '@/content/types';
 import { celebrations, type Celebration } from '@/engine/celebrate';
 import { checkAnswer, type CheckResult } from '@/engine/check';
-import { mockTest, MOCK_FORMAT, type SessionItem } from '@/engine/session';
+import { mockTest, MOCK_FORMAT, stimulusNote, type SessionItem } from '@/engine/session';
 import type { Progress } from '@/storage/progress-model';
 import { loadProgress, recordMock } from '@/storage/progress';
 import { CelebrationCards, Confetti } from '@/ui/celebration';
@@ -265,6 +265,7 @@ export default function Mock() {
           answer={answers[index] ?? ''}
           onChange={(a) => setAnswers((prev) => prev.map((x, i) => (i === index ? a : x)))}
           allowReport={false}
+          stimulusNote={stimulusNote(items, index)}
         />
       </Screen>
       <View style={[styles.footer, { borderTopColor: c.border, paddingBottom: space.sm + insets.bottom }]}>
@@ -384,7 +385,7 @@ function Results({
             </Row>
             {open === i && (
               <>
-                <TaskView item={item} answer={answers[i] ?? ''} onChange={() => undefined} revealed result={results[i]} />
+                <TaskView item={item} answer={answers[i] ?? ''} onChange={() => undefined} revealed result={results[i]} stimulusNote={stimulusNote(items, i)} />
                 {!answers[i]?.trim() && (
                   <Txt variant="small" muted>
                     Táto úloha zostala bez odpovede.

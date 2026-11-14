@@ -12,7 +12,8 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-import { MATH_LOGIC, MATH_SAMPLES, MATH_TEMPLATES, READING_TEXTS, SJL_GENERATORS, SJL_TASKS } from '../src/content';
+import { MATH_LOGIC, MATH_SAMPLES, MATH_SETS, MATH_TEMPLATES, READING_TEXTS, SET_TEMPLATES, SJL_GENERATORS, SJL_TASKS } from '../src/content';
+import { templatesOfSet } from '../src/content/math/sets';
 import * as LISTS from '../src/content/sjl/word-lists';
 import * as LIT from '../src/content/sjl/literature-lists';
 import * as FORMS from '../src/content/sjl/forms-lists';
@@ -25,7 +26,7 @@ import { BAG_ITEMS, DIGIT_COUNT_WORDS, MONTHS, NOUNS, QUADRANTS, QUADRANTS_IN, S
 import { generateTask } from '../src/content/math/template';
 import { SUBJECT_TITLES } from '../src/content/topics';
 import type { Task, TaskType } from '../src/content/types';
-import { dataMarkdown, dataText, DIFFICULTY, LETTERS, TYPE, taskMarkdown, topicLabel } from './format-task';
+import { dataMarkdown, dataText, DIFFICULTY, LETTERS, stimulusMarkdown, stimulusText, TYPE, taskMarkdown, topicLabel } from './format-task';
 
 const OUT = join(__dirname, '..', 'review');
 const MOOD_NAMES = { ozn: 'oznamovací', rozk: 'rozkazovací', podm: 'podmieňovací' } as const;
@@ -39,6 +40,9 @@ const EXAMPLE_SEEDS: [TaskType, number][] = [
   ['mc', 505],
   ['mc', 606],
 ];
+
+/** Seeds of the two examples printed for every math set. */
+const SET_EXAMPLE_SEEDS = [101, 404];
 
 const today = new Date().toLocaleDateString('sk-SK');
 const checklistNote =
@@ -88,6 +92,29 @@ function mathMarkdown(): string {
         return taskMarkdown(task, `#### \`${task.id}\``);
       }),
     );
+  }
+  out.push(
+    '## Zadania s viacerými úlohami',
+    '',
+    'Jedno zadanie (krátky text s tabuľkou, diagramom alebo obrázkom v sieti) a k nemu tri úlohy, ako v skutočnom teste. Zadanie aj všetky jeho úlohy vznikajú z jedného náhodného čísla, takže sedia spolu; v cvičnom teste sú dve zadania (jedno s tromi a jedno s dvoma úlohami). Pri každom zadaní sú dva príklady.',
+    '',
+  );
+  for (const set of MATH_SETS) {
+    out.push(
+      `### Zadanie ${set.title} · \`${set.id}\``,
+      '',
+      `- **Čo ukazuje:** ${set.about}`,
+      `- **Úlohy:** ${set.tasks.map((t, i) => `${i + 1}. ${t.title}`).join('; ')}`,
+      `- **Parametre:** ${set.params}`,
+      `- **Obmedzenia:** ${set.constraints}`,
+      `- **Nesprávne možnosti z typických chýb:** ${set.mistakes}`,
+      '',
+    );
+    for (const [k, seed] of SET_EXAMPLE_SEEDS.entries()) {
+      // Open and MC tasks alternate, the other way round in the second example.
+      const tasks = templatesOfSet(set.id).map((t, i) => generateTask(t, (i + k) % 2 === 0 ? 'open' : 'mc', seed));
+      out.push(`**Príklad ${k + 1}**`, '', ...stimulusMarkdown(tasks[0].stimulus!), ...tasks.map((task) => taskMarkdown(task, `#### \`${task.id}\``, false)));
+    }
   }
   return out.join('\n');
 }
@@ -213,7 +240,7 @@ function csv(tasks: Task[]): string {
     TYPE[t.type],
     DIFFICULTY[t.difficulty],
     t.textId ?? '',
-    [dataText(t), t.prompt].filter(Boolean).join('\n\n'),
+    [t.stimulus ? stimulusText(t.stimulus) : '', dataText(t), t.prompt].filter(Boolean).join('\n\n'),
     t.type === 'mc' ? t.options.map((o, i) => `${LETTERS[i]}) ${o}`).join('\n') : '',
     t.correct,
     t.type === 'open' ? (t.acceptedAnswers ?? []).join(', ') : '',
@@ -227,7 +254,11 @@ function csv(tasks: Task[]): string {
 }
 
 mkdirSync(OUT, { recursive: true });
-const generated = [...MATH_TEMPLATES, ...SJL_GENERATORS].flatMap((t) => EXAMPLE_SEEDS.map(([type, seed]) => generateTask(t, type, seed)));
+const generated = [
+  ...MATH_TEMPLATES.flatMap((t) => EXAMPLE_SEEDS.map(([type, seed]) => generateTask(t, type, seed))),
+  ...SET_TEMPLATES.flatMap((t) => SET_EXAMPLE_SEEDS.map((seed, k) => generateTask(t, k === 0 ? 'open' : 'mc', seed))),
+  ...SJL_GENERATORS.flatMap((t) => EXAMPLE_SEEDS.map(([type, seed]) => generateTask(t, type, seed))),
+];
 writeFileSync(join(OUT, 'matematika.md'), mathMarkdown());
 writeFileSync(join(OUT, 'slovencina.md'), sjlMarkdown());
 writeFileSync(join(OUT, 'tvary-slov.md'), formsMarkdown());

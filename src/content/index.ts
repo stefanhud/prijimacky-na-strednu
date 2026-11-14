@@ -1,5 +1,6 @@
 import { MATH_LOGIC } from './math/logic';
 import { MATH_SAMPLES } from './math/samples';
+import { MATH_SETS, SET_TEMPLATES } from './math/sets';
 import { generateTask, parseTaskId, type MathTemplate } from './math/template';
 import { MATH_TEMPLATES } from './math/templates';
 import { SJL_GENERATORS } from './sjl/generators';
@@ -8,7 +9,7 @@ import { SJL_TASKS } from './sjl/tasks';
 import { topicsOf, type Topic } from './topics';
 import type { ReadingText, Subject, Task } from './types';
 
-export { MATH_LOGIC, MATH_SAMPLES, MATH_TEMPLATES, READING_TEXTS, SJL_GENERATORS, SJL_TASKS };
+export { MATH_LOGIC, MATH_SAMPLES, MATH_SETS, MATH_TEMPLATES, READING_TEXTS, SET_TEMPLATES, SJL_GENERATORS, SJL_TASKS };
 
 /** All generators; topic ids are unique across subjects. */
 const ALL_GENERATORS: MathTemplate[] = [...MATH_TEMPLATES, ...SJL_GENERATORS];
@@ -22,8 +23,12 @@ export function templatesForTopic(topicId: string): MathTemplate[] {
   return ALL_GENERATORS.filter((t) => t.topic === topicId);
 }
 
+/**
+ * A generator by its id – also the generators of set tasks („zadanie-cyklotrasa-2“), which belong to
+ * no topic drill (`templatesForTopic` leaves them out) but must be found again from a task's id.
+ */
 export function findTemplate(id: string): MathTemplate | undefined {
-  return ALL_GENERATORS.find((t) => t.id === id);
+  return ALL_GENERATORS.find((t) => t.id === id) ?? SET_TEMPLATES.find((t) => t.id === id);
 }
 
 export function findText(id: string): ReadingText | undefined {

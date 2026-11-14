@@ -1,5 +1,5 @@
 import { topicArea } from '../topics';
-import type { AnswerKind, Difficulty, GridFigure, NumberLine, Subject, Task, TaskType, TextChart, TextTable } from '../types';
+import type { AnswerKind, Difficulty, GridFigure, NumberLine, Stimulus, Subject, Task, TaskType, TextChart, TextTable } from '../types';
 import { createRng, type Rng } from './rng';
 
 export interface Variant {
@@ -33,6 +33,8 @@ export interface Generated {
   numberLine?: NumberLine;
   /** The list entry the task is built from (a snippet, a genre). A drill uses each entry only once. */
   item?: string;
+  /** A task of a set: the shared „zadanie“ and the id of its set (the seed is added by generateTask). */
+  stimulus?: Omit<Stimulus, 'key'> & { set: string };
 }
 
 /** A task generator. Used for math (number templates) and SJL (word-list generators). */
@@ -84,6 +86,10 @@ export function parseTaskId(id: string): { templateId: string; type: TaskType; s
   return m ? { templateId: m[1], type: m[2] as TaskType, seed: Number(m[3]) } : null;
 }
 
+function stimulusOf({ set, ...rest }: NonNullable<Generated['stimulus']>, seed: number): Stimulus {
+  return { key: `${set}:${seed}`, ...rest };
+}
+
 export function generateTask(template: MathTemplate, type: TaskType, seed: number): Task {
   const g = template.generate(createRng(seed), type);
   const subject = template.subject ?? 'math';
@@ -104,6 +110,7 @@ export function generateTask(template: MathTemplate, type: TaskType, seed: numbe
     ...(g.chart ? { chart: g.chart } : null),
     ...(g.grid ? { grid: g.grid } : null),
     ...(g.numberLine ? { numberLine: g.numberLine } : null),
+    ...(g.stimulus ? { stimulus: stimulusOf(g.stimulus, seed) } : null),
   };
   if (type === 'mc') {
     return { ...base, type: 'mc', options: [g.correct, ...pickDistractors(g.correct, g.distractors)] };

@@ -1,4 +1,5 @@
 import {
+  MATH_SETS,
   READING_TEXTS,
   SJL_GENERATORS,
   SJL_MOCK_TEXTS_NEEDED,
@@ -10,6 +11,7 @@ import {
   taskExists,
   templatesForTopic,
 } from '../content';
+import { templatesOfSet } from '../content/math/sets';
 import { generateTask, type MathTemplate } from '../content/math/template';
 import { MATH_TEMPLATES } from '../content/math/templates';
 import { topicArea } from '../content/topics';
@@ -143,6 +145,29 @@ export function textDrill(textId: string, random: Random = Math.random): Session
 }
 
 /**
+ * A math set („zadanie“ with its tasks) with fresh numbers: the tasks are generated from one seed,
+ * so they share the „zadanie“; open and MC tasks alternate from a random start.
+ */
+export function setDrill(setId: string, random: Random = Math.random): SessionItem[] {
+  const seed = newSeed(random);
+  const firstOpen = random() < 0.5;
+  return templatesOfSet(setId).map((template, i) => toItem(generateTask(template, (i % 2 === 0) === firstOpen ? 'open' : 'mc', seed), random));
+}
+
+/**
+ * For a task of a set in a test: which tasks belong to its „zadanie“ – „K tomuto zadaniu patria
+ * úlohy 14 – 16.“ (the tasks of a set follow each other). Nothing for other tasks and for a set
+ * task that stands alone.
+ */
+export function stimulusNote(items: readonly SessionItem[], index: number): string | undefined {
+  const key = items[index]?.task.stimulus?.key;
+  const numbers = key ? items.flatMap((item, i) => (item.task.stimulus?.key === key ? [i + 1] : [])) : [];
+  if (numbers.length < 2) return undefined;
+  const [first, last] = [numbers[0], numbers[numbers.length - 1]];
+  return `K tomuto zadaniu patria úlohy ${first}${numbers.length === 2 ? ' a ' : ' – '}${last}.`;
+}
+
+/**
  * "Moje chyby" without ids of tasks that no longer exist (after a content update). Otherwise they
  * would stay in the list for ever: counted on the home screen, never shown in the drill, and
  * blocking the "Chyby opravené" badge.
@@ -245,6 +270,13 @@ export const MOCK_MIX: readonly [easy: number, medium: number, hard: number] = [
 /** Tasks drawn from each generator of a slot's topic; the wanted difficulty is chosen among them. */
 const DRAWS_PER_GENERATOR = 3;
 
+/**
+ * How many tasks a math mock test takes from its two sets („zadanie“ shared by several tasks):
+ * three from one and two from the other, as in T9 2026. One set is among the open tasks, the other
+ * among the MC tasks.
+ */
+export const MOCK_SET_TASKS: readonly number[] = [3, 2];
+
 const pickOne = <T>(items: readonly T[], random: Random): T => items[Math.floor(random() * items.length)];
 
 /**
@@ -310,9 +342,11 @@ interface Slot {
  * gives the extra tasks to topics that still have another generator – mostly telesa, as in the real
  * test, never a second task of a topic's only generator.
  */
-function mathSlots(type: TaskType, perTopic: Map<string, number>, random: Random): Slot[] {
+function mathSlots(type: TaskType, perTopic: Map<string, number>, taken: Task[], random: Random): Slot[] {
   const slots: Slot[] = [];
   for (const [area, [open, mc]] of Object.entries(MOCK_AREAS.math)) {
+    // Places of this area and type that the test's sets already fill.
+    const fromSets = taken.filter((t) => t.area === area && t.type === type).length;
     const generators = MATH_TEMPLATES.filter((g) => topicArea('math', g.topic) === area);
     const fixed = staticTasks('math').filter((t) => t.area === area && t.type === type);
     const topics = [...new Set([...generators.map((g) => g.topic), ...fixed.map((t) => t.topic)])];
@@ -323,7 +357,7 @@ function mathSlots(type: TaskType, perTopic: Map<string, number>, random: Random
       const written = fixed.filter((t) => t.topic === topic).length;
       return (own ? own + Math.min(written, 1) : Math.min(written, 3)) - (perTopic.get(topic) ?? 0);
     };
-    for (let i = 0; i < (type === 'open' ? open : mc); i++) {
+    for (let i = fromSets; i < (type === 'open' ? open : mc); i++) {
       const fresh = topics.filter((t) => !perTopic.has(t));
       const topic = fresh.length ? pickOne(fresh, random) : pickWeighted(topics, (t) => Math.max(room(t), 0), random);
       perTopic.set(topic, (perTopic.get(topic) ?? 0) + 1);
@@ -334,17 +368,58 @@ function mathSlots(type: TaskType, perTopic: Map<string, number>, random: Random
 }
 
 /**
+ * The sets of a math mock test: two different sets, one with open tasks and one with MC tasks, with
+ * MOCK_SET_TASKS tasks. The second set leaves out a task whose topic the test would have twice, so
+ * that the other topics of the area still get their task. A task whose area has no place left for
+ * its type is dropped – the sets are written so that this doesn't happen (checked in tests).
+ */
+function mockSets(random: Random): Task[][] {
+  const firstOpen = random() < 0.5;
+  const room = new Map<string, number>();
+  const topics = new Set<string>();
+  return shuffle(MATH_SETS, random)
+    .slice(0, MOCK_SET_TASKS.length)
+    .map((set, k) => {
+      const type: TaskType = (k === 0) === firstOpen ? 'open' : 'mc';
+      const templates = templatesOfSet(set.id);
+      // Tasks to leave out: first one whose topic the other set already has, then one whose topic is twice in this set.
+      let chosen = [...templates];
+      while (chosen.length > MOCK_SET_TASKS[k]) {
+        const again = chosen.filter((t) => topics.has(t.topic));
+        const twice = chosen.filter((t) => chosen.some((other) => other !== t && other.topic === t.topic));
+        const drop = pickOne(again.length ? again : twice.length ? twice : chosen, random);
+        chosen = chosen.filter((t) => t !== drop);
+      }
+      chosen.forEach((t) => topics.add(t.topic));
+      const seed = newSeed(random);
+      return chosen
+        .map((t) => generateTask(t, type, seed))
+        .filter((task) => {
+          const key = `${type}:${task.area}`;
+          const [open, mc] = MOCK_AREAS.math[task.area] ?? [0, 0];
+          const left = room.get(key) ?? (type === 'open' ? open : mc);
+          room.set(key, left - 1);
+          return left > 0;
+        });
+    });
+}
+
+/**
  * Math mock test in the official format: 15 open tasks, then 15 MC tasks, areas as in MOCK_AREAS and
- * difficulties as in MOCK_MIX.
+ * difficulties as in MOCK_MIX; five of the tasks belong to two sets (a „zadanie“ with three and
+ * with two tasks, which stay together).
  *
- * Every slot first draws a few tasks from each generator of its topic (and takes the topic's
+ * Every other slot first draws a few tasks from each generator of its topic (and takes the topic's
  * hand-written tasks). The difficulties are then dealt like cards from a deck of 3 easy, 12 medium
- * and 15 hard ones – topics with the least choice first, so that a topic which only has easy and
- * medium tasks doesn't end up with a hard card. No generator and no hand-written task is used twice.
+ * and 15 hard ones – the set tasks first, then topics with the least choice, so that a topic which
+ * only has easy and medium tasks doesn't end up with a hard card. No generator and no hand-written
+ * task is used twice.
  */
 export function mathMockTest(random: Random = Math.random): SessionItem[] {
+  const sets = mockSets(random);
   const perTopic = new Map<string, number>();
-  const slots = [...mathSlots('open', perTopic, random), ...mathSlots('mc', perTopic, random)].map((slot) => {
+  for (const task of sets.flat()) perTopic.set(task.topic, (perTopic.get(task.topic) ?? 0) + 1);
+  const slots = [...mathSlots('open', perTopic, sets.flat(), random), ...mathSlots('mc', perTopic, sets.flat(), random)].map((slot) => {
     const drawn = templatesForTopic(slot.topic).flatMap((g) =>
       Array.from({ length: DRAWS_PER_GENERATOR }, () => generateTask(g, slot.type, newSeed(random))),
     );
@@ -370,6 +445,10 @@ export function mathMockTest(random: Random = Math.random): SessionItem[] {
     left[best.c - 1]--;
     return best.h;
   };
+  for (const task of sets.flat()) {
+    deal([task.difficulty]);
+    used.add(keyOf(task));
+  }
   // A stable sort of a shuffled list: the least choice first, ties in random order.
   for (const slot of shuffle(slots, random).sort((a, b) => a.levels - b.levels)) {
     const unused = slot.candidates.filter((t) => !used.has(keyOf(t)));
@@ -382,7 +461,12 @@ export function mathMockTest(random: Random = Math.random): SessionItem[] {
     used.add(keyOf(slot.task));
   }
 
-  const tasks = (type: TaskType) => shuffle(slots.filter((s) => s.type === type).map((s) => s.task!), random);
+  /** The tasks of one type in random order, with a set's tasks next to each other in their own order. */
+  const tasks = (type: TaskType) => {
+    const single = shuffle(slots.filter((s) => s.type === type).map((s) => s.task!), random);
+    for (const set of sets.filter((tasks) => tasks[0]?.type === type)) single.splice(Math.floor(random() * (single.length + 1)), 0, ...set);
+    return single;
+  };
   return [...tasks('open'), ...tasks('mc')].map((t) => toItem(t, random));
 }
 

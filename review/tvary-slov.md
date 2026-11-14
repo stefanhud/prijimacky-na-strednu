@@ -27,6 +27,7 @@ Kód nikdy netvorí tvary slov podľa pravidiel – berie ich len z týchto tabu
 | dielik | dielik | dieliky | dielikov |
 | moznost | možnosť | možnosti | možností |
 | diel | diel | diely | dielov |
+| hlas | hlas | hlasy | hlasov |
 
 ## Predmety vo vrecku (akuzatív: „vložila do vrecka …“, „vytiahne …“)
 

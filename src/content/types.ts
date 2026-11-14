@@ -46,6 +46,8 @@ interface TaskBase {
   grid?: GridFigure;
   /** A number line with marked points (math: reading a point, properties of a number). */
   numberLine?: NumberLine;
+  /** Math: the „zadanie“ this task shares with one or two other tasks (shown above the prompt). */
+  stimulus?: Stimulus;
   reviewStatus: ReviewStatus;
   /** Set on generated tasks: the template that produced the task. */
   templateId?: string;
@@ -122,6 +124,23 @@ export interface NumberLine {
   step: number;
   labels: number[];
   points: { at: number; label: string }[];
+}
+
+/**
+ * Math: a „zadanie“ – a short text with a table, a chart or a figure on a grid – that two or three
+ * tasks refer to, like the task sets of the real test. It is generated with its tasks from one
+ * seed (see src/content/math/sets), so every task carries its own copy.
+ */
+export interface Stimulus {
+  /** Set id and seed („zadanie-cyklotrasa:4711“): tasks with the same key share the stimulus. */
+  key: string;
+  /** Shown as „Zadanie Cyklotrasa“. */
+  title: string;
+  /** Paragraphs. */
+  body: string[];
+  table?: TextTable;
+  chart?: TextChart;
+  grid?: GridFigure;
 }
 
 /** Nesúvislý text: a horizontal bar chart. */

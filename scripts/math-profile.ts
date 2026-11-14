@@ -9,6 +9,7 @@
  * Run after adding or relabelling generators: npm run profile:math
  */
 import { staticTasks } from '../src/content';
+import { SET_TEMPLATES } from '../src/content/math/sets';
 import { generateTask } from '../src/content/math/template';
 import { MATH_TEMPLATES } from '../src/content/math/templates';
 import { createRng } from '../src/content/math/rng';
@@ -23,7 +24,8 @@ const pct = (part: number, whole: number) => String(Math.round((100 * part) / wh
 console.log('# Generátory: podiel ľahkých / stredných / ťažkých úloh (%)\n');
 console.log(`${'oblasť'.padEnd(14)}${'téma'.padEnd(18)}${'generátor'.padEnd(26)}   1   2   3`);
 const rows: string[] = [];
-for (const g of MATH_TEMPLATES) {
+// The topic generators and the tasks of the sets („zadanie-…“).
+for (const g of [...MATH_TEMPLATES, ...SET_TEMPLATES]) {
   const counts = [0, 0, 0];
   let n = 0;
   for (const type of (g.types ?? ['open', 'mc']) as TaskType[]) {

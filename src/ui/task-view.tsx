@@ -4,7 +4,7 @@ import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { findText } from '@/content';
 import { answerPraise } from '@/content/praise';
 import { fmtNum } from '@/content/format';
-import type { GridFigure, NumberLine, Subject, Task, TextChart, TextTable } from '@/content/types';
+import type { GridFigure, NumberLine, Stimulus, Subject, Task, TextChart, TextTable } from '@/content/types';
 import type { CheckResult } from '@/engine/check';
 import type { SessionItem } from '@/engine/session';
 
@@ -29,14 +29,17 @@ interface TaskViewProps {
   onSubmitEditing?: () => void;
   /** The "Nahlásiť chybu" link; off during a running mock test. */
   allowReport?: boolean;
+  /** Math sets in a test: which tasks belong to this task's „zadanie“ („K tomuto zadaniu patria úlohy 14 – 16.“). */
+  stimulusNote?: string;
 }
 
-export function TaskView({ item, answer, onChange, revealed, result, onSubmitEditing, allowReport = true }: TaskViewProps) {
+export function TaskView({ item, answer, onChange, revealed, result, onSubmitEditing, allowReport = true, stimulusNote }: TaskViewProps) {
   const c = useColors();
   const { task } = item;
   return (
     <View style={{ gap: space.lg }}>
       {task.textId && <ReadingTextCard textId={task.textId} />}
+      {task.stimulus && <StimulusCard key={task.stimulus.key} stimulus={task.stimulus} subject={task.subject} note={stimulusNote} />}
       <Txt style={styles.prompt}>{task.prompt}</Txt>
       {task.table && <DataTable table={task.table} />}
       {task.chart && <BarChart chart={task.chart} subject={task.subject} />}
@@ -260,6 +263,49 @@ export function ReadingTextCard({ textId, initiallyOpen = true }: { textId: stri
       {open && text.source.kind === 'public-domain' && (
         <Txt variant="caption" muted>
           {text.source.author}: {text.source.work}
+        </Txt>
+      )}
+    </View>
+  );
+}
+
+/**
+ * The „zadanie“ above the tasks of a math set: a short text with a table, a chart or a figure on a
+ * grid. Like a reading text it can be collapsed once the student knows it.
+ */
+export function StimulusCard({ stimulus, subject, note }: { stimulus: Stimulus; subject: Subject; note?: string }) {
+  const c = useColors();
+  const p = useSubjectPalette(subject);
+  const [open, setOpen] = useState(true);
+  return (
+    <View style={[styles.reading, { backgroundColor: c.surface, borderColor: c.border }]}>
+      <Pressable
+        onPress={() => setOpen(!open)}
+        accessibilityRole="button"
+        accessibilityState={{ expanded: open }}
+        style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm, flex: 1, paddingRight: space.sm }}>
+          <Icon name="test" color={p.main} size={18} />
+          <Txt variant="heading" style={{ fontSize: 18, lineHeight: 23, flexShrink: 1 }}>
+            Zadanie {stimulus.title}
+          </Txt>
+        </View>
+        <Txt variant="small" muted>
+          {open ? 'Skryť' : 'Zobraziť zadanie'}
+        </Txt>
+      </Pressable>
+      {open &&
+        stimulus.body.map((paragraph, i) => (
+          <Txt key={i} style={styles.stimulusText}>
+            {paragraph}
+          </Txt>
+        ))}
+      {open && stimulus.table && <DataTable table={stimulus.table} />}
+      {open && stimulus.chart && <BarChart chart={stimulus.chart} subject={subject} />}
+      {open && stimulus.grid && <GridDrawing grid={stimulus.grid} subject={subject} />}
+      {note && (
+        <Txt variant="caption" muted>
+          {note}
         </Txt>
       )}
     </View>
@@ -519,6 +565,7 @@ const styles = StyleSheet.create({
   feedback: { borderRadius: radius.sm, borderLeftWidth: 4, padding: space.lg, gap: space.sm },
   reading: { borderRadius: radius.md, borderWidth: 1.5, padding: space.lg, gap: space.md },
   readingText: { fontFamily: serifFont, fontSize: 17, lineHeight: 27 },
+  stimulusText: { fontSize: 16, lineHeight: 24, fontVariant: ['lining-nums'] },
   table: { borderWidth: 1, borderRadius: radius.sm, overflow: 'hidden' },
   tableRow: { flexDirection: 'row' },
   tableCell: { flex: 1, paddingHorizontal: 6, paddingVertical: 6, fontSize: 13, lineHeight: 17 },

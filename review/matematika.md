@@ -1,6 +1,6 @@
 # Matematika – úlohy na kontrolu
 
-_Vygenerované 10. 11. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
+_Vygenerované 14. 11. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
 
 Pri každej úlohe použite kontrolný zoznam z obsahového plánu. Pripomienky píšte s kódom úlohy (napr. `m-ukazka-3` alebo `rovnica:mc:404`) – ten istý kód vidíte aj v aplikácii pod každou úlohou.
 
@@ -6220,3 +6220,613 @@ A) 21 · B) 18 · C) 27 · D) 22
 **Správna odpoveď:** A) 21  
 **Vysvetlenie:** Bez žiakov, ktorí zostali navyše, by sa počet dal rozdeliť po 6 aj po 9, bol by teda násobkom čísla n(6; 9) = 18: 18, 36, 54, … Skutočný počet je o 3 väčší: 21, 39, 57, … Medzi 20 a 30 leží len 21.  
 **Typická chyba:** 18 sa dá rozdeliť do skupín po 6 aj po 9 bezo zvyšku – žiaci navyše by nezostali. A číslo, ktoré vyhovuje len jednej veľkosti skupín, nestačí.
+
+## Zadania s viacerými úlohami
+
+Jedno zadanie (krátky text s tabuľkou, diagramom alebo obrázkom v sieti) a k nemu tri úlohy, ako v skutočnom teste. Zadanie aj všetky jeho úlohy vznikajú z jedného náhodného čísla, takže sedia spolu; v cvičnom teste sú dve zadania (jedno s tromi a jedno s dvoma úlohami). Pri každom zadaní sú dva príklady.
+
+### Zadanie Cyklotrasa · `zadanie-cyklotrasa`
+
+- **Čo ukazuje:** tabuľka s úsekmi výletu na bicykli
+- **Úlohy:** 1. rýchlosť na jednom úseku; 2. podiel najdlhšieho úseku; 3. čas celého výletu s prestávkami
+- **Parametre:** tri úseky 8–30 km, rýchlosť 12–24 km/h, čas jazdy 30–120 minút; prestávky 20–45 minút
+- **Obmedzenia:** časy sú v celých minútach, rýchlosti v celých km/h; úseky majú rôzne dĺžky; percento nevychádza celé a zaokrúhľuje sa jednoznačne; aspoň jeden úsek trvá viac ako hodinu; úsek, na ktorého rýchlosť sa pýtame, netrvá celé hodiny
+- **Nesprávne možnosti z typických chýb:** rýchlosť: kilometre delené minútami bez prepočtu na hodiny, minúty na kilometer; percentá: podiel k zvyšku trasy, nesprávne zaokrúhlenie, iný úsek; čas: hodina počítaná ako 100 minút, zabudnuté prestávky alebo len jedna
+
+**Príklad 1**
+
+**Zadanie Cyklotrasa**
+
+Žiaci 9. A boli na cyklistickom výlete. Trasu si rozdelili na tri úseky. V tabuľke je dĺžka každého úseku a čas, ktorý na ňom strávili jazdou.
+
+| Úsek | Dĺžka | Čas jazdy |
+| --- | --- | --- |
+| 1. úsek: zo školy k jazeru | 22 km | 55 min |
+| 2. úsek: od jazera na hrad | 11 km | 55 min |
+| 3. úsek: z hradu späť do školy | 19 km | 1 h 35 min |
+
+#### `zadanie-cyklotrasa-1:open:101`
+
+otvorená · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: stredná · stav: draft
+
+Akou priemernou rýchlosťou išli žiaci na 2. úseku? Výsledok uveď v km/h.
+
+**Správna odpoveď:** 12 km/h  
+**Vysvetlenie:** Na 2. úseku prešli 11 km za 55 min. Za 1 minútu prešli 11 : 55 km, za hodinu (60 minút) 60-krát viac: 11 : 55 · 60 = 12 km/h.  
+**Typická chyba:** Ak vydelíš kilometre minútami (11 : 55), dostaneš kilometre za minútu, nie za hodinu. Čas najprv premeň na hodiny alebo výsledok vynásob šesťdesiatimi.
+
+#### `zadanie-cyklotrasa-2:mc:101`
+
+uzavretá · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ťažká · stav: draft
+
+Koľko percent dĺžky celej trasy tvorí najdlhší úsek? Výsledok zaokrúhli na celé číslo.
+
+A) 42 % · B) 73 % · C) 43 % · D) 21 %
+
+**Správna odpoveď:** A) 42 %  
+**Vysvetlenie:** Celá trasa meria 22 + 11 + 19 = 52 km, najdlhší úsek 22 km. 22 : 52 · 100 ≐ 42,3 %, po zaokrúhlení 42 %.  
+**Typická chyba:** Najdlhší úsek sa porovnáva s celou trasou (52 km), nie so zvyškom trasy. Základom percent je vždy celok.
+
+#### `zadanie-cyklotrasa-3:open:101`
+
+otvorená · Geometria a meranie – Jednotky dĺžky, obsahu, objemu, hmotnosti, času · náročnosť: stredná · stav: draft
+
+Po prvom aj po druhom úseku si žiaci urobili prestávku, každá trvala 20 minút. Koľko minút uplynulo od odchodu zo školy po návrat do školy?
+
+**Správna odpoveď:** 245 min  
+**Vysvetlenie:** Časy jazdy v minútach: 55 + 55 + 95 = 205 minút (1 h = 60 min). Dve prestávky: 2 · 20 = 40 minút. Spolu 205 + 40 = 245 minút.  
+**Typická chyba:** Hodina má 60 minút, nie 100: 1 h 35 min je 95 minút, nie 135. A prestávky boli dve.
+
+**Príklad 2**
+
+**Zadanie Cyklotrasa**
+
+Žiaci 9. A boli na cyklistickom výlete. Trasu si rozdelili na tri úseky. V tabuľke je dĺžka každého úseku a čas, ktorý na ňom strávili jazdou.
+
+| Úsek | Dĺžka | Čas jazdy |
+| --- | --- | --- |
+| 1. úsek: zo školy k priehrade | 28 km | 1 h 45 min |
+| 2. úsek: od priehrady na rozhľadňu | 10 km | 30 min |
+| 3. úsek: z rozhľadne späť do školy | 13 km | 39 min |
+
+#### `zadanie-cyklotrasa-1:mc:404`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: stredná · stav: draft
+
+Akou priemernou rýchlosťou išli žiaci na 2. úseku? Výsledok uveď v km/h.
+
+A) 20 km/h · B) 0,33 km/h · C) 3 km/h · D) 5 km/h
+
+**Správna odpoveď:** A) 20 km/h  
+**Vysvetlenie:** Na 2. úseku prešli 10 km za 30 min. Za 1 minútu prešli 10 : 30 km, za hodinu (60 minút) 60-krát viac: 10 : 30 · 60 = 20 km/h.  
+**Typická chyba:** Ak vydelíš kilometre minútami (10 : 30), dostaneš kilometre za minútu, nie za hodinu. Čas najprv premeň na hodiny alebo výsledok vynásob šesťdesiatimi.
+
+#### `zadanie-cyklotrasa-2:open:404`
+
+otvorená · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ťažká · stav: draft
+
+Koľko percent dĺžky celej trasy tvorí najdlhší úsek? Výsledok zaokrúhli na celé číslo.
+
+**Správna odpoveď:** 55 %  
+**Vysvetlenie:** Celá trasa meria 28 + 10 + 13 = 51 km, najdlhší úsek 28 km. 28 : 51 · 100 ≐ 54,9 %, po zaokrúhlení 55 %.  
+**Typická chyba:** Najdlhší úsek sa porovnáva s celou trasou (51 km), nie so zvyškom trasy. Základom percent je vždy celok.
+
+#### `zadanie-cyklotrasa-3:mc:404`
+
+uzavretá · Geometria a meranie – Jednotky dĺžky, obsahu, objemu, hmotnosti, času · náročnosť: stredná · stav: draft
+
+Po prvom aj po druhom úseku si žiaci urobili prestávku, každá trvala 25 minút. Koľko minút uplynulo od odchodu zo školy po návrat do školy?
+
+A) 224 min · B) 174 min · C) 199 min · D) 264 min
+
+**Správna odpoveď:** A) 224 min  
+**Vysvetlenie:** Časy jazdy v minútach: 105 + 30 + 39 = 174 minút (1 h = 60 min). Dve prestávky: 2 · 25 = 50 minút. Spolu 174 + 50 = 224 minút.  
+**Typická chyba:** Hodina má 60 minút, nie 100: 1 h 45 min je 105 minút, nie 145. A prestávky boli dve.
+
+### Zadanie Beh pre školu · `zadanie-beh`
+
+- **Čo ukazuje:** diagram s počtom kôl, ktoré zabehli triedy
+- **Úlohy:** 1. vzdialenosť jednej triedy v kilometroch; 2. priemerný počet kôl; 3. kolá, ktoré chýbajú do cieľovej sumy
+- **Parametre:** štyri triedy, 40–120 kôl; kolo 250, 300 alebo 400 m; sponzor 0,20 až 0,50 € za kolo; do cieľa chýba 20–90 kôl
+- **Obmedzenia:** priemerný počet kôl vychádza celý; triedy majú rôzne počty kôl; vzdialenosť v kilometroch má najviac 2 desatinné miesta; cieľová suma je v celých eurách
+- **Nesprávne možnosti z typických chýb:** kilometre: metre bez premeny alebo premena číslom 100; priemer: súčet, stredná z hodnôt, priemer najväčšej a najmenšej; cieľ: chýbajúce eurá namiesto kôl, cieľ vydelený sumou za kolo bez odpočítania zabehnutých kôl
+
+**Príklad 1**
+
+**Zadanie Beh pre školu**
+
+Na podujatí Beh pre školu behali triedy 9. ročníka kolá okolo ihriska. Jedno kolo meria 250 m. Diagram ukazuje, koľko kôl zabehla každá trieda.
+
+Sponzor daroval škole za každé zabehnuté kolo 0,50 €.
+
+**Graf: Počet zabehnutých kôl**
+
+| | počet |
+| --- | --- |
+| 9. A | 85 |
+| 9. B | 55 |
+| 9. C | 68 |
+| 9. D | 80 |
+
+#### `zadanie-beh-1:open:101`
+
+otvorená · Geometria a meranie – Jednotky dĺžky, obsahu, objemu, hmotnosti, času · náročnosť: stredná · stav: draft
+
+Koľko kilometrov zabehla trieda 9. C?
+
+**Správna odpoveď:** 17 km  
+**Vysvetlenie:** Trieda 9. C zabehla 68 kôl po 250 m: 68 · 250 = 17 000 m. Keďže 1 km = 1 000 m, je to 17 000 : 1 000 = 17 km.  
+**Typická chyba:** 17 000 sú metre. Na kilometre sa delí číslom 1 000 – desatinná čiarka sa posunie o tri miesta, nie o dve.
+
+#### `zadanie-beh-2:mc:101`
+
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: stredná · stav: draft
+
+Koľko kôl zabehla v priemere jedna trieda?
+
+A) 72 · B) 288 · C) 74 · D) 70
+
+**Správna odpoveď:** A) 72  
+**Vysvetlenie:** Spolu zabehli 85 + 55 + 68 + 80 = 288 kôl. Triedy sú štyri, priemer je 288 : 4 = 72 kôl.  
+**Typická chyba:** Priemer nie je prostredná hodnota ani stred medzi najväčším a najmenším stĺpcom. Sčítaj všetky štyri hodnoty a vydeľ ich počtom tried.
+
+#### `zadanie-beh-3:open:101`
+
+otvorená · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: ťažká · stav: draft
+
+Škola chcela od sponzora získať 159 €. Koľko kôl chýbalo triedam do tohto cieľa?
+
+**Správna odpoveď:** 30  
+**Vysvetlenie:** Triedy zabehli spolu 85 + 55 + 68 + 80 = 288 kôl a získali 288 · 0,5 = 144,00 €. Do cieľa chýba 159 − 144 = 15,00 €, čo je 15 : 0,5 = 30 kôl.  
+**Typická chyba:** 15,00 € je chýbajúca suma v eurách. Otázka sa pýta na počet kôl – sumu ešte vydeľ tým, čo sponzor dáva za jedno kolo.
+
+**Príklad 2**
+
+**Zadanie Beh pre školu**
+
+Na podujatí Beh pre školu behali triedy 9. ročníka kolá okolo ihriska. Jedno kolo meria 300 m. Diagram ukazuje, koľko kôl zabehla každá trieda.
+
+Sponzor daroval škole za každé zabehnuté kolo 0,50 €.
+
+**Graf: Počet zabehnutých kôl**
+
+| | počet |
+| --- | --- |
+| 9. A | 51 |
+| 9. B | 52 |
+| 9. C | 79 |
+| 9. D | 90 |
+
+#### `zadanie-beh-1:mc:404`
+
+uzavretá · Geometria a meranie – Jednotky dĺžky, obsahu, objemu, hmotnosti, času · náročnosť: stredná · stav: draft
+
+Koľko kilometrov zabehla trieda 9. B?
+
+A) 15,6 km · B) 156 km · C) 1,56 km · D) 1 560 km
+
+**Správna odpoveď:** A) 15,6 km  
+**Vysvetlenie:** Trieda 9. B zabehla 52 kôl po 300 m: 52 · 300 = 15 600 m. Keďže 1 km = 1 000 m, je to 15 600 : 1 000 = 15,6 km.  
+**Typická chyba:** 15 600 sú metre. Na kilometre sa delí číslom 1 000 – desatinná čiarka sa posunie o tri miesta, nie o dve.
+
+#### `zadanie-beh-2:open:404`
+
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Aritmetický priemer, modus, medián · náročnosť: stredná · stav: draft
+
+Koľko kôl zabehla v priemere jedna trieda?
+
+**Správna odpoveď:** 68  
+**Vysvetlenie:** Spolu zabehli 51 + 52 + 79 + 90 = 272 kôl. Triedy sú štyri, priemer je 272 : 4 = 68 kôl.  
+**Typická chyba:** Priemer nie je prostredná hodnota ani stred medzi najväčším a najmenším stĺpcom. Sčítaj všetky štyri hodnoty a vydeľ ich počtom tried.
+
+#### `zadanie-beh-3:mc:404`
+
+uzavretá · Čísla a počtové výkony – Desatinné čísla, zaokrúhľovanie · náročnosť: ťažká · stav: draft
+
+Škola chcela od sponzora získať 171 €. Koľko kôl chýbalo triedam do tohto cieľa?
+
+A) 70 · B) 35 · C) 342 · D) 18
+
+**Správna odpoveď:** A) 70  
+**Vysvetlenie:** Triedy zabehli spolu 51 + 52 + 79 + 90 = 272 kôl a získali 272 · 0,5 = 136,00 €. Do cieľa chýba 171 − 136 = 35,00 €, čo je 35 : 0,5 = 70 kôl.  
+**Typická chyba:** 35,00 € je chýbajúca suma v eurách. Otázka sa pýta na počet kôl – sumu ešte vydeľ tým, čo sponzor dáva za jedno kolo.
+
+### Zadanie Klubovňa · `zadanie-klubovna`
+
+- **Čo ukazuje:** pôdorys miestnosti v štvorcovej sieti
+- **Úlohy:** 1. plocha podlahy; 2. dĺžka pásky okolo stien; 3. cena koberca so zľavou
+- **Parametre:** miestnosť 5–8 × 4–6 m s vyrezaným rohom 1–3 × 1–3 m; koberec 12–24 € za m²; zľava 10–20 % pri nákupe nad 200 €
+- **Obmedzenia:** štvorček siete zodpovedá 1 m; cena koberca pred zľavou je vždy vyššia ako 200 € a po zľave vychádza v celých eurách
+- **Nesprávne možnosti z typických chýb:** plocha: celý obdĺžnik bez odčítania rohu, obvod namiesto obsahu; páska: odčítané strany vyrezaného rohu, len obvod bez dvoch strán, obsah; koberec: cena bez zľavy, zľava z plochy celého obdĺžnika, len výška zľavy
+
+**Príklad 1**
+
+**Zadanie Klubovňa**
+
+Na obrázku je pôdorys školskej klubovne nakreslený v štvorcovej sieti. Strana jedného štvorčeka zodpovedá v skutočnosti 1 m.
+
+**Obrázok:**
+
+Sieť 7 × 8 štvorčekov, mnohouholník s vrcholmi [1; 1], [6; 1], [6; 5], [4; 5], [4; 7], [1; 7] (bod [x; y]: x čiar zľava, y čiar zhora)
+
+#### `zadanie-klubovna-1:open:101`
+
+otvorená · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: stredná · stav: draft
+
+Akú plochu má podlaha klubovne?
+
+**Správna odpoveď:** 26 m²  
+**Vysvetlenie:** Klubovňu doplníme na obdĺžnik 5 m × 6 m s plochou 5 · 6 = 30 m². Chýba z neho roh 2 m × 2 m, teda 2 · 2 = 4 m². Plocha podlahy: 30 − 4 = 26 m².  
+**Typická chyba:** 30 m² je plocha celého obdĺžnika – vyrezaný roh (4 m²) do klubovne nepatrí. Môžeš tiež spočítať štvorčeky vnútri pôdorysu.
+
+#### `zadanie-klubovna-2:mc:101`
+
+uzavretá · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: stredná · stav: draft
+
+Pod stropom chcú po všetkých stenách klubovne nalepiť ozdobnú pásku. Koľko metrov pásky potrebujú?
+
+A) 22 m · B) 18 m · C) 14 m · D) 26 m
+
+**Správna odpoveď:** A) 22 m  
+**Vysvetlenie:** Páska vedie po celom obvode. Sčítame všetkých šesť stien: vodorovné merajú spolu 5 + 3 + 2 = 10 m, zvislé 6 + 4 + 2 = 12 m. Obvod je 10 + 12 = 22 m – rovnako ako obvod celého obdĺžnika 5 m × 6 m, lebo steny vo vyrezanom rohu sú rovnako dlhé ako tie, ktoré nahradili.  
+**Typická chyba:** Vyrezaný roh obvod neskracuje: namiesto dvoch úsekov 2 m a 2 m tam stoja dve steny s rovnakými dĺžkami. Spočítaj všetkých šesť stien.
+
+#### `zadanie-klubovna-3:open:101`
+
+otvorená · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ťažká · stav: draft
+
+Na celú podlahu klubovne položia koberec, ktorý stojí 15,00 € za 1 m². Pri nákupe nad 200 € dá predajca zľavu 20 % z celej sumy. Koľko eur zaplatia za koberec?
+
+**Správna odpoveď:** 312,00 €  
+**Vysvetlenie:** Plocha podlahy je 5 · 6 − 2 · 2 = 26 m². Koberec stojí 26 · 15 = 390,00 €, čo je viac ako 200 €, preto platí zľava. Po zľave 20 % zaplatia 80 % sumy: 390 · 0,8 = 312,00 €.  
+**Typická chyba:** 390,00 € je cena bez zľavy. Najprv over, či nákup prekročil 200 €, a potom zo sumy odpočítaj 20 %.
+
+**Príklad 2**
+
+**Zadanie Klubovňa**
+
+Na obrázku je pôdorys školskej klubovne nakreslený v štvorcovej sieti. Strana jedného štvorčeka zodpovedá v skutočnosti 1 m.
+
+**Obrázok:**
+
+Sieť 8 × 8 štvorčekov, mnohouholník s vrcholmi [1; 1], [7; 1], [7; 6], [6; 6], [6; 7], [1; 7] (bod [x; y]: x čiar zľava, y čiar zhora)
+
+#### `zadanie-klubovna-1:mc:404`
+
+uzavretá · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: stredná · stav: draft
+
+Akú plochu má podlaha klubovne?
+
+A) 35 m² · B) 36 m² · C) 24 m² · D) 37 m²
+
+**Správna odpoveď:** A) 35 m²  
+**Vysvetlenie:** Klubovňu doplníme na obdĺžnik 6 m × 6 m s plochou 6 · 6 = 36 m². Chýba z neho roh 1 m × 1 m, teda 1 · 1 = 1 m². Plocha podlahy: 36 − 1 = 35 m².  
+**Typická chyba:** 36 m² je plocha celého obdĺžnika – vyrezaný roh (1 m²) do klubovne nepatrí. Môžeš tiež spočítať štvorčeky vnútri pôdorysu.
+
+#### `zadanie-klubovna-2:open:404`
+
+otvorená · Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah · náročnosť: stredná · stav: draft
+
+Pod stropom chcú po všetkých stenách klubovne nalepiť ozdobnú pásku. Koľko metrov pásky potrebujú?
+
+**Správna odpoveď:** 24 m  
+**Vysvetlenie:** Páska vedie po celom obvode. Sčítame všetkých šesť stien: vodorovné merajú spolu 6 + 5 + 1 = 12 m, zvislé 6 + 5 + 1 = 12 m. Obvod je 12 + 12 = 24 m – rovnako ako obvod celého obdĺžnika 6 m × 6 m, lebo steny vo vyrezanom rohu sú rovnako dlhé ako tie, ktoré nahradili.  
+**Typická chyba:** Vyrezaný roh obvod neskracuje: namiesto dvoch úsekov 1 m a 1 m tam stoja dve steny s rovnakými dĺžkami. Spočítaj všetkých šesť stien.
+
+#### `zadanie-klubovna-3:mc:404`
+
+uzavretá · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ťažká · stav: draft
+
+Na celú podlahu klubovne položia koberec, ktorý stojí 16,00 € za 1 m². Pri nákupe nad 200 € dá predajca zľavu 15 % z celej sumy. Koľko eur zaplatia za koberec?
+
+A) 476,00 € · B) 560,00 € · C) 489,60 € · D) 84,00 €
+
+**Správna odpoveď:** A) 476,00 €  
+**Vysvetlenie:** Plocha podlahy je 6 · 6 − 1 · 1 = 35 m². Koberec stojí 35 · 16 = 560,00 €, čo je viac ako 200 €, preto platí zľava. Po zľave 15 % zaplatia 85 % sumy: 560 · 0,85 = 476,00 €.  
+**Typická chyba:** 560,00 € je cena bez zľavy. Najprv over, či nákup prekročil 200 €, a potom zo sumy odpočítaj 15 %.
+
+### Zadanie Stavba z kociek · `zadanie-stavba`
+
+- **Čo ukazuje:** plán stavby s počtom kociek na každom mieste
+- **Úlohy:** 1. objem stavby; 2. pohľad spredu; 3. doplnenie na kváder
+- **Parametre:** plán 2–4 × 2–3 štvorčeky, na každom 0–4 kocky (spolu 6–30); hrana kocky 2, 3, 4 alebo 5 cm
+- **Obmedzenia:** v každom riadku aj stĺpci plánu stojí aspoň jedna kocka; stavba nie je kváder (na kváder treba aspoň jednu kocku pridať)
+- **Nesprávne možnosti z typických chýb:** objem: počet kociek krát hrana alebo krát obsah steny, objem jednej kocky; pohľad: súčet všetkých kociek, počet štvorčekov plánu, len predný rad; kváder: počet kociek celého kvádra, doplnenie len do výšky jednotlivých radov
+
+**Príklad 1**
+
+**Zadanie Stavba z kociek**
+
+Na obrázku je plán stavby z rovnakých kociek s hranou 3 cm. Číslo v štvorčeku udáva, koľko kociek stojí na tom mieste na sebe. Šípka ukazuje, odkiaľ sa na stavbu pozeráme spredu.
+
+**Obrázok** (█ štvorček siete, písmeno alebo číslo = čo je v štvorčeku napísané, · prázdne):
+
+```
+· · · ·
+· 3 3 ·
+· 4 1 ·
+· 4 4 ·
+· ↑ · ·
+```
+
+#### `zadanie-stavba-1:open:101`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
+
+Aký objem má celá stavba?
+
+**Správna odpoveď:** 513 cm³  
+**Vysvetlenie:** Stavba má 3 + 3 + 4 + 1 + 4 + 4 = 19 kociek. Jedna kocka má objem 3 · 3 · 3 = 27 cm³, celá stavba 19 · 27 = 513 cm³.  
+**Typická chyba:** Objem kocky je hrana krát hrana krát hrana (27 cm³), nie hrana krát počet kociek. A kociek je 19 – číslo v štvorčeku hovorí, koľko ich stojí na sebe.
+
+#### `zadanie-stavba-2:mc:101`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
+
+Koľko štvorčekov bude mať pohľad na stavbu spredu?
+
+A) 8 · B) 19 · C) 6 · D) 9
+
+**Správna odpoveď:** A) 8  
+**Vysvetlenie:** Spredu vidíme v každom stĺpci plánu toľko štvorčekov, koľko kociek má najvyššia veža v ňom: 4, 4. Spolu 4 + 4 = 8.  
+**Typická chyba:** Kocky za sebou sa prekrývajú: v jednom stĺpci vidíme len najvyššiu vežu, nie súčet všetkých kociek ani len predný rad.
+
+#### `zadanie-stavba-3:open:101`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
+
+Najmenej koľko kociek treba k stavbe pridať, aby vznikol kváder? Žiadnu kocku zo stavby neodoberáme.
+
+**Správna odpoveď:** 5  
+**Vysvetlenie:** Najmenší kváder, ktorý stavbu obsiahne, má podstavu ako celý plán (2 × 3) a výšku ako najvyššia veža (4): 2 · 3 · 4 = 24 kociek. Stavba ich už má 19, preto treba pridať 24 − 19 = 5.  
+**Typická chyba:** Výsledný kváder musí byť vysoký ako najvyššia veža – kocky z nej neodoberáme. Od jeho počtu kociek odčítaj tie, ktoré už v stavbe sú.
+
+**Príklad 2**
+
+**Zadanie Stavba z kociek**
+
+Na obrázku je plán stavby z rovnakých kociek s hranou 4 cm. Číslo v štvorčeku udáva, koľko kociek stojí na tom mieste na sebe. Šípka ukazuje, odkiaľ sa na stavbu pozeráme spredu.
+
+**Obrázok** (█ štvorček siete, písmeno alebo číslo = čo je v štvorčeku napísané, · prázdne):
+
+```
+· · · · ·
+· · · 3 ·
+· 2 2 1 ·
+· 2 4 3 ·
+· · ↑ · ·
+```
+
+#### `zadanie-stavba-1:mc:404`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
+
+Aký objem má celá stavba?
+
+A) 1 088 cm³ · B) 68 cm³ · C) 272 cm³ · D) 64 cm³
+
+**Správna odpoveď:** A) 1 088 cm³  
+**Vysvetlenie:** Stavba má 3 + 2 + 2 + 1 + 2 + 4 + 3 = 17 kociek. Jedna kocka má objem 4 · 4 · 4 = 64 cm³, celá stavba 17 · 64 = 1 088 cm³.  
+**Typická chyba:** Objem kocky je hrana krát hrana krát hrana (64 cm³), nie hrana krát počet kociek. A kociek je 17 – číslo v štvorčeku hovorí, koľko ich stojí na sebe.
+
+#### `zadanie-stavba-2:open:404`
+
+otvorená · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: stredná · stav: draft
+
+Koľko štvorčekov bude mať pohľad na stavbu spredu?
+
+**Správna odpoveď:** 9  
+**Vysvetlenie:** Spredu vidíme v každom stĺpci plánu toľko štvorčekov, koľko kociek má najvyššia veža v ňom: 2, 4, 3. Spolu 2 + 4 + 3 = 9.  
+**Typická chyba:** Kocky za sebou sa prekrývajú: v jednom stĺpci vidíme len najvyššiu vežu, nie súčet všetkých kociek ani len predný rad.
+
+#### `zadanie-stavba-3:mc:404`
+
+uzavretá · Geometria a meranie – Kocka, kváder, hranol, siete a stavby z kociek · náročnosť: ťažká · stav: draft
+
+Najmenej koľko kociek treba k stavbe pridať, aby vznikol kváder? Žiadnu kocku zo stavby neodoberáme.
+
+A) 19 · B) 36 · C) 29 · D) 11
+
+**Správna odpoveď:** A) 19  
+**Vysvetlenie:** Najmenší kváder, ktorý stavbu obsiahne, má podstavu ako celý plán (3 × 3) a výšku ako najvyššia veža (4): 3 · 3 · 4 = 36 kociek. Stavba ich už má 17, preto treba pridať 36 − 17 = 19.  
+**Typická chyba:** Výsledný kváder musí byť vysoký ako najvyššia veža – kocky z nej neodoberáme. Od jeho počtu kociek odčítaj tie, ktoré už v stavbe sú.
+
+### Zadanie Klzisko · `zadanie-klzisko`
+
+- **Čo ukazuje:** cenník vstupeniek na verejné korčuľovanie
+- **Úlohy:** 1. cena pre skupinu v pracovný deň; 2. úspora s rodinnou vstupenkou; 3. cena pre triedu so zľavou
+- **Parametre:** víkend: dospelý 5–8 €, dieťa o 1,50–2 € menej; pracovný deň o 1–1,50 € a o 0,50–1 € menej; rodinná víkendová vstupenka o 2–4 € lacnejšia ako štyri samostatné; trieda 21–28 žiakov s dvoma učiteľmi, zľava 10–20 %
+- **Obmedzenia:** cena pre triedu po zľave vychádza v celých centoch; rodinná vstupenka je vždy lacnejšia ako štyri samostatné; skupina v prvej úlohe má najviac 10 osôb, zľava sa jej netýka
+- **Nesprávne možnosti z typických chýb:** skupina: víkendové ceny namiesto cien v pracovný deň, zamenené ceny pre dospelých a deti; rodinná vstupenka: cena rodinnej vstupenky namiesto úspory, ceny v pracovný deň; trieda: cena bez zľavy, učitelia za detskú cenu, víkendové ceny
+
+**Príklad 1**
+
+**Zadanie Klzisko**
+
+V tabuľke je cenník verejného korčuľovania na zimnom štadióne. Rodinná víkendová vstupenka pre dvoch dospelých a dve deti stojí 13,00 €.
+
+Skupiny s viac ako 20 osobami majú zľavu 15 % z celkovej ceny vstupeniek.
+
+| Vstupenka | Dospelý | Dieťa |
+| --- | --- | --- |
+| víkend | 5,00 € | 3,00 € |
+| pracovný deň | 3,50 € | 2,00 € |
+
+#### `zadanie-klzisko-1:open:101`
+
+otvorená · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: stredná · stav: draft
+
+Na klzisko prídu v pracovný deň štyria dospelí a tri deti. Koľko eur zaplatia za vstupenky?
+
+**Správna odpoveď:** 20,00 €  
+**Vysvetlenie:** V pracovný deň stojí vstupenka pre dospelého 3,50 € a pre dieťa 2,00 €. Dospelí: 4 · 3,50 = 14,00 €, deti: 3 · 2,00 = 6,00 €. Spolu 20,00 €.  
+**Typická chyba:** Prídu v pracovný deň, platia teda ceny z druhého riadka tabuľky. S víkendovými cenami by vyšlo 29,00 €.
+
+#### `zadanie-klzisko-2:mc:101`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: stredná · stav: draft
+
+O koľko eur menej zaplatí rodina (dvaja dospelí a dve deti) za rodinnú víkendovú vstupenku ako za štyri samostatné víkendové vstupenky?
+
+A) 3,00 € · B) 13,00 € · C) 16,00 € · D) 11,00 €
+
+**Správna odpoveď:** A) 3,00 €  
+**Vysvetlenie:** Štyri samostatné víkendové vstupenky stoja 2 · 5,00 + 2 · 3,00 = 16,00 €. Rodinná vstupenka stojí 13,00 €. Rozdiel: 16,00 − 13,00 = 3,00 €.  
+**Typická chyba:** 13,00 € je cena rodinnej vstupenky. Otázka sa pýta, o koľko je lacnejšia – porovnaj ju s cenou dvoch víkendových vstupeniek pre dospelých a dvoch detských.
+
+#### `zadanie-klzisko-3:open:101`
+
+otvorená · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ťažká · stav: draft
+
+Trieda 9. B príde na klzisko v pracovný deň: 26 žiakov a dvaja učitelia. Žiaci platia detskú vstupenku, učitelia vstupenku pre dospelých. Koľko eur zaplatia spolu po zľave pre skupiny?
+
+**Správna odpoveď:** 50,15 €  
+**Vysvetlenie:** Žiaci: 26 · 2,00 = 52,00 €, učitelia: 2 · 3,50 = 7,00 €, spolu 59,00 €. Je ich 28, teda viac ako 20, a majú zľavu 15 % – zaplatia 85 % sumy: 59,00 · 0,85 = 50,15 €.  
+**Typická chyba:** 59,00 € je cena bez zľavy. Skupina má 28 osôb, preto sa z tejto sumy odpočíta 15 %.
+
+**Príklad 2**
+
+**Zadanie Klzisko**
+
+V tabuľke je cenník verejného korčuľovania na zimnom štadióne. Rodinná víkendová vstupenka pre dvoch dospelých a dve deti stojí 17,00 €.
+
+Skupiny s viac ako 20 osobami majú zľavu 20 % z celkovej ceny vstupeniek.
+
+| Vstupenka | Dospelý | Dieťa |
+| --- | --- | --- |
+| víkend | 6,00 € | 4,00 € |
+| pracovný deň | 5,00 € | 3,50 € |
+
+#### `zadanie-klzisko-1:mc:404`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: stredná · stav: draft
+
+Na klzisko prídu v pracovný deň traja dospelí a štyri deti. Koľko eur zaplatia za vstupenky?
+
+A) 29,00 € · B) 34,00 € · C) 30,50 € · D) 35,00 €
+
+**Správna odpoveď:** A) 29,00 €  
+**Vysvetlenie:** V pracovný deň stojí vstupenka pre dospelého 5,00 € a pre dieťa 3,50 €. Dospelí: 3 · 5,00 = 15,00 €, deti: 4 · 3,50 = 14,00 €. Spolu 29,00 €.  
+**Typická chyba:** Prídu v pracovný deň, platia teda ceny z druhého riadka tabuľky. S víkendovými cenami by vyšlo 34,00 €.
+
+#### `zadanie-klzisko-2:open:404`
+
+otvorená · Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky · náročnosť: stredná · stav: draft
+
+O koľko eur menej zaplatí rodina (dvaja dospelí a dve deti) za rodinnú víkendovú vstupenku ako za štyri samostatné víkendové vstupenky?
+
+**Správna odpoveď:** 3,00 €  
+**Vysvetlenie:** Štyri samostatné víkendové vstupenky stoja 2 · 6,00 + 2 · 4,00 = 20,00 €. Rodinná vstupenka stojí 17,00 €. Rozdiel: 20,00 − 17,00 = 3,00 €.  
+**Typická chyba:** 17,00 € je cena rodinnej vstupenky. Otázka sa pýta, o koľko je lacnejšia – porovnaj ju s cenou dvoch víkendových vstupeniek pre dospelých a dvoch detských.
+
+#### `zadanie-klzisko-3:mc:404`
+
+uzavretá · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ťažká · stav: draft
+
+Trieda 9. B príde na klzisko v pracovný deň: 25 žiakov a dvaja učitelia. Žiaci platia detskú vstupenku, učitelia vstupenku pre dospelých. Koľko eur zaplatia spolu po zľave pre skupiny?
+
+A) 78,00 € · B) 97,50 € · C) 75,60 € · D) 89,60 €
+
+**Správna odpoveď:** A) 78,00 €  
+**Vysvetlenie:** Žiaci: 25 · 3,50 = 87,50 €, učitelia: 2 · 5,00 = 10,00 €, spolu 97,50 €. Je ich 27, teda viac ako 20, a majú zľavu 20 % – zaplatia 80 % sumy: 97,50 · 0,8 = 78,00 €.  
+**Typická chyba:** 97,50 € je cena bez zľavy. Skupina má 27 osôb, preto sa z tejto sumy odpočíta 20 %.
+
+### Zadanie Voľby do žiackej rady · `zadanie-volby`
+
+- **Čo ukazuje:** tabuľka hlasov pre štyroch kandidátov v troch triedach
+- **Úlohy:** 1. podiel hlasov víťaza; 2. náskok víťaza pred druhým; 3. náhodne vytiahnutý lístok
+- **Parametre:** štyria kandidáti, tri triedy s 20 alebo 25 žiakmi; každý kandidát má v každej triede 1–12 hlasov
+- **Obmedzenia:** kandidáti majú rôzne súčty hlasov (víťaz aj druhý v poradí sú jednoznační); podiel víťaza nevychádza celý a zaokrúhľuje sa jednoznačne; pravdepodobnosť v percentách vychádza celá, lebo trieda má 20 alebo 25 žiakov
+- **Nesprávne možnosti z typických chýb:** podiel víťaza: hlasy víťaza delené hlasmi ostatných, najlepší výsledok v jednej triede, nesprávne zaokrúhlenie; náskok: rozdiel len v jednej triede, rozdiel oproti poslednému; pravdepodobnosť: počet hlasov ako percentá, podiel zo všetkých hlasov kandidáta, podiel zo všetkých žiakov
+
+**Príklad 1**
+
+**Zadanie Voľby do žiackej rady**
+
+Žiaci troch tried volili predsedu žiackej rady. Každý žiak odovzdal jeden hlas jednému zo štyroch kandidátov. V tabuľke je počet hlasov v jednotlivých triedach.
+
+| Kandidát | 9. A | 9. B | 9. C |
+| --- | --- | --- | --- |
+| Šimon | 1 | 1 | 1 |
+| Lea | 3 | 8 | 6 |
+| Ema | 10 | 1 | 11 |
+| Jakub | 6 | 10 | 7 |
+
+#### `zadanie-volby-1:open:101`
+
+otvorená · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ťažká · stav: draft
+
+Koľko percent všetkých hlasov získal víťaz volieb? Výsledok zaokrúhli na celé číslo.
+
+**Správna odpoveď:** 35 %  
+**Vysvetlenie:** Súčty hlasov: Šimon 1 + 1 + 1 = 3; Lea 3 + 8 + 6 = 17; Ema 10 + 1 + 11 = 22; Jakub 6 + 10 + 7 = 23. Najviac hlasov má Jakub (23). Všetkých hlasov je 65. 23 : 65 · 100 ≐ 35,4 %, po zaokrúhlení 35 %.  
+**Typická chyba:** Základom percent sú všetky odovzdané hlasy (65), nie hlasy ostatných kandidátov. A víťaza určuje súčet zo všetkých troch tried, nie výsledok v jednej triede.
+
+#### `zadanie-volby-2:mc:101`
+
+uzavretá · Vzťahy, tabuľky, diagramy – Čítanie údajov z tabuliek a diagramov · náročnosť: stredná · stav: draft
+
+O koľko hlasov viac získal víťaz volieb ako kandidát, ktorý skončil druhý?
+
+A) 1 · B) 20 · C) 22 · D) 23
+
+**Správna odpoveď:** A) 1  
+**Vysvetlenie:** Súčty hlasov: Šimon 1 + 1 + 1 = 3; Lea 3 + 8 + 6 = 17; Ema 10 + 1 + 11 = 22; Jakub 6 + 10 + 7 = 23. Najviac hlasov má Jakub (23), druhý najvyšší počet Ema (22). Rozdiel: 23 − 22 = 1.  
+**Typická chyba:** Najprv sčítaj hlasy každého kandidáta zo všetkých troch tried. Poradie podľa jednej triedy môže byť iné ako celkové.
+
+#### `zadanie-volby-3:open:101`
+
+otvorená · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: stredná · stav: draft
+
+Z hlasovacích lístkov triedy 9. B náhodne vytiahneme jeden. Aká je pravdepodobnosť, že je na ňom hlas pre Emu? Výsledok uveď v percentách.
+
+**Správna odpoveď:** 5 %  
+**Vysvetlenie:** V triede 9. B hlasovalo 1 + 8 + 1 + 10 = 20 žiakov a Ema tam má 1 hlas. Pravdepodobnosť: 1 : 20 = 0,05, teda 5 %.  
+**Typická chyba:** Lístok ťaháme len z triedy 9. B, preto delíme počtom jej žiakov (20), nie počtom všetkých hlasov. Počet hlasov (1) ešte nie sú percentá.
+
+**Príklad 2**
+
+**Zadanie Voľby do žiackej rady**
+
+Žiaci troch tried volili predsedu žiackej rady. Každý žiak odovzdal jeden hlas jednému zo štyroch kandidátov. V tabuľke je počet hlasov v jednotlivých triedach.
+
+| Kandidát | 9. A | 9. B | 9. C |
+| --- | --- | --- | --- |
+| Ema | 10 | 1 | 5 |
+| Lea | 3 | 12 | 6 |
+| Nina | 5 | 2 | 2 |
+| Adam | 7 | 5 | 7 |
+
+#### `zadanie-volby-1:mc:404`
+
+uzavretá · Čísla a počtové výkony – Percentá: zľava, zdraženie, úrok · náročnosť: ťažká · stav: draft
+
+Koľko percent všetkých hlasov získal víťaz volieb? Výsledok zaokrúhli na celé číslo.
+
+A) 32 % · B) 48 % · C) 33 % · D) 29 %
+
+**Správna odpoveď:** A) 32 %  
+**Vysvetlenie:** Súčty hlasov: Ema 10 + 1 + 5 = 16; Lea 3 + 12 + 6 = 21; Nina 5 + 2 + 2 = 9; Adam 7 + 5 + 7 = 19. Najviac hlasov má Lea (21). Všetkých hlasov je 65. 21 : 65 · 100 ≐ 32,3 %, po zaokrúhlení 32 %.  
+**Typická chyba:** Základom percent sú všetky odovzdané hlasy (65), nie hlasy ostatných kandidátov. A víťaza určuje súčet zo všetkých troch tried, nie výsledok v jednej triede.
+
+#### `zadanie-volby-2:open:404`
+
+otvorená · Vzťahy, tabuľky, diagramy – Čítanie údajov z tabuliek a diagramov · náročnosť: stredná · stav: draft
+
+O koľko hlasov viac získal víťaz volieb ako kandidát, ktorý skončil druhý?
+
+**Správna odpoveď:** 2  
+**Vysvetlenie:** Súčty hlasov: Ema 10 + 1 + 5 = 16; Lea 3 + 12 + 6 = 21; Nina 5 + 2 + 2 = 9; Adam 7 + 5 + 7 = 19. Najviac hlasov má Lea (21), druhý najvyšší počet Adam (19). Rozdiel: 21 − 19 = 2.  
+**Typická chyba:** Najprv sčítaj hlasy každého kandidáta zo všetkých troch tried. Poradie podľa jednej triedy môže byť iné ako celkové.
+
+#### `zadanie-volby-3:mc:404`
+
+uzavretá · Kombinatorika, pravdepodobnosť, štatistika – Pravdepodobnosť jednoduchých javov · náročnosť: stredná · stav: draft
+
+Z hlasovacích lístkov triedy 9. C náhodne vytiahneme jeden. Aká je pravdepodobnosť, že je na ňom hlas pre Adama? Výsledok uveď v percentách.
+
+A) 35 % · B) 7 % · C) 37 % · D) 11 %
+
+**Správna odpoveď:** A) 35 %  
+**Vysvetlenie:** V triede 9. C hlasovalo 5 + 6 + 2 + 7 = 20 žiakov a Adam tam má 7 hlasov. Pravdepodobnosť: 7 : 20 = 0,35, teda 35 %.  
+**Typická chyba:** Lístok ťaháme len z triedy 9. C, preto delíme počtom jej žiakov (20), nie počtom všetkých hlasov. Počet hlasov (7) ešte nie sú percentá.
