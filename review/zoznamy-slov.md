@@ -810,13 +810,13 @@ Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo 
 4. Do kraja prišla jeseň, / sfarbila celý les / a vtáčik smutnú pieseň / spieva si ešte dnes. – **striedavý (ABAB)**
 5. V záhrade stojí starý dom, / v ňom bývajú dve mačky, / chytajú v tráve chrobáčky / a spávajú pod stromom. – **obkročný (ABBA)**
 6. Pri potoku stojí mlyn, / koleso sa v ňom točí, / mlynárovi žiaria oči, / keď mu pomáha jeho syn. – **obkročný (ABBA)**
-7. Po nebi plávajú oblaky / biele ako vata, / slnko ich na večer / farbí do zlata. – **prerývaný (ABCB)**
+7. Po nebi plávajú oblaky / biele ako vata, / slnko ich navečer / farbí do zlata. – **prerývaný (ABCB)**
 8. Pod oknom kvitne jabloň / biela ako mlieko, / včielky k nej letia z lúky, / aj keď je to ďaleko. – **prerývaný (ABCB)**
 9. Medveď vyšiel z brlohu, / pozrel hore na oblohu, / zívol, pretrel si oči, / jar už lesom poskočí. – **združený (AABB)**
 10. Fúka vietor, padá lístie, / jeseň prišla, to je isté, / vtáky letia za more, / my sa hráme na dvore. – **združený (AABB)**
 11. Ráno sa zobúdza mesto, / po uliciach jazdí vlak, / pekár už vymiesil cesto, / na streche si sadol vták. – **striedavý (ABAB)**
 12. V zime je ticho v lese, / pod snehom spí každý strom, / len vietor správy nesie / o jari, čo príde potom. – **striedavý (ABAB)**
-13. Na kopci stojí hrad, / v ňom býva kráľ a kráľovná, / majú dcéru, čo je skromná / a pomáha ľuďom rád. – **obkročný (ABBA)**
+13. Na kopci stojí hrad, / v ňom býva kráľ a kráľovná, / ich dcéra je milá a skromná, / každý ju má rád. – **obkročný (ABBA)**
 14. Keď sa večer stmieva, / hviezdy vyjdú nad lúkou, / mama ma pohladí rukou / a potichu mi spieva. – **obkročný (ABBA)**
 15. Na stole stojí váza, / v nej kytica ruží, / každá kvetinka v nej / po slniečku túži. – **prerývaný (ABCB)**
 16. Ide vláčik cez tunel, / píska na celý kraj, / veziem sa k babke na dedinu, / čaká ma tam teplý čaj. – **prerývaný (ABCB)**
@@ -882,7 +882,7 @@ Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo 
 - **výkladový**: útvary výklad
 - **úvahový**: útvary úvaha
 
-1. Oznamujeme rodičom, že rodičovské združenie sa uskutoční v utorok 14. novembra o 16.30 v triede 9.A. – **informačný**
+1. Oznamujeme rodičom, že rodičovské združenie sa uskutoční v utorok 14. novembra o 16.30 v triede 9. A. – **informačný**
 2. V sobotu sa v mestskej športovej hale konal turnaj vo florbale. Zúčastnilo sa na ňom osem škôl, zvíťazili žiaci zo ZŠ Komenského. – **informačný**
 3. Keď sme došli na chatu, začalo pršať. Otec rýchlo zakúril v peci a mama uvarila čaj. Večer sme potom hrali karty až do polnoci. – **rozprávací**
 4. Raz v lete sme sa s bratom stratili v lese. Dlho sme blúdili, až kým sme nezačuli zvon z dediny. – **rozprávací**
@@ -918,7 +918,7 @@ Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo 
 4. Srdce je sval, ktorý pumpuje krv do celého tela. U dospelého človeka udrie v pokoji približne 60- až 80-krát za minútu. – **náučný**
 5. Žiaci zo Žiliny vyhrali celoslovenskú súťaž v robotike. Ich robot dokázal za dve minúty roztriediť sto farebných kociek. – **publicistický**
 6. V sobotu otvorili v meste nové detské ihrisko. Na slávnostnom otvorení prestrihol pásku starosta a deti si hneď vyskúšali lezeckú stenu. – **publicistický**
-7. Žiadam o uvoľnenie môjho syna, žiaka 9.A triedy, z vyučovania dňa 12. marca z rodinných dôvodov. – **administratívny**
+7. Žiadam o uvoľnenie môjho syna, žiaka 9. A triedy, z vyučovania dňa 12. marca z rodinných dôvodov. – **administratívny**
 8. Záväzne si objednávam 2 kusy pracovného zošita z matematiky pre 9. ročník. Platbu uhradím na dobierku. – **administratívny**
 9. Nad dolinou sa rozlievala ranná hmla a smreky v nej stáli ako tichí strážcovia. – **umelecký**
 10. Vietor si pohvizdoval v komíne a staré hodiny v kuchyni pomaly odbíjali polnoc. – **umelecký**
@@ -927,7 +927,7 @@ Stĺpec „aj“: prostriedky, ktoré sú v ukážke tiež (alebo by sa to dalo 
 13. „Čau, nemáš nabíjačku? Mne sa vybil mobil.“ „Jasné, tu máš.“ – **hovorový**
 14. Fotosyntéza je proces, pri ktorom zelené rastliny pomocou svetla vytvárajú z oxidu uhličitého a vody cukry a uvoľňujú kyslík. – **náučný**
 15. Prídavné mená vyjadrujú vlastnosti podstatných mien. Delíme ich na akostné, vzťahové a privlastňovacie. – **náučný**
-16. Slovenskí hokejisti včera večer zdolali Fínsko 3:2 a postúpili do semifinále. Víťazný gól strelili dve minúty pred koncom zápasu. – **publicistický**
+16. Slovenskí hokejisti včera večer zdolali Fínsko 3 : 2 a postúpili do semifinále. Víťazný gól strelili dve minúty pred koncom zápasu. – **publicistický**
 17. Dolupodpísaná Mária Kováčová žiadam o vydanie odpisu vysvedčenia, ktoré som stratila. – **administratívny**
 18. Rieka sa leskla v mesačnom svetle ako striebristá stužka a niekde v diaľke zaštekal pes. – **umelecký**
 19. Milí hostia, dovoľte, aby som otvoril dnešný športový deň a zaželal všetkým súťažiacim veľa síl! – **rečnícky**
@@ -1391,7 +1391,7 @@ Istota: určite, iste, samozrejme, naozaj. Pochybnosť: možno, azda, hádam. Ve
 - Dva medvede našli v lese plást medu a začali sa oň biť. Bili sa tak dlho, až od únavy zaspali. Medzitým pribehla líška, vzala plást a zmizla v kroví. – **Kde sa dvaja bijú, tretí víťazí.** _(hodia sa aj: Kto sa smeje naposledy, ten sa smeje najlepšie. – nikdy nie sú nesprávnou možnosťou)_
 - Zajac sa vysmieval korytnačke, aká je pomalá, a vyzval ju na preteky. Hneď na začiatku jej utiekol tak ďaleko, že si ľahol pod strom a zaspal. Korytnačka sa pomaly, ale bez zastavenia blížila k cieľu. Keď sa zajac zobudil, korytnačka už stála v cieli. – **Kto sa smeje naposledy, ten sa smeje najlepšie.** _(hodia sa aj: Trpezlivosť ruže prináša. · Kto neskoro chodí, sám sebe škodí. – nikdy nie sú nesprávnou možnosťou)_
 - Smädná vrana našla džbán, v ktorom bolo len trochu vody na dne. Zobákom na ňu nedočiahla. Začala do džbánu hádzať kamienky, jeden po druhom. Trvalo to dlho, ale voda napokon vystúpila až k okraju a vrana sa napila. – **Trpezlivosť ruže prináša.** _(hodia sa aj: Bez práce nie sú koláče. · Komu sa nelení, tomu sa zelení. – nikdy nie sú nesprávnou možnosťou)_
-- Vrabec v tuhej zime prosil holuba, ktorý mal plnú sýpku, o jedno zrnko. Holub sa mu vysmial: „Načo toľko narieka? Zrnko predsa nájde kdekoľvek.“ Sám mal plné hrdlo a nevedel si ani predstaviť, aký je vrabec hladný. – **Sýty hladnému neverí.**
+- Vrabec v tuhej zime prosil holuba, ktorý mal plnú sýpku, o jedno zrnko. Holub sa mu vysmial: „Načo toľko nariekaš? Zrnko predsa nájdeš kdekoľvek.“ Sám mal plné hrdlo a nevedel si ani predstaviť, aký je vrabec hladný. – **Sýty hladnému neverí.**
 
 ## Rozprávač – ich-forma a er-forma
 

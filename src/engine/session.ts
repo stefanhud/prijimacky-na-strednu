@@ -15,7 +15,7 @@ import { templatesOfSet } from '../content/math/sets';
 import { generateTask, type MathTemplate } from '../content/math/template';
 import { MATH_TEMPLATES } from '../content/math/templates';
 import { topicArea } from '../content/topics';
-import type { Difficulty, Subject, Task, TaskType } from '../content/types';
+import type { Difficulty, ReadingText, Subject, Task, TaskType } from '../content/types';
 import { dueMistakes, type Progress } from '../storage/progress-model';
 
 export interface SessionItem {
@@ -230,42 +230,60 @@ export function hasSimilar(task: Task): boolean {
 }
 
 /**
- * How many tasks of each area a mock test has, as [open, MC].
+ * How many generated tasks (or hand-written tasks without a reading text) of each area a mock test
+ * has, as [open, MC].
  *
  * Math (all 30 tasks): NIVaM's specification names the five areas but gives no counts. These
  * follow NIVaM's published task analyses of T9 2023 and T9 2025 – about a third geometria, a
  * third čísla, and the rest split between vzťahy, kombinatorika/štatistika and logika.
  *
- * SJL (the 9 free tasks, 5 MC + 4 open; the 21 text tasks come with their texts): the texts
- * already test reading and literature, so the free tasks are mostly about language – one or two
- * per rovina, plus one each from sloh and literatúra.
+ * SJL (18 of the 30 tasks; the other 12 are tasks about the three reading texts – MOCK_TEXT_TASKS):
+ * in T9 2026 only 9 of the 21 tasks „to a text“ asked about the text itself. The other 12 used it as
+ * material for language tasks (a form in context, a word class, spelling, a word found by its
+ * property), so with the free tasks 17 of the 30 tasks were about language, most of them about
+ * tvarová rovina – and by NIVaM's analysis they were harder (58 % solved) than the reading tasks
+ * (64 %). Until 2026-11-14 our test took all seven tasks of each text, which are mostly about
+ * reading and literature: about 9 language tasks in a test, and 12 easy tasks where the real test
+ * has about 4.
  */
 export const MOCK_AREAS: Record<Subject, Record<string, readonly [open: number, mc: number]>> = {
   math: { cisla: [5, 5], vztahy: [2, 2], geometria: [5, 4], kombinatorika: [2, 2], logika: [1, 2] },
-  sjl: { pravopis: [1, 1], vyznam: [1, 1], tvar: [1, 1], sklad: [1, 0], sloh: [0, 1], literatura: [0, 1] },
+  sjl: { pravopis: [2, 2], vyznam: [1, 2], tvar: [3, 4], sklad: [1, 1], sloh: [0, 1], literatura: [0, 1] },
 };
+
+/** How many of a reading text's seven tasks an SJL mock test takes, as [open, MC]. */
+export const MOCK_TEXT_TASKS: readonly [open: number, mc: number] = [1, 3];
+
+/**
+ * How many language tasks stand in each text's block of seven, as [open, MC] – after the tasks
+ * about the text, like the grammar tasks „to a text“ in the real test.
+ */
+const BLOCK_LANGUAGE_TASKS: readonly [open: number, mc: number] = [1, 2];
+
+/** Areas of language tasks (jazykové roviny) – the tasks that can stand in a text's block. */
+const LANGUAGE_AREAS = ['pravopis', 'vyznam', 'tvar', 'sklad'];
 
 /** Chance that a slot takes a hand-written task when its topic also has a generator. */
 const STATIC_SHARE = 0.25;
 
 /**
- * SJL free tasks: chance that a generated slot draws two tasks and keeps the harder one, so a mock
- * test leans to the harder generators and variants. (Math has a fixed mix instead – see MOCK_MIX.)
- */
-const HARDER_SHARE = 0.5;
-
-/**
- * How many easy, medium and hard tasks a math mock test has (the scale is at `Difficulty`).
+ * How many easy, medium and hard tasks a mock test has (the scale is at `Difficulty`).
  *
- * T9 2026 rated by the same scale had 3 one-step tasks, 10 two-step ones and 17 with three or more
- * steps or two ideas combined; by NIVaM's own analysis pupils solved 58 % of it on average, single
- * tasks between 34 % and 81 %. Our hard generators sit at the hard end of the real hard tasks (the
- * real ones include easy-to-guess MC puzzles), so a test takes two less of them.
+ * Math: T9 2026 rated by the same scale had 3 one-step tasks, 10 two-step ones and 17 with three or
+ * more steps or two ideas combined; by NIVaM's own analysis pupils solved 58 % of it on average,
+ * single tasks between 34 % and 81 %. Our hard generators sit at the hard end of the real hard tasks
+ * (the real ones include easy-to-guess MC puzzles), so a test takes two less of them. Before
+ * 2026-11-10 a test only leaned to harder tasks: about 5 easy, 16 medium and 9 hard ones.
  *
- * Before 2026-11-10 a test only leaned to harder tasks (two draws, keep the harder): about 5 easy,
- * 16 medium and 9 hard ones, and two of the easy generators could meet in one test.
+ * SJL: T9 2026 had about 4 tasks of recognising one thing, 20 of a rule or form applied in context
+ * and 6 with a subtle distinction or several things to check (spelling in four sentences, a word
+ * class that depends on the sentence, prístavok); pupils solved 60 % of it, single tasks 35–85 %.
+ * Before 2026-11-14 our test had about 12 easy, 16 medium and 2 hard tasks.
  */
-export const MOCK_MIX: readonly [easy: number, medium: number, hard: number] = [3, 12, 15];
+export const MOCK_MIX: Record<Subject, readonly [easy: number, medium: number, hard: number]> = {
+  math: [3, 12, 15],
+  sjl: [4, 19, 7],
+};
 
 /** Tasks drawn from each generator of a slot's topic; the wanted difficulty is chosen among them. */
 const DRAWS_PER_GENERATOR = 3;
@@ -278,46 +296,6 @@ const DRAWS_PER_GENERATOR = 3;
 export const MOCK_SET_TASKS: readonly number[] = [3, 2];
 
 const pickOne = <T>(items: readonly T[], random: Random): T => items[Math.floor(random() * items.length)];
-
-/**
- * SJL: `count` tasks of one type from one area, each from a topic not used yet in this test (when
- * possible). Hand-written standalone tasks are mixed in now and then, so a test is not the same
- * samples every time. `used` collects task ids and topics.
- */
-function pickForArea(subject: Subject, area: string, type: TaskType, count: number, used: Set<string>, random: Random): Task[] {
-  const templates = (subject === 'math' ? MATH_TEMPLATES : SJL_GENERATORS).filter((g) => topicArea(subject, g.topic) === area);
-  const fixed = staticTasks(subject).filter((t) => !t.textId && t.area === area && t.type === type);
-  const out: Task[] = [];
-  for (let i = 0; i < count; i++) {
-    const free = fixed.filter((t) => !used.has(t.id));
-    const topics = [...new Set([...templates.map((g) => g.topic), ...free.map((t) => t.topic)])];
-    if (!topics.length) throw new Error(`No ${type} tasks for the ${subject} area ${area}`);
-    const fresh = topics.filter((t) => !used.has(`topic:${t}`));
-    const topic = pickOne(fresh.length ? fresh : topics, random);
-    const statics = free.filter((t) => t.topic === topic);
-    const generators = templates.filter((g) => g.topic === topic);
-    const generated = () => {
-      const first = generateTask(pickOne(generators, random), type, newSeed(random));
-      if (random() >= HARDER_SHARE) return first;
-      const second = generateTask(pickOne(generators, random), type, newSeed(random));
-      return second.difficulty > first.difficulty ? second : first;
-    };
-    const task = statics.length && (!generators.length || random() < STATIC_SHARE) ? pickOne(statics, random) : generated();
-    used.add(task.id);
-    used.add(`topic:${topic}`);
-    out.push(task);
-  }
-  return out;
-}
-
-/** Tasks of one type for all areas of the plan, in random order. */
-function byPlan(subject: Subject, type: TaskType, used: Set<string>, random: Random): Task[] {
-  const plan = Object.entries(MOCK_AREAS[subject]);
-  return shuffle(
-    plan.flatMap(([area, [open, mc]]) => pickForArea(subject, area, type, type === 'open' ? open : mc, used, random)),
-    random,
-  );
-}
 
 /** One of `items`, with a chance proportional to its weight (any of them when all weights are 0). */
 function pickWeighted<T>(items: readonly T[], weight: (item: T) => number, random: Random): T {
@@ -336,35 +314,144 @@ interface Slot {
   topic: string;
 }
 
+/** The generators of a topic that can make a task of this type (a few SJL ones are MC only). */
+const generatorsFor = (topic: string, type: TaskType) => templatesForTopic(topic).filter((g) => !g.types || g.types.includes(type));
+
+/** Hand-written tasks that are not tied to a reading text: math samples and logic, SJL standalone tasks. */
+const freeTasks = (subject: Subject) => staticTasks(subject).filter((t) => !t.textId);
+
 /**
- * The topics of a math mock test: areas as in MOCK_AREAS, every topic of an area once before any
- * repeats. An area with more tasks than topics (geometria 9 / 7, kombinatorika 4 / 3, logika 3 / 2)
- * gives the extra tasks to topics that still have another generator – mostly telesa, as in the real
- * test, never a second task of a topic's only generator.
+ * The topics of a mock test's generated tasks of one type: areas as in MOCK_AREAS, every topic of an
+ * area once before any repeats. An area with more tasks than topics (math geometria 9 / 7, SJL tvar
+ * 7 / 4) gives the extra tasks to topics that still have another generator – in math mostly telesa,
+ * as in the real test – never a second task of a topic's only generator. `perTopic` counts the tasks
+ * a topic already has in this test; `taken` are tasks that already fill planned places (math sets).
+ * Topics in `covered` already appear in the test without using a generator (the language tasks of
+ * the SJL reading texts): other topics come first, but their generators are all still free.
  */
-function mathSlots(type: TaskType, perTopic: Map<string, number>, taken: Task[], random: Random): Slot[] {
+function planSlots(subject: Subject, type: TaskType, perTopic: Map<string, number>, taken: Task[], random: Random, covered: ReadonlySet<string> = new Set()): Slot[] {
   const slots: Slot[] = [];
-  for (const [area, [open, mc]] of Object.entries(MOCK_AREAS.math)) {
-    // Places of this area and type that the test's sets already fill.
-    const fromSets = taken.filter((t) => t.area === area && t.type === type).length;
-    const generators = MATH_TEMPLATES.filter((g) => topicArea('math', g.topic) === area);
-    const fixed = staticTasks('math').filter((t) => t.area === area && t.type === type);
+  const all = subject === 'math' ? MATH_TEMPLATES : SJL_GENERATORS;
+  for (const [area, [open, mc]] of Object.entries(MOCK_AREAS[subject])) {
+    const generators = all.filter((g) => topicArea(subject, g.topic) === area && (!g.types || g.types.includes(type)));
+    const fixed = freeTasks(subject).filter((t) => t.area === area && t.type === type);
     const topics = [...new Set([...generators.map((g) => g.topic), ...fixed.map((t) => t.topic)])];
-    if (!topics.length) throw new Error(`No ${type} tasks for the math area ${area}`);
+    if (!topics.length) throw new Error(`No ${type} tasks for the ${subject} area ${area}`);
     /** How many more different tasks the topic can give: one per generator, hand-written ones as one more. */
     const room = (topic: string) => {
       const own = generators.filter((g) => g.topic === topic).length;
       const written = fixed.filter((t) => t.topic === topic).length;
       return (own ? own + Math.min(written, 1) : Math.min(written, 3)) - (perTopic.get(topic) ?? 0);
     };
-    for (let i = fromSets; i < (type === 'open' ? open : mc); i++) {
-      const fresh = topics.filter((t) => !perTopic.has(t));
+    // Places of this area and type that are already filled.
+    const filled = taken.filter((t) => t.area === area && t.type === type).length;
+    for (let i = filled; i < (type === 'open' ? open : mc); i++) {
+      const fresh = topics.filter((t) => !perTopic.has(t) && !covered.has(t));
       const topic = fresh.length ? pickOne(fresh, random) : pickWeighted(topics, (t) => Math.max(room(t), 0), random);
       perTopic.set(topic, (perTopic.get(topic) ?? 0) + 1);
       slots.push({ type, topic });
     }
   }
   return slots;
+}
+
+/** A generator or a hand-written task counts once per test. */
+const keyOf = (t: Task) => t.templateId ?? t.id;
+
+/**
+ * The difficulties of a test as a deck of cards: `mix` easy, medium and hard ones. `deal` takes a
+ * card for a task that can have the difficulties `have` – one of `must` if given, otherwise any
+ * fitting card with a chance proportional to the cards left, or the nearest difficulty when no
+ * fitting card is left.
+ */
+function difficultyDeck(mix: readonly number[], random: Random) {
+  const left = [...mix];
+  const deal = (have: Difficulty[], must: Difficulty[] = []): Difficulty => {
+    const cards = ([1, 2, 3] as const).filter((d) => left[d - 1] > 0);
+    const fitting = cards.filter((d) => have.includes(d));
+    if (fitting.length) {
+      const urgent = fitting.filter((d) => must.includes(d));
+      const level = urgent.length ? urgent[urgent.length - 1] : pickWeighted(fitting, (d) => left[d - 1], random);
+      left[level - 1]--;
+      return level;
+    }
+    if (!cards.length) return pickOne(have, random);
+    const pairs = have.flatMap((h) => cards.map((c) => ({ h, c })));
+    const best = pairs.reduce((a, b) => (Math.abs(b.h - b.c) < Math.abs(a.h - a.c) || (Math.abs(b.h - b.c) === Math.abs(a.h - a.c) && b.h > a.h) ? b : a));
+    left[best.c - 1]--;
+    return best.h;
+  };
+  return { deal, left: (level: Difficulty) => left[level - 1] };
+}
+
+type Deck = ReturnType<typeof difficultyDeck>;
+
+/**
+ * Whether every slot can get a key of its own (a matching of slots to keys, found by trying to
+ * move earlier slots to another of their keys; the lists are a handful of slots and keys long).
+ */
+function canFillAll(keysOfSlots: string[][]): boolean {
+  const owner = new Map<string, number>();
+  const place = (slot: number, tried: Set<string>): boolean => {
+    for (const key of keysOfSlots[slot]) {
+      if (tried.has(key)) continue;
+      tried.add(key);
+      const other = owner.get(key);
+      if (other === undefined || place(other, tried)) {
+        owner.set(key, slot);
+        return true;
+      }
+    }
+    return false;
+  };
+  return keysOfSlots.every((_, slot) => place(slot, new Set()));
+}
+
+/**
+ * A task for every slot. Each slot first draws a few tasks from each generator of its topic and
+ * takes the topic's hand-written tasks; the difficulties are then dealt from the deck – topics with
+ * the least choice first, so that a topic which only has easy and medium tasks doesn't end up with
+ * a hard card. A difficulty that few of the remaining slots can give (hard SJL tasks) is taken
+ * whenever the deck still needs all of them. No generator and no hand-written task in `used` is
+ * taken again – and a slot never takes the last generator another slot of its topic could use (an
+ * open and an MC task of one topic share their generators, and a few generators are MC only).
+ */
+function fillSlots(subject: Subject, slots: Slot[], deck: Deck, used: Set<string>, random: Random): Task[] {
+  const drawn = slots.map((slot) => {
+    const generated = generatorsFor(slot.topic, slot.type).flatMap((g) => Array.from({ length: DRAWS_PER_GENERATOR }, () => generateTask(g, slot.type, newSeed(random))));
+    const candidates = [...generated, ...freeTasks(subject).filter((t) => t.topic === slot.topic && t.type === slot.type)];
+    return { topic: slot.topic, candidates, levels: new Set(candidates.map((t) => t.difficulty)).size, task: undefined as Task | undefined };
+  });
+  /** The generators and hand-written tasks a slot could still take if `taken` were used as well. */
+  const keysLeft = (slot: (typeof drawn)[number], taken: string) => [...new Set(slot.candidates.map(keyOf))].filter((key) => !used.has(key) && key !== taken);
+  /** The candidates a slot can still use: unused ones that leave something for the `others` of its topic. */
+  const open = (slot: (typeof drawn)[number], others: (typeof drawn)[number][] = []) => {
+    const unused = slot.candidates.filter((t) => !used.has(keyOf(t)));
+    if (!unused.length) return slot.candidates;
+    const waiting = others.filter((other) => other.topic === slot.topic);
+    if (!waiting.length) return unused;
+    const leaves = new Map<string, boolean>();
+    for (const key of new Set(unused.map(keyOf))) leaves.set(key, canFillAll(waiting.map((other) => keysLeft(other, key))));
+    const safe = unused.filter((t) => leaves.get(keyOf(t)));
+    return safe.length ? safe : unused;
+  };
+  const levelsOf = (slot: (typeof drawn)[number]) => [...new Set(open(slot).map((t) => t.difficulty))];
+  // A stable sort of a shuffled list: the least choice first, ties in random order.
+  const order = shuffle(drawn, random).sort((a, b) => a.levels - b.levels);
+  order.forEach((slot, i) => {
+    const candidates = open(slot, order.slice(i + 1));
+    const have = [...new Set(candidates.map((t) => t.difficulty))];
+    // Difficulties for which the deck still has at least as many cards as there are slots left that can give them.
+    const rest = order.slice(i).map(levelsOf);
+    const must = have.filter((d) => deck.left(d) >= rest.filter((levels) => levels.includes(d)).length);
+    const level = deck.deal(have, must);
+    const pool = candidates.filter((t) => t.difficulty === level);
+    const written = pool.filter((t) => !t.templateId);
+    const generated = pool.filter((t) => t.templateId);
+    slot.task = written.length && (!generated.length || random() < STATIC_SHARE) ? pickOne(written, random) : pickOne(generated, random);
+    used.add(keyOf(slot.task));
+  });
+  return drawn.map((slot) => slot.task!);
 }
 
 /**
@@ -407,63 +494,26 @@ function mockSets(random: Random): Task[][] {
 /**
  * Math mock test in the official format: 15 open tasks, then 15 MC tasks, areas as in MOCK_AREAS and
  * difficulties as in MOCK_MIX; five of the tasks belong to two sets (a „zadanie“ with three and
- * with two tasks, which stay together).
- *
- * Every other slot first draws a few tasks from each generator of its topic (and takes the topic's
- * hand-written tasks). The difficulties are then dealt like cards from a deck of 3 easy, 12 medium
- * and 15 hard ones – the set tasks first, then topics with the least choice, so that a topic which
- * only has easy and medium tasks doesn't end up with a hard card. No generator and no hand-written
- * task is used twice.
+ * with two tasks, which stay together). The set tasks take their cards of the difficulty deck
+ * first, then the other tasks are dealt (see fillSlots).
  */
 export function mathMockTest(random: Random = Math.random): SessionItem[] {
   const sets = mockSets(random);
   const perTopic = new Map<string, number>();
   for (const task of sets.flat()) perTopic.set(task.topic, (perTopic.get(task.topic) ?? 0) + 1);
-  const slots = [...mathSlots('open', perTopic, sets.flat(), random), ...mathSlots('mc', perTopic, sets.flat(), random)].map((slot) => {
-    const drawn = templatesForTopic(slot.topic).flatMap((g) =>
-      Array.from({ length: DRAWS_PER_GENERATOR }, () => generateTask(g, slot.type, newSeed(random))),
-    );
-    const fixed = staticTasks('math').filter((t) => t.topic === slot.topic && t.type === slot.type);
-    const candidates = [...drawn, ...fixed];
-    return { ...slot, candidates, levels: new Set(candidates.map((t) => t.difficulty)).size, task: undefined as Task | undefined };
-  });
+  const slots = [...planSlots('math', 'open', perTopic, sets.flat(), random), ...planSlots('math', 'mc', perTopic, sets.flat(), random)];
 
-  const left = [...MOCK_MIX];
+  const deck = difficultyDeck(MOCK_MIX.math, random);
   const used = new Set<string>();
-  const keyOf = (t: Task) => t.templateId ?? t.id;
-  /** The difficulty for a slot that can give these ones: a card that is left; otherwise the nearest. */
-  const deal = (have: Difficulty[]): Difficulty => {
-    const cards = ([1, 2, 3] as const).filter((d) => left[d - 1] > 0);
-    const fitting = cards.filter((d) => have.includes(d));
-    if (fitting.length) {
-      const level = pickWeighted(fitting, (d) => left[d - 1], random);
-      left[level - 1]--;
-      return level;
-    }
-    const pairs = have.flatMap((h) => cards.map((c) => ({ h, c })));
-    const best = pairs.reduce((a, b) => (Math.abs(b.h - b.c) < Math.abs(a.h - a.c) || (Math.abs(b.h - b.c) === Math.abs(a.h - a.c) && b.h > a.h) ? b : a));
-    left[best.c - 1]--;
-    return best.h;
-  };
   for (const task of sets.flat()) {
-    deal([task.difficulty]);
+    deck.deal([task.difficulty]);
     used.add(keyOf(task));
   }
-  // A stable sort of a shuffled list: the least choice first, ties in random order.
-  for (const slot of shuffle(slots, random).sort((a, b) => a.levels - b.levels)) {
-    const unused = slot.candidates.filter((t) => !used.has(keyOf(t)));
-    const candidates = unused.length ? unused : slot.candidates;
-    const level = deal([...new Set(candidates.map((t) => t.difficulty))]);
-    const pool = candidates.filter((t) => t.difficulty === level);
-    const written = pool.filter((t) => !t.templateId);
-    const generated = pool.filter((t) => t.templateId);
-    slot.task = written.length && (!generated.length || random() < STATIC_SHARE) ? pickOne(written, random) : pickOne(generated, random);
-    used.add(keyOf(slot.task));
-  }
+  const filled = fillSlots('math', slots, deck, used, random);
 
   /** The tasks of one type in random order, with a set's tasks next to each other in their own order. */
   const tasks = (type: TaskType) => {
-    const single = shuffle(slots.filter((s) => s.type === type).map((s) => s.task!), random);
+    const single = shuffle(filled.filter((t) => t.type === type), random);
     for (const set of sets.filter((tasks) => tasks[0]?.type === type)) single.splice(Math.floor(random() * (single.length + 1)), 0, ...set);
     return single;
   };
@@ -471,26 +521,107 @@ export function mathMockTest(random: Random = Math.random): SessionItem[] {
 }
 
 /**
- * Three texts like in the real test: one umelecký, one vecný or nesúvislý, and one more of any
- * genre, in random order.
+ * The least number of words the three texts of a mock test have together. The texts of the real
+ * test have 260–300 words each; ours are shorter (a timetable or a poem has well under 100), and
+ * three short ones would make a test with half the reading.
  */
-function pickTexts(random: Random) {
-  const [art, ...otherArt] = shuffle(READING_TEXTS.filter((t) => t.genre === 'umelecky'), random);
-  const [factual, ...otherFactual] = shuffle(READING_TEXTS.filter((t) => t.genre !== 'umelecky'), random);
-  const first = [art, factual].filter((t) => t !== undefined);
-  const rest = shuffle([...otherArt, ...otherFactual], random);
-  return shuffle([...first, ...rest].slice(0, SJL_MOCK_TEXTS_NEEDED), random);
+export const MOCK_TEXT_WORDS = 450;
+const MOCK_TEXT_TRIES = 12;
+
+/** Words a student reads in a text: paragraphs, table and small print. */
+export function textWords(text: ReadingText): number {
+  const cells = text.table ? [text.table.header, ...text.table.rows].flat() : [];
+  return [...text.body, ...cells, ...(text.notes ?? [])].join(' ').split(/\s+/).filter(Boolean).length;
 }
 
 /**
- * SJL mock test: 3 reading texts × 7 tasks (5 MC + 2 open each) + 9 free tasks (5 MC + 4 open,
- * areas as in MOCK_AREAS), so the whole test has the official 20 MC + 10 open.
+ * Three texts like in the real test: one umelecký, one vecný or nesúvislý, and one more of any
+ * genre, in random order. Drawn again while the three are too short together (MOCK_TEXT_WORDS);
+ * the longest draw wins, so every text still comes up, the short ones next to longer ones.
+ */
+function pickTexts(random: Random) {
+  const draw = () => {
+    const [art, ...otherArt] = shuffle(READING_TEXTS.filter((t) => t.genre === 'umelecky'), random);
+    const [factual, ...otherFactual] = shuffle(READING_TEXTS.filter((t) => t.genre !== 'umelecky'), random);
+    const first = [art, factual].filter((t) => t !== undefined);
+    const rest = shuffle([...otherArt, ...otherFactual], random);
+    return [...first, ...rest].slice(0, SJL_MOCK_TEXTS_NEEDED);
+  };
+  const length = (texts: ReadingText[]) => texts.reduce((sum, t) => sum + textWords(t), 0);
+  let texts = draw();
+  for (let tries = 0; tries < MOCK_TEXT_TRIES && length(texts) < MOCK_TEXT_WORDS; tries++) {
+    const again = draw();
+    if (length(again) > length(texts)) texts = again;
+  }
+  return shuffle(texts, random);
+}
+
+/** How much more likely a medium or hard task of a text is taken into a mock test than an easy one. */
+const TEXT_TASK_WEIGHT: Record<Difficulty, number> = { 1: 1, 2: 5, 3: 10 };
+
+/**
+ * The tasks of one reading text that go into a mock test (MOCK_TEXT_TASKS of its seven), in the
+ * text's own order. The harder tasks are much more likely to be taken, but not always the same four:
+ * an easy „find it in the text“ task appears now and then, as it does in the real test.
+ */
+function mockTextTasks(textId: string, random: Random): Task[] {
+  const all = textDrill(textId, random).map((item) => item.task);
+  const pick = (type: TaskType, count: number) => {
+    const left = all.filter((t) => t.type === type);
+    const taken: Task[] = [];
+    while (taken.length < count && left.length) taken.push(...left.splice(left.indexOf(pickWeighted(left, (t) => TEXT_TASK_WEIGHT[t.difficulty], random)), 1));
+    return taken;
+  };
+  const chosen = new Set([...pick('mc', MOCK_TEXT_TASKS[1]), ...pick('open', MOCK_TEXT_TASKS[0])]);
+  return all.filter((t) => chosen.has(t));
+}
+
+/**
+ * SJL mock test in the shape of the real one: three reading texts, each with a block of seven tasks
+ * (5 MC, then 2 open), and nine free tasks (5 MC + 4 open) in random order – 20 MC + 10 open.
+ *
+ * A block has four tasks about its text (3 MC + 1 open of the text's seven, see mockTextTasks) and
+ * three language tasks (2 MC + 1 open). The language tasks and the free tasks are generated – areas
+ * as in MOCK_AREAS, a generator at most once, difficulties dealt from the MOCK_MIX deck after the
+ * text tasks have taken their cards.
  */
 export function sjlMockTest(random: Random = Math.random): SessionItem[] {
   const texts = pickTexts(random);
+  // The tasks about the texts, drawn again (a few times) while they alone would use up the easy cards.
+  const easyOf = (tasks: Task[][]) => tasks.flat().filter((t) => t.difficulty === 1).length;
+  let about = texts.map((text) => mockTextTasks(text.id, random));
+  for (let tries = 0; tries < 8 && easyOf(about) >= MOCK_MIX.sjl[0]; tries++) {
+    const again = texts.map((text) => mockTextTasks(text.id, random));
+    if (easyOf(again) < easyOf(about)) about = again;
+  }
+
+  const deck = difficultyDeck(MOCK_MIX.sjl, random);
   const used = new Set<string>();
-  const free = shuffle([...byPlan('sjl', 'mc', used, random), ...byPlan('sjl', 'open', used, random)], random);
-  return [...texts.flatMap((t) => textDrill(t.id, random)), ...free.map((t) => toItem(t, random))];
+  const perTopic = new Map<string, number>();
+  const covered = new Set<string>();
+  for (const task of about.flat()) {
+    deck.deal([task.difficulty]);
+    used.add(keyOf(task));
+    // A text's own language task (a synonym from the text) stands for that topic's task in the test.
+    if (LANGUAGE_AREAS.includes(task.area)) covered.add(task.topic);
+  }
+  const slots = [...planSlots('sjl', 'open', perTopic, [], random, covered), ...planSlots('sjl', 'mc', perTopic, [], random, covered)];
+  const generated = fillSlots('sjl', slots, deck, used, random);
+
+  // Language tasks for the blocks; what is left (with sloh and literatúra) are the free tasks.
+  const language = shuffle(generated.filter((t) => LANGUAGE_AREAS.includes(t.area)), random);
+  const take = (type: TaskType, count: number) => {
+    const tasks = language.filter((t) => t.type === type).slice(0, count);
+    for (const t of tasks) language.splice(language.indexOf(t), 1);
+    return tasks;
+  };
+  const blocks = about.map((tasks) => {
+    const [open, mc] = [take('open', BLOCK_LANGUAGE_TASKS[0]), take('mc', BLOCK_LANGUAGE_TASKS[1])];
+    return [...tasks.filter((t) => t.type === 'mc'), ...mc, ...tasks.filter((t) => t.type === 'open'), ...open];
+  });
+  const inBlocks = new Set(blocks.flat());
+  const free = shuffle(generated.filter((t) => !inBlocks.has(t)), random);
+  return [...blocks.flat(), ...free].map((t) => toItem(t, random));
 }
 
 export function mockTest(subject: Subject, random: Random = Math.random): SessionItem[] {

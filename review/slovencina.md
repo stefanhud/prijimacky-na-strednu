@@ -461,13 +461,13 @@ A) S posmechom hovorí, že sa Margity zbavila a už jej nič nestojí v ceste. 
 
 ### Úloha 6 · `sjl-margita-besna-6`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Margita a Besná (úryvok)
+otvorená · Významová rovina – Tvorenie slov · náročnosť: stredná · stav: draft · ukážka: Margita a Besná (úryvok)
 
-Vypíš z prvej strofy slovo, ktoré pomenúva nevlastnú dcéru.
+Vypíš z prvej strofy zdrobneninu, ktorou básnik pomenúva Margitu.
 
-**Správna odpoveď:** pastorkyňa  
-**Vysvetlenie:** „ale krajšia dievčina / Margita, pastorkyňa“ – pastorkyňa je nevlastná dcéra.  
-**Typická chyba:** Pozri sa aj do vysvetliviek pod ukážkou.
+**Správna odpoveď:** dievčatko  
+**Vysvetlenie:** „a dievčatko v záplaty“ – dievčatko je zdrobnenina slova dievča. V strofe sú aj zdrobneniny „vdovička“ (pomenúva vdovu) a „vôdkami“ (voňavé vody).  
+**Typická chyba:** Slová „dievčina“, „pastorkyňa“ a „sirota“ tiež pomenúvajú Margitu, ale nie sú to zdrobneniny.
 
 ### Úloha 7 · `sjl-margita-besna-7`
 
@@ -593,13 +593,13 @@ Ako sa v skutočnosti volal valach, ktorého Ondrej stretol?
 
 ### Úloha 7 · `sjl-bacik-z-chocholova-7`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
+otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: stredná · stav: draft · ukážka: Keď báčik z Chochoľova umre… (úryvok)
 
-Čo chcel valach Ondrejovi predať? Odpovedz jedným slovom.
+Vypíš z prvého odseku podstatné meno, ktoré má opačný význam ako slovo „škoda“.
 
-**Správna odpoveď:** vlnu  
-**Uznať aj:** vlna  
-**Vysvetlenie:** „A neprídete po vlnu? Zas jej máme zo pol centa.“  
+**Správna odpoveď:** úžitok  
+**Vysvetlenie:** Odsek sa končí slovami „aby z toho povstal úžitok a nie škoda“ – úžitok (zisk, osoh) a škoda sú antonymá.  
+**Typická chyba:** Antonymum má opačný význam, synonymum rovnaký. Hľadaj slovo, ktoré rozprávač stavia proti slovu „škoda“.
 
 ## Ukážka: Jej budúci (úryvok) · `jej-buduci`
 
@@ -729,12 +729,14 @@ A) Števo si všimol, že Ella má topánky celé a zámienka je vymyslená. · 
 
 ### Úloha 6 · `sjl-jej-buduci-6`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Jej budúci (úryvok)
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft · ukážka: Jej budúci (úryvok)
 
-Koľko krajciarov sľúbi Ella Števovi? Odpoveď napíš číslom.
+Keď Ella zostane sama, prihovára sa v duchu svojmu milému. Vypíš zdrobneninu, ktorou ho oslovuje.
 
-**Správna odpoveď:** 2  
-**Vysvetlenie:** „Dám ti dva…“ – Števo to zopakuje: „Teda dva krajciare!“  
+**Správna odpoveď:** bombónik  
+**Uznať aj:** bombónik sladký, môj bombónik sladký, môj bombónik  
+**Vysvetlenie:** „Môj bombónik sladký!“ – Ella oslovuje svojho milého zdrobneninou slova bombón. Je to citovo zafarbené slovo, vyjadruje nežnosť.  
+**Typická chyba:** „Števko“ je tiež zdrobnenina, ale Ella ňou oslovuje mendíka Števa. „Elluška“ hovorí otec Elle.
 
 ### Úloha 7 · `sjl-jej-buduci-7`
 
@@ -852,13 +854,14 @@ Na čom sedí cár? Napíš to slovami z textu.
 
 ### Úloha 7 · `sjl-mor-ho-7`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Mor ho! (úryvky)
+otvorená · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Mor ho! (úryvky)
 
-Vypíš zvolanie, ktoré kríkla slovanská družina.
+Vypíš z tretieho verša prvej strofy epiteton (básnický prívlastok).
 
-**Správna odpoveď:** Mor ho!  
-**Uznať aj:** Mor ho, „Mor ho!“  
-**Vysvetlenie:** „„Mor ho!“ kríkla družina slovanská odrazu“ – zvolanie dalo básni aj názov.  
+**Správna odpoveď:** šíru  
+**Uznať aj:** šíru vodu, tú šíru vodu, šíra  
+**Vysvetlenie:** „čez tú šíru vodu“ – prídavné meno „šíru“ je epiteton: básnicky zdôrazňuje, aký široký je Dunaj.  
+**Typická chyba:** Epiteton je básnický prívlastok – prídavné meno pri podstatnom mene. Slová „Dunaj“ a „vodu“ sú podstatné mená.
 
 ## Ukážka: Slnečný kúpeľ (úryvok) · `slnecny-kupel`
 
@@ -955,13 +958,14 @@ A) priamu reč postáv · B) vynechaný text · C) myšlienky rozprávača · D)
 
 ### Úloha 6 · `sjl-slnecny-kupel-6`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Slnečný kúpeľ (úryvok)
+otvorená · Významová rovina – Tvorenie slov · náročnosť: stredná · stav: draft · ukážka: Slnečný kúpeľ (úryvok)
 
-Ako sa volá zverolekár, ktorého chce doktor pribrať ku kúpeľom?
+Vypíš z ukážky zložené prídavné meno, ktoré pomenúva farbu trávy.
 
-**Správna odpoveď:** Papst  
-**Uznať aj:** zverolekár Papst, Papsta  
-**Vysvetlenie:** „Pribereme k sebe aj zverolekára Papsta.“  
+**Správna odpoveď:** bledozelenou  
+**Uznať aj:** bledozelená, bledozelený, bledozelenou trávou  
+**Vysvetlenie:** „ktoré sa už zelenali novou, bledozelenou trávou“ – slovo bledozelený vzniklo skladaním zo slov bledý a zelený.  
+**Typická chyba:** Zložené slovo má dva slovné základy (bledý + zelený). Aj „zverolekár“ je zložené slovo, ale je to podstatné meno a nepomenúva farbu.
 
 ### Úloha 7 · `sjl-slnecny-kupel-7`
 
@@ -1055,13 +1059,14 @@ Koľko rokov má Ľudmilin otec? Odpoveď napíš číslom.
 
 ### Úloha 7 · `sjl-tazke-polozenie-7`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ťažké položenie (úryvok)
+otvorená · Významová rovina – Tvorenie slov · náročnosť: stredná · stav: draft · ukážka: Ťažké položenie (úryvok)
 
-Pod akým stromom sedia rodičia? Napíš jedno slovo.
+Vypíš z prvého odseku zložené prídavné meno, ktoré vyjadruje vek Vieročkinho brata.
 
-**Správna odpoveď:** lipa  
-**Uznať aj:** lipou, pod lipou, lipa.  
-**Vysvetlenie:** „Tam pod lipou sedeli jej rodičia s nevestou Juliou.“  
+**Správna odpoveď:** päťročného  
+**Uznať aj:** päťročný, päťročného bračeka  
+**Vysvetlenie:** „nanáša s veľkým namáhaním päťročného buclatého bračeka“ – slovo päťročný vzniklo skladaním (päť + rok).  
+**Typická chyba:** V odseku je aj zložené slovo „šesťdesiatšesťročný“ – to však vyjadruje vek otca, nie Vieročkinho brata.
 
 ## Ukážka: K Tatrám (prvé dve strofy) · `k-tatram`
 
@@ -1629,13 +1634,14 @@ Vypíš z prvej vety ustálené spojenie, ktorým sa ukážka začína.
 
 ### Úloha 7 · `sjl-mlynar-7`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: O mlynárovi a severnom vetre
+otvorená · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft · ukážka: O mlynárovi a severnom vetre
 
-Na akom hudobnom nástroji sľúbil mlynár hrať vetru?
+Vypíš z poslednej vety ukážky ustálené spojenie (frazeologizmus), ktoré znamená „plní, čo sľúbil“.
 
-**Správna odpoveď:** na píšťalke  
-**Uznať aj:** píšťalka, píšťalke  
-**Vysvetlenie:** Mlynár sľúbil: „Ak budeš znova fúkať, každý večer ti zahrám na píšťalke.“  
+**Správna odpoveď:** drží slovo  
+**Uznať aj:** mlynár drží slovo, držať slovo  
+**Vysvetlenie:** „ľudia vedeli, že mlynár drží slovo“ – držať slovo znamená splniť, čo človek sľúbil.  
+**Typická chyba:** Frazeologizmus je ustálené spojenie s preneseným významom – mlynár slovo nedrží v ruke.
 
 ## Ukážka: Stratený kľúč (úryvok) · `kluc`
 
@@ -1737,12 +1743,14 @@ Vypíš z úryvku zdrobneninu od slova „kľúč“.
 
 ### Úloha 7 · `sjl-kluc-7`
 
-otvorená · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: ľahká · stav: draft · ukážka: Stratený kľúč (úryvok)
+otvorená · Významová rovina – Tvorenie slov · náročnosť: stredná · stav: draft · ukážka: Stratený kľúč (úryvok)
 
-Koľko postáv vystupuje v úryvku? Odpoveď napíš číslom.
+Vypíš z úryvku prídavné meno utvorené od názvu ovocia.
 
-**Správna odpoveď:** 3  
-**Vysvetlenie:** V úryvku vystupujú tri postavy: Tomáš, mama a babka.  
+**Správna odpoveď:** ríbezľovom  
+**Uznať aj:** ríbezľový, v ríbezľovom, ríbezľovom kríku, v ríbezľovom kríku  
+**Vysvetlenie:** „V záhrade, v ríbezľovom kríku.“ – prídavné meno ríbezľový je odvodené od podstatného mena ríbezľa.  
+**Typická chyba:** Slovo „ríbezle“ je podstatné meno. Prídavné meno odpovedá na otázku aký? – v akom kríku? V ríbezľovom.
 
 ## Ukážka: Pred koncertom · `koncert`
 
@@ -2012,13 +2020,13 @@ Koľko hodín bude jarmok trvať? Odpoveď napíš číslom.
 
 ### Úloha 7 · `sjl-jarmok-7`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Pozvánka na vianočný jarmok
+otvorená · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft · ukážka: Pozvánka na vianočný jarmok
 
-V ktorý deň v týždni bude jarmok?
+Vypíš z pozvánky sloveso, ktoré je v 1. osobe množného čísla a v budúcom čase.
 
-**Správna odpoveď:** v piatok  
-**Uznať aj:** piatok  
-**Vysvetlenie:** V pozvánke: „v piatok 11. decembra“.  
+**Správna odpoveď:** použijeme  
+**Vysvetlenie:** „Výťažok z jarmoku použijeme na nákup kníh“ – (my) použijeme je 1. osoba množného čísla, budúci čas. Slovesá „pozývame“ a „tešíme sa“ sú tiež v 1. osobe množného čísla, ale v prítomnom čase.  
+**Typická chyba:** Sloveso „sa uskutoční“ je v budúcom čase, ale v 3. osobe jednotného čísla.
 
 ## Ukážka: Ako chodia deviataci do školy · `prieskum`
 
@@ -2582,7 +2590,7 @@ _Zdroj: vlastný text_
 
 > Bolo päť minút pred ôsmou, keď mi na polceste do školy spadla z bicykla reťaz. Zastal som pri kraji chodníka a pozeral na ňu ako na hada, ktorý sa mi vysmieva. Ruky som mal o chvíľu čierne od oleja a reťaz stále visela.
 >
-> „Potrebuješ pomôcť?“ ozval sa za mnou hlas. Stál tam Dávid z vedľajšej triedy, s ktorým som sa od jari nerozprával. Pohádali sme sa vtedy kvôli hlúpemu futbalovému zápasu a odvtedy sme sa na chodbe obchádzali.
+> „Potrebuješ pomôcť?“ ozval sa za mnou hlas. Stál tam Dávid z vedľajšej triedy, s ktorým som sa od jari nerozprával. Pohádali sme sa vtedy pre hlúpy futbalový zápas a odvtedy sme sa na chodbe obchádzali.
 >
 > „Zvládnem to sám,“ zamrmlal som. Dávid si však bez slova čupol k bicyklu. Pootočil pedálom, nadvihol reťaz palcom a tá zrazu ľahko skĺzla na ozubené koliesko. Trvalo mu to sotva desať sekúnd.
 >
@@ -2602,7 +2610,7 @@ Ktoré tvrdenie je podľa ukážky pravdivé?
 A) Reťaz spadla rozprávačovi z bicykla pred bránou školy. · B) Dávid opravoval reťaz takmer desať minút, kým ju nasadil. · C) Rozprávač a Dávid sa od jari obchádzali, lebo sa pohádali pre zápas. · D) Poznámku od pani učiteľky dostal za neskorý príchod iba rozprávač.
 
 **Správna odpoveď:** C) Rozprávač a Dávid sa od jari obchádzali, lebo sa pohádali pre zápas.  
-**Vysvetlenie:** „Pohádali sme sa vtedy kvôli hlúpemu futbalovému zápasu a odvtedy sme sa na chodbe obchádzali.“ Reťaz spadla na polceste do školy, Dávidovi oprava trvala sotva desať sekúnd a poznámku dostali obaja.  
+**Vysvetlenie:** „Pohádali sme sa vtedy pre hlúpy futbalový zápas a odvtedy sme sa na chodbe obchádzali.“ Reťaz spadla na polceste do školy, Dávidovi oprava trvala sotva desať sekúnd a poznámku dostali obaja.  
 **Typická chyba:** Desať sekúnd – desať minút: jedno slovo mení celý význam. Čísla a jednotky čítaj pozorne.
 
 ### Úloha 2 · `sjl-retaz-2`
@@ -2855,13 +2863,14 @@ otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 ### Úloha 7 · `sjl-tma-7`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Keď zhaslo mesto
+otvorená · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Keď zhaslo mesto
 
-V ktorý deň v týždni zhaslo sídlisko?
+Vypíš z prvého odseku sloveso, ktoré napodobňuje zvuk (zvukomalebné slovo).
 
-**Správna odpoveď:** utorok  
-**Uznať aj:** v utorok, v utorok večer, utorok večer  
-**Vysvetlenie:** Ukážka začína vetou: „V utorok večer o pol deviatej zhaslo celé sídlisko naraz.“  
+**Správna odpoveď:** bzučať  
+**Uznať aj:** prestala bzučať  
+**Vysvetlenie:** „chladnička prestala bzučať“ – sloveso bzučať napodobňuje zvuk (bzzz). Také slová voláme zvukomalebné.  
+**Typická chyba:** Sloveso „stíchol“ hovorí o tichu, ale žiadny zvuk nenapodobňuje.
 
 ## Ukážka: Prameň nad Hôrkou · `studnicka`
 
@@ -3044,13 +3053,14 @@ A) Predstavenie bude ešte dnes o desiatej večer. · B) Kostýmy priniesla v kr
 
 ### Úloha 6 · `sjl-generalka-6`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Generálka
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft · ukážka: Generálka
 
-Na akom hudobnom nástroji hrá Marek? Odpovedz jedným slovom.
+Vypíš z prvej scénickej poznámky prídavné meno cudzieho pôvodu, ktoré znamená „dočasný“.
 
-**Správna odpoveď:** gitara  
-**Uznať aj:** na gitare, gitare, gitaru  
-**Vysvetlenie:** V úvodnej scénickej poznámke sa píše, že Marek sedí na zemi a ladí gitaru.  
+**Správna odpoveď:** provizórnom  
+**Uznať aj:** provizórny, provizórne, na provizórnom javisku, provizórnom javisku  
+**Vysvetlenie:** „Na provizórnom javisku stoja tri stoličky.“ – provizórny je slovo cudzieho pôvodu a znamená dočasný, núdzový.  
+**Typická chyba:** Aj „gitara“ je slovo cudzieho pôvodu, ale je to podstatné meno a nemá význam „dočasný“.
 
 ### Úloha 7 · `sjl-generalka-7`
 
@@ -3068,8 +3078,8 @@ _Zdroj: vlastný text_
 
 > Mesto si v noci zhaslo okná,  
 > rieka sa schúlila pod most,  
-> len lampa stojí osamotná  
-> a svieti sama pre radosť.
+> iba lampa stojí samotná  
+> a svieti si len pre radosť.
 >
 > Na strechách sedia sivé mačky,  
 > mesiac im leje mlieko z hviezd,  
@@ -3091,7 +3101,7 @@ Aký rým je v prvej strofe básne?
 A) striedavý (ABAB) · B) združený (AABB) · C) obkročný (ABBA) · D) prerývaný (ABCB)
 
 **Správna odpoveď:** A) striedavý (ABAB)  
-**Vysvetlenie:** Rýmuje sa prvý verš s tretím (okná – osamotná) a druhý so štvrtým (most – radosť). Je to striedavý rým.  
+**Vysvetlenie:** Rýmuje sa prvý verš s tretím (okná – samotná) a druhý so štvrtým (most – radosť). Je to striedavý rým.  
 
 ### Úloha 2 · `sjl-mesto-v-noci-2`
 
@@ -3110,7 +3120,7 @@ uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · 
 
 Ktorý verš obsahuje prirovnanie?
 
-A) keď svet je tichý ako sen? · B) mesiac im leje mlieko z hviezd, · C) len lampa stojí osamotná · D) Na strechách sedia sivé mačky,
+A) keď svet je tichý ako sen? · B) mesiac im leje mlieko z hviezd, · C) iba lampa stojí samotná · D) Na strechách sedia sivé mačky,
 
 **Správna odpoveď:** A) keď svet je tichý ako sen?  
 **Vysvetlenie:** Svet sa porovnáva so snom pomocou slova „ako“ – je to prirovnanie.  
@@ -3154,8 +3164,8 @@ otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnos�
 
 Ktoré slovo z prvej strofy sa rýmuje so slovom „okná“? Vypíš ho.
 
-**Správna odpoveď:** osamotná  
-**Vysvetlenie:** Prvý verš končí slovom „okná“, tretí slovom „osamotná“ – tieto slová sa rýmujú.  
+**Správna odpoveď:** samotná  
+**Vysvetlenie:** Prvý verš končí slovom „okná“, tretí slovom „samotná“ – tieto slová sa rýmujú.  
 
 ## Ukážka: Kamarát · `kamarat`
 
@@ -3236,13 +3246,14 @@ A) osobné zámeno · B) ukazovacie zámeno · C) opytovacie zámeno · D) neur�
 
 ### Úloha 6 · `sjl-kamarat-6`
 
-otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft · ukážka: Kamarát
+otvorená · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft · ukážka: Kamarát
 
-Vypíš prídavné meno zo štvrtého verša tretej strofy.
+Vypíš zo štvrtého verša tretej strofy zhodný prívlastok.
 
 **Správna odpoveď:** otvorenými  
 **Uznať aj:** otvorený  
-**Vysvetlenie:** „keď mu bude ťažko, s otvorenými rukami“ – „otvorenými“ je prídavné meno (aké ruky?).  
+**Vysvetlenie:** „s otvorenými rukami“ – slovo „otvorenými“ rozvíja podstatné meno „rukami“ (akými rukami?) a zhoduje sa s ním v rode, čísle a páde. Je to zhodný prívlastok.  
+**Typická chyba:** Prívlastok rozvíja podstatné meno. Slovo „ťažko“ rozvíja sloveso (ako mu bude?) – nie je to prívlastok.
 
 ### Úloha 7 · `sjl-kamarat-7`
 
@@ -3337,13 +3348,13 @@ S akým skleným predmetom text porovnáva kvapku, ktorá rozkladá svetlo? Odpo
 
 ### Úloha 7 · `sjl-duha-7`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ako vzniká dúha
+otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: stredná · stav: draft · ukážka: Ako vzniká dúha
 
-Koľkokrát sa svetlo v kvapke odrazí, keď vzniká druhá, slabšia dúha? Napíš číslo.
+Ktorým slovom z posledného odseku možno nahradiť slovo „zvyčajne“ tak, aby sa význam vety nezmenil? Vypíš ho.
 
-**Správna odpoveď:** 2  
-**Uznať aj:** dvakrát, 2-krát, 2krát, dva razy  
-**Vysvetlenie:** „Vzniká, keď sa svetlo v kvapke odrazí dvakrát, preto má farby v opačnom poradí.“  
+**Správna odpoveď:** spravidla  
+**Vysvetlenie:** „dúhu zo zeme spravidla neuvidíme“ – spravidla znamená zvyčajne, obyčajne.  
+**Typická chyba:** Slovo „najlepšie“ hovorí, kedy sa dúha pozoruje najľahšie, nie ako často sa niečo deje.
 
 ## Ukážka: Bežali sme pre útulok · `beh`
 
@@ -3427,13 +3438,14 @@ Koľko eur sa na behu vyzbieralo? Odpoveď napíš číslom.
 
 ### Úloha 7 · `sjl-beh-7`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Bežali sme pre útulok
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft · ukážka: Bežali sme pre útulok
 
-Kto napísal článok? Napíš meno a priezvisko autorky.
+Vypíš z prvého odseku prídavné meno cudzieho pôvodu, ktoré znamená „dobročinný“.
 
-**Správna odpoveď:** Ema Horváthová  
-**Uznať aj:** Horváthová, Ema Horváthová, 9. A  
-**Vysvetlenie:** Pod článkom je uvedené: „Text: Ema Horváthová, 9. A“.  
+**Správna odpoveď:** charitatívneho  
+**Uznať aj:** charitatívny, charitatívneho behu, charitatívny beh  
+**Vysvetlenie:** „tretí ročník charitatívneho behu“ – charitatívny znamená dobročinný, konaný na pomoc iným.  
+**Typická chyba:** Hľadaj prídavné meno (aký beh?), nie podstatné meno.
 
 ## Ukážka: Včely ma naučili trpezlivosti · `vcelar`
 
@@ -3529,13 +3541,14 @@ O koľko včelích úľov sa Jakub stará? Odpoveď napíš číslom.
 
 ### Úloha 7 · `sjl-vcelar-7`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Včely ma naučili trpezlivosti
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft · ukážka: Včely ma naučili trpezlivosti
 
-Z ktorého stromu chutí Jakubovi med najviac? Odpovedz jedným slovom.
+Vypíš z prvého odseku druhové privlastňovacie prídavné meno (utvorené od názvu živočícha).
 
-**Správna odpoveď:** lipa  
-**Uznať aj:** z lipy, lipy, lipový  
-**Vysvetlenie:** „Najlepšie mi chutí ten z lipy.“  
+**Správna odpoveď:** včelie  
+**Uznať aj:** včelí, včelie úle  
+**Vysvetlenie:** „stará sa o štyri včelie úle“ – včelí (od slova včela) je druhové privlastňovacie prídavné meno, podobne ako líščí, vtáčí či psí.  
+**Typická chyba:** Slovo „včelár“ je podstatné meno. Prídavné meno „voľnom“ nie je utvorené od názvu živočícha.
 
 ## Ukážka: Žiadosť o zriadenie krúžku · `ziadost`
 
@@ -3636,12 +3649,14 @@ V ktorý deň v týždni by sa krúžok stretával?
 
 ### Úloha 7 · `sjl-ziadost-7`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Žiadosť o zriadenie krúžku
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft · ukážka: Žiadosť o zriadenie krúžku
 
-Koľko podpisov je na zozname záujemcov? Odpoveď napíš číslom.
+V žiadosti je jedna číslovka napísaná slovom, ktorá vyjadruje presný počet. Vypíš ju.
 
-**Správna odpoveď:** 16  
-**Vysvetlenie:** Na konci žiadosti je uvedené: „Príloha: zoznam záujemcov (16 podpisov)“.  
+**Správna odpoveď:** pätnásť  
+**Uznať aj:** viac ako pätnásť  
+**Vysvetlenie:** „stretáva sa nás … viac ako pätnásť“ – pätnásť je základná číslovka. Ostatné počty a poradia sú v žiadosti zapísané číslicami (8. a 9. ročníka, 16 podpisov).  
+**Typická chyba:** Slovo „viac“ presný počet nevyjadruje a slovo „každý“ je zámeno, nie číslovka.
 
 ## Ukážka: Letné kúpalisko Lipovo – cenník · `kupalisko`
 
@@ -3663,14 +3678,15 @@ _* Študenti s platným preukazom študenta majú zľavu 1 € z celodenného vs
 
 ### Úloha 1 · `sjl-kupalisko-1`
 
-uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Letné kúpalisko Lipovo – cenník
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ťažká · stav: draft · ukážka: Letné kúpalisko Lipovo – cenník
 
-Koľko zaplatí 12-ročné dieťa za celodenné vstupné?
+Pani Nováková príde na kúpalisko o 15.30 s dvoma deťmi – päťročným Adamom a deväťročnou Emou. Koľko zaplatí za vstup?
 
-A) 3,50 € · B) 2,50 € · C) 6,00 € · D) nič, má vstup zadarmo
+A) 6,50 € · B) 9,00 € · C) 9,50 € · D) 11,00 €
 
-**Správna odpoveď:** A) 3,50 €  
-**Vysvetlenie:** 12-ročné dieťa patrí do skupiny „dieťa od 6 do 15 rokov“, celodenné vstupné je 3,50 €.  
+**Správna odpoveď:** A) 6,50 €  
+**Vysvetlenie:** Po 15.00 platí dospelý 4,00 €, deväťročná Ema 2,50 € a päťročný Adam má vstup zadarmo: 4,00 + 2,50 = 6,50 €.  
+**Typická chyba:** Rodinné vstupné od 15.00 stojí 11,00 € – pre túto rodinu by bolo drahšie. A za dieťa do 6 rokov sa neplatí.
 
 ### Úloha 2 · `sjl-kupalisko-2`
 
@@ -3696,14 +3712,15 @@ A) kúpiť rodinné vstupné za 16,00 € · B) kúpiť štyri samostatné celod
 
 ### Úloha 4 · `sjl-kupalisko-4`
 
-uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Letné kúpalisko Lipovo – cenník
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Letné kúpalisko Lipovo – cenník
 
-Kto môže ísť na kúpalisko len v sprievode dospelej osoby?
+Ktoré tvrdenie z cenníka nevyplýva?
 
-A) deti do 10 rokov · B) deti do 6 rokov · C) deti do 15 rokov · D) študenti s preukazom
+A) Na rodinné vstupné môžu ísť dvaja dospelí a tri deti. · B) Požičanie ležadla stojí rovnako ráno aj po 15.00. · C) Deväťročné dieťa nemôže prísť na kúpalisko samo. · D) Študent s platným preukazom má celodenné vstupné o 1 € lacnejšie.
 
-**Správna odpoveď:** A) deti do 10 rokov  
-**Vysvetlenie:** V poznámke je uvedené: „Deti do 10 rokov môžu na kúpalisko len v sprievode dospelej osoby.“  
+**Správna odpoveď:** A) Na rodinné vstupné môžu ísť dvaja dospelí a tri deti.  
+**Vysvetlenie:** Rodinné vstupné je podľa cenníka pre 2 dospelých a 2 deti. Ostatné tvrdenia vyplývajú: ležadlo stojí vždy 2,00 €, deti do 10 rokov môžu prísť len v sprievode dospelého a študenti majú zľavu 1 € z celodenného vstupného.  
+**Typická chyba:** Pri otázke „nevyplýva“ over každé tvrdenie v cenníku aj v poznámkach pod ním.
 
 ### Úloha 5 · `sjl-kupalisko-5`
 
@@ -3756,25 +3773,27 @@ _* Do čítania sa nezapočítavajú učebnice ani povinné čítanie._
 
 ### Úloha 1 · `sjl-anketa-citanie-1`
 
-uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Anketa: Čítame?
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: stredná · stav: draft · ukážka: Anketa: Čítame?
 
-Ktorú odpoveď vybralo najviac žiakov?
+Ktoré tvrdenie je podľa grafu nepravdivé?
 
-A) menej často · B) 1- až 2-krát týždenne · C) raz za mesiac · D) každý deň
+A) Viac ako polovica žiakov číta aspoň raz týždenne. · B) Každý deň číta viac žiakov, ako ich nečíta vôbec. · C) Odpoveď „raz za mesiac“ vybrala pätina opýtaných žiakov. · D) Najčastejšou odpoveďou bola možnosť „menej často“.
 
-**Správna odpoveď:** A) menej často  
-**Vysvetlenie:** Najdlhší stĺpec patrí odpovedi „menej často“ – vybralo ju 26 žiakov.  
+**Správna odpoveď:** A) Viac ako polovica žiakov číta aspoň raz týždenne.  
+**Vysvetlenie:** Aspoň raz týždenne číta 14 + 22 = 36 žiakov z 90, teda menej ako polovica (polovica je 45). Ostatné tvrdenia sú pravdivé: 14 je viac ako 10, 18 z 90 je pätina a najviac žiakov (26) vybralo odpoveď „menej často“.  
+**Typická chyba:** Otázka sa pýta na nepravdivé tvrdenie – tri možnosti sú pravdivé.
 
 ### Úloha 2 · `sjl-anketa-citanie-2`
 
-uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Anketa: Čítame?
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ťažká · stav: draft · ukážka: Anketa: Čítame?
 
-Koľko žiakov číta knihy vo voľnom čase každý deň?
+Koľko percent opýtaných žiakov číta knihy aspoň raz za mesiac?
 
-A) 14 · B) 22 · C) 10 · D) 18
+A) 60 % · B) 54 % · C) 40 % · D) 20 %
 
-**Správna odpoveď:** A) 14  
-**Vysvetlenie:** Pri odpovedi „každý deň“ je v grafe číslo 14.  
+**Správna odpoveď:** A) 60 %  
+**Vysvetlenie:** Aspoň raz za mesiac čítajú tí, ktorí vybrali „každý deň“, „1- až 2-krát týždenne“ alebo „raz za mesiac“: 14 + 22 + 18 = 54 žiakov. 54 z 90 je 54 : 90 = 0,6 = 60 %.  
+**Typická chyba:** 54 je počet žiakov, nie percentá – odpovedalo 90 žiakov, nie 100. Samotná odpoveď „raz za mesiac“ (18 žiakov) je len 20 %.
 
 ### Úloha 3 · `sjl-anketa-citanie-3`
 
@@ -3861,14 +3880,15 @@ A) v školskej telocvični · B) v kabinete slovenčiny · C) v mestskom divadle
 
 ### Úloha 2 · `sjl-plagat-2`
 
-uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ľahká · stav: draft · ukážka: Plagát: Divadlo v telocvični
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: ťažká · stav: draft · ukážka: Plagát: Divadlo v telocvični
 
-Na čo sa použijú peniaze zo vstupného?
+Ktoré tvrdenie z plagátu nevyplýva?
 
-A) na nové kostýmy · B) na občerstvenie po predstavení · C) na výlet do divadla · D) na novú gitaru
+A) Občerstvenie po predstavení pripravili žiaci z krúžku. · B) Predstavenie sa skončí ešte pred šiestou hodinou večer. · C) Miesto si možno rezervovať najneskôr dva dni pred predstavením. · D) V hre účinkujú aj žiaci siedmeho ročníka.
 
-**Správna odpoveď:** A) na nové kostýmy  
-**Vysvetlenie:** „Vstupné: dobrovoľné – výťažok pôjde na nové kostýmy“.  
+**Správna odpoveď:** A) Občerstvenie po predstavení pripravili žiaci z krúžku.  
+**Vysvetlenie:** Občerstvenie podľa plagátu pripravili rodičia, nie žiaci. Ostatné tvrdenia vyplývajú: predstavenie sa začína o 17.00 a trvá 50 minút (skončí sa o 17.50), rezervovať sa dá do 18. novembra (predstavenie je 20. novembra) a hrajú žiaci 7. – 9. ročníka.  
+**Typická chyba:** Pri otázke „nevyplýva“ over každé tvrdenie v texte – tri sú pravdivé, hľadáš to jedno, ktoré textu odporuje.
 
 ### Úloha 3 · `sjl-plagat-3`
 
@@ -3905,12 +3925,14 @@ A) informačný · B) rozprávací · C) úvahový · D) výkladový
 
 ### Úloha 6 · `sjl-plagat-6`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Plagát: Divadlo v telocvični
+otvorená · Významová rovina – Tvorenie slov · náročnosť: stredná · stav: draft · ukážka: Plagát: Divadlo v telocvični
 
-Koľko minút trvá predstavenie? Odpoveď napíš číslom.
+Vypíš z plagátu zložené slovo, ktoré vyjadruje, že za vstup zaplatí každý toľko, koľko sám chce.
 
-**Správna odpoveď:** 50  
-**Vysvetlenie:** „Predstavenie trvá 50 minút.“  
+**Správna odpoveď:** dobrovoľné  
+**Uznať aj:** dobrovoľný, dobrovoľné vstupné  
+**Vysvetlenie:** „Vstupné: dobrovoľné“ – slovo dobrovoľný vzniklo skladaním (dobrá + vôľa). Znamená, že výšku vstupného si určí každý sám.  
+**Typická chyba:** Aj „telocvičňa“ je zložené slovo, ale pomenúva miesto, nie spôsob platenia.
 
 ### Úloha 7 · `sjl-plagat-7`
 
@@ -4003,13 +4025,14 @@ A) lukostreľbu, keramiku a varenie · B) plávanie, keramiku a tanec · C) luko
 
 ### Úloha 6 · `sjl-tabor-6`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Denný program – letný tábor Pod Hájom
+otvorená · Významová rovina – Tvorenie slov · náročnosť: stredná · stav: draft · ukážka: Denný program – letný tábor Pod Hájom
 
-O koľkej je v tábore budíček? Napíš čas.
+Vypíš z programu zložené slovo, ktoré pomenúva jeden z krúžkov.
 
-**Správna odpoveď:** 7.30  
-**Uznať aj:** 7:30, 7,30, o 7.30, o 7:30  
-**Vysvetlenie:** V tabuľke je pri čase 7.30 uvedené „budíček a rozcvička“.  
+**Správna odpoveď:** lukostreľba  
+**Uznať aj:** lukostreľbu  
+**Vysvetlenie:** Lukostreľba vznikla skladaním (luk + strieľať). Keramika a varenie zložené slová nie sú.  
+**Typická chyba:** Aj „celodenný“ je zložené slovo, ale nepomenúva krúžok.
 
 ### Úloha 7 · `sjl-tabor-7`
 
@@ -4202,13 +4225,14 @@ Koľko kníh si žiaci požičali spolu v septembri a v októbri? Odpoveď napí
 
 ### Úloha 7 · `sjl-kniznica-7`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Výpožičky v školskej knižnici
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft · ukážka: Výpožičky v školskej knižnici
 
-Pre aké prázdniny bola knižnica v decembri zatvorená? Napíš jedno slovo.
+Vypíš z poznámok pod grafom podstatné meno, ktoré pomenúva stretnutie a rozhovor čitateľov s autorom knihy. Napíš ho v základnom tvare.
 
-**Správna odpoveď:** vianočné  
-**Uznať aj:** vianočné prázdniny, Vianoce, na Vianoce  
-**Vysvetlenie:** V poznámke je uvedené, že knižnica bola zatvorená „pre vianočné prázdniny“.  
+**Správna odpoveď:** beseda  
+**Uznať aj:** besedou, s besedou, beseda so spisovateľkou  
+**Vysvetlenie:** „Týždeň čítania s besedou so spisovateľkou“ – beseda je stretnutie, na ktorom sa ľudia rozprávajú s hosťom.  
+**Typická chyba:** Základný tvar podstatného mena je nominatív jednotného čísla: (tá) beseda.
 
 ## Ukážka: Jedálny lístok – školská jedáleň · `jedalen`
 
@@ -4244,7 +4268,7 @@ A) slepačí vývar · B) fazuľová · C) hrachová · D) zeleninová
 
 uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Jedálny lístok – školská jedáleň
 
-Martin nejí mäso. V ktorý z týchto dní si môže dať hlavné jedlo?
+Martin neje mäso. V ktorý z týchto dní si môže dať hlavné jedlo?
 
 A) v stredu · B) v pondelok · C) v utorok · D) vo štvrtok
 
@@ -4381,13 +4405,14 @@ A) informačný · B) rozprávací · C) opisný · D) výkladový
 
 ### Úloha 6 · `sjl-zber-6`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Leták: Veľký zber papiera
+otvorená · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft · ukážka: Leták: Veľký zber papiera
 
-V ktorý deň v týždni sa zber papiera končí?
+Vypíš z letáka sloveso v rozkazovacom spôsobe.
 
-**Správna odpoveď:** piatok  
-**Uznať aj:** v piatok, piatok 20. novembra  
-**Vysvetlenie:** Zber trvá „od pondelka 16. novembra do piatka 20. novembra“.  
+**Správna odpoveď:** prines  
+**Uznať aj:** papier prines  
+**Vysvetlenie:** „Papier prines zviazaný špagátom“ – (ty) prines je rozkazovací spôsob. Ostatné slovesá v letáku sú v oznamovacom spôsobe (zbierame, odvážime, vyhrá).  
+**Typická chyba:** Slovesá „zbierame“ a „nezbierame“ nikomu nič neprikazujú – oznamujú, čo sa zbiera.
 
 ### Úloha 7 · `sjl-zber-7`
 
@@ -4472,12 +4497,14 @@ A) Je to priama reč – presné slová Tomáša. · B) Je to oficiálny názov 
 
 ### Úloha 6 · `sjl-robotici-6`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Naši robotici sú druhí v kraji
+otvorená · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft · ukážka: Naši robotici sú druhí v kraji
 
-Koľko tímov súťažilo v krajskom kole? Odpoveď napíš číslom.
+Vypíš z článku frazeologizmus, ktorý znamená „želať niekomu úspech“. Napíš ho v neurčitku.
 
-**Správna odpoveď:** 14  
-**Vysvetlenie:** „Zo 14 tímov sa naše družstvo… umiestnilo na druhom mieste.“  
+**Správna odpoveď:** držať palce  
+**Uznať aj:** držať im palce, im držať palce, budeme im držať palce, držať niekomu palce  
+**Vysvetlenie:** „Budeme im držať palce!“ – držať (niekomu) palce znamená želať mu úspech.  
+**Typická chyba:** Frazeologizmus je ustálené spojenie s preneseným významom – nik nikomu palce naozaj nedrží.
 
 ### Úloha 7 · `sjl-robotici-7`
 
@@ -4562,13 +4589,14 @@ A) zhodnotiť knihu a poradiť čitateľom, či si ju majú prečítať · B) vy
 
 ### Úloha 6 · `sjl-recenzia-6`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Recenzia: Leto, keď zmizol pes
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft · ukážka: Recenzia: Leto, keď zmizol pes
 
-Ako sa volá pes, ktorý v knihe zmizne?
+Vypíš z recenzie privlastňovacie prídavné meno utvorené od mena postavy.
 
-**Správna odpoveď:** Bobík  
-**Uznať aj:** pes Bobík  
-**Vysvetlenie:** „Na tretí deň mu zmizne pes Bobík…“  
+**Správna odpoveď:** Matúšových  
+**Uznať aj:** Matúšov, Matúšove, Matúšových nápadoch, pri Matúšových nápadoch  
+**Vysvetlenie:** „Pri Matúšových nápadoch“ – Matúšov (čí?) je privlastňovacie prídavné meno utvorené od mena Matúš.  
+**Typická chyba:** Tvary „Hany Lesnej“ a „Juraja Kuba“ sú podstatné mená v genitíve, nie privlastňovacie prídavné mená. A „Matúšovi“ je podstatné meno.
 
 ### Úloha 7 · `sjl-recenzia-7`
 
@@ -4653,12 +4681,14 @@ A) v rozkazovacom · B) v oznamovacom · C) v podmieňovacom · D) v minulom ča
 
 ### Úloha 6 · `sjl-budka-6`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Ako vyrobiť vtáčiu búdku
+otvorená · Významová rovina – Tvorenie slov · náročnosť: stredná · stav: draft · ukážka: Ako vyrobiť vtáčiu búdku
 
-Z koľkých dielov sa búdka skladá? Odpoveď napíš číslom.
+Vypíš z návodu zložené slovo, ktoré pomenúva svetovú stranu.
 
-**Správna odpoveď:** 6  
-**Vysvetlenie:** „Z dosky vyrež šesť dielov: prednú a zadnú stenu, dve bočné steny, dno a strechu.“  
+**Správna odpoveď:** juhovýchod  
+**Uznať aj:** na juhovýchod  
+**Vysvetlenie:** „otvorom na východ alebo juhovýchod“ – juhovýchod vznikol skladaním slov juh a východ.  
+**Typická chyba:** Slovo „východ“ nie je zložené – má len jeden slovný základ.
 
 ### Úloha 7 · `sjl-budka-7`
 
@@ -4836,12 +4866,13 @@ A) príslovka · B) prídavné meno · C) predložka · D) sloveso
 
 ### Úloha 6 · `sjl-pred-testom-6`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Deň pred testom
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft · ukážka: Deň pred testom
 
-Čo uvaril otec dievčaťu? Napíš jedno slovo.
+Vypíš z tretieho odseku prídavné meno v 2. stupni.
 
-**Správna odpoveď:** kakao  
-**Vysvetlenie:** „Potom mi uvaril kakao…“  
+**Správna odpoveď:** menší  
+**Vysvetlenie:** „vždy je menší, ako si myslíš“ – menší je 2. stupeň prídavného mena malý (malý – menší – najmenší). Stupňuje sa nepravidelne.  
+**Typická chyba:** 2. stupeň porovnáva dve veci (menší ako…). Základný tvar je malý.
 
 ### Úloha 7 · `sjl-pred-testom-7`
 
@@ -4934,13 +4965,14 @@ otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informác
 
 ### Úloha 7 · `sjl-veverica-7`
 
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Veverička a vrana
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft · ukážka: Veverička a vrana
 
-Ktoré zviera sa veveričke vysmievalo? Napíš jedno slovo.
+Na koho odkazuje zámeno „ňou“ vo vete „Veverička sa nad ňou zľutovala a podelila sa s ňou.“? Napíš jedno slovo.
 
 **Správna odpoveď:** vrana  
-**Uznať aj:** vranka  
-**Vysvetlenie:** „Vrana, ktorá celé dni presedela na konári, sa jej vysmievala.“  
+**Uznať aj:** vranu, na vranu, vranou, hladná vrana, hladnú vranu  
+**Vysvetlenie:** Predchádzajúca veta hovorí o hladnej vrane, ktorá prosila o potravu. Zámeno „ňou“ zastupuje slovo vrana: veverička sa zľutovala nad vranou.  
+**Typická chyba:** Zámeno zastupuje slovo, o ktorom bola reč tesne predtým. Veverička je podmet vety – tá sa zľutovala.
 
 ## Ukážka: Voda z kohútika · `voda`
 
@@ -6777,7 +6809,7 @@ Urči druh súvetia (priraďovacie – podraďovacie): Kniha, ktorú mi požiča
 
 #### `sjl-druhy-viet:mc:404`
 
-uzavretá · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: ťažká · stav: draft
+uzavretá · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: stredná · stav: draft
 
 Ktorá z viet je súvetie?
 
@@ -8447,7 +8479,7 @@ Ponaučenie z bájky vystihuje príslovie. Doplň do neho chýbajúce slovo. Sm�
 
 otvorená · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
 
-Ponaučenie z bájky vystihuje príslovie. Doplň do neho chýbajúce slovo. Vrabec v tuhej zime prosil holuba, ktorý mal plnú sýpku, o jedno zrnko. Holub sa mu vysmial: „Načo toľko narieka? Zrnko predsa nájde kdekoľvek.“ Sám mal plné hrdlo a nevedel si ani predstaviť, aký je vrabec hladný. Príslovie: „Sýty hladnému ___.“
+Ponaučenie z bájky vystihuje príslovie. Doplň do neho chýbajúce slovo. Vrabec v tuhej zime prosil holuba, ktorý mal plnú sýpku, o jedno zrnko. Holub sa mu vysmial: „Načo toľko nariekaš? Zrnko predsa nájdeš kdekoľvek.“ Sám mal plné hrdlo a nevedel si ani predstaviť, aký je vrabec hladný. Príslovie: „Sýty hladnému ___.“
 
 **Správna odpoveď:** neverí  
 **Vysvetlenie:** Príslovie „Sýty hladnému neverí.“ znamená: Kto nemá starosti, nechápe toho, kto ich má.  
@@ -8467,7 +8499,7 @@ Ponaučenie z bájky vystihuje príslovie. Doplň do neho chýbajúce slovo. Sm�
 
 uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
 
-Ktoré príslovie najlepšie vystihuje ponaučenie z bájky? Vrabec v tuhej zime prosil holuba, ktorý mal plnú sýpku, o jedno zrnko. Holub sa mu vysmial: „Načo toľko narieka? Zrnko predsa nájde kdekoľvek.“ Sám mal plné hrdlo a nevedel si ani predstaviť, aký je vrabec hladný.
+Ktoré príslovie najlepšie vystihuje ponaučenie z bájky? Vrabec v tuhej zime prosil holuba, ktorý mal plnú sýpku, o jedno zrnko. Holub sa mu vysmial: „Načo toľko nariekaš? Zrnko predsa nájdeš kdekoľvek.“ Sám mal plné hrdlo a nevedel si ani predstaviť, aký je vrabec hladný.
 
 A) Sýty hladnému neverí. · B) Kto neskoro chodí, sám sebe škodí. · C) Darovanému koňovi na zuby nepozeraj. · D) Lepší vrabec v hrsti ako holub na streche.
 
@@ -8479,7 +8511,7 @@ A) Sýty hladnému neverí. · B) Kto neskoro chodí, sám sebe škodí. · C) D
 
 uzavretá · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft
 
-Ktoré príslovie najlepšie vystihuje ponaučenie z bájky? Vrabec v tuhej zime prosil holuba, ktorý mal plnú sýpku, o jedno zrnko. Holub sa mu vysmial: „Načo toľko narieka? Zrnko predsa nájde kdekoľvek.“ Sám mal plné hrdlo a nevedel si ani predstaviť, aký je vrabec hladný.
+Ktoré príslovie najlepšie vystihuje ponaučenie z bájky? Vrabec v tuhej zime prosil holuba, ktorý mal plnú sýpku, o jedno zrnko. Holub sa mu vysmial: „Načo toľko nariekaš? Zrnko predsa nájdeš kdekoľvek.“ Sám mal plné hrdlo a nevedel si ani predstaviť, aký je vrabec hladný.
 
 A) Sýty hladnému neverí. · B) Trpezlivosť ruže prináša. · C) Kto druhému jamu kope, sám do nej padne. · D) Opakovanie je matka múdrosti.
 
@@ -8787,7 +8819,7 @@ Do ktorého jazykového štýlu patrí ukážka? Milí hostia, dovoľte, aby som
 
 otvorená · Sloh – Jazykové štýly · náročnosť: stredná · stav: draft
 
-Do ktorého jazykového štýlu patrí ukážka? Slovenskí hokejisti včera večer zdolali Fínsko 3:2 a postúpili do semifinále. Víťazný gól strelili dve minúty pred koncom zápasu. Napíš jedno slovo.
+Do ktorého jazykového štýlu patrí ukážka? Slovenskí hokejisti včera večer zdolali Fínsko 3 : 2 a postúpili do semifinále. Víťazný gól strelili dve minúty pred koncom zápasu. Napíš jedno slovo.
 
 **Správna odpoveď:** publicistický  
 **Uznať aj:** publicistický štýl  
@@ -9009,7 +9041,7 @@ A) óda · B) bájka · C) detektívka · D) rozhlasová hra
 
 otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft
 
-Aký rým je v strofe? Na kopci stojí hrad, / v ňom býva kráľ a kráľovná, / majú dcéru, čo je skromná / a pomáha ľuďom rád. Napíš jedno slovo.
+Aký rým je v strofe? Na kopci stojí hrad, / v ňom býva kráľ a kráľovná, / ich dcéra je milá a skromná, / každý ju má rád. Napíš jedno slovo.
 
 **Správna odpoveď:** obkročný  
 **Uznať aj:** obkročný rým, ABBA  
@@ -9031,7 +9063,7 @@ Aký rým je v strofe? Ide vláčik cez tunel, / píska na celý kraj, / veziem 
 
 otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft
 
-Aký rým je v strofe? Na kopci stojí hrad, / v ňom býva kráľ a kráľovná, / majú dcéru, čo je skromná / a pomáha ľuďom rád. Napíš jedno slovo.
+Aký rým je v strofe? Na kopci stojí hrad, / v ňom býva kráľ a kráľovná, / ich dcéra je milá a skromná, / každý ju má rád. Napíš jedno slovo.
 
 **Správna odpoveď:** obkročný  
 **Uznať aj:** obkročný rým, ABBA  
@@ -9068,7 +9100,7 @@ uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnos�
 
 V ktorej strofe je obkročný rým?
 
-A) Keď sa večer stmieva, / hviezdy vyjdú nad lúkou, / mama ma pohladí rukou / a potichu mi spieva. · B) Po nebi plávajú oblaky / biele ako vata, / slnko ich na večer / farbí do zlata. · C) Do kraja prišla jeseň, / sfarbila celý les / a vtáčik smutnú pieseň / spieva si ešte dnes. · D) Na lúke kvitne mak, / nad ním letí vták, / potok tečie z hôr, / šumí tichý bor.
+A) Keď sa večer stmieva, / hviezdy vyjdú nad lúkou, / mama ma pohladí rukou / a potichu mi spieva. · B) Po nebi plávajú oblaky / biele ako vata, / slnko ich navečer / farbí do zlata. · C) Do kraja prišla jeseň, / sfarbila celý les / a vtáčik smutnú pieseň / spieva si ešte dnes. · D) Na lúke kvitne mak, / nad ním letí vták, / potok tečie z hôr, / šumí tichý bor.
 
 **Správna odpoveď:** A) Keď sa večer stmieva, / hviezdy vyjdú nad lúkou, / mama ma pohladí rukou / a potichu mi spieva.  
 **Vysvetlenie:** Rýmujú sa: stmieva – spieva, lúkou – rukou. Je to obkročný rým (ABBA). Pri obkročnom rýme (ABBA) sa rýmuje prvý verš so štvrtým a druhý s tretím.  

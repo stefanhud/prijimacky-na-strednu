@@ -1096,7 +1096,8 @@ export const druhyViet: MathTemplate = {
         distractors: [...rng.shuffle(tricky), ...rng.shuffle(simple.filter((x) => !x.note))].map((x) => x.text),
         explanation: `Súvetie sa skladá z viet: ${clauseList(s)}. Ostatné sú jednoduché vety.`,
         commonMistake: SENTENCE_TIP,
-        difficulty: 3,
+        // A trap (simple sentences with commas), not several steps.
+        difficulty: 2,
       };
     }
     if (variant.id === 'jednoducha') {
@@ -1107,7 +1108,7 @@ export const druhyViet: MathTemplate = {
         distractors: rng.shuffle(compound).map((x) => x.text),
         explanation: `${s.note ?? 'Má jeden vetný základ, preto je to jednoduchá veta.'} Ostatné vety sú súvetia – skladajú sa z dvoch alebo viacerých viet.`,
         commonMistake: SENTENCE_TIP,
-        difficulty: s.note ? 3 : 2,
+        difficulty: 2,
       };
     }
     if (variant.id === 'pocet') {

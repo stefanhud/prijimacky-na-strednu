@@ -41,7 +41,7 @@ console.log(rows.sort().join('\n'));
 const fixed = staticTasks('math');
 console.log(`\nRučne napísané úlohy: ${[1, 2, 3].map((d) => `${fixed.filter((t) => t.difficulty === d).length} × ${d}`).join(', ')}`);
 
-console.log(`\n# Cvičný test (${TESTS} testov, cieľ ${MOCK_MIX.join(' / ')})\n`);
+console.log(`\n# Cvičný test (${TESTS} testov, cieľ ${MOCK_MIX.math.join(' / ')})\n`);
 const random = createRng(20261110).next;
 const mixes = new Map<string, number>();
 const perTopic = new Map<string, number>();

@@ -16,7 +16,7 @@ export const TEXTS_2: ReadingText[] = [
     source: { kind: 'own' },
     body: [
       'Bolo päť minút pred ôsmou, keď mi na polceste do školy spadla z bicykla reťaz. Zastal som pri kraji chodníka a pozeral na ňu ako na hada, ktorý sa mi vysmieva. Ruky som mal o chvíľu čierne od oleja a reťaz stále visela.',
-      '„Potrebuješ pomôcť?“ ozval sa za mnou hlas. Stál tam Dávid z vedľajšej triedy, s ktorým som sa od jari nerozprával. Pohádali sme sa vtedy kvôli hlúpemu futbalovému zápasu a odvtedy sme sa na chodbe obchádzali.',
+      '„Potrebuješ pomôcť?“ ozval sa za mnou hlas. Stál tam Dávid z vedľajšej triedy, s ktorým som sa od jari nerozprával. Pohádali sme sa vtedy pre hlúpy futbalový zápas a odvtedy sme sa na chodbe obchádzali.',
       '„Zvládnem to sám,“ zamrmlal som. Dávid si však bez slova čupol k bicyklu. Pootočil pedálom, nadvihol reťaz palcom a tá zrazu ľahko skĺzla na ozubené koliesko. Trvalo mu to sotva desať sekúnd.',
       '„Ako si to urobil?“ vyhŕkol som.',
       '„Môj dedo opravuje bicykle. Vraví, že všetko ide ľahšie, keď s tým nebojuješ,“ usmial sa a utrel si prsty o tričko.',
@@ -104,7 +104,7 @@ export const TEXTS_2: ReadingText[] = [
     genre: 'umelecky',
     source: { kind: 'own' },
     body: [
-      'Mesto si v noci zhaslo okná,\nrieka sa schúlila pod most,\nlen lampa stojí osamotná\na svieti sama pre radosť.',
+      'Mesto si v noci zhaslo okná,\nrieka sa schúlila pod most,\niba lampa stojí samotná\na svieti si len pre radosť.',
       'Na strechách sedia sivé mačky,\nmesiac im leje mlieko z hviezd,\na vietor hrá sa na schovávačky\nv korunách starých líp a briez.',
       'Kto by len v takej noci spal,\nkeď svet je tichý ako sen?\nJa pri okne by som tu stál,\nkým nezačne sa nový deň.',
     ],

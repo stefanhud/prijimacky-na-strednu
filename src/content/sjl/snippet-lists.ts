@@ -117,7 +117,7 @@ export const BAJKY: { text: string; proverb: string; alsoFits?: string[] }[] = [
     alsoFits: ['Bez práce nie sú koláče.', 'Komu sa nelení, tomu sa zelení.'],
   },
   {
-    text: 'Vrabec v tuhej zime prosil holuba, ktorý mal plnú sýpku, o jedno zrnko. Holub sa mu vysmial: „Načo toľko narieka? Zrnko predsa nájde kdekoľvek.“ Sám mal plné hrdlo a nevedel si ani predstaviť, aký je vrabec hladný.',
+    text: 'Vrabec v tuhej zime prosil holuba, ktorý mal plnú sýpku, o jedno zrnko. Holub sa mu vysmial: „Načo toľko nariekaš? Zrnko predsa nájdeš kdekoľvek.“ Sám mal plné hrdlo a nevedel si ani predstaviť, aký je vrabec hladný.',
     proverb: 'Sýty hladnému neverí.',
   },
 ];

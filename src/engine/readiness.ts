@@ -4,7 +4,7 @@ import type { Subject } from '../content/types';
 import { topicKey, type Progress } from '../storage/progress-model';
 
 import { topicStars } from './recommend';
-import { MOCK_AREAS } from './session';
+import { MOCK_AREAS, MOCK_TEXT_TASKS } from './session';
 
 export const EXAM_DATE = new Date(2027, 2, 17); // 17. 3. 2027
 
@@ -14,12 +14,12 @@ export function daysUntilExam(now = new Date()): number {
   return Math.round((EXAM_DATE.getTime() - today.getTime()) / 86_400_000);
 }
 
-/** Tasks of a 30-task SJL mock test that come with the three reading texts. */
-const SJL_TEXT_TASKS = 21;
+/** Tasks of a 30-task SJL mock test that are about its three reading texts (four per text). */
+const SJL_TEXT_TASKS = 3 * (MOCK_TEXT_TASKS[0] + MOCK_TEXT_TASKS[1]);
 
 /**
  * How many of the 30 tasks of a real test fall into each area. Math: the mock-test plan.
- * SJL: the 9 free tasks of the plan plus the 21 text tasks, spread like the tasks of our texts.
+ * SJL: the 18 generated tasks of the plan plus the 12 text tasks, spread like the tasks of our texts.
  */
 export function areaWeights(subject: Subject): Record<string, number> {
   const weights: Record<string, number> = {};

@@ -7,8 +7,8 @@ export type TaskType = 'open' | 'mc';
  *     context, a word class decided by the sentence, a genre from a snippet).
  * 3 = ťažká: three or more steps, two ideas combined, or a subtle distinction (several gaps of
  *     different kinds, prístavok vs. vedľajšia veta, súvetie vs. one sentence with two verbs).
- * Mock tests are built on it: math has a fixed mix (MOCK_MIX in src/engine/session.ts), SJL leans to
- * the harder tasks (HARDER_SHARE). Recalibrated for SJL 2026-10-21 and for math 2026-11-10, against
+ * Mock tests are built on it: both subjects have a fixed mix of easy, medium and hard tasks (MOCK_MIX
+ * in src/engine/session.ts). Recalibrated for SJL 2026-10-21 and for math 2026-11-10, against
  * NIVaM's analysis of T9 2026: there a one-step task was solved by about 70–80 % of pupils, a
  * two-step one by about 60 % and one with more steps by about 50 % (down to 34 %). A bare formula,
  * one conversion or one percentage is 1 even with decimals; signs or a reverse question make it 2.

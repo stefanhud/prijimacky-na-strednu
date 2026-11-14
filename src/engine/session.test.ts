@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
 
-import { MATH_SETS, READING_TEXTS, SJL_STANDALONE_MIX, topicsWithContent } from '../content';
+import { MATH_SETS, READING_TEXTS, topicsWithContent } from '../content';
 import { topicArea } from '../content/topics';
 import { createRng } from '../content/math/rng';
 import { findTask, staticTasks } from '../content';
@@ -15,6 +15,8 @@ import {
   MOCK_FORMAT,
   MOCK_MIX,
   MOCK_SET_TASKS,
+  MOCK_TEXT_TASKS,
+  MOCK_TEXT_WORDS,
   mathMockTest,
   mistakesDrill,
   setDrill,
@@ -23,6 +25,7 @@ import {
   spreadKinds,
   stimulusNote,
   textDrill,
+  textWords,
   topicDrill,
 } from './session';
 import {
@@ -77,8 +80,9 @@ describe('math mock test', () => {
 });
 
 describe('SJL mock test', () => {
+  const LANGUAGE = ['pravopis', 'vyznam', 'tvar', 'sklad'];
   for (const seed of [1, 2, 3, 42, 7, 99, 1234, 5555]) {
-    test(`official format: 30 tasks, 20 MC + 10 open, 3 texts × 7 (seed ${seed})`, () => {
+    test(`shape of the real test: 3 blocks of 7 (5 MC, then 2 open) and 9 free tasks, 20 MC + 10 open (seed ${seed})`, () => {
       const items = sjlMockTest(seeded(seed));
       assert.equal(items.length, 30);
       assert.equal(items.filter((i) => i.task.type === 'mc').length, 20);
@@ -89,22 +93,96 @@ describe('SJL mock test', () => {
       const genres = textIds.map((id) => READING_TEXTS.find((t) => t.id === id)!.genre);
       assert.ok(genres.includes('umelecky'), `needs an umelecký text: ${genres}`);
       assert.ok(genres.some((g) => g !== 'umelecky'), `needs a vecný or nesúvislý text: ${genres}`);
-      assert.equal(items.slice(21).filter((i) => i.task.textId).length, 0, 'standalone tasks come after the texts');
-      const free = items.slice(21);
-      for (const [area, [open, mc]] of Object.entries(MOCK_AREAS.sjl)) {
-        assert.equal(free.filter((i) => i.task.area === area && i.task.type === 'open').length, open, `${area} open`);
-        assert.equal(free.filter((i) => i.task.area === area && i.task.type === 'mc').length, mc, `${area} MC`);
+      for (let b = 0; b < 3; b++) {
+        const block = items.slice(b * 7, b * 7 + 7).map((i) => i.task);
+        assert.deepEqual(block.map((t) => t.type), ['mc', 'mc', 'mc', 'mc', 'mc', 'open', 'open'], `block ${b + 1}`);
+        // Four tasks about one text – first among the MC tasks and first among the open ones – and three language tasks.
+        const about = block.filter((t) => t.textId);
+        assert.equal(new Set(about.map((t) => t.textId)).size, 1, `block ${b + 1}: tasks of two texts`);
+        assert.deepEqual(block.map((t) => !!t.textId), [true, true, true, false, false, true, false], `block ${b + 1}`);
+        // In the order they have under their text.
+        const order = READING_TEXTS.find((t) => t.id === about[0].textId)!.taskIds;
+        const mcOrder = about.filter((t) => t.type === 'mc').map((t) => order.indexOf(t.id));
+        assert.deepEqual(mcOrder, [...mcOrder].sort((x, y) => x - y), `block ${b + 1}`);
+        for (const t of block.filter((t) => !t.textId)) assert.ok(LANGUAGE.includes(t.area), `block ${b + 1}: ${t.id} is not a language task`);
       }
-      assert.equal(new Set(free.map((i) => i.task.topic)).size, 9, 'the 9 free tasks are from 9 different topics');
+      const free = items.slice(21).map((i) => i.task);
+      assert.equal(free.filter((t) => t.textId).length, 0, 'free tasks come after the blocks');
+      assert.deepEqual([free.filter((t) => t.type === 'open').length, free.filter((t) => t.type === 'mc').length], [4, 5]);
+      // The generated tasks follow the plan, and no generator or standalone task is used twice.
+      const generated = items.map((i) => i.task).filter((t) => !t.textId);
+      for (const [area, [open, mc]] of Object.entries(MOCK_AREAS.sjl)) {
+        assert.equal(generated.filter((t) => t.area === area && t.type === 'open').length, open, `${area} open`);
+        assert.equal(generated.filter((t) => t.area === area && t.type === 'mc').length, mc, `${area} MC`);
+      }
+      const keys = generated.map((t) => t.templateId ?? t.id);
+      assert.equal(new Set(keys).size, keys.length, `a generator twice: ${keys.filter((k, i) => keys.indexOf(k) !== i)}`);
     });
   }
+
+  test('language tasks are more than half of an SJL test, like in the real one', () => {
+    let language = 0;
+    const TESTS = 100;
+    for (let s = 1; s <= TESTS; s++) language += sjlMockTest(seeded(s)).filter((i) => LANGUAGE.includes(i.task.area)).length;
+    assert.ok(language / TESTS >= 16 && language / TESTS <= 20, `${language / TESTS} language tasks per test`);
+  });
+
+  test('SJL mock tests have the mix of the real test: about 4 easy, 19 medium and 7 hard tasks', () => {
+    const MIX = MOCK_MIX.sjl;
+    assert.equal(MIX[0] + MIX[1] + MIX[2], 30);
+    const sums = [0, 0, 0];
+    const TESTS = 200;
+    for (let s = 1; s <= TESTS; s++) {
+      const difficulty = [0, 0, 0];
+      for (const item of sjlMockTest(seeded(s))) difficulty[item.task.difficulty - 1]++;
+      difficulty.forEach((x, i) => (sums[i] += x));
+      // The texts bring fixed tasks (some texts have mostly easy ones) and few topics have hard tasks,
+      // so a single test can be off by a few tasks; on average the mix holds.
+      assert.ok(difficulty[0] <= MIX[0] + 5 && difficulty[2] >= MIX[2] - 4, `seed ${s}: easy / medium / hard = ${difficulty}`);
+    }
+    const average = sums.map((x) => x / TESTS);
+    assert.ok(average[0] <= MIX[0] + 1 && average[2] >= MIX[2] - 1.5, `average easy / medium / hard = ${average}`);
+    assert.ok(Math.abs(average[1] - MIX[1]) <= 1.5, `average easy / medium / hard = ${average}`);
+  });
+
+  test('an SJL mock test never uses a generator or a task twice – an open and an MC task of a topic share generators', () => {
+    for (let s = 1; s <= 1500; s++) {
+      const keys = sjlMockTest(seeded(s)).map((i) => i.task.templateId ?? i.task.id);
+      assert.equal(new Set(keys).size, keys.length, `seed ${s}: ${keys.filter((k, i) => keys.indexOf(k) !== i)}`);
+    }
+  });
+
+  test('the three texts of a mock test are long enough together, and a short text still comes up', () => {
+    const short = new Set(READING_TEXTS.filter((t) => textWords(t) < 100).map((t) => t.id));
+    let shortSeen = 0;
+    for (let s = 1; s <= 300; s++) {
+      const ids = new Set(sjlMockTest(seeded(s)).map((i) => i.task.textId).filter((id): id is string => !!id));
+      const words = [...ids].reduce((sum, id) => sum + textWords(READING_TEXTS.find((t) => t.id === id)!), 0);
+      assert.ok(words >= MOCK_TEXT_WORDS, `seed ${s}: ${words} words in ${[...ids].join(', ')}`);
+      if ([...ids].some((id) => short.has(id))) shortSeen++;
+    }
+    assert.ok(shortSeen > 60, `tests with a short text: ${shortSeen} of 300`);
+  });
+
+  test('every text shows up in mock tests, with four of its seven tasks – mostly the harder ones, not always the same', () => {
+    const seen = new Map<string, Set<string>>();
+    for (let s = 1; s <= 400; s++) {
+      const about = sjlMockTest(seeded(s)).map((i) => i.task).filter((t) => t.textId);
+      assert.equal(about.length, 3 * (MOCK_TEXT_TASKS[0] + MOCK_TEXT_TASKS[1]));
+      for (const t of about) seen.set(t.textId!, (seen.get(t.textId!) ?? new Set()).add(t.id));
+    }
+    assert.equal(seen.size, READING_TEXTS.length, 'every text is used');
+    // Over many tests more than four different tasks of a text appear (one MC task is any of the easier ones).
+    assert.ok([...seen.values()].filter((ids) => ids.size > 4).length > READING_TEXTS.length / 2);
+  });
 });
 
 describe('mock test plans', () => {
   test('the area plans add up to the official format', () => {
     const sum = (subject: 'math' | 'sjl', k: 0 | 1) => Object.values(MOCK_AREAS[subject]).reduce((a, x) => a + x[k], 0);
     assert.deepEqual([sum('math', 0), sum('math', 1)], [MOCK_FORMAT.math.open, MOCK_FORMAT.math.mc]);
-    assert.deepEqual([sum('sjl', 0), sum('sjl', 1)], [SJL_STANDALONE_MIX.open, SJL_STANDALONE_MIX.mc]);
+    // SJL: the plan covers the generated tasks; four tasks of each of the three texts make up the rest.
+    assert.deepEqual([sum('sjl', 0) + 3 * MOCK_TEXT_TASKS[0], sum('sjl', 1) + 3 * MOCK_TEXT_TASKS[1]], [MOCK_FORMAT.sjl.open, MOCK_FORMAT.sjl.mc]);
   });
 
   test('hand-written samples show up sometimes, not in every math test', () => {
@@ -113,17 +191,18 @@ describe('mock test plans', () => {
   });
 
   test('math mock tests have the mix of the real test: 3 easy, 12 medium and 15 hard tasks', () => {
-    assert.equal(MOCK_MIX[0] + MOCK_MIX[1] + MOCK_MIX[2], MOCK_FORMAT.math.open + MOCK_FORMAT.math.mc);
+    const MIX = MOCK_MIX.math;
+    assert.equal(MIX[0] + MIX[1] + MIX[2], MOCK_FORMAT.math.open + MOCK_FORMAT.math.mc);
     let exact = 0;
     const TESTS = 200;
     for (let s = 1; s <= TESTS; s++) {
       const difficulty = [0, 0, 0];
       for (const item of mathMockTest(seeded(s))) difficulty[item.task.difficulty - 1]++;
-      if (difficulty.join() === MOCK_MIX.join()) exact++;
+      if (difficulty.join() === MIX.join()) exact++;
       // A topic sometimes has no task of the dealt difficulty; then the test is off by a task or two, never more.
-      assert.ok(difficulty[0] <= MOCK_MIX[0] + 2 && difficulty[2] >= MOCK_MIX[2] - 2, `seed ${s}: easy / medium / hard = ${difficulty}`);
+      assert.ok(difficulty[0] <= MIX[0] + 2 && difficulty[2] >= MIX[2] - 2, `seed ${s}: easy / medium / hard = ${difficulty}`);
     }
-    assert.ok(exact >= TESTS * 0.7, `only ${exact} of ${TESTS} tests have exactly ${MOCK_MIX.join(' / ')}`);
+    assert.ok(exact >= TESTS * 0.7, `only ${exact} of ${TESTS} tests have exactly ${MIX.join(' / ')}`);
   });
 
   test('a math mock test never uses a generator or a hand-written task twice', () => {
