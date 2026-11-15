@@ -1,6 +1,6 @@
 # Slovenský jazyk a literatúra – ukážky a úlohy na kontrolu
 
-_Vygenerované 14. 11. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
+_Vygenerované 15. 11. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
 
 Pri každej úlohe použite kontrolný zoznam z obsahového plánu. Pripomienky píšte s kódom úlohy (napr. `m-ukazka-3` alebo `rovnica:mc:404`) – ten istý kód vidíte aj v aplikácii pod každou úlohou.
 
@@ -5289,6 +5289,221 @@ Vypíš z prvého odseku sloveso, ktoré znamená „nepokojne prestupovať z no
 **Uznať aj:** prešľapovať  
 **Vysvetlenie:** „Celý ten čas prešľapovala pred zamknutými dverami.“  
 **Typická chyba:** Hľadaj, čo Ninka robila, kým čakala.
+
+## Ukážka: Zapnutý mikrofón · `mikrofon`
+
+_Zdroj: vlastný text_
+
+> Školský rozhlas vysielame s Vikou každý piatok cez veľkú prestávku. Prihlásil som sa doň vlani, keď hľadali niekoho, kto sa vyzná v technike. Naše štúdio je bývalý sklad máp: stôl, dva mikrofóny a zosilňovač, ktorý pamätá ešte našich rodičov. Vika číta oznamy, ja hlásim výsledky zápasov, púšťam hudbu a strážim červené svetielko. Kým svieti, počuje nás celá škola.
+>
+> V ten piatok sme končili pozvánkou na recitačnú súťaž. Vika dočítala, ja som stlmil hudbu a stlačil vypínač. Aspoň som si to myslel.
+>
+> „Hotovo,“ vydýchol som a vystrel sa na stoličke. „Vieš, čo je na tej súťaži najhoršie? Že sa na ňu chystám už tri roky a zakaždým si to v poslednej chvíli rozmyslím.“
+>
+> „Ty? Veď do mikrofónu hovoríš bez problémov,“ zasmiala sa Vika.
+>
+> „To je iné. Tu ma nikto nevidí. Ale postaviť sa pred plnú triedu a recitovať? Pri tej predstave mám nohy ako z rôsolu.“
+>
+> Vika chcela niečo odpovedať, no zrazu zbledla, zakryla si ústa dlaňou a ukázala prstom na zosilňovač. Červené svetielko svietilo ako výstražné svetlo na železničnom priecestí.
+>
+> Srdce mi spadlo do nohavíc. Skočil som k vypínaču, no bolo neskoro. Na chodbe už bolo počuť smiech, odkiaľsi dokonca potlesk, a o chvíľu niekto zaklopal na dvere. Čakal som posmešky. Vo dverách však stála pani učiteľka Bartošová, ktorá súťaž organizuje.
+>
+> „Šimon,“ povedala vážne, hoci jej mykalo kútikmi úst, „po takom verejnom vyhlásení už nemáš na výber. Zapisujem ťa.“
+>
+> V pondelok viselo na nástenke pri zborovni osemnásť mien. To moje bolo posledné a niekto k nemu fixkou dokreslil malý mikrofón. Vika dodnes tvrdí, že ona to nebola. Odvtedy pred koncom vysielania kontrolujem svetielko dvakrát. Báseň som si však vybral ešte v ten večer.
+>
+
+### Úloha 1 · `sjl-mikrofon-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: stredná · stav: draft · ukážka: Zapnutý mikrofón
+
+Ktoré tvrdenie je podľa ukážky pravdivé?
+
+A) Šimon sa na súťaž chystal tri roky, no nikdy sa neprihlásil. · B) Vika po prečítaní oznamov zabudla vypnúť svoj mikrofón. · C) Pani učiteľka Bartošová prišla Šimona pokarhať za to, čo povedal. · D) Na nástenke pri zborovni bolo v pondelok Šimonovo meno prvé z osemnástich.
+
+**Správna odpoveď:** A) Šimon sa na súťaž chystal tri roky, no nikdy sa neprihlásil.  
+**Vysvetlenie:** Šimon sám hovorí, že sa na súťaž chystá už tri roky a zakaždým si to v poslednej chvíli rozmyslí. Vypínač mal stlačiť Šimon, nie Vika; pani učiteľka ho prišla zapísať na súťaž; jeho meno bolo na nástenke posledné.  
+**Typická chyba:** Nesprávne tvrdenia menia vždy jeden údaj z textu – kto, prečo alebo v akom poradí. Over si každé v ukážke.
+
+### Úloha 2 · `sjl-mikrofon-2`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Zapnutý mikrofón
+
+Prečo je podľa Šimona vysielanie v rozhlase „iné“ ako recitovanie na súťaži?
+
+A) V štúdiu ho nikto nevidí, pri recitovaní by stál pred ľuďmi. · B) V rozhlase číta oznamy Vika a on do mikrofónu vôbec nehovorí. · C) V rozhlase môže čítať z papiera, báseň by musel vedieť naspamäť. · D) Rozhlas počúva len pár žiakov, na súťaž príde celá škola.
+
+**Správna odpoveď:** A) V štúdiu ho nikto nevidí, pri recitovaní by stál pred ľuďmi.  
+**Vysvetlenie:** Šimon hovorí: „To je iné. Tu ma nikto nevidí. Ale postaviť sa pred plnú triedu a recitovať?“ V štúdiu ho počujú, ale nevidia.  
+**Typická chyba:** Rozhlas počuje celá škola a Šimon do mikrofónu hovorí bez problémov – rozdiel je v tom, že pri recitovaní by ho ľudia aj videli.
+
+### Úloha 3 · `sjl-mikrofon-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Zapnutý mikrofón
+
+Čo prezrádza o pani učiteľke poznámka, že jej „mykalo kútikmi úst“?
+
+A) Tvárila sa vážne, ale Šimonove slová ju pobavili. · B) Hnevala sa na Šimona a len ťažko ovládala zlosť. · C) Bolo jej ľúto, že sa na súťaž nikto nechce prihlásiť. · D) Bála sa, že Šimon na súťaži pred divákmi zlyhá.
+
+**Správna odpoveď:** A) Tvárila sa vážne, ale Šimonove slová ju pobavili.  
+**Vysvetlenie:** Pani učiteľka hovorila vážne, no kútikmi úst jej mykalo – premáhala smiech. Šimonovo nechcené priznanie ju pobavilo a využila ho, aby ho zapísala na súťaž.  
+**Typická chyba:** Všímaj si spojku hoci: stavia proti sebe to, ako sa učiteľka tvárila (vážne), a to, čo naozaj cítila.
+
+### Úloha 4 · `sjl-mikrofon-4`
+
+uzavretá · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft · ukážka: Zapnutý mikrofón
+
+V ktorom slovnom spojení z ukážky je nezhodný prívlastok?
+
+A) sklad máp · B) veľkú prestávku · C) recitačnú súťaž · D) červené svetielko
+
+**Správna odpoveď:** A) sklad máp  
+**Vysvetlenie:** V spojení „sklad máp“ je prívlastkom podstatné meno v genitíve (sklad čoho? – máp). Stojí za podstatným menom a nezhoduje sa s ním v páde – je to nezhodný prívlastok. V ostatných spojeniach je prívlastkom prídavné meno, ktoré sa s podstatným menom zhoduje v rode, čísle a páde.  
+**Typická chyba:** Zhodný prívlastok (prídavné meno) stojí obyčajne pred podstatným menom, nezhodný (podstatné meno) za ním.
+
+### Úloha 5 · `sjl-mikrofon-5`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: ťažká · stav: draft · ukážka: Zapnutý mikrofón
+
+V ktorej možnosti je slovo v úvodzovkách rovnakým slovným druhom ako slovo „neskoro“ vo vete „Skočil som k vypínaču, no bolo neskoro.“?
+
+A) „vážne“ – povedala vážne · B) „posledné“ – To moje bolo posledné. · C) „hoci“ – hoci jej mykalo kútikmi úst · D) „smiech“ – Na chodbe už bolo počuť smiech.
+
+**Správna odpoveď:** A) „vážne“ – povedala vážne  
+**Vysvetlenie:** Neskoro (kedy?) aj vážne (ako povedala?) sú príslovky. Posledné je prídavné meno (aké bolo meno?), hoci je spojka a smiech podstatné meno.  
+**Typická chyba:** Príslovka vyjadruje okolnosť deja (ako? kde? kedy?) a neskloňuje sa. Slovo „posledné“ sa skloňuje (posledného, poslednému) – je to prídavné meno.
+
+### Úloha 6 · `sjl-mikrofon-6`
+
+otvorená · Významová rovina – Frazeologizmy, príslovia, porekadlá · náročnosť: stredná · stav: draft · ukážka: Zapnutý mikrofón
+
+Vypíš frazeologizmus, ktorým rozprávač opisuje, čo cítil, keď zbadal svietiť červené svetielko.
+
+**Správna odpoveď:** Srdce mi spadlo do nohavíc  
+**Uznať aj:** spadlo mi srdce do nohavíc, srdce spadlo do nohavíc  
+**Vysvetlenie:** „Srdce mi spadlo do nohavíc.“ – ustálené spojenie s preneseným významom: veľmi som sa zľakol.  
+**Typická chyba:** „Nohy ako z rôsolu“ je prirovnanie a Šimon ním opisuje trému pri predstave recitovania, nie to, čo cítil pri pohľade na svetielko.
+
+### Úloha 7 · `sjl-mikrofon-7`
+
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft · ukážka: Zapnutý mikrofón
+
+Na čo odkazuje zámeno „ňu“ vo vete „Že sa na ňu chystám už tri roky a zakaždým si to v poslednej chvíli rozmyslím.“? Napíš jedno slovo.
+
+**Správna odpoveď:** súťaž  
+**Uznať aj:** na súťaž, súťaži, recitačná súťaž, recitačnú súťaž, na recitačnú súťaž  
+**Vysvetlenie:** V predchádzajúcej vete sa Šimon pýta: „Vieš, čo je na tej súťaži najhoršie?“ Zámeno „ňu“ zastupuje slovo súťaž: chystám sa na súťaž.  
+**Typická chyba:** Zámeno zastupuje slovo, o ktorom bola reč tesne predtým – hľadaj ho v predchádzajúcej vete.
+
+## Ukážka: Ráno ako bez batérie · `spanok`
+
+_Zdroj: vlastný text_
+
+_Fakty overené v zdrojoch: https://www.sleepfoundation.org/teens-and-sleep, https://kidshealth.org/en/teens/how-much-sleep.html (odporúčaná dĺžka spánku aj https://www.cdc.gov/sleep/about/index.html)_
+
+> Prvá hodina sa ešte ani nezačala a polovica triedy už zíva. Sme leniví, alebo jednoducho nevyspatí? Redakcia školského časopisu sa na to opýtala 150 ôsmakov a deviatakov. Dotazník vyplnili anonymne počas triednickej hodiny. Koľko hodín spia v noci pred vyučovaním, ukazuje graf.
+>
+> Odborníci odporúčajú, aby dospievajúci spali osem až desať hodín denne. Toľko si však doprajú len niektorí z nás. Najčastejšia odpoveď v našom prieskume bola „asi sedem hodín“ a dvanásť žiakov spí dokonca päť hodín alebo menej.
+>
+> Nie je to len našou vinou. V puberte sa vnútorné hodiny človeka posúvajú: hormón melatonín, ktorý telu oznamuje, že je čas spať, sa začína tvoriť neskôr večer. Zaspať o desiatej je preto pre mnohých tínedžerov naozaj ťažké. Ráno by naopak spali dlhšie, lenže budík o tom nevie. Škola sa však začína o ôsmej bez ohľadu na to, kedy sme zaspali.
+>
+> Situáciu zhoršujú obrazovky. Ich svetlo môže tvorbu melatonínu brzdiť, takže kto si v posteli pozerá videá, zaspáva ešte ťažšie. Mnohí z nás pritom priznali, že s mobilom v ruke aj zaspávajú. „Kto sa učí do polnoci a spí päť hodín, pracuje sám proti sebe. Nevyspatý mozog sa horšie sústredí a horšie si pamätá,“ hovorí učiteľka biológie Iveta Kráľová.
+>
+> Čo s tým? Odložiť mobil aspoň hodinu pred spaním, chodiť spať a vstávať každý deň približne v rovnakom čase a večer nepiť kolu ani energetické nápoje. Platí to aj cez víkend – vyspávanie do obeda režim len rozhádže. Podľa nás by pomohlo aj to, keby sa vyučovanie začínalo o deviatej. Čo na to povie vedenie školy, zistíme v budúcom čísle.
+>
+> Nela Ondrejková, 9. B
+>
+
+**Graf: Koľko hodín spíš v noci pred vyučovaním? (počet žiakov)**
+
+| | počet |
+| --- | --- |
+| 5 hodín a menej | 12 |
+| asi 6 hodín | 45 |
+| asi 7 hodín | 54 |
+| asi 8 hodín | 30 |
+| 9 hodín a viac | 9 |
+
+### Úloha 1 · `sjl-spanok-1`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ťažká · stav: draft · ukážka: Ráno ako bez batérie
+
+Ktoré tvrdenie je na základe údajov z grafu pravdivé?
+
+A) Aspoň osem hodín spí menej ako tretina opýtaných žiakov. · B) Asi sedem hodín spí viac ako polovica opýtaných žiakov. · C) Deväť hodín a viac spí viac žiakov ako päť hodín a menej. · D) Asi šesť hodín spí dvakrát viac žiakov ako asi osem hodín.
+
+**Správna odpoveď:** A) Aspoň osem hodín spí menej ako tretina opýtaných žiakov.  
+**Vysvetlenie:** Aspoň osem hodín spí 30 + 9 = 39 žiakov zo 150, tretina by bola 50. Asi sedem hodín spí 54 žiakov (polovica by bola 75), deväť hodín a viac 9 žiakov (päť hodín a menej 12) a asi šesť hodín 45 žiakov – dvakrát viac ako 30 by bolo 60.  
+**Typická chyba:** Pri slovách tretina či polovica si najprv spočítaj všetkých opýtaných (150) a zisti, koľko je ich tretina (50) či polovica (75).
+
+### Úloha 2 · `sjl-spanok-2`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: stredná · stav: draft · ukážka: Ráno ako bez batérie
+
+Ktoré tvrdenie z ukážky nevyplýva?
+
+A) Vedenie školy už posunulo začiatok vyučovania na deviatu. · B) Svetlo z obrazoviek môže brzdiť tvorbu melatonínu. · C) V puberte sa melatonín začína tvoriť neskôr večer. · D) V prieskume odpovedali žiaci ôsmeho aj deviateho ročníka školy.
+
+**Správna odpoveď:** A) Vedenie školy už posunulo začiatok vyučovania na deviatu.  
+**Vysvetlenie:** Začiatok o deviatej je len návrh redakcie („Podľa nás by pomohlo…“). Čo na to povie vedenie školy, sa čitateľ dozvie až v budúcom čísle. Ostatné tri tvrdenia v texte sú.  
+**Typická chyba:** Pri otázke „nevyplýva“ sú tri možnosti pravdivé – hľadaj tú jedinú, ktorú text nepodporuje.
+
+### Úloha 3 · `sjl-spanok-3`
+
+uzavretá · Čítanie s porozumením – Fakt a názor, porovnanie textov · náročnosť: ľahká · stav: draft · ukážka: Ráno ako bez batérie
+
+Ktorá veta z ukážky vyjadruje názor redakcie, nie fakt?
+
+A) Podľa nás by pomohlo aj to, keby sa vyučovanie začínalo o deviatej. · B) Redakcia školského časopisu sa na to opýtala 150 ôsmakov a deviatakov. · C) Škola sa však začína o ôsmej bez ohľadu na to, kedy sme zaspali. · D) Koľko hodín spia v noci pred vyučovaním, ukazuje graf.
+
+**Správna odpoveď:** A) Podľa nás by pomohlo aj to, keby sa vyučovanie začínalo o deviatej.  
+**Vysvetlenie:** Slová „podľa nás“ uvádzajú názor: či by neskorší začiatok pomohol, si redakcia myslí, ale neoveruje to. Ostatné vety uvádzajú údaje, ktoré sa dajú overiť.  
+**Typická chyba:** Názor prezradia slová ako podľa nás, myslím si, mal by. Fakt sa dá overiť – napríklad v rozvrhu alebo v grafe.
+
+### Úloha 4 · `sjl-spanok-4`
+
+uzavretá · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: stredná · stav: draft · ukážka: Ráno ako bez batérie
+
+Ktorým slovom možno nahradiť slovo „brzdiť“ vo vete „Ich svetlo môže tvorbu melatonínu brzdiť“ tak, aby sa jej význam nezmenil?
+
+A) spomaľovať · B) zrýchľovať · C) spúšťať · D) merať
+
+**Správna odpoveď:** A) spomaľovať  
+**Vysvetlenie:** Slovo brzdiť je tu použité v prenesenom význame: nejde o brzdenie auta, ale o to, že svetlo tvorbu melatonínu spomaľuje, tlmí.  
+**Typická chyba:** Dosaď si slovo do vety: po svetle z obrazovky sa zaspáva ťažšie, melatonínu sa teda tvorí menej – nie viac.
+
+### Úloha 5 · `sjl-spanok-5`
+
+uzavretá · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: stredná · stav: draft · ukážka: Ráno ako bez batérie
+
+Z koľkých viet sa skladá súvetie „Kto sa učí do polnoci a spí päť hodín, pracuje sám proti sebe.“?
+
+A) z troch · B) z dvoch · C) zo štyroch · D) z piatich
+
+**Správna odpoveď:** A) z troch  
+**Vysvetlenie:** Súvetie má tri prísudky – sa učí, spí, pracuje –, skladá sa teda z troch viet: „Kto sa učí do polnoci“, „a spí päť hodín“, „pracuje sám proti sebe“.  
+**Typická chyba:** Vety počítaj podľa prísudkov (slovies v určitom tvare), nie podľa čiarok – čiarka je tu len jedna, ale vety sú tri.
+
+### Úloha 6 · `sjl-spanok-6`
+
+otvorená · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ťažká · stav: draft · ukážka: Ráno ako bez batérie
+
+Koľko percent opýtaných žiakov spí asi sedem hodín? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 36  
+**Vysvetlenie:** Asi sedem hodín spí 54 zo 150 žiakov: 54 : 150 = 0,36, čo je 36 %.  
+**Typická chyba:** 54 je počet žiakov, nie percentá – odpovedalo 150 žiakov, nie 100.
+
+### Úloha 7 · `sjl-spanok-7`
+
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft · ukážka: Ráno ako bez batérie
+
+Vypíš z tretieho odseku slovo cudzieho pôvodu, ktoré pomenúva dospievajúcich mladých ľudí.
+
+**Správna odpoveď:** tínedžerov  
+**Uznať aj:** tínedžer, tínedžeri  
+**Vysvetlenie:** „pre mnohých tínedžerov“ – slovo tínedžer prišlo z angličtiny (teenager) a pomenúva mladého človeka vo veku približne 13 až 19 rokov.  
+**Typická chyba:** Aj „hormón“ a „melatonín“ sú slová cudzieho pôvodu, ale nepomenúvajú ľudí.
 
 ## Voľné úlohy
 

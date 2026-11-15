@@ -2,6 +2,7 @@ import type { Task } from '../types';
 import { TASKS_2 } from './tasks-2';
 import { TASKS_3 } from './tasks-3';
 import { TASKS_4 } from './tasks-4';
+import { TASKS_5 } from './tasks-5';
 import { PUBLIC_DOMAIN_TASKS } from './tasks-pd';
 
 /**
@@ -1838,5 +1839,6 @@ export const SJL_TASKS: Task[] = [
   ...TASKS_2,
   ...TASKS_3,
   ...TASKS_4,
+  ...TASKS_5,
   ...PUBLIC_DOMAIN_TASKS,
 ];
