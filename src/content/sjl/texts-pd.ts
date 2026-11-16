@@ -340,4 +340,58 @@ export const PUBLIC_DOMAIN_TEXTS: ReadingText[] = [
     ],
     taskIds: ids('k-tatram'),
   },
+  {
+    id: 'orol-vtak',
+    title: 'Orol vták',
+    genre: 'umelecky',
+    source: {
+      kind: 'public-domain',
+      author: 'Janko Kráľ',
+      yearOfDeath: 1876,
+      work: 'Orol vták',
+      edition:
+        'Verše Janka Kráľa. Sobral Jaroslav Vlček. V Turčianskom Sv. Martine: Tlačou a nákladom Kníhtlačiarskeho účastinárskeho spolku, 1893, s. 70 – 71 (Digitálna knižnica SNK, uuid:a8c9aeec-ed75-4343-9926-05aabb2a7e52). Upravené: krýdlami → krídlami, srážajú → zrážajú, so mňa → zo mňa, pomlčky. Ostatné tvary (kebych, bych, jak, dneska) a interpunkcia veršov sú pôvodné.',
+    },
+    body: [
+      'Kebych ja bol orol vták,\nvyletel bych nad oblak,\nzaplieskal bych krídlami\nnad našimi Tatrami.',
+      'Tatra, pusté doliny,\nja váš vtáčik rodinný,\njak prst osamotený,\nletím v blesku, hrmení!',
+      'Hrôza desí celý svet –\nhorký, ťažký je môj let,\nvíchrice ma zrážajú,\nperká zo mňa padajú.',
+      'Dneska zima, zajtra dážď –\nty, vlasť moja, nič nedbáš,\nnedbáš, čo v tej hodine\ntvoje vtáča zahynie!',
+      'A tvoj vták v krutom boji\no to všetko nestojí!\nRadšej zhynie na poli,\nako by žil v nevoli.',
+      'A tvoj vták ďalej letí\nbúrkam divým v ústrety:\nmilší mu je voľný let,\nnež ten celý šíry svet!',
+    ],
+    notes: [
+      'kebych, bych – keby som, by som; jak – ako; rodinný – tu: rodný, vlastný',
+      'horký – trpký, ťažký; perká – pierka; dneska – dnes; nedbáš – nestaráš sa, nevšímaš si',
+      'o to všetko nestojí – nedbá na to, netrápi sa tým; zhynie – zahynie; nevoľa – nesloboda, poroba',
+      'v ústrety – oproti, naproti; šíry – široký',
+    ],
+    taskIds: ids('orol-vtak'),
+  },
+  {
+    id: 'detvan',
+    title: 'Detvan (začiatok)',
+    genre: 'umelecky',
+    source: {
+      kind: 'public-domain',
+      author: 'Andrej Sládkovič',
+      yearOfDeath: 1872,
+      work: 'Detvan',
+      edition:
+        'Detvan. Báseň Andreja Sládkoviča v úpravě a s obrazy Emila Pacovského. Praha: Knihovna Veraikonu, sv. XV, 1919, s. 13 (Digitálna knižnica SNK, uuid:f6211c92-a95e-4bc6-ad02-7e35ac811e3a). Upravené: s buka → z buka, vysosť → výsosť, pomlčky. Ostatné tvary (mať, stínov, jako) a interpunkcia veršov sú pôvodné.',
+    },
+    body: [
+      '(Začiatok básnickej skladby o Martinovi, mládencovi z dediny Detva pod vrchom Poľana.)',
+      'Stojí vysoká, divá Poľana,\nmať stará ohromných stínov,\npod ňou dedina Detvou volaná,\nmať bujná vysokých synov:\nČi tých šarvancov Detvy ozrutných\nPoľana na tých prsiach mohutných\nnenosí a nenadája?\nAlebo aspoň na tie výšiny\nnehľadí dcéra tejto rodiny,\nkeď má porodiť šuhaja? –',
+      'Jako by Detva obrov nemala! –\nMať zrodila v poli syna,\ntrávovú plachtu porozvíjala,\nz buka na buk ju pripína;\nprvý raz oči šuhaj roztvorí,\nčo vidí? – výsosť Poľany hory\na opachy nezvratných skál;\na spustí zraky prvé v doliny,\nčo vidí? – hory zázračné stíny\na prekrásnu slovenskú diaľ.',
+    ],
+    notes: [
+      'mať – matka; stíny – tiene; bujná – plná sily; šarvanec – výrastok, mládenec; ozrutný – obrovský',
+      'nenadája – nedojčí; výšiny – výšky, vrchy; dcéra tejto rodiny – žena z Detvy; šuhaj – mládenec, chlapec',
+      'jako – ako; trávová plachta – plachta na nosenie trávy, matka z nej urobí kolísku; pripína – priväzuje',
+      'výsosť – výška, veľkoleposť; opachy – obrovské veci, tu: obrovské skaly; nezvratný – pevný, ktorý sa nedá vyvrátiť',
+      'zraky – pohľady; hory zázračné stíny – zázračné tiene hory; diaľ – diaľka',
+    ],
+    taskIds: ids('detvan'),
+  },
 ];

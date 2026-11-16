@@ -141,19 +141,6 @@ export const TEXTS_3: ReadingText[] = [
     taskIds: ids('budka'),
   },
   {
-    // Own poem: three stanzas, rhyme ABCB, personification and similes.
-    id: 'jesenny-vecer',
-    title: 'Jesenný večer',
-    genre: 'umelecky',
-    source: { kind: 'own' },
-    body: [
-      'Jeseň prišla potichu,\nzaklopala na okno,\nvietor fúka po strechách\na v izbe je útulno.',
-      'Lístie ako zlaté mince\npadá ticho do trávy,\nstarý gaštan pri studničke\nspieva pieseň únavy.',
-      'Na lúke je hmla biela,\nmäkká ako perina,\nslnko skrýva tvár za mrakom,\nnoc sa skoro začína.',
-    ],
-    taskIds: ids('jesenny-vecer'),
-  },
-  {
     // Own prose, ja-rozprávanie: the night before the test.
     id: 'pred-testom',
     title: 'Deň pred testom',

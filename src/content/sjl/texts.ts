@@ -220,19 +220,6 @@ export const READING_TEXTS: ReadingText[] = [
     taskIds: ['sjl-liska-1', 'sjl-liska-2', 'sjl-liska-3', 'sjl-liska-4', 'sjl-liska-5', 'sjl-liska-6', 'sjl-liska-7'],
   },
   {
-    // Own poem (lyrika): združený rým AABB, personifikácia, prirovnanie, metafora, básnická otázka.
-    id: 'prvy-sneh',
-    title: 'Prvý sneh',
-    genre: 'umelecky',
-    source: { kind: 'own' },
-    body: [
-      'Celú noc sneh tíško padal,\nzáhrady do periny ukladal,\nzasypal aj polia, hory,\nploty, cesty, tiché dvory.',
-      'Mráz na okno kreslí kvet\nbiely ako celý svet.\nSánky letia z kopca dolu\nso smiechom a s krikom spolu.',
-      'Kto by doma v posteli spal,\nkeď sa vonku sneh s ním hral?\nZima, zima, biela pani,\nvitaj u nás, vitaj s nami!',
-    ],
-    taskIds: ['sjl-sneh-1', 'sjl-sneh-2', 'sjl-sneh-3', 'sjl-sneh-4', 'sjl-sneh-5', 'sjl-sneh-6', 'sjl-sneh-7'],
-  },
-  {
     // Own reflective essay (úvaha) in the first person.
     id: 'mobil',
     title: 'Potrebujem mobil aj pri večeri?',

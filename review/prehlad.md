@@ -521,18 +521,18 @@ Replika je to, čo postava v dráme povie. Scénická poznámka (v zátvorke) op
 
 Verš je jeden riadok básne. Strofa je skupina veršov, ktorú od ďalšej oddeľuje medzera.
 
-> Príklad: Báseň Prvý sneh má 3 strofy po 4 veršoch, spolu 12 veršov.  
-> — báseň Prvý sneh
+> Príklad: Báseň Orol vták má 6 strof po 4 veršoch, spolu 24 veršov.  
+> — Janko Kráľ: Orol vták
 
 ### Združený rým (AABB)
 
 Rýmujú sa dva susedné verše: prvý s druhým, tretí so štvrtým.
 
-> Príklad: Celú noc sneh tíško **padal**,  
-> záhrady do periny **ukladal**,  
-> zasypal aj polia, **hory**,  
-> ploty, cesty, tiché **dvory**.  
-> — báseň Prvý sneh
+> Príklad: Kebych ja bol orol **vták**,  
+> vyletel bych nad **oblak**,  
+> zaplieskal bych **krídlami**  
+> nad našimi **Tatrami**.  
+> — Janko Kráľ: Orol vták
 
 ### Striedavý rým (ABAB)
 
@@ -588,8 +588,9 @@ Porovnanie dvoch vecí na základe podobnosti pomocou slov ako, sťa, akoby.
 
 Prenesenie pomenovania z jednej veci na inú na základe podobnosti – bez slova ako.
 
-> Príklad: Zima, zima, **biela pani**  
-> — báseň Prvý sneh
+> Príklad: Stojí vysoká, divá Poľana,  
+> **mať stará** ohromných stínov  
+> — Andrej Sládkovič: Detvan
 
 ### Personifikácia (zosobnenie)
 
@@ -638,9 +639,11 @@ Otázka, na ktorú autor nečaká odpoveď. Má čitateľa zaujať alebo vyjadri
 
 Zvolanie vyjadruje silný cit (veta s výkričníkom). Oslovením sa básnik obracia na niekoho alebo niečo.
 
-> Príklad: **Zima, zima**, biela pani,  
-> **vitaj u nás, vitaj s nami!**  
-> — báseň Prvý sneh
+> Príklad: Dneska zima, zajtra dážď –  
+> **ty, vlasť moja**, nič nedbáš,  
+> nedbáš, čo v tej hodine  
+> **tvoje vtáča zahynie!**  
+> — Janko Kráľ: Orol vták
 
 ### Kontrast
 

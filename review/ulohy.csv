@@ -2702,28 +2702,6 @@ C) rozhovor líšky s ježkom
 D) opis poľovačky";"posledná veta";"";"Ponaučenie bájky je v poslednej vete: „Nesúď nikoho podľa výzoru…“";"";"draft"
 "sjl-liska-6";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"otvorená";"stredná";"liska-jezko";"Vypíš z prvého odseku prirovnanie, ktorým líška opisuje ježka.";"";"pichľavý ako stará kefa";"ako stará kefa, si celý pichľavý ako stará kefa, celý pichľavý ako stará kefa";"Prirovnanie porovnáva dve veci pomocou slova „ako“: ježko je pichľavý ako stará kefa.";"";"draft"
 "sjl-liska-7";"Slovenský jazyk a literatúra";"Tvarová rovina – Prídavné mená, zámená, číslovky";"otvorená";"stredná";"liska-jezko";"Akej farby je líščí kožuch? Vypíš z textu prídavné meno.";"";"hrdzavý";"hrdzavom";"Líška hovorí o svojom „nádhernom hrdzavom kožuchu“. Farbu vyjadruje prídavné meno hrdzavý.";"";"draft"
-"sjl-sneh-1";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"uzavretá";"stredná";"prvy-sneh";"Aký rým je v prvej strofe básne?";"A) striedavý
-B) združený
-C) obkročný
-D) prerývaný";"združený";"";"Rýmujú sa dva susedné verše: padal – ukladal, hory – dvory. Schéma AABB je združený rým.";"Striedavý rým (ABAB) by bol, keby sa rýmoval 1. verš s 3. a 2. so 4.";"draft"
-"sjl-sneh-2";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"stredná";"prvy-sneh";"Ktorý umelecký prostriedok je vo verši „Mráz na okno kreslí kvet“?";"A) personifikácia
-B) prirovnanie
-C) básnická otázka
-D) hyperbola";"personifikácia";"";"Kresliť vie človek, nie mráz. Básnik mrazu pripisuje ľudskú činnosť – je to personifikácia.";"";"draft"
-"sjl-sneh-3";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"ťažká";"prvy-sneh";"Spojenie „biela pani“ v poslednej strofe pomenúva zimu. Aký je to umelecký prostriedok?";"A) metafora
-B) prirovnanie
-C) anafora
-D) hyperbola";"metafora";"";"Zima sa nazýva „bielou paňou“ na základe podobnosti, bez slova „ako“. Takéto prenesené pomenovanie je metafora.";"Prirovnanie by obsahovalo slovo „ako“, napríklad „zima je ako biela pani“.";"draft"
-"sjl-sneh-4";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"ľahká";"prvy-sneh";"Akú náladu má báseň?";"A) smutnú a beznádejnú
-B) radostnú a hravú
-C) nahnevanú
-D) strašidelnú";"radostnú a hravú";"";"Báseň opisuje sánkovanie so smiechom a krikom a končí sa zvolaním „vitaj u nás“ – nálada je radostná.";"";"draft"
-"sjl-sneh-5";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"uzavretá";"ľahká";"prvy-sneh";"Koľko strof má báseň?";"A) 2
-B) 3
-C) 4
-D) 12";"3";"";"Báseň má tri strofy, každá má štyri verše.";"12 je počet veršov, nie strof.";"draft"
-"sjl-sneh-6";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"otvorená";"stredná";"prvy-sneh";"Vypíš z druhej strofy prirovnanie.";"";"biely ako celý svet";"ako celý svet, kvet biely ako celý svet";"Prirovnanie spája dve veci slovom „ako“: kvet je biely ako celý svet.";"";"draft"
-"sjl-sneh-7";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"otvorená";"ľahká";"prvy-sneh";"Vypíš z prvej strofy slovo, ktoré sa rýmuje so slovom „padal“.";"";"ukladal";"";"Prvé dva verše sa končia slovami padal – ukladal, ktoré sa rýmujú.";"";"draft"
 "sjl-mobil-1";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"uzavretá";"stredná";"mobil";"Ktorý slohový postup v texte prevláda?";"A) rozprávací
 B) úvahový
 C) informačný
@@ -3290,28 +3268,6 @@ C) v podmieňovacom
 D) v minulom čase";"v rozkazovacom";"";"Slovesá vyrež, vyvŕtaj, spoj, pripevni, zaves vyjadrujú príkaz alebo pokyn – sú v rozkazovacom spôsobe.";"Minulý čas nie je slovesný spôsob – slovesné spôsoby sú oznamovací, rozkazovací a podmieňovací.";"draft"
 "sjl-budka-6";"Slovenský jazyk a literatúra";"Významová rovina – Tvorenie slov";"otvorená";"stredná";"budka";"Vypíš z návodu zložené slovo, ktoré pomenúva svetovú stranu.";"";"juhovýchod";"na juhovýchod";"„otvorom na východ alebo juhovýchod“ – juhovýchod vznikol skladaním slov juh a východ.";"Slovo „východ“ nie je zložené – má len jeden slovný základ.";"draft"
 "sjl-budka-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"ľahká";"budka";"Pre ktoré vtáky je búdka určená? Napíš jedno slovo.";"";"sýkorky";"sýkorka, sýkory, pre sýkorky";"Hneď na začiatku je uvedené: „Búdku pre sýkorky…“";"";"draft"
-"sjl-jesenny-vecer-1";"Slovenský jazyk a literatúra";"Literatúra – Literárne druhy: lyrika, epika, dráma";"uzavretá";"ľahká";"jesenny-vecer";"Do ktorého literárneho druhu patrí text?";"A) lyrika
-B) epika
-C) dráma
-D) publicistika";"lyrika";"";"Báseň vyjadruje nálady a pocity jesenného večera a nemá dej – patrí do lyriky.";"";"draft"
-"sjl-jesenny-vecer-2";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"ľahká";"jesenny-vecer";"Ktorý umelecký prostriedok je vo verši „Lístie ako zlaté mince“?";"A) prirovnanie
-B) metafora
-C) hyperbola
-D) personifikácia";"prirovnanie";"";"Lístie je porovnané so zlatými mincami pomocou slova ako – je to prirovnanie.";"Metafora prenáša pomenovanie bez slova ako. Keď je v spojení ako, sťa alebo akoby, ide o prirovnanie.";"draft"
-"sjl-jesenny-vecer-3";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"stredná";"jesenny-vecer";"Prečo sú verše „Jeseň prišla potichu, / zaklopala na okno“ personifikáciou?";"A) Jeseň robí to, čo robí človek – klope na okno.
-B) Jeseň je porovnaná s človekom pomocou slova ako.
-C) Autor zveličuje, aká je jeseň tichá.
-D) Na začiatku veršov sa opakuje to isté slovo.";"Jeseň robí to, čo robí človek – klope na okno.";"";"Jeseň nemôže naozaj klopať – autor jej prisudzuje ľudskú činnosť. To je personifikácia (zosobnenie).";"";"draft"
-"sjl-jesenny-vecer-4";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"uzavretá";"stredná";"jesenny-vecer";"Ktoré verše sa v prvej strofe rýmujú?";"A) druhý a štvrtý
-B) prvý a druhý
-C) prvý a tretí
-D) tretí a štvrtý";"druhý a štvrtý";"";"Rýmujú sa slová okno – útulno, teda druhý a štvrtý verš. Je to prerývaný rým (ABCB).";"";"draft"
-"sjl-jesenny-vecer-5";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"jesenny-vecer";"Čo vyjadruje verš „a v izbe je útulno“?";"A) V izbe je teplo a príjemne, kým vonku fúka vietor.
-B) V izbe je zima a fúka tam ako vonku.
-C) Izba je prázdna a tichá, nikto v nej nie je.
-D) V izbe je veľa ľudí a hluku z osláv.";"V izbe je teplo a príjemne, kým vonku fúka vietor.";"";"Útulno znamená teplo, príjemne, pohodlne. Verš stavia útulnú izbu do protikladu k vetru vonku.";"";"draft"
-"sjl-jesenny-vecer-6";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"otvorená";"ľahká";"jesenny-vecer";"Koľko veršov má jedna strofa básne? Odpoveď napíš číslom.";"";"4";"";"Každá strofa má štyri verše – sú to štvorveršia.";"";"draft"
-"sjl-jesenny-vecer-7";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"otvorená";"stredná";"jesenny-vecer";"Vypíš z tretej strofy slovo, s ktorým autor prirovnáva hmlu.";"";"perina";"ako perina, perinou";"„Na lúke je hmla biela, / mäkká ako perina“ – hmla je prirovnaná k perine.";"";"draft"
 "sjl-pred-testom-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"stredná";"pred-testom";"Ktoré tvrdenie je podľa ukážky pravdivé?";"A) Dievča sa v noci bálo, že nebude vedieť vypočítať obvod štvorca.
 B) Výrok o strachu a tieni vymyslel otec.
 C) Otec v noci lúštil v kuchyni krížovku.
@@ -3466,6 +3422,94 @@ C) zo štyroch
 D) z piatich";"z troch";"";"Súvetie má tri prísudky – sa učí, spí, pracuje –, skladá sa teda z troch viet: „Kto sa učí do polnoci“, „a spí päť hodín“, „pracuje sám proti sebe“.";"Vety počítaj podľa prísudkov (slovies v určitom tvare), nie podľa čiarok – čiarka je tu len jedna, ale vety sú tri.";"draft"
 "sjl-spanok-6";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"otvorená";"ťažká";"spanok";"Koľko percent opýtaných žiakov spí asi sedem hodín? Odpoveď napíš číslom.";"";"36";"";"Asi sedem hodín spí 54 zo 150 žiakov: 54 : 150 = 0,36, čo je 36 %.";"54 je počet žiakov, nie percentá – odpovedalo 150 žiakov, nie 100.";"draft"
 "sjl-spanok-7";"Slovenský jazyk a literatúra";"Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová";"otvorená";"stredná";"spanok";"Vypíš z tretieho odseku slovo cudzieho pôvodu, ktoré pomenúva dospievajúcich mladých ľudí.";"";"tínedžerov";"tínedžer, tínedžeri";"„pre mnohých tínedžerov“ – slovo tínedžer prišlo z angličtiny (teenager) a pomenúva mladého človeka vo veku približne 13 až 19 rokov.";"Aj „hormón“ a „melatonín“ sú slová cudzieho pôvodu, ale nepomenúvajú ľudí.";"draft"
+"sjl-partia-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"stredná";"partia";"Ktoré tvrdenie je podľa ukážky pravdivé?";"A) Rozhodca stál pri vedľajšom stole a Dorkinu chybu nevidel.
+B) Matejovi na víťazstvo v turnaji nestačila remíza, musel vyhrať.
+C) Dorka sa najprv dotkla jazdca, no napokon potiahla vežou.
+D) Dorka bola o dva roky staršia ako Matej a hrala nervózne.";"Rozhodca stál pri vedľajšom stole a Dorkinu chybu nevidel.";"";"V ukážke sa píše: „Ten však práve stál pri vedľajšom stole a nič nevidel.“ Matejovi remíza stačila, Dorka sa dotkla veže a potiahla jazdcom, bola o dva roky mladšia a hrala pokojne.";"Nesprávne tvrdenia menia vždy jeden údaj z textu – ktorou figúrkou, kto je starší, čo komu stačilo. Over si každé v ukážke.";"draft"
+"sjl-partia-2";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"partia";"Prečo Matej nezavolal rozhodcu?";"A) Sám kedysi zažil to isté a chcel zvíťaziť len vlastnou hrou.
+B) Bál sa, že mu rozhodca neuverí, lebo sám nič nevidel.
+C) Pravidlo o dotknutej figúrke poznal len z počutia a nebol si istý.
+D) Bol presvedčený, že partiu aj tak ľahko vyhrá.";"Sám kedysi zažil to isté a chcel zvíťaziť len vlastnou hrou.";"";"Matej si spomenul, ako ho na prvom turnaji súper za tú istú chybu nahlásil a ako to preplakal. Dorke potom povie: „Chcel som vedieť, či ťa dokážem poraziť naozaj.“";"Pravidlo Matej poznal („pozná ho každý začiatočník“) a vedel aj to, že prehráva – jeho kráľ sa krčil v rohu.";"draft"
+"sjl-partia-3";"Slovenský jazyk a literatúra";"Literatúra – Štruktúra diela: dej, postavy, rozprávač";"uzavretá";"stredná";"partia";"Ktorá časť ukážky je vyvrcholením deja?";"A) Matej sa rozhoduje, či zavolá rozhodcu, a napokon potiahne pešiakom.
+B) Matej a Dorka po partii ukladajú figúrky do škatule a rozprávajú sa.
+C) Dorka sa nečakane prebojuje až do finále turnaja.
+D) V telocvični počuť iba tikanie šachových hodín.";"Matej sa rozhoduje, či zavolá rozhodcu, a napokon potiahne pešiakom.";"";"Vyvrcholenie je najnapínavejšie miesto deja – chvíľa, v ktorej sa rozhoduje, ako sa príbeh skončí. Tu je to Matejovo rozhodovanie po Dorkinej chybe. Tikanie hodín a postup do finále patria do úvodu, rozhovor pri ukladaní figúrok je záver (rozuzlenie).";"Vyvrcholenie nebýva na konci textu – po ňom ešte nasleduje obrat a rozuzlenie.";"draft"
+"sjl-partia-4";"Slovenský jazyk a literatúra";"Skladobná rovina – Druhy viet, jednoduchá veta a súvetie";"uzavretá";"ťažká";"partia";"Ktorá veta z ukážky je jednočlenná?";"A) Dotknutou figúrkou sa musí ťahať.
+B) Preplakal celú cestu domov.
+C) Dorka zbledla.
+D) Matej pokrčil plecami.";"Dotknutou figúrkou sa musí ťahať.";"";"Vo vete „Dotknutou figúrkou sa musí ťahať.“ nie je podmet a nedá sa ani doplniť – nehovorí sa, kto musí ťahať. Je to jednočlenná veta. Vo vete „Preplakal celú cestu domov.“ je podmet nevyjadrený (on, Matej), preto je dvojčlenná.";"Veta s nevyjadreným podmetom (Preplakal… – kto? on) je dvojčlenná. Jednočlenná je len tá, do ktorej sa podmet doplniť nedá.";"draft"
+"sjl-partia-5";"Slovenský jazyk a literatúra";"Tvarová rovina – Určovanie slovných druhov";"uzavretá";"stredná";"partia";"Ktorým slovným druhom je slovo „okrem“ vo vete „Nevidel to nikto okrem nich dvoch.“?";"A) predložka
+B) spojka
+C) príslovka
+D) častica";"predložka";"";"Slovo okrem sa spája s menom v genitíve (okrem koho? – nich dvoch). Je to predložka.";"Spojka spája slová alebo vety (a, ale, lebo). Predložka stojí pred menom a určuje jeho pád.";"draft"
+"sjl-partia-6";"Slovenský jazyk a literatúra";"Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor";"otvorená";"stredná";"partia";"Vypíš z prvého odseku nesklonné podstatné meno.";"";"finále";"do finále, až do finále";"„až do finále“ – podstatné meno finále má vo všetkých pádoch rovnaký tvar (bez finále, vo finále), je nesklonné.";"Slová turnaj, pozícia aj majster sa skloňujú (turnaja, pozície, majstra). Nesklonné slovo koncovku nemení.";"draft"
+"sjl-partia-7";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"otvorená";"ľahká";"partia";"Vypíš z druhého odseku prirovnanie.";"";"ako zmoknutý vrabec";"zmoknutý vrabec, krčil sa v rohu ako zmoknutý vrabec, sa krčil v rohu ako zmoknutý vrabec, kráľ sa krčil v rohu ako zmoknutý vrabec, jeho kráľ sa krčil v rohu ako zmoknutý vrabec";"„Jeho kráľ sa krčil v rohu ako zmoknutý vrabec.“ – šachový kráľ je pomocou slova ako prirovnaný k zmoknutému vrabcovi.";"Prirovnanie „ako starý majster“ je v prvom odseku, nie v druhom.";"draft"
+"sjl-jaskyna-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ťažká";"jaskyna";"Ktoré tvrdenie z ukážky nevyplýva?";"A) Elektrické svetlo zaviedli v jaskyni skôr, ako ju sprístupnili.
+B) Studený vzduch je ťažší ako teplý, preto v zime steká do jaskyne.
+C) Koncert vo Veľkej sieni sa konal skôr ako prvé letné korčuľovanie.
+D) Vchod do jaskyne leží nižšie ako tisíc metrov nad morom.";"Elektrické svetlo zaviedli v jaskyni skôr, ako ju sprístupnili.";"";"Jaskyňu sprístupnili rok po prvom zostupe, teda v roku 1871, elektrické svetlo zaviedli až v roku 1887. Ostatné tvrdenia vyplývajú: studený vzduch je ťažší, koncert bol v roku 1890 a korčuľovalo sa až o tri roky neskôr, vchod je takmer (nie celých) tisíc metrov nad morom.";"Pri otázke „nevyplýva“ sú tri možnosti pravdivé. Pri letopočtoch si vypíš, čo bolo skôr: 1870, 1871, 1887, 1890, 1893.";"draft"
+"sjl-jaskyna-2";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"jaskyna";"Prečo sa ľad v jaskyni neroztopí ani v lete?";"A) Ľahší teplý vzduch sa do klesajúcej jaskyne nedostane.
+B) Jaskyňu od roku 1887 chladia elektrické zariadenia.
+C) Vchod do jaskyne sa na leto zatvára, aby dnu neprúdil vzduch.
+D) V Slovenskom raji je aj v auguste chladno ako v zime.";"Ľahší teplý vzduch sa do klesajúcej jaskyne nedostane.";"";"Jaskyňa má tvar vreca, ktoré od vchodu klesá. Ťažký studený vzduch do nej v zime steká a zostáva v nej, ľahší teplý vzduch sa v lete dnu nedostane.";"V roku 1887 zaviedli v jaskyni elektrické svetlo, nie chladenie. Ľad v nej udržiava sama príroda.";"draft"
+"sjl-jaskyna-3";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"uzavretá";"stredná";"jaskyna";"Ktorý slohový postup prevláda v treťom odseku ukážky?";"A) výkladový
+B) rozprávací
+C) opisný
+D) úvahový";"výkladový";"";"Tretí odsek vysvetľuje príčinu – prečo sa ľad neroztopí: studený vzduch je ťažší, steká dnu, teplý sa dnu nedostane. Vysvetľovanie príčin a súvislostí je znakom výkladového postupu.";"Opisný postup by len vymenoval, ako jaskyňa vyzerá. Tu autor odpovedá na otázku prečo.";"draft"
+"sjl-jaskyna-4";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch";"uzavretá";"stredná";"jaskyna";"V ktorej možnosti sú správne napísané názvy jaskyne a národného parku z ukážky?";"A) Dobšinská ľadová jaskyňa, Slovenský raj
+B) Dobšinská Ľadová Jaskyňa, Slovenský raj
+C) Dobšinská ľadová jaskyňa, Slovenský Raj
+D) dobšinská ľadová jaskyňa, Slovenský raj";"Dobšinská ľadová jaskyňa, Slovenský raj";"";"V názvoch jaskýň, pohorí a chránených území píšeme veľké písmeno len v prvom slove: Dobšinská ľadová jaskyňa, Slovenský raj.";"Veľké písmeno v každom slove majú názvy miest a obcí (Banská Bystrica), nie názvy jaskýň či národných parkov.";"draft"
+"sjl-jaskyna-5";"Slovenský jazyk a literatúra";"Skladobná rovina – Vetné členy";"uzavretá";"stredná";"jaskyna";"Akým vetným členom je spojenie „v Slovenskom raji“ v časti vety „Jaskyňa leží v Slovenskom raji“?";"A) príslovkové určenie miesta
+B) príslovkové určenie času
+C) príslovkové určenie spôsobu
+D) nezhodný prívlastok";"príslovkové určenie miesta";"";"Kde jaskyňa leží? – v Slovenskom raji. Na otázku kde? odpovedá príslovkové určenie miesta.";"Príslovkové určenie miesta odpovedá na otázku kde? (kam? odkiaľ?), času na otázku kedy? a spôsobu na otázku ako?";"draft"
+"sjl-jaskyna-6";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"stredná";"jaskyna";"V ktorom roku si návštevníci v jaskyni prvýkrát zakorčuľovali uprostred leta? Odpoveď napíš číslom.";"";"1893";"";"Koncert vo Veľkej sieni bol v roku 1890 a korčuľovalo sa „o tri roky neskôr“: 1890 + 3 = 1893.";"Rok 1890 je rok koncertu. Letopočet korčuľovania v texte priamo nie je – treba ho vypočítať.";"draft"
+"sjl-jaskyna-7";"Slovenský jazyk a literatúra";"Významová rovina – Synonymá, antonymá, homonymá";"otvorená";"stredná";"jaskyna";"Ktorým slovom z druhého odseku možno nahradiť spojenie „od dávnych čias“? Vypíš ho.";"";"oddávna";"";"„vedeli oddávna“ – oddávna znamená od dávnych čias, odjakživa.";"Hľadaj jedno slovo – príslovku, ktorá odpovedá na otázku odkedy?";"draft"
+"sjl-les-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ťažká";"les";"Ktoré tvrdenie je podľa ukážky pravdivé?";"A) Lesníci plánovali, že žiaci zasadia 1 040 stromčekov.
+B) Na svahu nad Hôrkou žiaci sadili najmä mladé smreky a jedle.
+C) Keď začalo pršať, časť žiakov odišla domov autobusom.
+D) Víchrica zničila les nad Hôrkou tento rok v novembri.";"Lesníci plánovali, že žiaci zasadia 1 040 stromčekov.";"";"Žiaci zasadili 1 240 stromčekov, o dvesto viac, než lesníci plánovali: 1 240 − 200 = 1 040. Smreky sa nesadili vôbec, pri daždi nikto neodišiel a víchrica bola vlani v novembri.";"Plánovaný počet v texte priamo nie je – treba ho vypočítať z dvoch údajov.";"draft"
+"sjl-les-2";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"ľahká";"les";"Prečo lesníci na svahu už nechcú sadiť smrek?";"A) Korení plytko, a tak ho silný vietor ľahko vyvráti.
+B) Rastie príliš pomaly, vysoké stromy by boli až o osemdesiat rokov.
+C) Na strmom svahu sa jeho sadenice sadia ťažšie ako bukové.
+D) Smrekové sadenice sú drahšie ako sadenice bukov a javorov.";"Korení plytko, a tak ho silný vietor ľahko vyvráti.";"";"Lesník hovorí: „Korení plytko a silný vietor ho ľahko vyvráti.“ Práve to sa na svahu stalo pri vlaňajšej víchrici.";"Osemdesiat rokov spomína lesník pri sadeniciach, ktoré žiaci práve zasadili – nie ako dôvod, prečo nesadiť smrek.";"draft"
+"sjl-les-3";"Slovenský jazyk a literatúra";"Sloh – Slohové postupy a útvary";"uzavretá";"stredná";"les";"Aký publicistický útvar je ukážka?";"A) reportáž
+B) správa
+C) interview
+D) úvaha";"reportáž";"";"Autorka bola pri udalosti osobne a opisuje, čo videla, počula a zažila – aj s vlastnými dojmami a s výrokmi ľudí. To sú znaky reportáže.";"Správa by len stručne a vecne oznámila, čo sa stalo, kde a kedy, bez dojmov autora. V reportáži je autor priamym svedkom.";"draft"
+"sjl-les-4";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"les";"Čo chcel lesník povedať slovami „Vy sa pod nimi možno prejdete s vnúčatami.“?";"A) Les rastie pomaly, výsledok dnešnej práce uvidia až v starobe.
+B) Žiaci by mali na svah chodiť sadiť stromy každý rok aj s rodinou.
+C) Do lesa nad Hôrkou sa bude dať chodiť až o osemdesiat rokov.
+D) Sadenice treba chrániť, aby ich nepošliapali malé deti.";"Les rastie pomaly, výsledok dnešnej práce uvidia až v starobe.";"";"Lesník tesne predtým hovorí, že kým zo sadeníc vyrastú vysoké stromy, prejde aj osemdesiat rokov. Žiaci teda uvidia výsledok svojej práce, až keď budú starí.";"Vetu čítaj spolu s tou predchádzajúcou – hovorí o tom, ako dlho stromy rastú.";"draft"
+"sjl-les-5";"Slovenský jazyk a literatúra";"Skladobná rovina – Vetné členy";"uzavretá";"stredná";"les";"Ktorý vetný člen je v časti vety „po hodine ma boleli ruky aj chrbát“ viacnásobný?";"A) podmet
+B) prísudok
+C) predmet
+D) príslovkové určenie";"podmet";"";"Čo ma bolelo? – ruky aj chrbát. Podmet tvoria dve slová spojené spojkou aj, je teda viacnásobný. Prísudok (boleli) je jeden, predmet je „ma“ a príslovkové určenie „po hodine“.";"Viacnásobný vetný člen tvoria aspoň dve slová, ktoré odpovedajú na tú istú otázku a sú spojené spojkou alebo čiarkou.";"draft"
+"sjl-les-6";"Slovenský jazyk a literatúra";"Tvarová rovina – Prídavné mená, zámená, číslovky";"otvorená";"stredná";"les";"Vypíš z tretieho odseku násobnú číslovku.";"";"tristokrát";"najmenej tristokrát";"„zohol sa najmenej tristokrát“ – násobná číslovka vyjadruje, koľkokrát sa niečo stalo.";"Násobná číslovka odpovedá na otázku koľkokrát? a často sa končí na -krát.";"draft"
+"sjl-les-7";"Slovenský jazyk a literatúra";"Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová";"otvorená";"stredná";"les";"Vypíš z prvého odseku hovorové slovo, ktoré pomenúva gumené čižmy.";"";"gumákoch";"gumáky, gumák, v gumákoch";"„v gumákoch a starých bundách“ – gumáky sú hovorové pomenovanie gumených čižiem.";"Hovorové slovo patrí do bežnej reči. V úradnom alebo odbornom texte by bolo „gumené čižmy“.";"draft"
+"sjl-zvysky-1";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"uzavretá";"ťažká";"zvysky";"Ktoré tvrdenie je na základe tabuľky pravdivé?";"A) V utorok zostalo menej zvyškov ako v pondelok, hoci bolo viac obedov.
+B) Vo štvrtok zostalo presne dvakrát viac zvyškov ako v piatok.
+C) Najviac obedov sa vydalo v ten deň, keď zostalo najviac zvyškov.
+D) Od pondelka do stredy zostalo v jedálni spolu viac ako 50 kilogramov zvyškov.";"V utorok zostalo menej zvyškov ako v pondelok, hoci bolo viac obedov.";"";"V utorok sa vydalo 325 obedov a zostalo 11 kg zvyškov, v pondelok 310 obedov a 14 kg. Vo štvrtok zostalo 17 kg, dvojnásobok piatkových 9 kg by bol 18 kg. Najviac obedov sa vydalo v utorok, najviac zvyškov bolo v stredu. Od pondelka do stredy zostalo 14 + 11 + 21 = 46 kg.";"Pri každom tvrdení si nájdi oba údaje v tabuľke – stĺpec s obedmi a stĺpec so zvyškami sa ľahko zamenia.";"draft"
+"sjl-zvysky-2";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"stredná";"zvysky";"Ktoré tvrdenie z ukážky nevyplýva?";"A) Od decembra bude jedáleň dávať menšie porcie všetkým žiakom.
+B) Zvyšky jedla sa v jedálni vážili päť dní po sebe.
+C) Žiacka rada chce zvyšky vo februári odvážiť ešte raz.
+D) Niektorí žiaci obed nedojedia, lebo majú cez prestávku málo času.";"Od decembra bude jedáleň dávať menšie porcie všetkým žiakom.";"";"Menšiu porciu si podľa článku bude môcť vypýtať ten, kto chce – nedostanú ju automaticky všetci. Ostatné tvrdenia v texte sú: vážilo sa od pondelka do piatka, vo februári sa bude vážiť znova a viacerí sa pri obede ponáhľajú.";"Všímaj si slová ako všetci, každý, len – jedno také slovo zmení pravdivé tvrdenie na nepravdivé.";"draft"
+"sjl-zvysky-3";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"zvysky";"Ktorý dôvod plytvania má odstrániť tanierik na ochutnanie?";"A) Žiaci jedlo nepoznajú a boja sa ho ochutnať.
+B) Porcia je pre mnohých žiakov priveľká a nevládzu ju dojesť.
+C) Prestávka na obed je príliš krátka.
+D) Jedáleň musí variť podľa noriem.";"Žiaci jedlo nepoznajú a boja sa ho ochutnať.";"";"Stravníci odpovedali, že jedlo nepoznajú a boja sa ho ochutnať. Na tanieriku si ho najprv vyskúšajú: „Kto si nie je istý, najprv ochutná.“ Priveľkú porciu rieši druhé opatrenie – menšia porcia na požiadanie.";"Článok uvádza dve opatrenia a každé rieši iný dôvod. Priraď si ich k sebe.";"draft"
+"sjl-zvysky-4";"Slovenský jazyk a literatúra";"Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob";"uzavretá";"ťažká";"zvysky";"V ktorej možnosti je sloveso v rovnakom čase ako sloveso „pribudne“ v časti vety „pri okienku pribudne tanierik na ochutnanie“?";"A) „ochutná“ – Kto si nie je istý, najprv ochutná.
+B) „vraciame“ – Každý deň vraciame na okienko taniere.
+C) „zaskočili“ – Čísla nás zaskočili.
+D) „varíme“ – Varíme podľa noriem.";"„ochutná“ – Kto si nie je istý, najprv ochutná.";"";"Slovesá pribudne aj ochutná sú dokonavé – ich tvar vyzerá ako prítomný čas, ale vyjadruje budúci dej. Vraciame a varíme sú v prítomnom čase, zaskočili v minulom.";"Dokonavé slovesá (pribudnúť, ochutnať) prítomný čas nemajú: tvary pribudne, ochutná vyjadrujú budúcnosť.";"draft"
+"sjl-zvysky-5";"Slovenský jazyk a literatúra";"Pravopis a zvuková rovina – Interpunkcia, priama reč";"uzavretá";"stredná";"zvysky";"Prečo je čiarka vo vete „Vyhodené jedlo neznamená len vyhodené peniaze našich rodičov, ale aj zbytočnú prácu kuchárok.“?";"A) Stojí pred spojkou ale, ktorá spája dva vetné členy.
+B) Oddeľuje hlavnú vetu od vedľajšej vety, ktorá ju rozvíja.
+C) Oddeľuje oslovenie od ostatnej časti vety.
+D) Oddeľuje vsuvku vloženú do vety.";"Stojí pred spojkou ale, ktorá spája dva vetné členy.";"";"Veta má jediný prísudok (neznamená), je to teda jednoduchá veta. Pred odporovacou spojkou ale píšeme čiarku vždy – aj keď spája len dva vetné členy.";"Čiarka neznamená vždy súvetie. Spočítaj prísudky: v tejto vete je len jeden.";"draft"
+"sjl-zvysky-6";"Slovenský jazyk a literatúra";"Sloh – Nesúvislé texty: tabuľky, grafy, plagáty";"otvorená";"stredná";"zvysky";"Koľko kilogramov zvyškov zostalo spolu za prvé tri dni váženia? Odpoveď napíš číslom.";"";"46";"";"Pondelok 14 kg, utorok 11 kg, streda 21 kg: 14 + 11 + 21 = 46 kg.";"Čísla ber zo stĺpca „Zvyšky (kg)“, nie zo stĺpca s počtom obedov.";"draft"
+"sjl-zvysky-7";"Slovenský jazyk a literatúra";"Významová rovina – Tvorenie slov";"otvorená";"stredná";"zvysky";"Vypíš z prvého odseku zložené podstatné meno, ktoré pomenúva ľudí, čo pomáhajú z vlastnej vôle a bez odmeny.";"";"dobrovoľníci";"dobrovoľník, dvaja dobrovoľníci, dobrovoľníkov";"„dvaja dobrovoľníci zapisovali“ – slovo dobrovoľník vzniklo skladaním (dobrá + vôľa).";"Zložené slovo má dva slovné základy. Slovo „okienko“ je zdrobnenina, nie zložené slovo.";"draft"
 "sjl-sol-nad-zlato-1";"Slovenský jazyk a literatúra";"Literatúra – Literárne žánre";"uzavretá";"ľahká";"sol-nad-zlato";"Do ktorého literárneho žánru patrí ukážka?";"A) ľudová rozprávka
 B) historická povesť
 C) poučná bájka
@@ -3686,3 +3730,47 @@ C) Ľutuje, čo urobila, a chce sa čím skôr priznať a všetko napraviť.
 D) Oznamuje susedom, že Margita už odišla k tete do Turca na obžinky.";"S posmechom hovorí, že sa Margity zbavila a už jej nič nestojí v ceste.";"";"Margita nie je vydatá – vdova ju zhodila do Váhu. Pred činom vdova vravela: „Mne cestička zaťatá, kým ona nie vydatá.“ Teraz s posmechom hovorí, že cesta je voľná.";"Porovnaj tieto verše s tým, čo vdova hovorila skôr: „Mne cestička zaťatá, kým ona nie vydatá.“";"draft"
 "sjl-margita-besna-6";"Slovenský jazyk a literatúra";"Významová rovina – Tvorenie slov";"otvorená";"stredná";"margita-besna";"Vypíš z prvej strofy zdrobneninu, ktorou básnik pomenúva Margitu.";"";"dievčatko";"";"„a dievčatko v záplaty“ – dievčatko je zdrobnenina slova dievča. V strofe sú aj zdrobneniny „vdovička“ (pomenúva vdovu) a „vôdkami“ (voňavé vody).";"Slová „dievčina“, „pastorkyňa“ a „sirota“ tiež pomenúvajú Margitu, ale nie sú to zdrobneniny.";"draft"
 "sjl-margita-besna-7";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"otvorená";"stredná";"margita-besna";"Kedy počuť na skalách clivé kvílenie? Odpovedz slovami z ukážky.";"";"o polnočnej chvíli";"polnočnej chvíli, o polnoci, polnoc";"„Od tých čias, vraj, o polnočnej chvíli / počuť, jako na tých skalách čosi clivo kvíli.“";"Hľadaj v poslednej časti ukážky.";"draft"
+"sjl-orol-vtak-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"orol-vtak";"Koho v básni predstavuje orol?";"A) samého básnika, ktorý túži po slobode
+B) nepriateľa, ktorý ohrozuje Tatry
+C) poľovníka, ktorý v horách loví vtáky
+D) cudzinca, ktorý Tatry ešte nevidel";"samého básnika, ktorý túži po slobode";"";"Báseň sa začína želaním „Kebych ja bol orol vták“ a ďalej už hovorí sám vták: „ja váš vtáčik rodinný“, „môj let“. Orol je obrazom básnika, ktorý chce slobodne lietať nad rodnými Tatrami.";"Všimni si zámená ja a môj – v básni hovorí ten, kto by chcel byť orlom.";"draft"
+"sjl-orol-vtak-2";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"stredná";"orol-vtak";"Ktorá myšlienka najlepšie vystihuje posledné dve strofy básne?";"A) Radšej zahynúť v boji ako žiť bez slobody.
+B) Kto sa vyhýba búrkam, dožije sa pokojnej staroby.
+C) Vlasť sa o svojich synov vždy postará.
+D) Pohodlný život je dôležitejší ako sloboda.";"Radšej zahynúť v boji ako žiť bez slobody.";"";"„Radšej zhynie na poli, / ako by žil v nevoli“ a „milší mu je voľný let, / než ten celý šíry svet“ – sloboda je pre vtáka viac ako život v neslobode.";"Slovo nevoľa znamená neslobodu, porobu – nie nevôľu (nechuť). Pozri vysvetlivky pod ukážkou.";"draft"
+"sjl-orol-vtak-3";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"uzavretá";"stredná";"orol-vtak";"Aký rým je v básni (vták – oblak, krídlami – Tatrami)?";"A) združený (AABB)
+B) striedavý (ABAB)
+C) obkročný (ABBA)
+D) prerývaný (ABCB)";"združený (AABB)";"";"Rýmujú sa vždy dva susedné verše: prvý s druhým (vták – oblak) a tretí so štvrtým (krídlami – Tatrami). To je združený rým.";"Pri striedavom rýme by sa rýmoval prvý verš s tretím a druhý so štvrtým.";"draft"
+"sjl-orol-vtak-4";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"stredná";"orol-vtak";"Ktorý umelecký prostriedok je vo verši „jak prst osamotený“?";"A) prirovnanie
+B) metafora
+C) anafora
+D) zvukomaľba";"prirovnanie";"";"Slovo jak znamená ako. Vták je pomocou neho prirovnaný k osamotenému prstu – je to prirovnanie.";"Metafora nemá slovo ako (jak, sťa). V tomto verši také slovo je.";"draft"
+"sjl-orol-vtak-5";"Slovenský jazyk a literatúra";"Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob";"uzavretá";"stredná";"orol-vtak";"V akom slovesnom spôsobe sú tvary „vyletel bych“ a „zaplieskal bych“ z prvej strofy?";"A) v podmieňovacom
+B) v oznamovacom (minulý čas)
+C) v oznamovacom (budúci čas)
+D) v rozkazovacom";"v podmieňovacom";"";"Bych je starší tvar spojenia by som. Vyletel by som, zaplieskal by som – podmieňovací spôsob vyjadruje dej, ktorý by sa stal, keby bola splnená podmienka (keby som bol orol).";"Tvary na -l (vyletel, zaplieskal) vyzerajú ako minulý čas, ale slovo by (bych) z nich robí podmieňovací spôsob.";"draft"
+"sjl-orol-vtak-6";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"otvorená";"stredná";"orol-vtak";"Vypíš z poslednej strofy epiteton (básnický prívlastok) k slovu „let“.";"";"voľný";"voľný let";"„milší mu je voľný let“ – prídavné meno voľný je básnický prívlastok: zdôrazňuje, že ide o slobodný let.";"Aj „divým“ a „šíry“ sú epitetá, ale patria k slovám búrkam a svet.";"draft"
+"sjl-orol-vtak-7";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"otvorená";"stredná";"orol-vtak";"Vypíš zo štvrtej strofy oslovenie.";"";"vlasť moja";"ty, vlasť moja, ty vlasť moja, vlasť";"„ty, vlasť moja, nič nedbáš“ – básnik sa obracia priamo na svoju vlasť, oslovuje ju.";"Oslovenie je vo vete oddelené čiarkami. Slovom „vtáča“ básnik nikoho neoslovuje – pomenúva ním seba.";"draft"
+"sjl-detvan-1";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Vyhľadávanie explicitných informácií";"uzavretá";"stredná";"detvan";"Čo podľa druhej strofy uvidí novonarodený chlapec ako prvé, keď otvorí oči?";"A) vysokú horu Poľanu a jej obrovské skaly
+B) dedinu Detvu a jej drevené domy
+C) tvár matky, ktorá sa nad ním skláňa
+D) plachtu z trávy rozprestretú na zemi";"vysokú horu Poľanu a jej obrovské skaly";"";"„prvý raz oči šuhaj roztvorí, / čo vidí? – výsosť Poľany hory / a opachy nezvratných skál“ – vidí výšku hory Poľany a jej obrovské pevné skaly.";"Slová výsosť a opachy vysvetľujú vysvetlivky pod ukážkou: výška a obrovské skaly.";"draft"
+"sjl-detvan-2";"Slovenský jazyk a literatúra";"Čítanie s porozumením – Implicitné informácie, hlavná myšlienka";"uzavretá";"ťažká";"detvan";"Čo chce básnik povedať otázkami v prvej strofe?";"A) Detvania sú vysokí a silní, lebo vyrastajú pod mohutnou Poľanou.
+B) Poľana je taká vysoká, že z Detvy na jej vrchol nevidno.
+C) Matky z Detvy sa boja chodiť s malými deťmi do hôr.
+D) V Detve sa rodí oveľa menej chlapcov ako dievčat.";"Detvania sú vysokí a silní, lebo vyrastajú pod mohutnou Poľanou.";"";"Básnik sa pýta, či „ozrutných šarvancov“ nenosí a nedojčí sama Poľana a či sa na jej výšiny nedívajú matky z Detvy. Naznačuje tak, že mohutná hora dáva ľuďom pod sebou svoju silu a výšku.";"Na básnickú otázku básnik odpoveď nečaká – otázkou niečo tvrdí. Tu: Detvanov akoby vychovala sama Poľana.";"draft"
+"sjl-detvan-3";"Slovenský jazyk a literatúra";"Literatúra – Umelecké prostriedky";"uzavretá";"stredná";"detvan";"Poľana v prvej strofe „nosí a nadája“ mládencov na svojich prsiach. Aký je to umelecký prostriedok?";"A) personifikácia
+B) prirovnanie
+C) anafora
+D) zvukomaľba";"personifikácia";"";"Hora robí to, čo robí človek – matka: nosí a dojčí deti. Neživej veci sa pripisuje ľudská činnosť, je to personifikácia (zosobnenie).";"Prirovnanie by obsahovalo slovo ako (jako, sťa). Tu hora priamo koná ako človek.";"draft"
+"sjl-detvan-4";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"uzavretá";"stredná";"detvan";"Aký rým je v prvých štyroch veršoch prvej strofy (Poľana – stínov – volaná – synov)?";"A) striedavý (ABAB)
+B) združený (AABB)
+C) obkročný (ABBA)
+D) prerývaný (ABCB)";"striedavý (ABAB)";"";"Rýmuje sa prvý verš s tretím (Poľana – volaná) a druhý so štvrtým (stínov – synov). To je striedavý rým.";"Pri združenom rýme by sa rýmovali verše, ktoré stoja hneď pod sebou.";"draft"
+"sjl-detvan-5";"Slovenský jazyk a literatúra";"Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor";"uzavretá";"stredná";"detvan";"V akom páde je podstatné meno „šuhaja“ vo verši „keď má porodiť šuhaja“?";"A) akuzatív
+B) genitív
+C) nominatív
+D) datív";"akuzatív";"";"Porodiť koho? čo? – šuhaja. Je to akuzatív.";"Životné podstatné mená mužského rodu majú v genitíve a akuzatíve rovnaký tvar (šuhaja). Pád určíš otázkou od slovesa: porodiť koho? čo?";"draft"
+"sjl-detvan-6";"Slovenský jazyk a literatúra";"Literatúra – Metrika: verš, strofa, rým, rytmus";"otvorená";"stredná";"detvan";"Vypíš z prvej strofy slovo, ktoré sa rýmuje so slovom „ozrutných“.";"";"mohutných";"";"Piaty verš sa končí slovom „ozrutných“, šiesty slovom „mohutných“ – tieto dva susedné verše sa rýmujú.";"Rýmujú sa slová na konci veršov. Hľadaj koniec verša, ktorý znie rovnako.";"draft"
+"sjl-detvan-7";"Slovenský jazyk a literatúra";"Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob";"otvorená";"stredná";"detvan";"Vypíš z druhej strofy sloveso v prítomnom čase, ktorým básnik opisuje, čo matka robí s plachtou.";"";"pripína";"ju pripína";"„trávovú plachtu porozvíjala, / z buka na buk ju pripína“ – pripína je prítomný čas (čo robí?). Porozvíjala je minulý čas.";"S plachtou robí matka dve veci: porozvíjala ju (minulý čas) a pripína ju (prítomný čas).";"draft"

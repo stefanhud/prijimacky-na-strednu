@@ -1,6 +1,6 @@
 # Slovenský jazyk a literatúra – ukážky a úlohy na kontrolu
 
-_Vygenerované 15. 11. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
+_Vygenerované 16. 11. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
 
 Pri každej úlohe použite kontrolný zoznam z obsahového plánu. Pripomienky píšte s kódom úlohy (napr. `m-ukazka-3` alebo `rovnica:mc:404`) – ten istý kód vidíte aj v aplikácii pod každou úlohou.
 
@@ -1175,6 +1175,244 @@ Vypíš z druhej strofy meno biblickej postavy.
 **Uznať aj:** Ábela, Abel, Abela  
 **Vysvetlenie:** „preliata krv Ábela…?“ – podľa Biblie zabil Ábela jeho brat Kain.  
 
+## Ukážka: Orol vták · `orol-vtak`
+
+_Zdroj: Janko Kráľ (rok úmrtia 1876), Orol vták. Vydanie: Verše Janka Kráľa. Sobral Jaroslav Vlček. V Turčianskom Sv. Martine: Tlačou a nákladom Kníhtlačiarskeho účastinárskeho spolku, 1893, s. 70 – 71 (Digitálna knižnica SNK, uuid:a8c9aeec-ed75-4343-9926-05aabb2a7e52). Upravené: krýdlami → krídlami, srážajú → zrážajú, so mňa → zo mňa, pomlčky. Ostatné tvary (kebych, bych, jak, dneska) a interpunkcia veršov sú pôvodné._
+
+> Kebych ja bol orol vták,  
+> vyletel bych nad oblak,  
+> zaplieskal bych krídlami  
+> nad našimi Tatrami.
+>
+> Tatra, pusté doliny,  
+> ja váš vtáčik rodinný,  
+> jak prst osamotený,  
+> letím v blesku, hrmení!
+>
+> Hrôza desí celý svet –  
+> horký, ťažký je môj let,  
+> víchrice ma zrážajú,  
+> perká zo mňa padajú.
+>
+> Dneska zima, zajtra dážď –  
+> ty, vlasť moja, nič nedbáš,  
+> nedbáš, čo v tej hodine  
+> tvoje vtáča zahynie!
+>
+> A tvoj vták v krutom boji  
+> o to všetko nestojí!  
+> Radšej zhynie na poli,  
+> ako by žil v nevoli.
+>
+> A tvoj vták ďalej letí  
+> búrkam divým v ústrety:  
+> milší mu je voľný let,  
+> než ten celý šíry svet!
+>
+
+_* kebych, bych – keby som, by som; jak – ako; rodinný – tu: rodný, vlastný_  
+_* horký – trpký, ťažký; perká – pierka; dneska – dnes; nedbáš – nestaráš sa, nevšímaš si_  
+_* o to všetko nestojí – nedbá na to, netrápi sa tým; zhynie – zahynie; nevoľa – nesloboda, poroba_  
+_* v ústrety – oproti, naproti; šíry – široký_  
+
+### Úloha 1 · `sjl-orol-vtak-1`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Orol vták
+
+Koho v básni predstavuje orol?
+
+A) samého básnika, ktorý túži po slobode · B) nepriateľa, ktorý ohrozuje Tatry · C) poľovníka, ktorý v horách loví vtáky · D) cudzinca, ktorý Tatry ešte nevidel
+
+**Správna odpoveď:** A) samého básnika, ktorý túži po slobode  
+**Vysvetlenie:** Báseň sa začína želaním „Kebych ja bol orol vták“ a ďalej už hovorí sám vták: „ja váš vtáčik rodinný“, „môj let“. Orol je obrazom básnika, ktorý chce slobodne lietať nad rodnými Tatrami.  
+**Typická chyba:** Všimni si zámená ja a môj – v básni hovorí ten, kto by chcel byť orlom.
+
+### Úloha 2 · `sjl-orol-vtak-2`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Orol vták
+
+Ktorá myšlienka najlepšie vystihuje posledné dve strofy básne?
+
+A) Radšej zahynúť v boji ako žiť bez slobody. · B) Kto sa vyhýba búrkam, dožije sa pokojnej staroby. · C) Vlasť sa o svojich synov vždy postará. · D) Pohodlný život je dôležitejší ako sloboda.
+
+**Správna odpoveď:** A) Radšej zahynúť v boji ako žiť bez slobody.  
+**Vysvetlenie:** „Radšej zhynie na poli, / ako by žil v nevoli“ a „milší mu je voľný let, / než ten celý šíry svet“ – sloboda je pre vtáka viac ako život v neslobode.  
+**Typická chyba:** Slovo nevoľa znamená neslobodu, porobu – nie nevôľu (nechuť). Pozri vysvetlivky pod ukážkou.
+
+### Úloha 3 · `sjl-orol-vtak-3`
+
+uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Orol vták
+
+Aký rým je v básni (vták – oblak, krídlami – Tatrami)?
+
+A) združený (AABB) · B) striedavý (ABAB) · C) obkročný (ABBA) · D) prerývaný (ABCB)
+
+**Správna odpoveď:** A) združený (AABB)  
+**Vysvetlenie:** Rýmujú sa vždy dva susedné verše: prvý s druhým (vták – oblak) a tretí so štvrtým (krídlami – Tatrami). To je združený rým.  
+**Typická chyba:** Pri striedavom rýme by sa rýmoval prvý verš s tretím a druhý so štvrtým.
+
+### Úloha 4 · `sjl-orol-vtak-4`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Orol vták
+
+Ktorý umelecký prostriedok je vo verši „jak prst osamotený“?
+
+A) prirovnanie · B) metafora · C) anafora · D) zvukomaľba
+
+**Správna odpoveď:** A) prirovnanie  
+**Vysvetlenie:** Slovo jak znamená ako. Vták je pomocou neho prirovnaný k osamotenému prstu – je to prirovnanie.  
+**Typická chyba:** Metafora nemá slovo ako (jak, sťa). V tomto verši také slovo je.
+
+### Úloha 5 · `sjl-orol-vtak-5`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft · ukážka: Orol vták
+
+V akom slovesnom spôsobe sú tvary „vyletel bych“ a „zaplieskal bych“ z prvej strofy?
+
+A) v podmieňovacom · B) v oznamovacom (minulý čas) · C) v oznamovacom (budúci čas) · D) v rozkazovacom
+
+**Správna odpoveď:** A) v podmieňovacom  
+**Vysvetlenie:** Bych je starší tvar spojenia by som. Vyletel by som, zaplieskal by som – podmieňovací spôsob vyjadruje dej, ktorý by sa stal, keby bola splnená podmienka (keby som bol orol).  
+**Typická chyba:** Tvary na -l (vyletel, zaplieskal) vyzerajú ako minulý čas, ale slovo by (bych) z nich robí podmieňovací spôsob.
+
+### Úloha 6 · `sjl-orol-vtak-6`
+
+otvorená · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Orol vták
+
+Vypíš z poslednej strofy epiteton (básnický prívlastok) k slovu „let“.
+
+**Správna odpoveď:** voľný  
+**Uznať aj:** voľný let  
+**Vysvetlenie:** „milší mu je voľný let“ – prídavné meno voľný je básnický prívlastok: zdôrazňuje, že ide o slobodný let.  
+**Typická chyba:** Aj „divým“ a „šíry“ sú epitetá, ale patria k slovám búrkam a svet.
+
+### Úloha 7 · `sjl-orol-vtak-7`
+
+otvorená · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Orol vták
+
+Vypíš zo štvrtej strofy oslovenie.
+
+**Správna odpoveď:** vlasť moja  
+**Uznať aj:** ty, vlasť moja, ty vlasť moja, vlasť  
+**Vysvetlenie:** „ty, vlasť moja, nič nedbáš“ – básnik sa obracia priamo na svoju vlasť, oslovuje ju.  
+**Typická chyba:** Oslovenie je vo vete oddelené čiarkami. Slovom „vtáča“ básnik nikoho neoslovuje – pomenúva ním seba.
+
+## Ukážka: Detvan (začiatok) · `detvan`
+
+_Zdroj: Andrej Sládkovič (rok úmrtia 1872), Detvan. Vydanie: Detvan. Báseň Andreja Sládkoviča v úpravě a s obrazy Emila Pacovského. Praha: Knihovna Veraikonu, sv. XV, 1919, s. 13 (Digitálna knižnica SNK, uuid:f6211c92-a95e-4bc6-ad02-7e35ac811e3a). Upravené: s buka → z buka, vysosť → výsosť, pomlčky. Ostatné tvary (mať, stínov, jako) a interpunkcia veršov sú pôvodné._
+
+> (Začiatok básnickej skladby o Martinovi, mládencovi z dediny Detva pod vrchom Poľana.)
+>
+> Stojí vysoká, divá Poľana,  
+> mať stará ohromných stínov,  
+> pod ňou dedina Detvou volaná,  
+> mať bujná vysokých synov:  
+> Či tých šarvancov Detvy ozrutných  
+> Poľana na tých prsiach mohutných  
+> nenosí a nenadája?  
+> Alebo aspoň na tie výšiny  
+> nehľadí dcéra tejto rodiny,  
+> keď má porodiť šuhaja? –
+>
+> Jako by Detva obrov nemala! –  
+> Mať zrodila v poli syna,  
+> trávovú plachtu porozvíjala,  
+> z buka na buk ju pripína;  
+> prvý raz oči šuhaj roztvorí,  
+> čo vidí? – výsosť Poľany hory  
+> a opachy nezvratných skál;  
+> a spustí zraky prvé v doliny,  
+> čo vidí? – hory zázračné stíny  
+> a prekrásnu slovenskú diaľ.
+>
+
+_* mať – matka; stíny – tiene; bujná – plná sily; šarvanec – výrastok, mládenec; ozrutný – obrovský_  
+_* nenadája – nedojčí; výšiny – výšky, vrchy; dcéra tejto rodiny – žena z Detvy; šuhaj – mládenec, chlapec_  
+_* jako – ako; trávová plachta – plachta na nosenie trávy, matka z nej urobí kolísku; pripína – priväzuje_  
+_* výsosť – výška, veľkoleposť; opachy – obrovské veci, tu: obrovské skaly; nezvratný – pevný, ktorý sa nedá vyvrátiť_  
+_* zraky – pohľady; hory zázračné stíny – zázračné tiene hory; diaľ – diaľka_  
+
+### Úloha 1 · `sjl-detvan-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: stredná · stav: draft · ukážka: Detvan (začiatok)
+
+Čo podľa druhej strofy uvidí novonarodený chlapec ako prvé, keď otvorí oči?
+
+A) vysokú horu Poľanu a jej obrovské skaly · B) dedinu Detvu a jej drevené domy · C) tvár matky, ktorá sa nad ním skláňa · D) plachtu z trávy rozprestretú na zemi
+
+**Správna odpoveď:** A) vysokú horu Poľanu a jej obrovské skaly  
+**Vysvetlenie:** „prvý raz oči šuhaj roztvorí, / čo vidí? – výsosť Poľany hory / a opachy nezvratných skál“ – vidí výšku hory Poľany a jej obrovské pevné skaly.  
+**Typická chyba:** Slová výsosť a opachy vysvetľujú vysvetlivky pod ukážkou: výška a obrovské skaly.
+
+### Úloha 2 · `sjl-detvan-2`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: ťažká · stav: draft · ukážka: Detvan (začiatok)
+
+Čo chce básnik povedať otázkami v prvej strofe?
+
+A) Detvania sú vysokí a silní, lebo vyrastajú pod mohutnou Poľanou. · B) Poľana je taká vysoká, že z Detvy na jej vrchol nevidno. · C) Matky z Detvy sa boja chodiť s malými deťmi do hôr. · D) V Detve sa rodí oveľa menej chlapcov ako dievčat.
+
+**Správna odpoveď:** A) Detvania sú vysokí a silní, lebo vyrastajú pod mohutnou Poľanou.  
+**Vysvetlenie:** Básnik sa pýta, či „ozrutných šarvancov“ nenosí a nedojčí sama Poľana a či sa na jej výšiny nedívajú matky z Detvy. Naznačuje tak, že mohutná hora dáva ľuďom pod sebou svoju silu a výšku.  
+**Typická chyba:** Na básnickú otázku básnik odpoveď nečaká – otázkou niečo tvrdí. Tu: Detvanov akoby vychovala sama Poľana.
+
+### Úloha 3 · `sjl-detvan-3`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Detvan (začiatok)
+
+Poľana v prvej strofe „nosí a nadája“ mládencov na svojich prsiach. Aký je to umelecký prostriedok?
+
+A) personifikácia · B) prirovnanie · C) anafora · D) zvukomaľba
+
+**Správna odpoveď:** A) personifikácia  
+**Vysvetlenie:** Hora robí to, čo robí človek – matka: nosí a dojčí deti. Neživej veci sa pripisuje ľudská činnosť, je to personifikácia (zosobnenie).  
+**Typická chyba:** Prirovnanie by obsahovalo slovo ako (jako, sťa). Tu hora priamo koná ako človek.
+
+### Úloha 4 · `sjl-detvan-4`
+
+uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Detvan (začiatok)
+
+Aký rým je v prvých štyroch veršoch prvej strofy (Poľana – stínov – volaná – synov)?
+
+A) striedavý (ABAB) · B) združený (AABB) · C) obkročný (ABBA) · D) prerývaný (ABCB)
+
+**Správna odpoveď:** A) striedavý (ABAB)  
+**Vysvetlenie:** Rýmuje sa prvý verš s tretím (Poľana – volaná) a druhý so štvrtým (stínov – synov). To je striedavý rým.  
+**Typická chyba:** Pri združenom rýme by sa rýmovali verše, ktoré stoja hneď pod sebou.
+
+### Úloha 5 · `sjl-detvan-5`
+
+uzavretá · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft · ukážka: Detvan (začiatok)
+
+V akom páde je podstatné meno „šuhaja“ vo verši „keď má porodiť šuhaja“?
+
+A) akuzatív · B) genitív · C) nominatív · D) datív
+
+**Správna odpoveď:** A) akuzatív  
+**Vysvetlenie:** Porodiť koho? čo? – šuhaja. Je to akuzatív.  
+**Typická chyba:** Životné podstatné mená mužského rodu majú v genitíve a akuzatíve rovnaký tvar (šuhaja). Pád určíš otázkou od slovesa: porodiť koho? čo?
+
+### Úloha 6 · `sjl-detvan-6`
+
+otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Detvan (začiatok)
+
+Vypíš z prvej strofy slovo, ktoré sa rýmuje so slovom „ozrutných“.
+
+**Správna odpoveď:** mohutných  
+**Vysvetlenie:** Piaty verš sa končí slovom „ozrutných“, šiesty slovom „mohutných“ – tieto dva susedné verše sa rýmujú.  
+**Typická chyba:** Rýmujú sa slová na konci veršov. Hľadaj koniec verša, ktorý znie rovnako.
+
+### Úloha 7 · `sjl-detvan-7`
+
+otvorená · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: stredná · stav: draft · ukážka: Detvan (začiatok)
+
+Vypíš z druhej strofy sloveso v prítomnom čase, ktorým básnik opisuje, čo matka robí s plachtou.
+
+**Správna odpoveď:** pripína  
+**Uznať aj:** ju pripína  
+**Vysvetlenie:** „trávovú plachtu porozvíjala, / z buka na buk ju pripína“ – pripína je prítomný čas (čo robí?). Porozvíjala je minulý čas.  
+**Typická chyba:** S plachtou robí matka dve veci: porozvíjala ju (minulý čas) a pripína ju (prítomný čas).
+
 ## Ukážka: Ráno pod Tatrami · `rano-pod-tatrami`
 
 _Zdroj: vlastný text_
@@ -2304,103 +2542,6 @@ Akej farby je líščí kožuch? Vypíš z textu prídavné meno.
 **Správna odpoveď:** hrdzavý  
 **Uznať aj:** hrdzavom  
 **Vysvetlenie:** Líška hovorí o svojom „nádhernom hrdzavom kožuchu“. Farbu vyjadruje prídavné meno hrdzavý.  
-
-## Ukážka: Prvý sneh · `prvy-sneh`
-
-_Zdroj: vlastný text_
-
-> Celú noc sneh tíško padal,  
-> záhrady do periny ukladal,  
-> zasypal aj polia, hory,  
-> ploty, cesty, tiché dvory.
->
-> Mráz na okno kreslí kvet  
-> biely ako celý svet.  
-> Sánky letia z kopca dolu  
-> so smiechom a s krikom spolu.
->
-> Kto by doma v posteli spal,  
-> keď sa vonku sneh s ním hral?  
-> Zima, zima, biela pani,  
-> vitaj u nás, vitaj s nami!
->
-
-### Úloha 1 · `sjl-sneh-1`
-
-uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Prvý sneh
-
-Aký rým je v prvej strofe básne?
-
-A) striedavý · B) združený · C) obkročný · D) prerývaný
-
-**Správna odpoveď:** B) združený  
-**Vysvetlenie:** Rýmujú sa dva susedné verše: padal – ukladal, hory – dvory. Schéma AABB je združený rým.  
-**Typická chyba:** Striedavý rým (ABAB) by bol, keby sa rýmoval 1. verš s 3. a 2. so 4.
-
-### Úloha 2 · `sjl-sneh-2`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Prvý sneh
-
-Ktorý umelecký prostriedok je vo verši „Mráz na okno kreslí kvet“?
-
-A) personifikácia · B) prirovnanie · C) básnická otázka · D) hyperbola
-
-**Správna odpoveď:** A) personifikácia  
-**Vysvetlenie:** Kresliť vie človek, nie mráz. Básnik mrazu pripisuje ľudskú činnosť – je to personifikácia.  
-
-### Úloha 3 · `sjl-sneh-3`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ťažká · stav: draft · ukážka: Prvý sneh
-
-Spojenie „biela pani“ v poslednej strofe pomenúva zimu. Aký je to umelecký prostriedok?
-
-A) metafora · B) prirovnanie · C) anafora · D) hyperbola
-
-**Správna odpoveď:** A) metafora  
-**Vysvetlenie:** Zima sa nazýva „bielou paňou“ na základe podobnosti, bez slova „ako“. Takéto prenesené pomenovanie je metafora.  
-**Typická chyba:** Prirovnanie by obsahovalo slovo „ako“, napríklad „zima je ako biela pani“.
-
-### Úloha 4 · `sjl-sneh-4`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: ľahká · stav: draft · ukážka: Prvý sneh
-
-Akú náladu má báseň?
-
-A) smutnú a beznádejnú · B) radostnú a hravú · C) nahnevanú · D) strašidelnú
-
-**Správna odpoveď:** B) radostnú a hravú  
-**Vysvetlenie:** Báseň opisuje sánkovanie so smiechom a krikom a končí sa zvolaním „vitaj u nás“ – nálada je radostná.  
-
-### Úloha 5 · `sjl-sneh-5`
-
-uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft · ukážka: Prvý sneh
-
-Koľko strof má báseň?
-
-A) 2 · B) 3 · C) 4 · D) 12
-
-**Správna odpoveď:** B) 3  
-**Vysvetlenie:** Báseň má tri strofy, každá má štyri verše.  
-**Typická chyba:** 12 je počet veršov, nie strof.
-
-### Úloha 6 · `sjl-sneh-6`
-
-otvorená · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Prvý sneh
-
-Vypíš z druhej strofy prirovnanie.
-
-**Správna odpoveď:** biely ako celý svet  
-**Uznať aj:** ako celý svet, kvet biely ako celý svet  
-**Vysvetlenie:** Prirovnanie spája dve veci slovom „ako“: kvet je biely ako celý svet.  
-
-### Úloha 7 · `sjl-sneh-7`
-
-otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft · ukážka: Prvý sneh
-
-Vypíš z prvej strofy slovo, ktoré sa rýmuje so slovom „padal“.
-
-**Správna odpoveď:** ukladal  
-**Vysvetlenie:** Prvé dva verše sa končia slovami padal – ukladal, ktoré sa rýmujú.  
 
 ## Ukážka: Potrebujem mobil aj pri večeri? · `mobil`
 
@@ -4700,101 +4841,6 @@ Pre ktoré vtáky je búdka určená? Napíš jedno slovo.
 **Uznať aj:** sýkorka, sýkory, pre sýkorky  
 **Vysvetlenie:** Hneď na začiatku je uvedené: „Búdku pre sýkorky…“  
 
-## Ukážka: Jesenný večer · `jesenny-vecer`
-
-_Zdroj: vlastný text_
-
-> Jeseň prišla potichu,  
-> zaklopala na okno,  
-> vietor fúka po strechách  
-> a v izbe je útulno.
->
-> Lístie ako zlaté mince  
-> padá ticho do trávy,  
-> starý gaštan pri studničke  
-> spieva pieseň únavy.
->
-> Na lúke je hmla biela,  
-> mäkká ako perina,  
-> slnko skrýva tvár za mrakom,  
-> noc sa skoro začína.
->
-
-### Úloha 1 · `sjl-jesenny-vecer-1`
-
-uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: ľahká · stav: draft · ukážka: Jesenný večer
-
-Do ktorého literárneho druhu patrí text?
-
-A) lyrika · B) epika · C) dráma · D) publicistika
-
-**Správna odpoveď:** A) lyrika  
-**Vysvetlenie:** Báseň vyjadruje nálady a pocity jesenného večera a nemá dej – patrí do lyriky.  
-
-### Úloha 2 · `sjl-jesenny-vecer-2`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Jesenný večer
-
-Ktorý umelecký prostriedok je vo verši „Lístie ako zlaté mince“?
-
-A) prirovnanie · B) metafora · C) hyperbola · D) personifikácia
-
-**Správna odpoveď:** A) prirovnanie  
-**Vysvetlenie:** Lístie je porovnané so zlatými mincami pomocou slova ako – je to prirovnanie.  
-**Typická chyba:** Metafora prenáša pomenovanie bez slova ako. Keď je v spojení ako, sťa alebo akoby, ide o prirovnanie.
-
-### Úloha 3 · `sjl-jesenny-vecer-3`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Jesenný večer
-
-Prečo sú verše „Jeseň prišla potichu, / zaklopala na okno“ personifikáciou?
-
-A) Jeseň robí to, čo robí človek – klope na okno. · B) Jeseň je porovnaná s človekom pomocou slova ako. · C) Autor zveličuje, aká je jeseň tichá. · D) Na začiatku veršov sa opakuje to isté slovo.
-
-**Správna odpoveď:** A) Jeseň robí to, čo robí človek – klope na okno.  
-**Vysvetlenie:** Jeseň nemôže naozaj klopať – autor jej prisudzuje ľudskú činnosť. To je personifikácia (zosobnenie).  
-
-### Úloha 4 · `sjl-jesenny-vecer-4`
-
-uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Jesenný večer
-
-Ktoré verše sa v prvej strofe rýmujú?
-
-A) druhý a štvrtý · B) prvý a druhý · C) prvý a tretí · D) tretí a štvrtý
-
-**Správna odpoveď:** A) druhý a štvrtý  
-**Vysvetlenie:** Rýmujú sa slová okno – útulno, teda druhý a štvrtý verš. Je to prerývaný rým (ABCB).  
-
-### Úloha 5 · `sjl-jesenny-vecer-5`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Jesenný večer
-
-Čo vyjadruje verš „a v izbe je útulno“?
-
-A) V izbe je teplo a príjemne, kým vonku fúka vietor. · B) V izbe je zima a fúka tam ako vonku. · C) Izba je prázdna a tichá, nikto v nej nie je. · D) V izbe je veľa ľudí a hluku z osláv.
-
-**Správna odpoveď:** A) V izbe je teplo a príjemne, kým vonku fúka vietor.  
-**Vysvetlenie:** Útulno znamená teplo, príjemne, pohodlne. Verš stavia útulnú izbu do protikladu k vetru vonku.  
-
-### Úloha 6 · `sjl-jesenny-vecer-6`
-
-otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft · ukážka: Jesenný večer
-
-Koľko veršov má jedna strofa básne? Odpoveď napíš číslom.
-
-**Správna odpoveď:** 4  
-**Vysvetlenie:** Každá strofa má štyri verše – sú to štvorveršia.  
-
-### Úloha 7 · `sjl-jesenny-vecer-7`
-
-otvorená · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Jesenný večer
-
-Vypíš z tretej strofy slovo, s ktorým autor prirovnáva hmlu.
-
-**Správna odpoveď:** perina  
-**Uznať aj:** ako perina, perinou  
-**Vysvetlenie:** „Na lúke je hmla biela, / mäkká ako perina“ – hmla je prirovnaná k perine.  
-
 ## Ukážka: Deň pred testom · `pred-testom`
 
 _Zdroj: vlastný text_
@@ -5504,6 +5550,421 @@ Vypíš z tretieho odseku slovo cudzieho pôvodu, ktoré pomenúva dospievajúci
 **Uznať aj:** tínedžer, tínedžeri  
 **Vysvetlenie:** „pre mnohých tínedžerov“ – slovo tínedžer prišlo z angličtiny (teenager) a pomenúva mladého človeka vo veku približne 13 až 19 rokov.  
 **Typická chyba:** Aj „hormón“ a „melatonín“ sú slová cudzieho pôvodu, ale nepomenúvajú ľudí.
+
+## Ukážka: Posledná partia · `partia`
+
+_Zdroj: vlastný text_
+
+> V telocvični, kde sa hral okresný šachový turnaj, bolo počuť iba tikanie hodín. Matej sedel pri prvej šachovnici a hľadel na pozíciu, ktorá sa mu vôbec nepáčila. Oproti nemu sedela Dorka, o dva roky mladšia siedmačka s copom prehodeným cez plece. Nikto nečakal, že sa prebojuje až do finále. Teraz mala o pešiaka viac a hrala pokojne ako starý majster.
+>
+> Matej vedel, že na celkové víťazstvo mu stačí remíza. Lenže remíza bola v nedohľadne. Jeho kráľ sa krčil v rohu ako zmoknutý vrabec.
+>
+> Vtom Dorka natiahla ruku a chytila vežu. Nadvihla ju, zaváhala a položila späť. Potom potiahla jazdcom.
+>
+> Matejovi sa rozbúchalo srdce. Dotknutou figúrkou sa musí ťahať – to pravidlo pozná každý začiatočník. A ťah vežou by Dorku stál celú partiu. Stačilo zdvihnúť ruku a zavolať rozhodcu. Ten však práve stál pri vedľajšom stole a nič nevidel. Nevidel to nikto okrem nich dvoch.
+>
+> Dorka zbledla. Pochopila, čo urobila, a pozrela sa na Mateja. Nepovedala nič, len zvierala okraj stola, až jej obeleli hánky.
+>
+> Matej si spomenul na svoj prvý turnaj. Vtedy urobil tú istú chybu a súper ho bez milosti nahlásil. Preplakal celú cestu domov.
+>
+> Sklopil oči k šachovnici a potiahol pešiakom, akoby sa nič nestalo.
+>
+> O dvadsať ťahov neskôr položil svojho kráľa na šachovnicu a podal Dorke ruku. Prehral. Pohár získala ona a telocvičňou sa rozľahol potlesk.
+>
+> „Prečo si nezavolal rozhodcu?“ spýtala sa potichu, keď ukladali figúrky do škatule.
+>
+> Matej pokrčil plecami. „Chcel som vedieť, či ťa dokážem poraziť naozaj.“
+>
+> „A dokážeš?“
+>
+> „O rok,“ usmial sa. „Uvidíš.“
+>
+
+### Úloha 1 · `sjl-partia-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: stredná · stav: draft · ukážka: Posledná partia
+
+Ktoré tvrdenie je podľa ukážky pravdivé?
+
+A) Rozhodca stál pri vedľajšom stole a Dorkinu chybu nevidel. · B) Matejovi na víťazstvo v turnaji nestačila remíza, musel vyhrať. · C) Dorka sa najprv dotkla jazdca, no napokon potiahla vežou. · D) Dorka bola o dva roky staršia ako Matej a hrala nervózne.
+
+**Správna odpoveď:** A) Rozhodca stál pri vedľajšom stole a Dorkinu chybu nevidel.  
+**Vysvetlenie:** V ukážke sa píše: „Ten však práve stál pri vedľajšom stole a nič nevidel.“ Matejovi remíza stačila, Dorka sa dotkla veže a potiahla jazdcom, bola o dva roky mladšia a hrala pokojne.  
+**Typická chyba:** Nesprávne tvrdenia menia vždy jeden údaj z textu – ktorou figúrkou, kto je starší, čo komu stačilo. Over si každé v ukážke.
+
+### Úloha 2 · `sjl-partia-2`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Posledná partia
+
+Prečo Matej nezavolal rozhodcu?
+
+A) Sám kedysi zažil to isté a chcel zvíťaziť len vlastnou hrou. · B) Bál sa, že mu rozhodca neuverí, lebo sám nič nevidel. · C) Pravidlo o dotknutej figúrke poznal len z počutia a nebol si istý. · D) Bol presvedčený, že partiu aj tak ľahko vyhrá.
+
+**Správna odpoveď:** A) Sám kedysi zažil to isté a chcel zvíťaziť len vlastnou hrou.  
+**Vysvetlenie:** Matej si spomenul, ako ho na prvom turnaji súper za tú istú chybu nahlásil a ako to preplakal. Dorke potom povie: „Chcel som vedieť, či ťa dokážem poraziť naozaj.“  
+**Typická chyba:** Pravidlo Matej poznal („pozná ho každý začiatočník“) a vedel aj to, že prehráva – jeho kráľ sa krčil v rohu.
+
+### Úloha 3 · `sjl-partia-3`
+
+uzavretá · Literatúra – Štruktúra diela: dej, postavy, rozprávač · náročnosť: stredná · stav: draft · ukážka: Posledná partia
+
+Ktorá časť ukážky je vyvrcholením deja?
+
+A) Matej sa rozhoduje, či zavolá rozhodcu, a napokon potiahne pešiakom. · B) Matej a Dorka po partii ukladajú figúrky do škatule a rozprávajú sa. · C) Dorka sa nečakane prebojuje až do finále turnaja. · D) V telocvični počuť iba tikanie šachových hodín.
+
+**Správna odpoveď:** A) Matej sa rozhoduje, či zavolá rozhodcu, a napokon potiahne pešiakom.  
+**Vysvetlenie:** Vyvrcholenie je najnapínavejšie miesto deja – chvíľa, v ktorej sa rozhoduje, ako sa príbeh skončí. Tu je to Matejovo rozhodovanie po Dorkinej chybe. Tikanie hodín a postup do finále patria do úvodu, rozhovor pri ukladaní figúrok je záver (rozuzlenie).  
+**Typická chyba:** Vyvrcholenie nebýva na konci textu – po ňom ešte nasleduje obrat a rozuzlenie.
+
+### Úloha 4 · `sjl-partia-4`
+
+uzavretá · Skladobná rovina – Druhy viet, jednoduchá veta a súvetie · náročnosť: ťažká · stav: draft · ukážka: Posledná partia
+
+Ktorá veta z ukážky je jednočlenná?
+
+A) Dotknutou figúrkou sa musí ťahať. · B) Preplakal celú cestu domov. · C) Dorka zbledla. · D) Matej pokrčil plecami.
+
+**Správna odpoveď:** A) Dotknutou figúrkou sa musí ťahať.  
+**Vysvetlenie:** Vo vete „Dotknutou figúrkou sa musí ťahať.“ nie je podmet a nedá sa ani doplniť – nehovorí sa, kto musí ťahať. Je to jednočlenná veta. Vo vete „Preplakal celú cestu domov.“ je podmet nevyjadrený (on, Matej), preto je dvojčlenná.  
+**Typická chyba:** Veta s nevyjadreným podmetom (Preplakal… – kto? on) je dvojčlenná. Jednočlenná je len tá, do ktorej sa podmet doplniť nedá.
+
+### Úloha 5 · `sjl-partia-5`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft · ukážka: Posledná partia
+
+Ktorým slovným druhom je slovo „okrem“ vo vete „Nevidel to nikto okrem nich dvoch.“?
+
+A) predložka · B) spojka · C) príslovka · D) častica
+
+**Správna odpoveď:** A) predložka  
+**Vysvetlenie:** Slovo okrem sa spája s menom v genitíve (okrem koho? – nich dvoch). Je to predložka.  
+**Typická chyba:** Spojka spája slová alebo vety (a, ale, lebo). Predložka stojí pred menom a určuje jeho pád.
+
+### Úloha 6 · `sjl-partia-6`
+
+otvorená · Tvarová rovina – Podstatné mená: rod, číslo, pád, vzor · náročnosť: stredná · stav: draft · ukážka: Posledná partia
+
+Vypíš z prvého odseku nesklonné podstatné meno.
+
+**Správna odpoveď:** finále  
+**Uznať aj:** do finále, až do finále  
+**Vysvetlenie:** „až do finále“ – podstatné meno finále má vo všetkých pádoch rovnaký tvar (bez finále, vo finále), je nesklonné.  
+**Typická chyba:** Slová turnaj, pozícia aj majster sa skloňujú (turnaja, pozície, majstra). Nesklonné slovo koncovku nemení.
+
+### Úloha 7 · `sjl-partia-7`
+
+otvorená · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Posledná partia
+
+Vypíš z druhého odseku prirovnanie.
+
+**Správna odpoveď:** ako zmoknutý vrabec  
+**Uznať aj:** zmoknutý vrabec, krčil sa v rohu ako zmoknutý vrabec, sa krčil v rohu ako zmoknutý vrabec, kráľ sa krčil v rohu ako zmoknutý vrabec, jeho kráľ sa krčil v rohu ako zmoknutý vrabec  
+**Vysvetlenie:** „Jeho kráľ sa krčil v rohu ako zmoknutý vrabec.“ – šachový kráľ je pomocou slova ako prirovnaný k zmoknutému vrabcovi.  
+**Typická chyba:** Prirovnanie „ako starý majster“ je v prvom odseku, nie v druhom.
+
+## Ukážka: Jaskyňa, v ktorej sa korčuľovalo · `jaskyna`
+
+_Zdroj: vlastný text_
+
+_Fakty overené v zdrojoch: https://www.ssj.sk/sk/jaskyna/6-dobsinska-ladova-jaskyna (Správa slovenských jaskýň), https://sk.wikipedia.org/wiki/Dobšinská_ľadová_jaskyňa a https://en.wikipedia.org/wiki/Dobšiná_Ice_Cave_
+
+> Keď v lete vystúpite lesným chodníkom k Dobšinskej ľadovej jaskyni, býva vám horúco. Za chrbtom vám zostane vôňa ihličia, pred vami je tma a chlad. Stačí zísť niekoľko schodov pod zem a teplomer klesne k nule. Otvorí sa pred vami sieň, ktorej dno, steny aj stĺpy sú z ľadu.
+>
+> Jaskyňa leží v Slovenskom raji a jej vchod sa nachádza takmer tisíc metrov nad morom. Miestni ľudia o „Studenej diere“ vedeli oddávna, do jej hlbín však dlho nikto nezostúpil. Ako prvý sa na to v roku 1870 odvážil banský inžinier Eugen Ruffínyi s priateľmi. Už o rok neskôr mesto Dobšiná jaskyňu sprístupnilo návštevníkom a v roku 1887 v nej zaviedli elektrické svetlo. Patrila tak k prvým elektricky osvetleným jaskyniam v Európe.
+>
+> Prečo sa ľad neroztopí ani v auguste? Na to sa pýta takmer každý návštevník. Jaskyňa má tvar vreca, ktoré od vchodu klesá do hĺbky. V zime do nej steká studený vzduch, pretože je ťažší ako teplý, a ochladí skaly pod bod mrazu. V lete sa ľahší teplý vzduch dnu nedostane, a tak v jaskyni zostáva zima ako v chladničke. Voda, ktorá presakuje zo stropu, preto zamŕza. Dnes je v jaskyni vyše stotisíc kubických metrov ľadu, ktorý je na najhrubšom mieste hrubý viac ako 25 metrov.
+>
+> Ľad lákal aj na zábavu. V roku 1890 sa vo Veľkej sieni konal koncert a o tri roky neskôr si tu návštevníci prvýkrát zakorčuľovali uprostred leta. Dnes sa v jaskyni nekorčuľuje – ľad je vzácny a treba ho chrániť.
+>
+> Od roku 2000 je jaskyňa zapísaná v zozname svetového dedičstva UNESCO. Ak sa do nej vyberiete, pribaľte si sveter, aj keby vonku bolo tridsať stupňov. Prehliadka je krátka, no v tričku a sandáloch vám bude pripadať nekonečná.
+>
+
+### Úloha 1 · `sjl-jaskyna-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ťažká · stav: draft · ukážka: Jaskyňa, v ktorej sa korčuľovalo
+
+Ktoré tvrdenie z ukážky nevyplýva?
+
+A) Elektrické svetlo zaviedli v jaskyni skôr, ako ju sprístupnili. · B) Studený vzduch je ťažší ako teplý, preto v zime steká do jaskyne. · C) Koncert vo Veľkej sieni sa konal skôr ako prvé letné korčuľovanie. · D) Vchod do jaskyne leží nižšie ako tisíc metrov nad morom.
+
+**Správna odpoveď:** A) Elektrické svetlo zaviedli v jaskyni skôr, ako ju sprístupnili.  
+**Vysvetlenie:** Jaskyňu sprístupnili rok po prvom zostupe, teda v roku 1871, elektrické svetlo zaviedli až v roku 1887. Ostatné tvrdenia vyplývajú: studený vzduch je ťažší, koncert bol v roku 1890 a korčuľovalo sa až o tri roky neskôr, vchod je takmer (nie celých) tisíc metrov nad morom.  
+**Typická chyba:** Pri otázke „nevyplýva“ sú tri možnosti pravdivé. Pri letopočtoch si vypíš, čo bolo skôr: 1870, 1871, 1887, 1890, 1893.
+
+### Úloha 2 · `sjl-jaskyna-2`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Jaskyňa, v ktorej sa korčuľovalo
+
+Prečo sa ľad v jaskyni neroztopí ani v lete?
+
+A) Ľahší teplý vzduch sa do klesajúcej jaskyne nedostane. · B) Jaskyňu od roku 1887 chladia elektrické zariadenia. · C) Vchod do jaskyne sa na leto zatvára, aby dnu neprúdil vzduch. · D) V Slovenskom raji je aj v auguste chladno ako v zime.
+
+**Správna odpoveď:** A) Ľahší teplý vzduch sa do klesajúcej jaskyne nedostane.  
+**Vysvetlenie:** Jaskyňa má tvar vreca, ktoré od vchodu klesá. Ťažký studený vzduch do nej v zime steká a zostáva v nej, ľahší teplý vzduch sa v lete dnu nedostane.  
+**Typická chyba:** V roku 1887 zaviedli v jaskyni elektrické svetlo, nie chladenie. Ľad v nej udržiava sama príroda.
+
+### Úloha 3 · `sjl-jaskyna-3`
+
+uzavretá · Sloh – Slohové postupy a útvary · náročnosť: stredná · stav: draft · ukážka: Jaskyňa, v ktorej sa korčuľovalo
+
+Ktorý slohový postup prevláda v treťom odseku ukážky?
+
+A) výkladový · B) rozprávací · C) opisný · D) úvahový
+
+**Správna odpoveď:** A) výkladový  
+**Vysvetlenie:** Tretí odsek vysvetľuje príčinu – prečo sa ľad neroztopí: studený vzduch je ťažší, steká dnu, teplý sa dnu nedostane. Vysvetľovanie príčin a súvislostí je znakom výkladového postupu.  
+**Typická chyba:** Opisný postup by len vymenoval, ako jaskyňa vyzerá. Tu autor odpovedá na otázku prečo.
+
+### Úloha 4 · `sjl-jaskyna-4`
+
+uzavretá · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: stredná · stav: draft · ukážka: Jaskyňa, v ktorej sa korčuľovalo
+
+V ktorej možnosti sú správne napísané názvy jaskyne a národného parku z ukážky?
+
+A) Dobšinská ľadová jaskyňa, Slovenský raj · B) Dobšinská Ľadová Jaskyňa, Slovenský raj · C) Dobšinská ľadová jaskyňa, Slovenský Raj · D) dobšinská ľadová jaskyňa, Slovenský raj
+
+**Správna odpoveď:** A) Dobšinská ľadová jaskyňa, Slovenský raj  
+**Vysvetlenie:** V názvoch jaskýň, pohorí a chránených území píšeme veľké písmeno len v prvom slove: Dobšinská ľadová jaskyňa, Slovenský raj.  
+**Typická chyba:** Veľké písmeno v každom slove majú názvy miest a obcí (Banská Bystrica), nie názvy jaskýň či národných parkov.
+
+### Úloha 5 · `sjl-jaskyna-5`
+
+uzavretá · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft · ukážka: Jaskyňa, v ktorej sa korčuľovalo
+
+Akým vetným členom je spojenie „v Slovenskom raji“ v časti vety „Jaskyňa leží v Slovenskom raji“?
+
+A) príslovkové určenie miesta · B) príslovkové určenie času · C) príslovkové určenie spôsobu · D) nezhodný prívlastok
+
+**Správna odpoveď:** A) príslovkové určenie miesta  
+**Vysvetlenie:** Kde jaskyňa leží? – v Slovenskom raji. Na otázku kde? odpovedá príslovkové určenie miesta.  
+**Typická chyba:** Príslovkové určenie miesta odpovedá na otázku kde? (kam? odkiaľ?), času na otázku kedy? a spôsobu na otázku ako?
+
+### Úloha 6 · `sjl-jaskyna-6`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: stredná · stav: draft · ukážka: Jaskyňa, v ktorej sa korčuľovalo
+
+V ktorom roku si návštevníci v jaskyni prvýkrát zakorčuľovali uprostred leta? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 1893  
+**Vysvetlenie:** Koncert vo Veľkej sieni bol v roku 1890 a korčuľovalo sa „o tri roky neskôr“: 1890 + 3 = 1893.  
+**Typická chyba:** Rok 1890 je rok koncertu. Letopočet korčuľovania v texte priamo nie je – treba ho vypočítať.
+
+### Úloha 7 · `sjl-jaskyna-7`
+
+otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: stredná · stav: draft · ukážka: Jaskyňa, v ktorej sa korčuľovalo
+
+Ktorým slovom z druhého odseku možno nahradiť spojenie „od dávnych čias“? Vypíš ho.
+
+**Správna odpoveď:** oddávna  
+**Vysvetlenie:** „vedeli oddávna“ – oddávna znamená od dávnych čias, odjakživa.  
+**Typická chyba:** Hľadaj jedno slovo – príslovku, ktorá odpovedá na otázku odkedy?
+
+## Ukážka: Sobota na holom svahu · `les`
+
+_Zdroj: vlastný text_
+
+_Fakty overené v zdrojoch: https://sk.wikipedia.org/wiki/Smrek_obyčajný, https://cs.wikipedia.org/wiki/Smrk_ztepilý_
+
+> V sobotu ráno o siedmej stálo pred školou šesťdesiatdva ôsmakov a deviatakov v gumákoch a starých bundách. Autobus nás vyviezol po lesnej ceste, ďalej sme išli pešo. Namiesto voľného dňa nás čakal svah nad Hôrkou, ktorý vlani v novembri spustošila víchrica. Tam, kde kedysi stál smrekový les, zostali len pne a polámané konáre.
+>
+> „Smrek tu už sadiť nebudeme,“ vysvetlil nám lesník Ján Bodnár, keď rozdával motyky. „Korení plytko a silný vietor ho ľahko vyvráti. Dnes zasadíte buky, jedle a javory. Zmiešaný les vydrží viac.“
+>
+> Pracovali sme vo dvojiciach. Jeden vykopal jamku, druhý do nej vložil sadenicu, narovnal korienky a pritlačil zem čižmou. Znie to jednoducho, ale po hodine ma boleli ruky aj chrbát. Svah bol strmý, hlina sa lepila na podrážky a spod ihličia vyskakovali kamene. Samo z 9. A tvrdil, že sa zohol najmenej tristokrát.
+>
+> Okolo desiatej prišla hmla a s ňou drobný dážď. Nikto však neodišiel. Pani učiteľka Mrázová roznášala horúci čaj a lesník nám ukazoval, ako spoznať mladý buk podľa púčikov. Čaj som pila v rukaviciach plných blata a chutil mi ako nikdy. Do obeda sme zasadili 1 240 stromčekov – o dvesto viac, než lesníci plánovali.
+>
+> Najviac mi utkvelo v pamäti, čo povedal pán Bodnár na záver: „Kým z týchto sadeníc vyrastú vysoké stromy, prejde aj osemdesiat rokov. Vy sa pod nimi možno prejdete s vnúčatami.“ Cestou domov sme boli špinaví a unavení, no v autobuse sa nikto nesťažoval. Myslím si, že na ten svah sa raz každý z nás príde pozrieť.
+>
+> Timea Gálová, 9. B
+>
+
+### Úloha 1 · `sjl-les-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ťažká · stav: draft · ukážka: Sobota na holom svahu
+
+Ktoré tvrdenie je podľa ukážky pravdivé?
+
+A) Lesníci plánovali, že žiaci zasadia 1 040 stromčekov. · B) Na svahu nad Hôrkou žiaci sadili najmä mladé smreky a jedle. · C) Keď začalo pršať, časť žiakov odišla domov autobusom. · D) Víchrica zničila les nad Hôrkou tento rok v novembri.
+
+**Správna odpoveď:** A) Lesníci plánovali, že žiaci zasadia 1 040 stromčekov.  
+**Vysvetlenie:** Žiaci zasadili 1 240 stromčekov, o dvesto viac, než lesníci plánovali: 1 240 − 200 = 1 040. Smreky sa nesadili vôbec, pri daždi nikto neodišiel a víchrica bola vlani v novembri.  
+**Typická chyba:** Plánovaný počet v texte priamo nie je – treba ho vypočítať z dvoch údajov.
+
+### Úloha 2 · `sjl-les-2`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Sobota na holom svahu
+
+Prečo lesníci na svahu už nechcú sadiť smrek?
+
+A) Korení plytko, a tak ho silný vietor ľahko vyvráti. · B) Rastie príliš pomaly, vysoké stromy by boli až o osemdesiat rokov. · C) Na strmom svahu sa jeho sadenice sadia ťažšie ako bukové. · D) Smrekové sadenice sú drahšie ako sadenice bukov a javorov.
+
+**Správna odpoveď:** A) Korení plytko, a tak ho silný vietor ľahko vyvráti.  
+**Vysvetlenie:** Lesník hovorí: „Korení plytko a silný vietor ho ľahko vyvráti.“ Práve to sa na svahu stalo pri vlaňajšej víchrici.  
+**Typická chyba:** Osemdesiat rokov spomína lesník pri sadeniciach, ktoré žiaci práve zasadili – nie ako dôvod, prečo nesadiť smrek.
+
+### Úloha 3 · `sjl-les-3`
+
+uzavretá · Sloh – Slohové postupy a útvary · náročnosť: stredná · stav: draft · ukážka: Sobota na holom svahu
+
+Aký publicistický útvar je ukážka?
+
+A) reportáž · B) správa · C) interview · D) úvaha
+
+**Správna odpoveď:** A) reportáž  
+**Vysvetlenie:** Autorka bola pri udalosti osobne a opisuje, čo videla, počula a zažila – aj s vlastnými dojmami a s výrokmi ľudí. To sú znaky reportáže.  
+**Typická chyba:** Správa by len stručne a vecne oznámila, čo sa stalo, kde a kedy, bez dojmov autora. V reportáži je autor priamym svedkom.
+
+### Úloha 4 · `sjl-les-4`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Sobota na holom svahu
+
+Čo chcel lesník povedať slovami „Vy sa pod nimi možno prejdete s vnúčatami.“?
+
+A) Les rastie pomaly, výsledok dnešnej práce uvidia až v starobe. · B) Žiaci by mali na svah chodiť sadiť stromy každý rok aj s rodinou. · C) Do lesa nad Hôrkou sa bude dať chodiť až o osemdesiat rokov. · D) Sadenice treba chrániť, aby ich nepošliapali malé deti.
+
+**Správna odpoveď:** A) Les rastie pomaly, výsledok dnešnej práce uvidia až v starobe.  
+**Vysvetlenie:** Lesník tesne predtým hovorí, že kým zo sadeníc vyrastú vysoké stromy, prejde aj osemdesiat rokov. Žiaci teda uvidia výsledok svojej práce, až keď budú starí.  
+**Typická chyba:** Vetu čítaj spolu s tou predchádzajúcou – hovorí o tom, ako dlho stromy rastú.
+
+### Úloha 5 · `sjl-les-5`
+
+uzavretá · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft · ukážka: Sobota na holom svahu
+
+Ktorý vetný člen je v časti vety „po hodine ma boleli ruky aj chrbát“ viacnásobný?
+
+A) podmet · B) prísudok · C) predmet · D) príslovkové určenie
+
+**Správna odpoveď:** A) podmet  
+**Vysvetlenie:** Čo ma bolelo? – ruky aj chrbát. Podmet tvoria dve slová spojené spojkou aj, je teda viacnásobný. Prísudok (boleli) je jeden, predmet je „ma“ a príslovkové určenie „po hodine“.  
+**Typická chyba:** Viacnásobný vetný člen tvoria aspoň dve slová, ktoré odpovedajú na tú istú otázku a sú spojené spojkou alebo čiarkou.
+
+### Úloha 6 · `sjl-les-6`
+
+otvorená · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft · ukážka: Sobota na holom svahu
+
+Vypíš z tretieho odseku násobnú číslovku.
+
+**Správna odpoveď:** tristokrát  
+**Uznať aj:** najmenej tristokrát  
+**Vysvetlenie:** „zohol sa najmenej tristokrát“ – násobná číslovka vyjadruje, koľkokrát sa niečo stalo.  
+**Typická chyba:** Násobná číslovka odpovedá na otázku koľkokrát? a často sa končí na -krát.
+
+### Úloha 7 · `sjl-les-7`
+
+otvorená · Významová rovina – Spisovné, nárečové, citovo zafarbené, cudzie a odborné slová · náročnosť: stredná · stav: draft · ukážka: Sobota na holom svahu
+
+Vypíš z prvého odseku hovorové slovo, ktoré pomenúva gumené čižmy.
+
+**Správna odpoveď:** gumákoch  
+**Uznať aj:** gumáky, gumák, v gumákoch  
+**Vysvetlenie:** „v gumákoch a starých bundách“ – gumáky sú hovorové pomenovanie gumených čižiem.  
+**Typická chyba:** Hovorové slovo patrí do bežnej reči. V úradnom alebo odbornom texte by bolo „gumené čižmy“.
+
+## Ukážka: Koľko obeda skončí v koši · `zvysky`
+
+_Zdroj: vlastný text_
+
+> Každý deň vraciame na okienko v jedálni taniere, na ktorých čosi zostalo. Koľko toho je, sme netušili – až kým sa žiacka rada nerozhodla zvyšky celý týždeň vážiť. Od pondelka do piatka stála pri okienku váha a dvaja dobrovoľníci zapisovali, čo ukázala. Výsledky sú v tabuľke.
+>
+> Čísla nás zaskočili. Za päť dní sa nazbieralo 72 kilogramov jedla, ktoré nikto nezjedol. Najviac zvyškov bolo v stredu, keď sa podávala ryba, najmenej v piatok, keď boli buchty. Pri sladkom obede sa tanier vracia prázdny oveľa častejšie.
+>
+> Prečo toľko vyhadzujeme? Opýtali sme sa stovky stravníkov. Najčastejšie odpovedali, že porcia je pre nich priveľká alebo že jedlo nepoznajú a boja sa ho ochutnať. Niektorým jedlo jednoducho nechutí, najmä ak je v ňom ryba alebo strukoviny. Viacerí priznali, že sa pri obede ponáhľajú, lebo prestávka je krátka.
+>
+> Vedúca jedálne Anna Šimková si naše čísla pozorne prezrela. „Varíme podľa noriem, ale nikto nemusí zjesť viac, než vládze,“ povedala. Od decembra si preto každý bude môcť vypýtať menšiu porciu a pri okienku pribudne tanierik na ochutnanie. Kto si nie je istý, najprv ochutná.
+>
+> Podľa nás je to dobrý začiatok. Vyhodené jedlo neznamená len vyhodené peniaze našich rodičov, ale aj zbytočnú prácu kuchárok. Vo februári budeme vážiť znova a uvidíme, či sa kôš pri okienku aspoň trochu odľahčil. Kto chce pri druhom vážení pomôcť, môže sa prihlásiť v žiackej rade.
+>
+> Žiacka rada ZŠ Lipová
+>
+
+| Deň | Hlavné jedlo | Vydané obedy | Zvyšky (kg) |
+| --- | --- | --- | --- |
+| pondelok | kuracie rizoto | 310 | 14 |
+| utorok | špagety s paradajkovou omáčkou | 325 | 11 |
+| streda | ryba so zemiakmi | 300 | 21 |
+| štvrtok | guláš s knedľou | 320 | 17 |
+| piatok | buchty s lekvárom | 290 | 9 |
+
+### Úloha 1 · `sjl-zvysky-1`
+
+uzavretá · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: ťažká · stav: draft · ukážka: Koľko obeda skončí v koši
+
+Ktoré tvrdenie je na základe tabuľky pravdivé?
+
+A) V utorok zostalo menej zvyškov ako v pondelok, hoci bolo viac obedov. · B) Vo štvrtok zostalo presne dvakrát viac zvyškov ako v piatok. · C) Najviac obedov sa vydalo v ten deň, keď zostalo najviac zvyškov. · D) Od pondelka do stredy zostalo v jedálni spolu viac ako 50 kilogramov zvyškov.
+
+**Správna odpoveď:** A) V utorok zostalo menej zvyškov ako v pondelok, hoci bolo viac obedov.  
+**Vysvetlenie:** V utorok sa vydalo 325 obedov a zostalo 11 kg zvyškov, v pondelok 310 obedov a 14 kg. Vo štvrtok zostalo 17 kg, dvojnásobok piatkových 9 kg by bol 18 kg. Najviac obedov sa vydalo v utorok, najviac zvyškov bolo v stredu. Od pondelka do stredy zostalo 14 + 11 + 21 = 46 kg.  
+**Typická chyba:** Pri každom tvrdení si nájdi oba údaje v tabuľke – stĺpec s obedmi a stĺpec so zvyškami sa ľahko zamenia.
+
+### Úloha 2 · `sjl-zvysky-2`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: stredná · stav: draft · ukážka: Koľko obeda skončí v koši
+
+Ktoré tvrdenie z ukážky nevyplýva?
+
+A) Od decembra bude jedáleň dávať menšie porcie všetkým žiakom. · B) Zvyšky jedla sa v jedálni vážili päť dní po sebe. · C) Žiacka rada chce zvyšky vo februári odvážiť ešte raz. · D) Niektorí žiaci obed nedojedia, lebo majú cez prestávku málo času.
+
+**Správna odpoveď:** A) Od decembra bude jedáleň dávať menšie porcie všetkým žiakom.  
+**Vysvetlenie:** Menšiu porciu si podľa článku bude môcť vypýtať ten, kto chce – nedostanú ju automaticky všetci. Ostatné tvrdenia v texte sú: vážilo sa od pondelka do piatka, vo februári sa bude vážiť znova a viacerí sa pri obede ponáhľajú.  
+**Typická chyba:** Všímaj si slová ako všetci, každý, len – jedno také slovo zmení pravdivé tvrdenie na nepravdivé.
+
+### Úloha 3 · `sjl-zvysky-3`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Koľko obeda skončí v koši
+
+Ktorý dôvod plytvania má odstrániť tanierik na ochutnanie?
+
+A) Žiaci jedlo nepoznajú a boja sa ho ochutnať. · B) Porcia je pre mnohých žiakov priveľká a nevládzu ju dojesť. · C) Prestávka na obed je príliš krátka. · D) Jedáleň musí variť podľa noriem.
+
+**Správna odpoveď:** A) Žiaci jedlo nepoznajú a boja sa ho ochutnať.  
+**Vysvetlenie:** Stravníci odpovedali, že jedlo nepoznajú a boja sa ho ochutnať. Na tanieriku si ho najprv vyskúšajú: „Kto si nie je istý, najprv ochutná.“ Priveľkú porciu rieši druhé opatrenie – menšia porcia na požiadanie.  
+**Typická chyba:** Článok uvádza dve opatrenia a každé rieši iný dôvod. Priraď si ich k sebe.
+
+### Úloha 4 · `sjl-zvysky-4`
+
+uzavretá · Tvarová rovina – Slovesá: osoba, číslo, čas, spôsob · náročnosť: ťažká · stav: draft · ukážka: Koľko obeda skončí v koši
+
+V ktorej možnosti je sloveso v rovnakom čase ako sloveso „pribudne“ v časti vety „pri okienku pribudne tanierik na ochutnanie“?
+
+A) „ochutná“ – Kto si nie je istý, najprv ochutná. · B) „vraciame“ – Každý deň vraciame na okienko taniere. · C) „zaskočili“ – Čísla nás zaskočili. · D) „varíme“ – Varíme podľa noriem.
+
+**Správna odpoveď:** A) „ochutná“ – Kto si nie je istý, najprv ochutná.  
+**Vysvetlenie:** Slovesá pribudne aj ochutná sú dokonavé – ich tvar vyzerá ako prítomný čas, ale vyjadruje budúci dej. Vraciame a varíme sú v prítomnom čase, zaskočili v minulom.  
+**Typická chyba:** Dokonavé slovesá (pribudnúť, ochutnať) prítomný čas nemajú: tvary pribudne, ochutná vyjadrujú budúcnosť.
+
+### Úloha 5 · `sjl-zvysky-5`
+
+uzavretá · Pravopis a zvuková rovina – Interpunkcia, priama reč · náročnosť: stredná · stav: draft · ukážka: Koľko obeda skončí v koši
+
+Prečo je čiarka vo vete „Vyhodené jedlo neznamená len vyhodené peniaze našich rodičov, ale aj zbytočnú prácu kuchárok.“?
+
+A) Stojí pred spojkou ale, ktorá spája dva vetné členy. · B) Oddeľuje hlavnú vetu od vedľajšej vety, ktorá ju rozvíja. · C) Oddeľuje oslovenie od ostatnej časti vety. · D) Oddeľuje vsuvku vloženú do vety.
+
+**Správna odpoveď:** A) Stojí pred spojkou ale, ktorá spája dva vetné členy.  
+**Vysvetlenie:** Veta má jediný prísudok (neznamená), je to teda jednoduchá veta. Pred odporovacou spojkou ale píšeme čiarku vždy – aj keď spája len dva vetné členy.  
+**Typická chyba:** Čiarka neznamená vždy súvetie. Spočítaj prísudky: v tejto vete je len jeden.
+
+### Úloha 6 · `sjl-zvysky-6`
+
+otvorená · Sloh – Nesúvislé texty: tabuľky, grafy, plagáty · náročnosť: stredná · stav: draft · ukážka: Koľko obeda skončí v koši
+
+Koľko kilogramov zvyškov zostalo spolu za prvé tri dni váženia? Odpoveď napíš číslom.
+
+**Správna odpoveď:** 46  
+**Vysvetlenie:** Pondelok 14 kg, utorok 11 kg, streda 21 kg: 14 + 11 + 21 = 46 kg.  
+**Typická chyba:** Čísla ber zo stĺpca „Zvyšky (kg)“, nie zo stĺpca s počtom obedov.
+
+### Úloha 7 · `sjl-zvysky-7`
+
+otvorená · Významová rovina – Tvorenie slov · náročnosť: stredná · stav: draft · ukážka: Koľko obeda skončí v koši
+
+Vypíš z prvého odseku zložené podstatné meno, ktoré pomenúva ľudí, čo pomáhajú z vlastnej vôle a bez odmeny.
+
+**Správna odpoveď:** dobrovoľníci  
+**Uznať aj:** dobrovoľník, dvaja dobrovoľníci, dobrovoľníkov  
+**Vysvetlenie:** „dvaja dobrovoľníci zapisovali“ – slovo dobrovoľník vzniklo skladaním (dobrá + vôľa).  
+**Typická chyba:** Zložené slovo má dva slovné základy. Slovo „okienko“ je zdrobnenina, nie zložené slovo.
 
 ## Voľné úlohy
 

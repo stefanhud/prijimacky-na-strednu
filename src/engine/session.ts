@@ -244,11 +244,12 @@ export function hasSimilar(task: Task): boolean {
  * tvarová rovina – and by NIVaM's analysis they were harder (58 % solved) than the reading tasks
  * (64 %). Until 2026-11-14 our test took all seven tasks of each text, which are mostly about
  * reading and literature: about 9 language tasks in a test, and 12 easy tasks where the real test
- * has about 4.
+ * has about 4. Since 2026-11-16 (the longer texts have language tasks of their own): two tasks
+ * fewer for tvarová rovina, one more each for sloh and literatúra – about 17 language tasks again.
  */
 export const MOCK_AREAS: Record<Subject, Record<string, readonly [open: number, mc: number]>> = {
   math: { cisla: [5, 5], vztahy: [2, 2], geometria: [5, 4], kombinatorika: [2, 2], logika: [1, 2] },
-  sjl: { pravopis: [2, 2], vyznam: [1, 2], tvar: [3, 4], sklad: [1, 1], sloh: [0, 1], literatura: [0, 1] },
+  sjl: { pravopis: [2, 2], vyznam: [1, 2], tvar: [2, 3], sklad: [1, 1], sloh: [1, 1], literatura: [0, 2] },
 };
 
 /** How many of a reading text's seven tasks an SJL mock test takes, as [open, MC]. */
@@ -323,7 +324,7 @@ const freeTasks = (subject: Subject) => staticTasks(subject).filter((t) => !t.te
 /**
  * The topics of a mock test's generated tasks of one type: areas as in MOCK_AREAS, every topic of an
  * area once before any repeats. An area with more tasks than topics (math geometria 9 / 7, SJL tvar
- * 7 / 4) gives the extra tasks to topics that still have another generator – in math mostly telesa,
+ * 5 / 4) gives the extra tasks to topics that still have another generator – in math mostly telesa,
  * as in the real test – never a second task of a topic's only generator. `perTopic` counts the tasks
  * a topic already has in this test; `taken` are tasks that already fill planned places (math sets).
  * Topics in `covered` already appear in the test without using a generator (the language tasks of
@@ -521,12 +522,13 @@ export function mathMockTest(random: Random = Math.random): SessionItem[] {
 }
 
 /**
- * The least number of words the three texts of a mock test have together. The texts of the real
- * test have 260–300 words each; ours are shorter (a timetable or a poem has well under 100), and
- * three short ones would make a test with half the reading.
+ * The texts of the real test have 260–300 words each. Most of ours are shorter (a timetable or a
+ * poem has well under 100), so a mock test takes at least MOCK_LONG_TEXTS texts of LONG_TEXT_WORDS
+ * words or more, and its three texts have at least MOCK_TEXT_WORDS words together.
  */
-export const MOCK_TEXT_WORDS = 450;
-const MOCK_TEXT_TRIES = 12;
+export const MOCK_TEXT_WORDS = 600;
+export const LONG_TEXT_WORDS = 200;
+export const MOCK_LONG_TEXTS = 2;
 
 /** Words a student reads in a text: paragraphs, table and small print. */
 export function textWords(text: ReadingText): number {
@@ -534,42 +536,61 @@ export function textWords(text: ReadingText): number {
   return [...text.body, ...cells, ...(text.notes ?? [])].join(' ').split(/\s+/).filter(Boolean).length;
 }
 
+/** A classic from an old edition: its language is harder to read than a text of today. */
+const isClassic = (text: ReadingText) => text.source.kind !== 'own';
+
 /**
- * Three texts like in the real test: one umelecký, one vecný or nesúvislý, and one more of any
- * genre, in random order. Drawn again while the three are too short together (MOCK_TEXT_WORDS);
- * the longest draw wins, so every text still comes up, the short ones next to longer ones.
+ * Three texts like in the real test, in random order: at least one umelecký and one vecný or
+ * nesúvislý; two long ones first (LONG_TEXT_WORDS), then a third that brings the three to
+ * MOCK_TEXT_WORDS – so a short text still comes up, next to two longer ones; at most one classic,
+ * because the real test has none and two would make the reading much harder.
  */
-function pickTexts(random: Random) {
-  const draw = () => {
-    const [art, ...otherArt] = shuffle(READING_TEXTS.filter((t) => t.genre === 'umelecky'), random);
-    const [factual, ...otherFactual] = shuffle(READING_TEXTS.filter((t) => t.genre !== 'umelecky'), random);
-    const first = [art, factual].filter((t) => t !== undefined);
-    const rest = shuffle([...otherArt, ...otherFactual], random);
-    return [...first, ...rest].slice(0, SJL_MOCK_TEXTS_NEEDED);
-  };
+function pickTexts(random: Random): ReadingText[] {
   const length = (texts: ReadingText[]) => texts.reduce((sum, t) => sum + textWords(t), 0);
-  let texts = draw();
-  for (let tries = 0; tries < MOCK_TEXT_TRIES && length(texts) < MOCK_TEXT_WORDS; tries++) {
-    const again = draw();
-    if (length(again) > length(texts)) texts = again;
+  const genres = (texts: ReadingText[]) => texts.some((t) => t.genre === 'umelecky') && texts.some((t) => t.genre !== 'umelecky');
+  const oneClassic = (texts: ReadingText[]) => texts.filter(isClassic).length <= 1;
+
+  const long = shuffle(READING_TEXTS.filter((t) => textWords(t) >= LONG_TEXT_WORDS), random);
+  const chosen: ReadingText[] = [];
+  for (const text of long) {
+    if (chosen.length < Math.min(MOCK_LONG_TEXTS, SJL_MOCK_TEXTS_NEEDED) && oneClassic([...chosen, text])) chosen.push(text);
   }
-  return shuffle(texts, random);
+  // The rest: texts that keep the test in shape, the ones that also make it long enough first.
+  while (chosen.length < SJL_MOCK_TEXTS_NEEDED) {
+    const last = chosen.length === SJL_MOCK_TEXTS_NEEDED - 1;
+    const free = shuffle(READING_TEXTS.filter((t) => !chosen.includes(t)), random);
+    const fits = free.filter((t) => oneClassic([...chosen, t]) && (!last || genres([...chosen, t])));
+    const pool = fits.length ? fits : free;
+    const enough = pool.filter((t) => !last || length([...chosen, t]) >= MOCK_TEXT_WORDS);
+    // No text makes it long enough (only with very few texts): the longest one that fits.
+    chosen.push(enough.length ? enough[0] : pool.reduce((a, b) => (textWords(b) > textWords(a) ? b : a)));
+  }
+  return shuffle(chosen, random);
 }
 
 /** How much more likely a medium or hard task of a text is taken into a mock test than an easy one. */
 const TEXT_TASK_WEIGHT: Record<Difficulty, number> = { 1: 1, 2: 5, 3: 10 };
+/**
+ * … and a task about what the text says (reading comprehension, a chart or a table) than a
+ * language or literature task of the text: a third of the real test is reading, and only the
+ * texts' own tasks can ask about it – language tasks are also generated.
+ */
+const READING_TASK_WEIGHT = 5;
+const isReadingTask = (task: Task) => task.area === 'citanie' || task.topic === 'nesuvisle-texty';
 
 /**
  * The tasks of one reading text that go into a mock test (MOCK_TEXT_TASKS of its seven), in the
- * text's own order. The harder tasks are much more likely to be taken, but not always the same four:
- * an easy „find it in the text“ task appears now and then, as it does in the real test.
+ * text's own order. The harder tasks and the tasks about the text itself are much more likely to
+ * be taken, but not always the same four: an easy „find it in the text“ task appears now and then,
+ * as it does in the real test.
  */
 function mockTextTasks(textId: string, random: Random): Task[] {
   const all = textDrill(textId, random).map((item) => item.task);
+  const weight = (t: Task) => TEXT_TASK_WEIGHT[t.difficulty] * (isReadingTask(t) ? READING_TASK_WEIGHT : 1);
   const pick = (type: TaskType, count: number) => {
     const left = all.filter((t) => t.type === type);
     const taken: Task[] = [];
-    while (taken.length < count && left.length) taken.push(...left.splice(left.indexOf(pickWeighted(left, (t) => TEXT_TASK_WEIGHT[t.difficulty], random)), 1));
+    while (taken.length < count && left.length) taken.push(...left.splice(left.indexOf(pickWeighted(left, weight, random)), 1));
     return taken;
   };
   const chosen = new Set([...pick('mc', MOCK_TEXT_TASKS[1]), ...pick('open', MOCK_TEXT_TASKS[0])]);

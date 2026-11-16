@@ -16,6 +16,8 @@ import {
   MOCK_MIX,
   MOCK_SET_TASKS,
   MOCK_TEXT_TASKS,
+  LONG_TEXT_WORDS,
+  MOCK_LONG_TEXTS,
   MOCK_TEXT_WORDS,
   mathMockTest,
   mistakesDrill,
@@ -124,7 +126,8 @@ describe('SJL mock test', () => {
     let language = 0;
     const TESTS = 100;
     for (let s = 1; s <= TESTS; s++) language += sjlMockTest(seeded(s)).filter((i) => LANGUAGE.includes(i.task.area)).length;
-    assert.ok(language / TESTS >= 16 && language / TESTS <= 20, `${language / TESTS} language tasks per test`);
+    // The real test has 17.
+    assert.ok(language / TESTS >= 15.5 && language / TESTS <= 18.5, `${language / TESTS} language tasks per test`);
   });
 
   test('SJL mock tests have the mix of the real test: about 4 easy, 19 medium and 7 hard tasks', () => {
@@ -152,28 +155,35 @@ describe('SJL mock test', () => {
     }
   });
 
-  test('the three texts of a mock test are long enough together, and a short text still comes up', () => {
-    const short = new Set(READING_TEXTS.filter((t) => textWords(t) < 100).map((t) => t.id));
-    let shortSeen = 0;
-    for (let s = 1; s <= 300; s++) {
-      const ids = new Set(sjlMockTest(seeded(s)).map((i) => i.task.textId).filter((id): id is string => !!id));
-      const words = [...ids].reduce((sum, id) => sum + textWords(READING_TEXTS.find((t) => t.id === id)!), 0);
-      assert.ok(words >= MOCK_TEXT_WORDS, `seed ${s}: ${words} words in ${[...ids].join(', ')}`);
-      if ([...ids].some((id) => short.has(id))) shortSeen++;
-    }
-    assert.ok(shortSeen > 60, `tests with a short text: ${shortSeen} of 300`);
-  });
-
-  test('every text shows up in mock tests, with four of its seven tasks – mostly the harder ones, not always the same', () => {
+  test('texts of a mock test: two long ones, at least 600 words together, at most one classic – and every text still comes up', () => {
+    const TESTS = 2000;
     const seen = new Map<string, Set<string>>();
-    for (let s = 1; s <= 400; s++) {
+    let words = 0;
+    for (let s = 1; s <= TESTS; s++) {
       const about = sjlMockTest(seeded(s)).map((i) => i.task).filter((t) => t.textId);
       assert.equal(about.length, 3 * (MOCK_TEXT_TASKS[0] + MOCK_TEXT_TASKS[1]));
       for (const t of about) seen.set(t.textId!, (seen.get(t.textId!) ?? new Set()).add(t.id));
+      const texts = [...new Set(about.map((t) => t.textId!))].map((id) => READING_TEXTS.find((t) => t.id === id)!);
+      const total = texts.reduce((sum, t) => sum + textWords(t), 0);
+      words += total;
+      const where = `seed ${s}: ${texts.map((t) => `${t.id} ${textWords(t)}`).join(', ')}`;
+      assert.ok(total >= MOCK_TEXT_WORDS, where);
+      assert.ok(texts.filter((t) => textWords(t) >= LONG_TEXT_WORDS).length >= MOCK_LONG_TEXTS, where);
+      assert.ok(texts.filter((t) => t.source.kind !== 'own').length <= 1, `two classics – ${where}`);
     }
-    assert.equal(seen.size, READING_TEXTS.length, 'every text is used');
-    // Over many tests more than four different tasks of a text appear (one MC task is any of the easier ones).
+    // The texts of the real test have about 850 words together.
+    assert.ok(words / TESTS >= 700, `${words / TESTS} words per test`);
+    // Also the short ones (a timetable, a poem), next to two longer texts.
+    assert.equal(seen.size, READING_TEXTS.length, `never used: ${READING_TEXTS.filter((t) => !seen.has(t.id)).map((t) => t.id)}`);
+    // Over many tests more than four different tasks of a text appear (not always the same four).
     assert.ok([...seen.values()].filter((ids) => ids.size > 4).length > READING_TEXTS.length / 2);
+  });
+
+  test('a mock test asks about what its texts say: reading tasks come before the texts\' language and literature tasks', () => {
+    const TESTS = 200;
+    let reading = 0;
+    for (let s = 1; s <= TESTS; s++) reading += sjlMockTest(seeded(s)).filter((i) => i.task.area === 'citanie' || i.task.topic === 'nesuvisle-texty').length;
+    assert.ok(reading / TESTS >= 7, `${reading / TESTS} reading tasks per test`);
   });
 });
 
