@@ -1413,6 +1413,360 @@ Vypíš z druhej strofy sloveso v prítomnom čase, ktorým básnik opisuje, čo
 **Vysvetlenie:** „trávovú plachtu porozvíjala, / z buka na buk ju pripína“ – pripína je prítomný čas (čo robí?). Porozvíjala je minulý čas.  
 **Typická chyba:** S plachtou robí matka dve veci: porozvíjala ju (minulý čas) a pripína ju (prítomný čas).
 
+## Ukážka: Turčín Poničan (začiatok) · `turcin-ponican`
+
+_Zdroj: Samo Chalupka (rok úmrtia 1883), Turčín Poničan. Vydanie: Spevy Sama Chalupku. V Turčianskom Sv. Martine: Nákladom Kníhtlačiarskeho účastinárskeho spolku, 1912, s. 72 (Digitálna knižnica SNK, uuid:1d2ca787-fb87-4efe-8019-b2874cb34837). Upravené: Ľudia Boží → Ľudia boží, pomlčky. Veľké písmená na začiatku veršov, ostatné tvary (zutekalo, pripäl) a interpunkcia veršov sú pôvodné._
+
+> (Báseň z čias tureckých vpádov na Slovensko. Poniky sú dedina neďaleko Banskej Bystrice.)
+>
+> Jajže, Bože, strach veliký:  
+> Padli Turci na Poniky;  
+> Padli, padli o polnoci:  
+> Jajže, Bože, niet pomoci.
+>
+> Ľudia boží, utekajte,  
+> Zajať Turkom sa nedajte:  
+> A čo mladé – zutekalo,  
+> A čo staré – nevládalo. –
+>
+> Skočil Turčín bystrým skokom  
+> Do jelšiny nad potokom;  
+> Našiel on tam starú ženu,  
+> Medzi krovím učupenú.
+>
+> Také jej on robí muky:  
+> Do železa dal jej ruky;  
+> Povraz hodil jej na šiju  
+> A o koňa pripäl si ju.
+>
+> Vláči Turčín starkú, vláči,  
+> Po hrobline, po bodliači:  
+> Starkej krv sa z nôžok leje,  
+> A Turčín sa iba smeje.
+>
+
+_* jajže – beda, ach; veliký – veľký; padli na Poniky – napadli Poniky; niet pomoci – pomoc nie je_  
+_* zutekalo – utieklo; nevládalo – nevládalo utiecť; Turčín – Turek; jelšina – jelšový lesík; učupená – skrčená_  
+_* muky – muky, trápenie; do železa dal jej ruky – spútal jej ruky; šija – krk; pripäl – priviazal_  
+_* starká – stará žena; hroblina – kamenistá, hrboľatá zem; bodliačie – bodľačie, pichľavá burina_  
+
+### Úloha 1 · `sjl-turcin-ponican-1`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: stredná · stav: draft · ukážka: Turčín Poničan (začiatok)
+
+Ktoré tvrdenie je podľa ukážky pravdivé?
+
+A) Mladí ľudia z Poník utiekli, starí ujsť nevládali. · B) Turci prepadli Poniky na pravé poludnie. · C) Turčín našiel starú ženu ukrytú v dome pri potoku. · D) Turčín posadil starú ženu k sebe na koňa.
+
+**Správna odpoveď:** A) Mladí ľudia z Poník utiekli, starí ujsť nevládali.  
+**Vysvetlenie:** „A čo mladé – zutekalo, / A čo staré – nevládalo.“ Turci prišli o polnoci, žena bola skrytá medzi krovím v jelšine a Turčín ju o koňa priviazal a vliekol.  
+**Typická chyba:** Slová zutekalo a pripäl vysvetľujú vysvetlivky pod ukážkou: utieklo, priviazal.
+
+### Úloha 2 · `sjl-turcin-ponican-2`
+
+uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: stredná · stav: draft · ukážka: Turčín Poničan (začiatok)
+
+Do ktorého literárneho druhu patrí ukážka, hoci je napísaná vo veršoch?
+
+A) epika · B) lyrika · C) dráma · D) vecná literatúra
+
+**Správna odpoveď:** A) epika  
+**Vysvetlenie:** Ukážka rozpráva príbeh: má dej (Turci prepadnú dedinu, Turčín chytí a vlečie starú ženu) a postavy. To je epika, aj keď má verše a rým.  
+**Typická chyba:** Verše a rým nerobia z textu lyriku. Lyrika nemá dej – vyjadruje pocity a nálady.
+
+### Úloha 3 · `sjl-turcin-ponican-3`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Turčín Poničan (začiatok)
+
+V dvojverší „A čo mladé – zutekalo, / A čo staré – nevládalo.“ stoja proti sebe mladí a starí. Ako sa nazýva tento umelecký prostriedok?
+
+A) kontrast · B) prirovnanie · C) hyperbola · D) zvukomaľba
+
+**Správna odpoveď:** A) kontrast  
+**Vysvetlenie:** Básnik stavia vedľa seba dva protiklady – mladých, ktorí utiekli, a starých, ktorí nevládali. To je kontrast.  
+**Typická chyba:** Prirovnanie by obsahovalo slovo ako. Tu sa nič k ničomu neprirovnáva, dve veci stoja proti sebe.
+
+### Úloha 4 · `sjl-turcin-ponican-4`
+
+uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Turčín Poničan (začiatok)
+
+Koľko slabík má každý verš ukážky?
+
+A) 8 · B) 6 · C) 7 · D) 10
+
+**Správna odpoveď:** A) 8  
+**Vysvetlenie:** Jaj-že, Bo-že, strach ve-li-ký – osem slabík. Rovnako dlhý je každý verš ukážky, preto má báseň pravidelný rytmus.  
+**Typická chyba:** Slabiky počítaj podľa samohlások a dvojhlások. V slove krv je slabikotvorné r – je to jedna slabika.
+
+### Úloha 5 · `sjl-turcin-ponican-5`
+
+uzavretá · Pravopis a zvuková rovina – Veľké písmená vo vlastných menách a názvoch · náročnosť: stredná · stav: draft · ukážka: Turčín Poničan (začiatok)
+
+Prečo sa slovo „Turčín“ píše s veľkým písmenom?
+
+A) Je to pomenovanie príslušníka národa. · B) Je to krstné meno hlavnej postavy. · C) Je to názov dediny, z ktorej prišiel. · D) Básnik ním vyjadruje úctu k postave.
+
+**Správna odpoveď:** A) Je to pomenovanie príslušníka národa.  
+**Vysvetlenie:** Turčín znamená Turek. Mená príslušníkov národov píšeme s veľkým písmenom: Turek, Slovák, Maďar.  
+**Typická chyba:** Postava v ukážke nemá meno. Slovo Turčín hovorí len to, z ktorého národa je.
+
+### Úloha 6 · `sjl-turcin-ponican-6`
+
+otvorená · Významová rovina – Tvorenie slov · náročnosť: stredná · stav: draft · ukážka: Turčín Poničan (začiatok)
+
+Vypíš z poslednej strofy zdrobneninu.
+
+**Správna odpoveď:** nôžok  
+**Uznať aj:** nôžky, nôžka, z nôžok  
+**Vysvetlenie:** „Starkej krv sa z nôžok leje“ – nôžky sú zdrobnenina slova nohy.  
+**Typická chyba:** Slovo „starkú“ (starká – stará žena) nie je zdrobnenina, je to pomenovanie osoby.
+
+### Úloha 7 · `sjl-turcin-ponican-7`
+
+otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: stredná · stav: draft · ukážka: Turčín Poničan (začiatok)
+
+Kde sa stará žena ukryla pred Turkami? Odpovedz slovami z ukážky.
+
+**Správna odpoveď:** v jelšine  
+**Uznať aj:** jelšina, do jelšiny, v jelšine nad potokom, medzi krovím, v kroví, krovie, v jelšine medzi krovím, v jelšine nad potokom medzi krovím  
+**Vysvetlenie:** „Skočil Turčín … / Do jelšiny nad potokom; / Našiel on tam starú ženu, / Medzi krovím učupenú.“ Žena bola skrčená medzi krovím v jelšine.  
+**Typická chyba:** Jelšina je jelšový lesík – pozri vysvetlivky pod ukážkou.
+
+## Ukážka: Kto za pravdu horí · `kto-za-pravdu`
+
+_Zdroj: Karol Kuzmány (rok úmrtia 1866), Kto za pravdu horí. Vydanie: Národní Spevník. Piesne sriadené sú abecedným poriadkom. Druhé rozmnožené vydanie. Ružomberok: Nákladom Kníhtlačiarne Karla Salvu, 1898, s. 165, č. 208 (Digitálna knižnica SNK, uuid:a961b8e8-eb85-494f-b194-6708e86ef148). Upravené: svobodu → slobodu, shrkne → zhŕkne, nesvedie → nezvedie, za slovom „delá“ čiarka (v tlači bodka). Ostatné tvary a interpunkcia veršov sú pôvodné._
+
+> Kto za pravdu horí v svätej obeti,  
+> kto za ľudstva právo život posvätí,  
+> kto nad krivdou biednych slzu vyroní:  
+> Tomu moja pieseň slávou zazvoní.
+>
+> Keď zahrmia delá, orol zaveje,  
+> za slobodu milú kto krv vyleje,  
+> pred ohnivým drakom kto vlasť zacloní:  
+> Tomu moja pieseň slávou zazvoní.
+>
+> Kto si stojí slovu, čo priam zhŕkne svet,  
+> komu nad statočnosť venca v nebi niet,  
+> koho dar nezvedie, hrozba neskloní:  
+> Tomu moja pieseň slávou zazvoní.
+>
+> Pán Boh šľachetnosti nebo vystavil,  
+> večné on pre podlosť peklo podpálil;  
+> kto ctí pravdy božskej božské zákony:  
+> Tomu moja pieseň slávou zazvoní.
+>
+
+_* horí v svätej obeti – s nadšením sa obetuje; posvätí – zasvätí, venuje; krivda biednych – bezprávie, ktoré trpia chudobní_  
+_* orol zaveje – zaveje zástava s orlom; zacloní – ochráni, zakryje vlastným telom_  
+_* stojí slovu – drží slovo; čo priam zhŕkne svet – aj keby sa proti nemu zbehol celý svet; venca niet – niet väčšej odmeny_  
+_* nezvedie – nezvedie z cesty; neskloní – nezlomí; šľachetnosť – ušľachtilosť, dobrota; podlosť – nízkosť, zlo_  
+
+### Úloha 1 · `sjl-kto-za-pravdu-1`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Kto za pravdu horí
+
+Komu básnik venuje svoju pieseň?
+
+A) statočným ľuďom, ktorí sa obetujú za pravdu a slobodu · B) slávnym kráľom a ich víťazným vojskám · C) boháčom, ktorí rozdávajú chudobným dary · D) všetkým ľuďom bez rozdielu, dobrým aj zlým
+
+**Správna odpoveď:** A) statočným ľuďom, ktorí sa obetujú za pravdu a slobodu  
+**Vysvetlenie:** Každá strofa vymenúva, kto si slávu zaslúži: kto horí za pravdu, kto bráni slobodu a vlasť, kto drží slovo a nedá sa podplatiť ani zastrašiť. Tomu „pieseň slávou zazvoní“.  
+**Typická chyba:** Posledná strofa oddeľuje šľachetnosť od podlosti – pieseň nepatrí každému.
+
+### Úloha 2 · `sjl-kto-za-pravdu-2`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Kto za pravdu horí
+
+Čo znamená verš „koho dar nezvedie, hrozba neskloní“?
+
+A) Nedá sa podplatiť ani zastrašiť. · B) Neprijíma darčeky ani od priateľov. · C) Nikdy sa nikomu nevyhráža. · D) Nebojí sa darovať všetko, čo má.
+
+**Správna odpoveď:** A) Nedá sa podplatiť ani zastrašiť.  
+**Vysvetlenie:** Dar ho nezvedie z cesty – nedá sa kúpiť. Hrozba ho neskloní – nedá sa zastrašiť. Verš opisuje pevný charakter.  
+**Typická chyba:** Dar tu neznamená darček z lásky, ale úplatok, ktorým chce niekto človeka získať na svoju stranu.
+
+### Úloha 3 · `sjl-kto-za-pravdu-3`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Kto za pravdu horí
+
+Ako sa nazýva verš „Tomu moja pieseň slávou zazvoní“, ktorý sa opakuje na konci každej strofy?
+
+A) refrén · B) anafora · C) epiteton · D) prirovnanie
+
+**Správna odpoveď:** A) refrén  
+**Vysvetlenie:** Verš alebo skupina veršov, ktoré sa pravidelne opakujú na konci strof, sa nazýva refrén.  
+**Typická chyba:** Anafora je opakovanie slova na začiatku veršov (kto – kto – kto), refrén je opakovanie celého verša na konci strof.
+
+### Úloha 4 · `sjl-kto-za-pravdu-4`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Kto za pravdu horí
+
+Čo predstavuje „ohnivý drak“ v druhej strofe?
+
+A) nepriateľa, ktorý vo vojne ohrozuje vlasť · B) rozprávkovú bytosť s tromi hlavami · C) požiar, ktorý zachvátil dedinu · D) blesk počas letnej búrky
+
+**Správna odpoveď:** A) nepriateľa, ktorý vo vojne ohrozuje vlasť  
+**Vysvetlenie:** Strofa hovorí o vojne: „Keď zahrmia delá…“, „za slobodu milú kto krv vyleje“. Ohnivý drak je metafora – obraz nepriateľa, pred ktorým treba vlasť chrániť.  
+**Typická chyba:** Metaforu čítaj v súvislosti: drak tu stojí vedľa diel, krvi a vlasti, nie v rozprávke.
+
+### Úloha 5 · `sjl-kto-za-pravdu-5`
+
+uzavretá · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft · ukážka: Kto za pravdu horí
+
+V akom páde je zámeno „Tomu“ vo verši „Tomu moja pieseň slávou zazvoní“?
+
+A) datív · B) akuzatív · C) lokál · D) inštrumentál
+
+**Správna odpoveď:** A) datív  
+**Vysvetlenie:** Komu? čomu zazvoní pieseň? – tomu. Je to datív.  
+**Typická chyba:** Lokál sa vždy spája s predložkou (o tom, pri tom). Tu predložka nie je.
+
+### Úloha 6 · `sjl-kto-za-pravdu-6`
+
+otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft · ukážka: Kto za pravdu horí
+
+Vypíš z prvej strofy slovo, ktoré sa rýmuje so slovom „obeti“.
+
+**Správna odpoveď:** posvätí  
+**Vysvetlenie:** Prvý verš sa končí slovom „obeti“, druhý slovom „posvätí“ – tieto dva susedné verše sa rýmujú.  
+**Typická chyba:** Rýmujú sa slová na konci veršov. Slová „vyroní“ a „zazvoní“ tvoria druhú dvojicu.
+
+### Úloha 7 · `sjl-kto-za-pravdu-7`
+
+otvorená · Významová rovina – Synonymá, antonymá, homonymá · náročnosť: stredná · stav: draft · ukážka: Kto za pravdu horí
+
+Vypíš zo štvrtej strofy podstatné meno, ktoré básnik stavia proti slovu „podlosť“.
+
+**Správna odpoveď:** šľachetnosti  
+**Uznať aj:** šľachetnosť  
+**Vysvetlenie:** „Pán Boh šľachetnosti nebo vystavil, / večné on pre podlosť peklo podpálil“ – šľachetnosť a podlosť sú protiklady (antonymá), rovnako ako nebo a peklo.  
+**Typická chyba:** Hľadaj slovo s opačným významom: podlosť je nízkosť, zlo; jej opakom je ušľachtilosť.
+
+## Ukážka: V Pešti · `v-pesti`
+
+_Zdroj: Janko Jesenský (rok úmrtia 1945), V Pešti. Vydanie: Verše J. Jesenského. Liptovský Sv. Mikuláš: Klimeš a Pivko, 1905, s. 149 – 150 (Digitálna knižnica SNK, uuid:46e1862a-e75d-4fde-a900-acd579f7e025). Upravené: hôrskych → horských, s výšky → z výšky, pomlčka. Ostatné tvary (očú, vozduch, pyšno, sťa) a interpunkcia veršov sú pôvodné._
+
+> (Pešť je časť Budapešti, veľkého mesta na Dunaji.)
+>
+> Preč, domov z toho hluku, domov  
+> ku spevu vtákov, šumu stromov,  
+> ku hukotaniu horských riav,  
+> ku vrelým lícam milých hláv,  
+> ta, kde sú teplé ruky stisky,  
+> i objemy, i poceluj,  
+> kde blaží bratských rečí struj,  
+> dňa šumenie, slad nočnej tíšky.
+>
+> Preč, preč! Tu duša skukou zmiera,  
+> blesk očú, radosť líca stiera  
+> a vrásky reže v mladú tvár  
+> mi blýskajúci trotoár,  
+> lesk uniform, kríž hodnostára  
+> a biele líca skvelých dám,  
+> ich smelých očú mrazný plam,  
+> ich chladných duší chladná žiara.
+>
+> Preč, preč! Tu vozduch špinou plný,  
+> Dunaja tíško plačú vlny,  
+> že jeho vážny, šíry beh  
+> vymedzil silný, skalný breh.  
+> Hrad kráľovský do jeho toku  
+> sa díva z výšky, šumu vĺn  
+> nevšíma pyšno, luny spln  
+> sa trasie v ňom sťa slza v oku.
+>
+> Na brehu jasot, zun a smiech.  
+> Preč! domov! – skončiť bôľnu sloku.
+>
+
+_* riava – bystrina, horský potok; milých hláv – blízkych ľudí; stisky – stisnutia; objemy – objatia; poceluj – bozk_  
+_* struj – prúd; slad – sladkosť; tíška – ticho; skuka – nuda; zmiera – umiera; očú – očí_  
+_* trotoár – chodník; hodnostár – vysoký úradník; skvelých – nádherne oblečených; mrazný plam – mrazivý plameň_  
+_* vozduch – vzduch; šíry – široký; vymedzil – ohraničil; pyšno – pyšne; luny spln – mesiac v splne; sťa – ako_  
+_* jasot – radostný krik; zun – hukot; bôľna – bolestná; sloka – strofa_  
+
+### Úloha 1 · `sjl-v-pesti-1`
+
+uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: V Pešti
+
+Čo básnik v básni vyjadruje?
+
+A) túžbu vrátiť sa z cudzieho veľkomesta domov · B) obdiv k nádhere veľkého mesta na Dunaji · C) radosť z bohatého spoločenského života · D) strach z dlhej cesty domov cez hory
+
+**Správna odpoveď:** A) túžbu vrátiť sa z cudzieho veľkomesta domov  
+**Vysvetlenie:** Báseň sa začína aj končí zvolaním „Preč, domov“. Domov básnikovi znamená spev vtákov a blízkych ľudí, mesto hluk, chlad a nudu („duša skukou zmiera“).  
+**Typická chyba:** Lesk uniforiem a „skvelé dámy“ básnik neobdivuje – hovorí o ich chladných dušiach.
+
+### Úloha 2 · `sjl-v-pesti-2`
+
+uzavretá · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: stredná · stav: draft · ukážka: V Pešti
+
+Ktoré tvrdenie je podľa básne pravdivé?
+
+A) Domov si básnik spája so spevom vtákov a s blízkymi ľuďmi. · B) V meste sa básnikovi páčia najmä uniformy a krásne dámy. · C) Dunaj v básni veselo šumí a básnika rozveseľuje. · D) Kráľovský hrad sa skláňa k rieke a počúva šum jej vĺn.
+
+**Správna odpoveď:** A) Domov si básnik spája so spevom vtákov a s blízkymi ľuďmi.  
+**Vysvetlenie:** Prvá strofa: domov je „spev vtákov, šum stromov“, „vrelé líca milých hláv“, stisky rúk a objatia. V meste básnik vidí chlad, vlny Dunaja „plačú“ a hrad si šum vĺn pyšne nevšíma.  
+**Typická chyba:** Pri každom tvrdení nájdi verš, ktorý ho potvrdzuje alebo vyvracia – nesprávne možnosti obracajú význam veršov.
+
+### Úloha 3 · `sjl-v-pesti-3`
+
+uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: V Pešti
+
+Ktorý umelecký prostriedok je vo verši „Dunaja tíško plačú vlny“?
+
+A) personifikácia · B) prirovnanie · C) anafora · D) hyperbola
+
+**Správna odpoveď:** A) personifikácia  
+**Vysvetlenie:** Vlny plačú – neživá vec robí to, čo robí človek. Je to personifikácia (zosobnenie).  
+**Typická chyba:** Prirovnanie by obsahovalo slovo ako alebo sťa. V tomto verši také slovo nie je.
+
+### Úloha 4 · `sjl-v-pesti-4`
+
+uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: V Pešti
+
+Aký rým je v posledných štyroch veršoch prvej strofy (stisky – poceluj – struj – tíšky)?
+
+A) obkročný (ABBA) · B) združený (AABB) · C) striedavý (ABAB) · D) prerývaný (ABCB)
+
+**Správna odpoveď:** A) obkročný (ABBA)  
+**Vysvetlenie:** Rýmuje sa prvý verš so štvrtým (stisky – tíšky) a druhý s tretím (poceluj – struj). Vonkajšie verše „obkračujú“ vnútorné – je to obkročný rým.  
+**Typická chyba:** Prvé štyri verše strofy majú združený rým (domov – stromov, riav – hláv). Otázka sa pýta na druhú štvoricu.
+
+### Úloha 5 · `sjl-v-pesti-5`
+
+uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: ťažká · stav: draft · ukážka: V Pešti
+
+Ktorým slovným druhom je slovo „domov“ vo verši „Preč, domov z toho hluku, domov“?
+
+A) príslovka · B) podstatné meno · C) predložka · D) spojka
+
+**Správna odpoveď:** A) príslovka  
+**Vysvetlenie:** Kam chce básnik ísť? – domov. Slovo odpovedá na otázku kam? a vyjadruje smer, je to príslovka. Podstatným menom je vo vete typu „Môj domov je pod Tatrami.“ (kto? čo?).  
+**Typická chyba:** To isté slovo môže byť rôznym slovným druhom. Rozhoduje otázka: kam? – príslovka, kto? čo? – podstatné meno.
+
+### Úloha 6 · `sjl-v-pesti-6`
+
+otvorená · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: V Pešti
+
+Vypíš z tretej strofy prirovnanie.
+
+**Správna odpoveď:** sťa slza v oku  
+**Uznať aj:** slza v oku, sa trasie v ňom sťa slza v oku, trasie sa v ňom sťa slza v oku, luny spln sa trasie v ňom sťa slza v oku  
+**Vysvetlenie:** „luny spln / sa trasie v ňom sťa slza v oku“ – odraz mesiaca v rieke je prirovnaný k slze. Slovo sťa znamená ako.  
+**Typická chyba:** Prirovnanie poznáš podľa slov ako, sťa, akoby. Vo verši „Dunaja tíško plačú vlny“ také slovo nie je – to je personifikácia.
+
+### Úloha 7 · `sjl-v-pesti-7`
+
+otvorená · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft · ukážka: V Pešti
+
+Vypíš predložku, ktorou sa začína druhý, tretí aj štvrtý verš prvej strofy.
+
+**Správna odpoveď:** ku  
+**Vysvetlenie:** „ku spevu vtákov“, „ku hukotaniu horských riav“, „ku vrelým lícam“ – predložka ku sa opakuje na začiatku troch veršov za sebou. Také opakovanie sa nazýva anafora.  
+**Typická chyba:** Predložka stojí pred podstatným menom a určuje jeho pád (ku komu? čomu?). Slovo „ta“ v piatom verši je príslovka.
+
 ## Ukážka: Ráno pod Tatrami · `rano-pod-tatrami`
 
 _Zdroj: vlastný text_
@@ -1592,104 +1946,6 @@ Koľko vyvýšených záhonov je dnes na streche školy? Odpoveď napíš čísl
 
 **Správna odpoveď:** 12  
 **Vysvetlenie:** V prvom odseku sa píše: „Dnes na nej stojí dvanásť vyvýšených záhonov…“  
-
-## Ukážka: Koniec leta · `koniec-leta`
-
-_Zdroj: vlastný text_
-
-> Ešte včera leto spievalo,  
-> spievali vtáci, šumel les,  
-> slnko sa nám do okien smialo –  
-> kam sa to všetko stratilo dnes?
->
-> Už jeseň klope na okná,  
-> už hmla sa vlečie nad strechami,  
-> už voda v potoku je studená  
-> a lavičky sú v parku samy.
->
-> Nesmúť – aj jeseň vie byť krásna,  
-> keď javor zlatým plameňom horí,  
-> keď každá noc je hviezdna, jasná  
-> a vietor šepká o mori.
->
-
-### Úloha 1 · `sjl-leto-1`
-
-uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: ľahká · stav: draft · ukážka: Koniec leta
-
-Do ktorého literárneho druhu patrí báseň Koniec leta?
-
-A) lyrika · B) epika · C) dráma · D) náučná literatúra
-
-**Správna odpoveď:** A) lyrika  
-**Vysvetlenie:** Báseň nemá dej ani postavy. Vyjadruje pocity a nálady lyrického subjektu na konci leta, preto patrí do lyriky.  
-**Typická chyba:** Epika má dej a postavy, dráma je určená na predvádzanie na javisku.
-
-### Úloha 2 · `sjl-leto-2`
-
-uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Koniec leta
-
-Aký rým je v prvej strofe básne?
-
-A) združený · B) striedavý · C) obkročný · D) prerývaný
-
-**Správna odpoveď:** B) striedavý  
-**Vysvetlenie:** Rýmuje sa 1. a 3. verš (spievalo – smialo) a 2. a 4. verš (les – dnes). Schéma ABAB je striedavý rým.  
-**Typická chyba:** Združený rým (AABB) by bol, keby sa rýmovali dva susedné verše.
-
-### Úloha 3 · `sjl-leto-3`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Koniec leta
-
-Ktorý umelecký prostriedok tvorí opakovanie slova „už“ na začiatku prvých troch veršov druhej strofy?
-
-A) epiteton · B) prirovnanie · C) anafora · D) hyperbola
-
-**Správna odpoveď:** C) anafora  
-**Vysvetlenie:** Opakovanie toho istého slova na začiatku po sebe idúcich veršov je anafora.  
-
-### Úloha 4 · `sjl-leto-4`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Koniec leta
-
-V ktorom verši je personifikácia?
-
-A) Už jeseň klope na okná · B) spievali vtáci, šumel les · C) už voda v potoku je studená · D) keď každá noc je hviezdna, jasná
-
-**Správna odpoveď:** A) Už jeseň klope na okná  
-**Vysvetlenie:** Jeseň nemôže naozaj klopať – básnik jej pripisuje ľudskú činnosť. To je personifikácia (zosobnenie).  
-**Typická chyba:** Vtáci naozaj spievajú a les naozaj šumí. Vo verši „spievali vtáci, šumel les“ preto o personifikáciu nejde.
-
-### Úloha 5 · `sjl-leto-5`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Koniec leta
-
-Čo vyjadruje posledný verš prvej strofy?
-
-A) Pýta sa niekoho na cestu. · B) Teší sa, že sa začína jeseň. · C) Nevie si spomenúť, aký je deň. · D) Smúti, že leto sa skončilo.
-
-**Správna odpoveď:** D) Smúti, že leto sa skončilo.  
-**Vysvetlenie:** Otázka „kam sa to všetko stratilo dnes?“ nečaká odpoveď – je to básnická otázka. Vyjadruje ľútosť, že krásne letné dni sú preč.  
-
-### Úloha 6 · `sjl-leto-6`
-
-otvorená · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Koniec leta
-
-Vypíš z tretej strofy prídavné meno, ktoré je epitetom k slovu „plameňom“.
-
-**Správna odpoveď:** zlatým  
-**Uznať aj:** zlatým plameňom  
-**Vysvetlenie:** Epiteton je básnický prívlastok. V spojení „zlatým plameňom“ je epitetom slovo „zlatým“.  
-
-### Úloha 7 · `sjl-leto-7`
-
-otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: ľahká · stav: draft · ukážka: Koniec leta
-
-Koľko veršov má celá báseň? Odpoveď napíš číslom.
-
-**Správna odpoveď:** 12  
-**Vysvetlenie:** Báseň má 3 strofy a každá strofa má 4 verše, spolu 12 veršov.  
-**Typická chyba:** Verš je jeden riadok básne, strofa je skupina veršov. Báseň má 3 strofy, ale 12 veršov.
 
 ## Ukážka: Krúžky v centre voľného času · `kruzky`
 
@@ -3212,199 +3468,6 @@ Vypíš meno postavy, ktorá má pred predstavením trému.
 **Správna odpoveď:** Lucia  
 **Uznať aj:** Lucka  
 **Vysvetlenie:** Lucia hovorí, že si nepamätá prvú vetu, a bojí sa, že pred divákmi zabudne text.  
-
-## Ukážka: Mesto v noci · `mesto-v-noci`
-
-_Zdroj: vlastný text_
-
-> Mesto si v noci zhaslo okná,  
-> rieka sa schúlila pod most,  
-> iba lampa stojí samotná  
-> a svieti si len pre radosť.
->
-> Na strechách sedia sivé mačky,  
-> mesiac im leje mlieko z hviezd,  
-> a vietor hrá sa na schovávačky  
-> v korunách starých líp a briez.
->
-> Kto by len v takej noci spal,  
-> keď svet je tichý ako sen?  
-> Ja pri okne by som tu stál,  
-> kým nezačne sa nový deň.
->
-
-### Úloha 1 · `sjl-mesto-v-noci-1`
-
-uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Mesto v noci
-
-Aký rým je v prvej strofe básne?
-
-A) striedavý (ABAB) · B) združený (AABB) · C) obkročný (ABBA) · D) prerývaný (ABCB)
-
-**Správna odpoveď:** A) striedavý (ABAB)  
-**Vysvetlenie:** Rýmuje sa prvý verš s tretím (okná – samotná) a druhý so štvrtým (most – radosť). Je to striedavý rým.  
-
-### Úloha 2 · `sjl-mesto-v-noci-2`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Mesto v noci
-
-Ktorý umelecký prostriedok je vo verši „a vietor hrá sa na schovávačky“?
-
-A) personifikácia · B) prirovnanie · C) básnická otázka · D) hyperbola
-
-**Správna odpoveď:** A) personifikácia  
-**Vysvetlenie:** Vietor sa hrá ako dieťa – neživý jav dostáva ľudskú činnosť. Je to personifikácia (zosobnenie).  
-
-### Úloha 3 · `sjl-mesto-v-noci-3`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: stredná · stav: draft · ukážka: Mesto v noci
-
-Ktorý verš obsahuje prirovnanie?
-
-A) keď svet je tichý ako sen? · B) mesiac im leje mlieko z hviezd, · C) iba lampa stojí samotná · D) Na strechách sedia sivé mačky,
-
-**Správna odpoveď:** A) keď svet je tichý ako sen?  
-**Vysvetlenie:** Svet sa porovnáva so snom pomocou slova „ako“ – je to prirovnanie.  
-**Typická chyba:** „Mesiac im leje mlieko z hviezd“ je metafora – svetlo sa nazýva mliekom bez slova „ako“.
-
-### Úloha 4 · `sjl-mesto-v-noci-4`
-
-uzavretá · Literatúra – Literárne druhy: lyrika, epika, dráma · náročnosť: ľahká · stav: draft · ukážka: Mesto v noci
-
-Do ktorého literárneho druhu patrí báseň?
-
-A) lyrika · B) epika · C) dráma · D) vecný text
-
-**Správna odpoveď:** A) lyrika  
-**Vysvetlenie:** Báseň nemá dej ani postavy, vyjadruje náladu a pocity lyrického subjektu – patrí do lyriky.  
-
-### Úloha 5 · `sjl-mesto-v-noci-5`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: stredná · stav: draft · ukážka: Mesto v noci
-
-Akú náladu vyjadruje báseň?
-
-A) pokojnú a snivú náladu tichej noci · B) strach z tmy a zo samoty v prázdnom meste · C) smútok za koncom leta a za teplom · D) hnev na hlučné a preplnené mesto
-
-**Správna odpoveď:** A) pokojnú a snivú náladu tichej noci  
-**Vysvetlenie:** Mesto zaspáva, svet je „tichý ako sen“ a lyrický subjekt by pri okne vydržal až do rána – nálada je pokojná a snivá.  
-
-### Úloha 6 · `sjl-mesto-v-noci-6`
-
-otvorená · Čítanie s porozumením – Vyhľadávanie explicitných informácií · náročnosť: ľahká · stav: draft · ukážka: Mesto v noci
-
-Čo podľa básne leje mesiac mačkám? Odpovedz jedným slovom.
-
-**Správna odpoveď:** mlieko  
-**Uznať aj:** mlieko z hviezd  
-**Vysvetlenie:** „Mesiac im leje mlieko z hviezd“ – mesačné svetlo je v básni mlieko.  
-
-### Úloha 7 · `sjl-mesto-v-noci-7`
-
-otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Mesto v noci
-
-Ktoré slovo z prvej strofy sa rýmuje so slovom „okná“? Vypíš ho.
-
-**Správna odpoveď:** samotná  
-**Vysvetlenie:** Prvý verš končí slovom „okná“, tretí slovom „samotná“ – tieto slová sa rýmujú.  
-
-## Ukážka: Kamarát · `kamarat`
-
-_Zdroj: vlastný text_
-
-> Kamarát nie je ten, čo iba sľúbi,  
-> kamarát príde, keď je ti zle,  
-> kamarát vie aj mlčať pri tebe  
-> a podelí sa s tebou o chlieb na stole.
->
-> Kde ho len nájsť, keď ho práve hľadáš?  
-> Nehľadaj ďaleko za horami –  
-> možno ti práve teraz zvoní  
-> a čaká s úsmevom za dverami.
->
-> A keď ho máš, tak si ho chráň –  
-> nie zlatom, nie veľkými slovami,  
-> len tým, že aj ty prídeš k nemu,  
-> keď mu bude ťažko, s otvorenými rukami.
->
-
-### Úloha 1 · `sjl-kamarat-1`
-
-uzavretá · Literatúra – Umelecké prostriedky · náročnosť: ľahká · stav: draft · ukážka: Kamarát
-
-Ako sa nazýva umelecký prostriedok, keď sa na začiatku veršov prvej strofy opakuje slovo „kamarát“?
-
-A) anafora · B) epifora · C) prirovnanie · D) zvukomaľba
-
-**Správna odpoveď:** A) anafora  
-**Vysvetlenie:** Opakovanie toho istého slova na začiatku po sebe idúcich veršov je anafora.  
-**Typická chyba:** Epifora je opakovanie slova na konci veršov.
-
-### Úloha 2 · `sjl-kamarat-2`
-
-uzavretá · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Kamarát
-
-Aký rým je v básni?
-
-A) prerývaný (ABCB) · B) striedavý (ABAB) · C) združený (AABB) · D) obkročný (ABBA)
-
-**Správna odpoveď:** A) prerývaný (ABCB)  
-**Vysvetlenie:** V každej strofe sa rýmuje len druhý a štvrtý verš (zle – stole, horami – dverami, slovami – rukami). Je to prerývaný rým.  
-
-### Úloha 3 · `sjl-kamarat-3`
-
-uzavretá · Čítanie s porozumením – Implicitné informácie, hlavná myšlienka · náročnosť: ľahká · stav: draft · ukážka: Kamarát
-
-Čo podľa básne robí skutočného kamaráta?
-
-A) Pomôže, keď je človeku zle. · B) Dáva kamarátom drahé darčeky. · C) Veľa a rád sľubuje, čo všetko urobí. · D) Býva ďaleko za horami a dolami.
-
-**Správna odpoveď:** A) Pomôže, keď je človeku zle.  
-**Vysvetlenie:** „Kamarát príde, keď je ti zle“ a „nie je ten, čo iba sľúbi“. Skutočný kamarát pomôže, keď ho potrebuješ.  
-
-### Úloha 4 · `sjl-kamarat-4`
-
-uzavretá · Tvarová rovina – Určovanie slovných druhov · náročnosť: stredná · stav: draft · ukážka: Kamarát
-
-Ktorým slovným druhom je slovo „ťažko“ vo verši „keď mu bude ťažko“?
-
-A) príslovka · B) prídavné meno · C) podstatné meno · D) sloveso
-
-**Správna odpoveď:** A) príslovka  
-**Vysvetlenie:** „Ťažko“ vyjadruje stav (ako mu bude?) a nedá sa skloňovať. Je to príslovka.  
-**Typická chyba:** Prídavné meno by bolo „ťažký“ – to sa skloňuje a zhoduje s podstatným menom.
-
-### Úloha 5 · `sjl-kamarat-5`
-
-uzavretá · Tvarová rovina – Prídavné mená, zámená, číslovky · náročnosť: stredná · stav: draft · ukážka: Kamarát
-
-Aký druh zámena je slovo „ho“ vo verši „tak si ho chráň“?
-
-A) osobné zámeno · B) ukazovacie zámeno · C) opytovacie zámeno · D) neurčité zámeno
-
-**Správna odpoveď:** A) osobné zámeno  
-**Vysvetlenie:** „Ho“ zastupuje osobu (kamaráta) – je to tvar osobného zámena on.  
-
-### Úloha 6 · `sjl-kamarat-6`
-
-otvorená · Skladobná rovina – Vetné členy · náročnosť: stredná · stav: draft · ukážka: Kamarát
-
-Vypíš zo štvrtého verša tretej strofy zhodný prívlastok.
-
-**Správna odpoveď:** otvorenými  
-**Uznať aj:** otvorený  
-**Vysvetlenie:** „s otvorenými rukami“ – slovo „otvorenými“ rozvíja podstatné meno „rukami“ (akými rukami?) a zhoduje sa s ním v rode, čísle a páde. Je to zhodný prívlastok.  
-**Typická chyba:** Prívlastok rozvíja podstatné meno. Slovo „ťažko“ rozvíja sloveso (ako mu bude?) – nie je to prívlastok.
-
-### Úloha 7 · `sjl-kamarat-7`
-
-otvorená · Literatúra – Metrika: verš, strofa, rým, rytmus · náročnosť: stredná · stav: draft · ukážka: Kamarát
-
-Ktoré slovo z druhej strofy sa rýmuje so slovom „horami“? Vypíš ho.
-
-**Správna odpoveď:** dverami  
-**Uznať aj:** za dverami  
-**Vysvetlenie:** Druhý verš končí slovom „horami“ a štvrtý slovom „dverami“.  
 
 ## Ukážka: Ako vzniká dúha · `duha`
 

@@ -394,4 +394,86 @@ export const PUBLIC_DOMAIN_TEXTS: ReadingText[] = [
     ],
     taskIds: ids('detvan'),
   },
+  {
+    id: 'turcin-ponican',
+    title: 'Turčín Poničan (začiatok)',
+    genre: 'umelecky',
+    source: {
+      kind: 'public-domain',
+      author: 'Samo Chalupka',
+      yearOfDeath: 1883,
+      work: 'Turčín Poničan',
+      edition:
+        'Spevy Sama Chalupku. V Turčianskom Sv. Martine: Nákladom Kníhtlačiarskeho účastinárskeho spolku, 1912, s. 72 (Digitálna knižnica SNK, uuid:1d2ca787-fb87-4efe-8019-b2874cb34837). Upravené: Ľudia Boží → Ľudia boží, pomlčky. Veľké písmená na začiatku veršov, ostatné tvary (zutekalo, pripäl) a interpunkcia veršov sú pôvodné.',
+    },
+    body: [
+      '(Báseň z čias tureckých vpádov na Slovensko. Poniky sú dedina neďaleko Banskej Bystrice.)',
+      'Jajže, Bože, strach veliký:\nPadli Turci na Poniky;\nPadli, padli o polnoci:\nJajže, Bože, niet pomoci.',
+      'Ľudia boží, utekajte,\nZajať Turkom sa nedajte:\nA čo mladé – zutekalo,\nA čo staré – nevládalo. –',
+      'Skočil Turčín bystrým skokom\nDo jelšiny nad potokom;\nNašiel on tam starú ženu,\nMedzi krovím učupenú.',
+      'Také jej on robí muky:\nDo železa dal jej ruky;\nPovraz hodil jej na šiju\nA o koňa pripäl si ju.',
+      'Vláči Turčín starkú, vláči,\nPo hrobline, po bodliači:\nStarkej krv sa z nôžok leje,\nA Turčín sa iba smeje.',
+    ],
+    notes: [
+      'jajže – beda, ach; veliký – veľký; padli na Poniky – napadli Poniky; niet pomoci – pomoc nie je',
+      'zutekalo – utieklo; nevládalo – nevládalo utiecť; Turčín – Turek; jelšina – jelšový lesík; učupená – skrčená',
+      'muky – muky, trápenie; do železa dal jej ruky – spútal jej ruky; šija – krk; pripäl – priviazal',
+      'starká – stará žena; hroblina – kamenistá, hrboľatá zem; bodliačie – bodľačie, pichľavá burina',
+    ],
+    taskIds: ids('turcin-ponican'),
+  },
+  {
+    id: 'kto-za-pravdu',
+    title: 'Kto za pravdu horí',
+    genre: 'umelecky',
+    source: {
+      kind: 'public-domain',
+      author: 'Karol Kuzmány',
+      yearOfDeath: 1866,
+      work: 'Kto za pravdu horí',
+      edition:
+        'Národní Spevník. Piesne sriadené sú abecedným poriadkom. Druhé rozmnožené vydanie. Ružomberok: Nákladom Kníhtlačiarne Karla Salvu, 1898, s. 165, č. 208 (Digitálna knižnica SNK, uuid:a961b8e8-eb85-494f-b194-6708e86ef148). Upravené: svobodu → slobodu, shrkne → zhŕkne, nesvedie → nezvedie, za slovom „delá“ čiarka (v tlači bodka). Ostatné tvary a interpunkcia veršov sú pôvodné.',
+    },
+    body: [
+      'Kto za pravdu horí v svätej obeti,\nkto za ľudstva právo život posvätí,\nkto nad krivdou biednych slzu vyroní:\nTomu moja pieseň slávou zazvoní.',
+      'Keď zahrmia delá, orol zaveje,\nza slobodu milú kto krv vyleje,\npred ohnivým drakom kto vlasť zacloní:\nTomu moja pieseň slávou zazvoní.',
+      'Kto si stojí slovu, čo priam zhŕkne svet,\nkomu nad statočnosť venca v nebi niet,\nkoho dar nezvedie, hrozba neskloní:\nTomu moja pieseň slávou zazvoní.',
+      'Pán Boh šľachetnosti nebo vystavil,\nvečné on pre podlosť peklo podpálil;\nkto ctí pravdy božskej božské zákony:\nTomu moja pieseň slávou zazvoní.',
+    ],
+    notes: [
+      'horí v svätej obeti – s nadšením sa obetuje; posvätí – zasvätí, venuje; krivda biednych – bezprávie, ktoré trpia chudobní',
+      'orol zaveje – zaveje zástava s orlom; zacloní – ochráni, zakryje vlastným telom',
+      'stojí slovu – drží slovo; čo priam zhŕkne svet – aj keby sa proti nemu zbehol celý svet; venca niet – niet väčšej odmeny',
+      'nezvedie – nezvedie z cesty; neskloní – nezlomí; šľachetnosť – ušľachtilosť, dobrota; podlosť – nízkosť, zlo',
+    ],
+    taskIds: ids('kto-za-pravdu'),
+  },
+  {
+    id: 'v-pesti',
+    title: 'V Pešti',
+    genre: 'umelecky',
+    source: {
+      kind: 'public-domain',
+      author: 'Janko Jesenský',
+      yearOfDeath: 1945,
+      work: 'V Pešti',
+      edition:
+        'Verše J. Jesenského. Liptovský Sv. Mikuláš: Klimeš a Pivko, 1905, s. 149 – 150 (Digitálna knižnica SNK, uuid:46e1862a-e75d-4fde-a900-acd579f7e025). Upravené: hôrskych → horských, s výšky → z výšky, pomlčka. Ostatné tvary (očú, vozduch, pyšno, sťa) a interpunkcia veršov sú pôvodné.',
+    },
+    body: [
+      '(Pešť je časť Budapešti, veľkého mesta na Dunaji.)',
+      'Preč, domov z toho hluku, domov\nku spevu vtákov, šumu stromov,\nku hukotaniu horských riav,\nku vrelým lícam milých hláv,\nta, kde sú teplé ruky stisky,\ni objemy, i poceluj,\nkde blaží bratských rečí struj,\ndňa šumenie, slad nočnej tíšky.',
+      'Preč, preč! Tu duša skukou zmiera,\nblesk očú, radosť líca stiera\na vrásky reže v mladú tvár\nmi blýskajúci trotoár,\nlesk uniform, kríž hodnostára\na biele líca skvelých dám,\nich smelých očú mrazný plam,\nich chladných duší chladná žiara.',
+      'Preč, preč! Tu vozduch špinou plný,\nDunaja tíško plačú vlny,\nže jeho vážny, šíry beh\nvymedzil silný, skalný breh.\nHrad kráľovský do jeho toku\nsa díva z výšky, šumu vĺn\nnevšíma pyšno, luny spln\nsa trasie v ňom sťa slza v oku.',
+      'Na brehu jasot, zun a smiech.\nPreč! domov! – skončiť bôľnu sloku.',
+    ],
+    notes: [
+      'riava – bystrina, horský potok; milých hláv – blízkych ľudí; stisky – stisnutia; objemy – objatia; poceluj – bozk',
+      'struj – prúd; slad – sladkosť; tíška – ticho; skuka – nuda; zmiera – umiera; očú – očí',
+      'trotoár – chodník; hodnostár – vysoký úradník; skvelých – nádherne oblečených; mrazný plam – mrazivý plameň',
+      'vozduch – vzduch; šíry – široký; vymedzil – ohraničil; pyšno – pyšne; luny spln – mesiac v splne; sťa – ako',
+      'jasot – radostný krik; zun – hukot; bôľna – bolestná; sloka – strofa',
+    ],
+    taskIds: ids('v-pesti'),
+  },
 ];

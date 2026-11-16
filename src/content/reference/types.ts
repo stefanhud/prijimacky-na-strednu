@@ -8,7 +8,7 @@ export interface RefItem {
   text: string;
   /** Worked example (math) or sample text (SJL). In SJL, a part in **double asterisks** is highlighted. */
   example: string;
-  /** Where an SJL example comes from, e.g. "báseň Koniec leta". */
+  /** Where an SJL example comes from, e.g. "Janko Kráľ: Orol vták". */
   source?: string;
   /** The example is a literal quote from this reading text (checked in tests). */
   quoteOf?: string;

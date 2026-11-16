@@ -12,11 +12,11 @@ export const SJL_REFERENCE: RefSection[] = [
     items: [
       {
         id: 'lyrika',
-        quoteOf: 'koniec-leta',
+        quoteOf: 'v-pesti',
         title: 'Lyrika',
         text: 'Literárny druh, ktorý vyjadruje pocity, nálady a myšlienky. Nemá dej. Kto v básni hovorí, je lyrický subjekt.',
-        example: 'Už jeseň klope na okná,\nuž hmla sa vlečie nad strechami…',
-        source: 'báseň Koniec leta',
+        example: 'Preč, domov z toho hluku, domov\nku spevu vtákov, šumu stromov…',
+        source: 'Janko Jesenský: V Pešti',
       },
       {
         id: 'epika',
@@ -184,11 +184,11 @@ export const SJL_REFERENCE: RefSection[] = [
       },
       {
         id: 'striedavy',
-        quoteOf: 'koniec-leta',
+        quoteOf: 'detvan',
         title: 'Striedavý rým (ABAB)',
         text: 'Rýmuje sa prvý verš s tretím a druhý so štvrtým.',
-        example: 'Ešte včera leto **spievalo**,\nspievali vtáci, šumel **les**,\nslnko sa nám do okien **smialo** –\nkam sa to všetko stratilo **dnes**?',
-        source: 'báseň Koniec leta',
+        example: 'Stojí vysoká, divá **Poľana**,\nmať stará ohromných **stínov**,\npod ňou dedina Detvou **volaná**,\nmať bujná vysokých **synov**:',
+        source: 'Andrej Sládkovič: Detvan',
       },
       {
         id: 'obkrocny',
@@ -216,11 +216,11 @@ export const SJL_REFERENCE: RefSection[] = [
     items: [
       {
         id: 'epiteton',
-        quoteOf: 'koniec-leta',
+        quoteOf: 'orol-vtak',
         title: 'Epiteton (básnický prívlastok)',
         text: 'Prívlastok, ktorý vec umelecky opisuje a zvýrazňuje jej vlastnosť.',
-        example: 'keď javor **zlatým** plameňom horí',
-        source: 'báseň Koniec leta',
+        example: 'milší mu je **voľný** let,\nnež ten celý **šíry** svet!',
+        source: 'Janko Kráľ: Orol vták',
       },
       {
         id: 'prirovnanie',
@@ -240,11 +240,11 @@ export const SJL_REFERENCE: RefSection[] = [
       },
       {
         id: 'personifikacia',
-        quoteOf: 'koniec-leta',
+        quoteOf: 'v-pesti',
         title: 'Personifikácia (zosobnenie)',
         text: 'Neživá vec, zviera alebo jav dostáva ľudské vlastnosti alebo činnosti.',
-        example: 'Už **jeseň klope** na okná',
-        source: 'báseň Koniec leta',
+        example: 'Dunaja tíško **plačú vlny**',
+        source: 'Janko Jesenský: V Pešti',
       },
       {
         id: 'metonymia',
@@ -262,11 +262,11 @@ export const SJL_REFERENCE: RefSection[] = [
       },
       {
         id: 'anafora',
-        quoteOf: 'koniec-leta',
+        quoteOf: 'kto-za-pravdu',
         title: 'Anafora',
         text: 'Opakovanie toho istého slova na začiatku po sebe idúcich veršov.',
-        example: '**Už** jeseň klope na okná,\n**už** hmla sa vlečie nad strechami,\n**už** voda v potoku je studená',
-        source: 'báseň Koniec leta',
+        example: '**Kto** za pravdu horí v svätej obeti,\n**kto** za ľudstva právo život posvätí,\n**kto** nad krivdou biednych slzu vyroní',
+        source: 'Karol Kuzmány: Kto za pravdu horí',
       },
       {
         id: 'epifora',
@@ -276,11 +276,11 @@ export const SJL_REFERENCE: RefSection[] = [
       },
       {
         id: 'basnicka-otazka',
-        quoteOf: 'koniec-leta',
+        quoteOf: 'k-tatram',
         title: 'Básnická (rečnícka) otázka',
         text: 'Otázka, na ktorú autor nečaká odpoveď. Má čitateľa zaujať alebo vyjadriť pocit.',
-        example: 'kam sa to všetko stratilo dnes?',
-        source: 'báseň Koniec leta',
+        example: 'v tom že raji, v sieni slávy\ntak nešťastný je váš syn?',
+        source: 'Pavol Országh Hviezdoslav: K Tatrám',
       },
       {
         id: 'zvolanie-oslovenie',

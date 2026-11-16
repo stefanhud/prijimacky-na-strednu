@@ -98,32 +98,6 @@ export const TEXTS_2: ReadingText[] = [
     taskIds: ids('generalka'),
   },
   {
-    // Own poem: striedavý rým ABAB, personifikácia, metafora, prirovnanie.
-    id: 'mesto-v-noci',
-    title: 'Mesto v noci',
-    genre: 'umelecky',
-    source: { kind: 'own' },
-    body: [
-      'Mesto si v noci zhaslo okná,\nrieka sa schúlila pod most,\niba lampa stojí samotná\na svieti si len pre radosť.',
-      'Na strechách sedia sivé mačky,\nmesiac im leje mlieko z hviezd,\na vietor hrá sa na schovávačky\nv korunách starých líp a briez.',
-      'Kto by len v takej noci spal,\nkeď svet je tichý ako sen?\nJa pri okne by som tu stál,\nkým nezačne sa nový deň.',
-    ],
-    taskIds: ids('mesto-v-noci'),
-  },
-  {
-    // Own poem: prerývaný rým ABCB, anafora.
-    id: 'kamarat',
-    title: 'Kamarát',
-    genre: 'umelecky',
-    source: { kind: 'own' },
-    body: [
-      'Kamarát nie je ten, čo iba sľúbi,\nkamarát príde, keď je ti zle,\nkamarát vie aj mlčať pri tebe\na podelí sa s tebou o chlieb na stole.',
-      'Kde ho len nájsť, keď ho práve hľadáš?\nNehľadaj ďaleko za horami –\nmožno ti práve teraz zvoní\na čaká s úsmevom za dverami.',
-      'A keď ho máš, tak si ho chráň –\nnie zlatom, nie veľkými slovami,\nlen tým, že aj ty prídeš k nemu,\nkeď mu bude ťažko, s otvorenými rukami.',
-    ],
-    taskIds: ids('kamarat'),
-  },
-  {
     // Own náučný text (výkladový slohový postup). Facts checked in the two sources below.
     id: 'duha',
     title: 'Ako vzniká dúha',

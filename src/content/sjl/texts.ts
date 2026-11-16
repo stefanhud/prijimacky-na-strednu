@@ -41,19 +41,6 @@ export const READING_TEXTS: ReadingText[] = [
     taskIds: ['sjl-strecha-1', 'sjl-strecha-2', 'sjl-strecha-3', 'sjl-strecha-4', 'sjl-strecha-5', 'sjl-strecha-6', 'sjl-strecha-7'],
   },
   {
-    // Own poem (lyrika): striedavý rým ABAB, anafora, personifikácia, epiteton, básnická otázka.
-    id: 'koniec-leta',
-    title: 'Koniec leta',
-    genre: 'umelecky',
-    source: { kind: 'own' },
-    body: [
-      'Ešte včera leto spievalo,\nspievali vtáci, šumel les,\nslnko sa nám do okien smialo –\nkam sa to všetko stratilo dnes?',
-      'Už jeseň klope na okná,\nuž hmla sa vlečie nad strechami,\nuž voda v potoku je studená\na lavičky sú v parku samy.',
-      'Nesmúť – aj jeseň vie byť krásna,\nkeď javor zlatým plameňom horí,\nkeď každá noc je hviezdna, jasná\na vietor šepká o mori.',
-    ],
-    taskIds: ['sjl-leto-1', 'sjl-leto-2', 'sjl-leto-3', 'sjl-leto-4', 'sjl-leto-5', 'sjl-leto-6', 'sjl-leto-7'],
-  },
-  {
     // Nesúvislý text (tabuľka). Made-up but realistic data.
     id: 'kruzky',
     title: 'Krúžky v centre voľného času',

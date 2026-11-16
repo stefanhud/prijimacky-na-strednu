@@ -376,9 +376,9 @@ Kilo znamená tisíc.
 
 Literárny druh, ktorý vyjadruje pocity, nálady a myšlienky. Nemá dej. Kto v básni hovorí, je lyrický subjekt.
 
-> Príklad: Už jeseň klope na okná,  
-> už hmla sa vlečie nad strechami…  
-> — báseň Koniec leta
+> Príklad: Preč, domov z toho hluku, domov  
+> ku spevu vtákov, šumu stromov…  
+> — Janko Jesenský: V Pešti
 
 ### Epika
 
@@ -538,11 +538,11 @@ Rýmujú sa dva susedné verše: prvý s druhým, tretí so štvrtým.
 
 Rýmuje sa prvý verš s tretím a druhý so štvrtým.
 
-> Príklad: Ešte včera leto **spievalo**,  
-> spievali vtáci, šumel **les**,  
-> slnko sa nám do okien **smialo** –  
-> kam sa to všetko stratilo **dnes**?  
-> — báseň Koniec leta
+> Príklad: Stojí vysoká, divá **Poľana**,  
+> mať stará ohromných **stínov**,  
+> pod ňou dedina Detvou **volaná**,  
+> mať bujná vysokých **synov**:  
+> — Andrej Sládkovič: Detvan
 
 ### Obkročný rým (ABBA)
 
@@ -574,8 +574,9 @@ Verš alebo skupina veršov, ktorá sa v básni či piesni pravidelne opakuje.
 
 Prívlastok, ktorý vec umelecky opisuje a zvýrazňuje jej vlastnosť.
 
-> Príklad: keď javor **zlatým** plameňom horí  
-> — báseň Koniec leta
+> Príklad: milší mu je **voľný** let,  
+> než ten celý **šíry** svet!  
+> — Janko Kráľ: Orol vták
 
 ### Prirovnanie
 
@@ -596,8 +597,8 @@ Prenesenie pomenovania z jednej veci na inú na základe podobnosti – bez slov
 
 Neživá vec, zviera alebo jav dostáva ľudské vlastnosti alebo činnosti.
 
-> Príklad: Už **jeseň klope** na okná  
-> — báseň Koniec leta
+> Príklad: Dunaja tíško **plačú vlny**  
+> — Janko Jesenský: V Pešti
 
 ### Metonymia
 
@@ -616,10 +617,10 @@ Zámerné zveličenie, ktoré zdôrazňuje pocit alebo vlastnosť.
 
 Opakovanie toho istého slova na začiatku po sebe idúcich veršov.
 
-> Príklad: **Už** jeseň klope na okná,  
-> **už** hmla sa vlečie nad strechami,  
-> **už** voda v potoku je studená  
-> — báseň Koniec leta
+> Príklad: **Kto** za pravdu horí v svätej obeti,  
+> **kto** za ľudstva právo život posvätí,  
+> **kto** nad krivdou biednych slzu vyroní  
+> — Karol Kuzmány: Kto za pravdu horí
 
 ### Epifora
 
@@ -632,8 +633,9 @@ Opakovanie toho istého slova na konci po sebe idúcich veršov.
 
 Otázka, na ktorú autor nečaká odpoveď. Má čitateľa zaujať alebo vyjadriť pocit.
 
-> Príklad: kam sa to všetko stratilo dnes?  
-> — báseň Koniec leta
+> Príklad: v tom že raji, v sieni slávy  
+> tak nešťastný je váš syn?  
+> — Pavol Országh Hviezdoslav: K Tatrám
 
 ### Zvolanie a oslovenie
 
