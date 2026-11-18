@@ -1385,6 +1385,114 @@ D) 10";"3";"";"Obe svetlá bliknú naraz vždy po n(30; 45) = 90 sekundách. 5 m
 B) 18
 C) 27
 D) 22";"21";"";"Bez žiakov, ktorí zostali navyše, by sa počet dal rozdeliť po 6 aj po 9, bol by teda násobkom čísla n(6; 9) = 18: 18, 36, 54, … Skutočný počet je o 3 väčší: 21, 39, 57, … Medzi 20 a 30 leží len 21.";"18 sa dá rozdeliť do skupín po 6 aj po 9 bezo zvyšku – žiaci navyše by nezostali. A číslo, ktoré vyhovuje len jednej veľkosti skupín, nestačí.";"draft"
+"utvary-z-obrazka:open:101";"Matematika";"Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah";"otvorená";"stredná";"";"Obrázok: Pôdorys v tvare písmena L so šiestimi stranami. Označené sú štyri: dolná 11 m, ľavá 9 m, horná 7 m a pravá 4 m. Dve strany vo vyrezanom rohu označené nie sú.
+
+Na obrázku je pôdorys dielne. Všetky susedné strany pôdorysu sú na seba kolmé. Aký obvod má dielňa?";"";"40 m";"";"Dve strany na obrázku nie sú označené: vodorovná meria 11 − 7 = 4 m, zvislá 9 − 4 = 5 m. Obvod: 11 + 4 + 4 + 5 + 7 + 9 = 40 m. (Rovnaký obvod má obdĺžnik 11 m × 9 m.)";"Na obrázku sú označené len štyri strany, pôdorys ich má šesť. Dve chýbajúce dĺžky treba dopočítať a pripočítať.";"draft"
+"utvary-z-obrazka:open:202";"Matematika";"Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah";"otvorená";"stredná";"";"Obrázok: Pôdorys v tvare písmena L so šiestimi stranami. Označené sú štyri: dolná 11 m, ľavá 7 m, horná 8 m a pravá 5 m. Dve strany vo vyrezanom rohu označené nie sú.
+
+Na obrázku je pôdorys terasy. Všetky susedné strany pôdorysu sú na seba kolmé. Aký obvod má terasa?";"";"36 m";"";"Dve strany na obrázku nie sú označené: vodorovná meria 11 − 8 = 3 m, zvislá 7 − 5 = 2 m. Obvod: 11 + 5 + 3 + 2 + 8 + 7 = 36 m. (Rovnaký obvod má obdĺžnik 11 m × 7 m.)";"Na obrázku sú označené len štyri strany, pôdorys ich má šesť. Dve chýbajúce dĺžky treba dopočítať a pripočítať.";"draft"
+"utvary-z-obrazka:open:303";"Matematika";"Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah";"otvorená";"ťažká";"";"Obrázok: Päťuholník: obdĺžnik široký 24 dm a vysoký 18 dm, na ňom rovnoramenný trojuholník vysoký 5 dm (výška je vyznačená vedľa obrázka). Šikmé strany trojuholníka označené nie sú.
+
+Na obrázku je predná stena záhradného domčeka: obdĺžnik, na ktorom je rovnoramenný trojuholník. Aký obvod má celá stena?";"";"86 dm";"";"Šikmá strana strechy je preponou pravouhlého trojuholníka s odvesnami 12 dm (polovica šírky) a 5 dm: √(12² + 5²) = √169 = 13 dm. Obvod steny: 24 + 2 · 18 + 2 · 13 = 86 dm.";"Čiarkovaná čiara medzi obdĺžnikom a trojuholníkom leží vnútri steny – do obvodu nepatrí. Odvesnou trojuholníka je polovica šírky steny, nie celá šírka.";"draft"
+"utvary-z-obrazka:mc:404";"Matematika";"Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah";"uzavretá";"ťažká";"";"Obrázok: Pravouhlý lichobežník: dolná základňa 17 cm, horná základňa 9 cm, ľavé rameno kolmé na základne 6 cm. Pravé šikmé rameno nie je označené.
+
+Na obrázku je pravouhlý lichobežník. Aký je jeho obvod?";"A) 42 cm
+B) 32 cm
+C) 38 cm
+D) 40 cm";"42 cm";"";"Šikmé rameno na obrázku označené nie je. Je preponou pravouhlého trojuholníka s odvesnami 17 − 9 = 8 cm a 6 cm: √(8² + 6²) = √100 = 10 cm. Obvod: 17 + 10 + 9 + 6 = 42 cm.";"Štvrtú stranu nemožno vynechať ani odhadnúť. Nie je to ani rozdiel základní (8 cm) – ten je len jednou odvesnou trojuholníka, ktorého preponou je šikmé rameno.";"draft"
+"utvary-z-obrazka:mc:505";"Matematika";"Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah";"uzavretá";"stredná";"";"Obrázok: Pôdorys v tvare písmena L so šiestimi stranami. Označené sú štyri: dolná 11 m, ľavá 6 m, horná 3 m a pravá 4 m. Dve strany vo vyrezanom rohu označené nie sú.
+
+Na obrázku je pôdorys dielne. Všetky susedné strany pôdorysu sú na seba kolmé. Aký obvod má dielňa?";"A) 34 m
+B) 24 m
+C) 44 m
+D) 17 m";"34 m";"";"Dve strany na obrázku nie sú označené: vodorovná meria 11 − 3 = 8 m, zvislá 6 − 4 = 2 m. Obvod: 11 + 4 + 8 + 2 + 3 + 6 = 34 m. (Rovnaký obvod má obdĺžnik 11 m × 6 m.)";"Na obrázku sú označené len štyri strany, pôdorys ich má šesť. Dve chýbajúce dĺžky treba dopočítať a pripočítať.";"draft"
+"utvary-z-obrazka:mc:606";"Matematika";"Geometria a meranie – Trojuholníky a štvoruholníky: obvod a obsah";"uzavretá";"ťažká";"";"Obrázok: Päťuholník: obdĺžnik široký 30 dm a vysoký 14 dm, na ňom rovnoramenný trojuholník vysoký 8 dm (výška je vyznačená vedľa obrázka). Šikmé strany trojuholníka označené nie sú.
+
+Na obrázku je predná stena záhradného domčeka: obdĺžnik, na ktorom je rovnoramenný trojuholník. Aký obvod má celá stena?";"A) 92 dm
+B) 74 dm
+C) 122 dm
+D) 75 dm";"92 dm";"";"Šikmá strana strechy je preponou pravouhlého trojuholníka s odvesnami 15 dm (polovica šírky) a 8 dm: √(15² + 8²) = √289 = 17 dm. Obvod steny: 30 + 2 · 14 + 2 · 17 = 92 dm.";"Čiarkovaná čiara medzi obdĺžnikom a trojuholníkom leží vnútri steny – do obvodu nepatrí. Odvesnou trojuholníka je polovica šírky steny, nie celá šírka.";"draft"
+"kruh-z-obrazka:open:101";"Matematika";"Geometria a meranie – Kruh a kružnica: obvod a obsah";"otvorená";"stredná";"";"Obrázok: Štvorec so stranou 12 cm, do ktorého je vpísaný kruh (dotýka sa všetkých štyroch strán). Vyfarbená je časť štvorca mimo kruhu.
+
+Do štvorca na obrázku je vpísaný kruh. Aký obsah má vyfarbená časť štvorca? Počítaj s π = 3,14.";"";"30,96 cm²";"";"Štvorec: 12 · 12 = 144 cm². Polomer kruhu je polovica strany: r = 6 cm, obsah kruhu π · r² = 3,14 · 36 = 113,04 cm². Vyfarbená časť: 144 − 113,04 = 30,96 cm².";"Strana štvorca (12 cm) je priemer vpísaného kruhu, nie polomer. A 113,04 cm² je obsah kruhu – vyfarbená je časť okolo neho.";"draft"
+"kruh-z-obrazka:open:202";"Matematika";"Geometria a meranie – Kruh a kružnica: obvod a obsah";"otvorená";"stredná";"";"Obrázok: Štvorec so stranou 20 cm, do ktorého je vpísaný kruh (dotýka sa všetkých štyroch strán). Vyfarbená je časť štvorca mimo kruhu.
+
+Do štvorca na obrázku je vpísaný kruh. Aký obsah má vyfarbená časť štvorca? Počítaj s π = 3,14.";"";"86 cm²";"";"Štvorec: 20 · 20 = 400 cm². Polomer kruhu je polovica strany: r = 10 cm, obsah kruhu π · r² = 3,14 · 100 = 314 cm². Vyfarbená časť: 400 − 314 = 86 cm².";"Strana štvorca (20 cm) je priemer vpísaného kruhu, nie polomer. A 314 cm² je obsah kruhu – vyfarbená je časť okolo neho.";"draft"
+"kruh-z-obrazka:open:303";"Matematika";"Geometria a meranie – Kruh a kružnica: obvod a obsah";"otvorená";"ťažká";"";"Obrázok: Ihrisko: obdĺžnik dlhý 80 m a široký 40 m, ku ktorého kratším stranám sú pripojené polkruhy s priemerom 40 m. Hranice medzi obdĺžnikom a polkruhmi sú čiarkované.
+
+Ihrisko na obrázku tvorí obdĺžnik a dva polkruhy. Aký obsah má celé ihrisko? Počítaj s π = 3,14.";"";"4 456 m²";"";"Obdĺžnik: 80 · 40 = 3200 m². Dva polkruhy s polomerom 40 : 2 = 20 m dajú spolu celý kruh: π · r² = 3,14 · 400 = 1 256 m². Spolu: 3200 + 1 256 = 4 456 m².";"Šírka ihriska (40 m) je priemer polkruhov – polomer je 20 m. Dva polkruhy tvoria spolu jeden kruh.";"draft"
+"kruh-z-obrazka:mc:404";"Matematika";"Geometria a meranie – Kruh a kružnica: obvod a obsah";"uzavretá";"ťažká";"";"Obrázok: Štvorec so stranou 20 cm. Z ľavého dolného vrcholu je nakreslená štvrtina kruhu s polomerom rovným strane štvorca – oblúk spája pravý dolný a ľavý horný vrchol. Vyfarbená je časť štvorca mimo štvrtiny kruhu.
+
+V štvorci na obrázku je štvrtina kruhu, ktorého stred leží vo vrchole štvorca. Aký obsah má vyfarbená časť štvorca? Počítaj s π = 3,14.";"A) 86 cm²
+B) 314 cm²
+C) 368,6 cm²
+D) 400 cm²";"86 cm²";"";"Polomer kruhu je strana štvorca: r = 20 cm. Celý kruh by mal π · r² = 3,14 · 400 = 1 256 cm², jeho štvrtina 1 256 : 4 = 314 cm². Štvorec: 20 · 20 = 400 cm². Vyfarbená časť: 400 − 314 = 86 cm².";"314 cm² je obsah štvrtiny kruhu – vyfarbený je zvyšok štvorca. Polomerom je celá strana štvorca, nie jej polovica.";"draft"
+"kruh-z-obrazka:mc:505";"Matematika";"Geometria a meranie – Kruh a kružnica: obvod a obsah";"uzavretá";"stredná";"";"Obrázok: Štvorec so stranou 20 cm, do ktorého je vpísaný kruh (dotýka sa všetkých štyroch strán). Vyfarbená je časť štvorca mimo kruhu.
+
+Do štvorca na obrázku je vpísaný kruh. Aký obsah má vyfarbená časť štvorca? Počítaj s π = 3,14.";"A) 86 cm²
+B) 314 cm²
+C) 337,2 cm²
+D) 368,6 cm²";"86 cm²";"";"Štvorec: 20 · 20 = 400 cm². Polomer kruhu je polovica strany: r = 10 cm, obsah kruhu π · r² = 3,14 · 100 = 314 cm². Vyfarbená časť: 400 − 314 = 86 cm².";"Strana štvorca (20 cm) je priemer vpísaného kruhu, nie polomer. A 314 cm² je obsah kruhu – vyfarbená je časť okolo neho.";"draft"
+"kruh-z-obrazka:mc:606";"Matematika";"Geometria a meranie – Kruh a kružnica: obvod a obsah";"uzavretá";"ťažká";"";"Obrázok: Ihrisko: obdĺžnik dlhý 60 m a široký 40 m, ku ktorého kratším stranám sú pripojené polkruhy s priemerom 40 m. Hranice medzi obdĺžnikom a polkruhmi sú čiarkované.
+
+Ihrisko na obrázku tvorí obdĺžnik a dva polkruhy. Aký obsah má celé ihrisko? Počítaj s π = 3,14.";"A) 3 656 m²
+B) 7 424 m²
+C) 3 028 m²
+D) 4 912 m²";"3 656 m²";"";"Obdĺžnik: 60 · 40 = 2400 m². Dva polkruhy s polomerom 40 : 2 = 20 m dajú spolu celý kruh: π · r² = 3,14 · 400 = 1 256 m². Spolu: 2400 + 1 256 = 3 656 m².";"Šírka ihriska (40 m) je priemer polkruhov – polomer je 20 m. Dva polkruhy tvoria spolu jeden kruh.";"draft"
+"uhly-z-obrazka:open:101";"Matematika";"Geometria a meranie – Uhly";"otvorená";"stredná";"";"Obrázok: Trojuholník, ktorého dolná strana je predĺžená doprava za vrchol. Vnútorný uhol pri ľavom dolnom vrchole má 58°, vonkajší uhol pri pravom dolnom vrchole 112°. Uhol x je pri hornom vrchole.
+
+Na obrázku je trojuholník, ktorého jedna strana je predĺžená za vrchol. Aká je veľkosť uhla x?";"";"54°";"";"Vnútorný uhol pri pravom vrchole je vedľajší k uhlu 112°: 180° − 112° = 68°. Súčet uhlov v trojuholníku je 180°: x = 180° − 58° − 68° = 54°. (Kratšie: vonkajší uhol sa rovná súčtu dvoch vnútorných uhlov pri ostatných vrcholoch, x = 112° − 58°.)";"Uhol 112° neleží v trojuholníku – je to vonkajší uhol. Do súčtu 180° patrí jeho vedľajší uhol 68°.";"draft"
+"uhly-z-obrazka:open:202";"Matematika";"Geometria a meranie – Uhly";"otvorená";"stredná";"";"Obrázok: Trojuholník, ktorého dolná strana je predĺžená doprava za vrchol. Vnútorný uhol pri ľavom dolnom vrchole má 64°, vonkajší uhol pri pravom dolnom vrchole 106°. Uhol x je pri hornom vrchole.
+
+Na obrázku je trojuholník, ktorého jedna strana je predĺžená za vrchol. Aká je veľkosť uhla x?";"";"42°";"";"Vnútorný uhol pri pravom vrchole je vedľajší k uhlu 106°: 180° − 106° = 74°. Súčet uhlov v trojuholníku je 180°: x = 180° − 64° − 74° = 42°. (Kratšie: vonkajší uhol sa rovná súčtu dvoch vnútorných uhlov pri ostatných vrcholoch, x = 106° − 64°.)";"Uhol 106° neleží v trojuholníku – je to vonkajší uhol. Do súčtu 180° patrí jeho vedľajší uhol 74°.";"draft"
+"uhly-z-obrazka:open:303";"Matematika";"Geometria a meranie – Uhly";"otvorená";"stredná";"";"Obrázok: Štvoruholník. Vnútorné uhly: pri ľavom dolnom vrchole 75°, pri pravom dolnom vrchole 95°, pri pravom hornom vrchole x, pri ľavom hornom vrchole 100°.
+
+Aká je veľkosť uhla x v štvoruholníku na obrázku?";"";"90°";"";"Súčet vnútorných uhlov štvoruholníka je 360°: x = 360° − (75° + 95° + 100°) = 360° − 270° = 90°.";"Súčet uhlov 180° platí pre trojuholník. Štvoruholník sa dá rozdeliť uhlopriečkou na dva trojuholníky, jeho uhly majú spolu 2 · 180° = 360°.";"draft"
+"uhly-z-obrazka:mc:404";"Matematika";"Geometria a meranie – Uhly";"uzavretá";"stredná";"";"Obrázok: Rovnoramenný trojuholník ABC so základňou AB dole a vrcholom C hore. Uhol pri vrchole A má 39°, uhol x je pri vrchole C.
+
+Trojuholník ABC na obrázku je rovnoramenný so základňou AB. Aká je veľkosť uhla x?";"A) 102°
+B) 141°
+C) 51°
+D) 39°";"102°";"";"Uhly pri základni rovnoramenného trojuholníka sú rovnaké, aj uhol pri vrchole B má teda 39°. Na uhol x zostáva 180° − 2 · 39° = 102°.";"180° − 39° = 141° počíta len s jedným uhlom pri základni – pri základni sú dva rovnaké.";"draft"
+"uhly-z-obrazka:mc:505";"Matematika";"Geometria a meranie – Uhly";"uzavretá";"stredná";"";"Obrázok: Trojuholník, ktorého dolná strana je predĺžená doprava za vrchol. Vnútorný uhol pri ľavom dolnom vrchole má 62°, vonkajší uhol pri pravom dolnom vrchole 115°. Uhol x je pri hornom vrchole.
+
+Na obrázku je trojuholník, ktorého jedna strana je predĺžená za vrchol. Aká je veľkosť uhla x?";"A) 53°
+B) 65°
+C) 127°
+D) 118°";"53°";"";"Vnútorný uhol pri pravom vrchole je vedľajší k uhlu 115°: 180° − 115° = 65°. Súčet uhlov v trojuholníku je 180°: x = 180° − 62° − 65° = 53°. (Kratšie: vonkajší uhol sa rovná súčtu dvoch vnútorných uhlov pri ostatných vrcholoch, x = 115° − 62°.)";"Uhol 115° neleží v trojuholníku – je to vonkajší uhol. Do súčtu 180° patrí jeho vedľajší uhol 65°.";"draft"
+"uhly-z-obrazka:mc:606";"Matematika";"Geometria a meranie – Uhly";"uzavretá";"stredná";"";"Obrázok: Štvoruholník. Vnútorné uhly: pri ľavom dolnom vrchole 75°, pri pravom dolnom vrchole 80°, pri pravom hornom vrchole 90°, pri ľavom hornom vrchole x.
+
+Aká je veľkosť uhla x v štvoruholníku na obrázku?";"A) 115°
+B) 65°
+C) 80°
+D) 125°";"115°";"";"Súčet vnútorných uhlov štvoruholníka je 360°: x = 360° − (75° + 80° + 90°) = 360° − 245° = 115°.";"Súčet uhlov 180° platí pre trojuholník. Štvoruholník sa dá rozdeliť uhlopriečkou na dva trojuholníky, jeho uhly majú spolu 2 · 180° = 360°.";"draft"
+"pytagoras-z-obrazka:open:101";"Matematika";"Geometria a meranie – Pytagorova veta";"otvorená";"ťažká";"";"Obrázok: Obdĺžnik s uhlopriečkou z ľavého dolného do pravého horného vrcholu. Označená je pravá strana 10 cm a uhlopriečka 26 cm.
+
+Na obrázku je obdĺžnik s vyznačenou uhlopriečkou. Aký je jeho obvod?";"";"68 cm";"";"Uhlopriečka delí obdĺžnik na dva pravouhlé trojuholníky, v ktorých je preponou. Druhá strana obdĺžnika: √(26² − 10²) = √576 = 24 cm. Obvod: 2 · (24 + 10) = 68 cm.";"Uhlopriečka (26 cm) nie je strana obdĺžnika – do obvodu nepatrí. Druhú stranu treba vypočítať Pytagorovou vetou.";"draft"
+"pytagoras-z-obrazka:open:202";"Matematika";"Geometria a meranie – Pytagorova veta";"otvorená";"ťažká";"";"Obrázok: Obdĺžnik s uhlopriečkou z ľavého dolného do pravého horného vrcholu. Označená je dolná strana 24 cm a uhlopriečka 30 cm.
+
+Na obrázku je obdĺžnik s vyznačenou uhlopriečkou. Aký je jeho obvod?";"";"84 cm";"";"Uhlopriečka delí obdĺžnik na dva pravouhlé trojuholníky, v ktorých je preponou. Druhá strana obdĺžnika: √(30² − 24²) = √324 = 18 cm. Obvod: 2 · (24 + 18) = 84 cm.";"Uhlopriečka (30 cm) nie je strana obdĺžnika – do obvodu nepatrí. Druhú stranu treba vypočítať Pytagorovou vetou.";"draft"
+"pytagoras-z-obrazka:open:303";"Matematika";"Geometria a meranie – Pytagorova veta";"otvorená";"ťažká";"";"Obrázok: Štvoruholník rozdelený uhlopriečkou na dva pravouhlé trojuholníky. Dolný má odvesny 12 cm (dole) a 16 cm (vpravo) a pravý uhol medzi nimi. Horný má pravý uhol pri pravom hornom vrchole dolného trojuholníka, jeho odvesnami sú spoločná uhlopriečka a strana 21 cm; jeho prepona je strana x.
+
+Štvoruholník na obrázku je zložený z dvoch pravouhlých trojuholníkov. Aká dlhá je strana x?";"";"29 cm";"";"Spoločná strana oboch trojuholníkov je preponou dolného trojuholníka: √(12² + 16²) = √400 = 20 cm. V hornom trojuholníku je odvesnou, druhá odvesna má 21 cm a strana x je prepona: x = √(20² + 21²) = √841 = 29 cm.";"20 cm je dĺžka spoločnej strany – to je len prvý krok. Strana x je preponou druhého trojuholníka.";"draft"
+"pytagoras-z-obrazka:mc:404";"Matematika";"Geometria a meranie – Pytagorova veta";"uzavretá";"ťažká";"";"Obrázok: Obdĺžnik s uhlopriečkou z ľavého dolného do pravého horného vrcholu. Označená je dolná strana 24 cm a uhlopriečka 30 cm.
+
+Na obrázku je obdĺžnik s vyznačenou uhlopriečkou. Aký je jeho obsah?";"A) 432 cm²
+B) 720 cm²
+C) 216 cm²
+D) 84 cm²";"432 cm²";"";"Uhlopriečka delí obdĺžnik na dva pravouhlé trojuholníky, v ktorých je preponou. Druhá strana obdĺžnika: √(30² − 24²) = √324 = 18 cm. Obsah: 24 · 18 = 432 cm².";"24 · 30 = 720 cm² násobí stranu uhlopriečkou. Obsah obdĺžnika je súčin jeho dvoch strán – druhú treba najprv vypočítať.";"draft"
+"pytagoras-z-obrazka:mc:505";"Matematika";"Geometria a meranie – Pytagorova veta";"uzavretá";"ťažká";"";"Obrázok: Obdĺžnik s uhlopriečkou z ľavého dolného do pravého horného vrcholu. Označená je pravá strana 10 cm a uhlopriečka 26 cm.
+
+Na obrázku je obdĺžnik s vyznačenou uhlopriečkou. Aký je jeho obvod?";"A) 68 cm
+B) 72 cm
+C) 60 cm
+D) 46 cm";"68 cm";"";"Uhlopriečka delí obdĺžnik na dva pravouhlé trojuholníky, v ktorých je preponou. Druhá strana obdĺžnika: √(26² − 10²) = √576 = 24 cm. Obvod: 2 · (24 + 10) = 68 cm.";"Uhlopriečka (26 cm) nie je strana obdĺžnika – do obvodu nepatrí. Druhú stranu treba vypočítať Pytagorovou vetou.";"draft"
+"pytagoras-z-obrazka:mc:606";"Matematika";"Geometria a meranie – Pytagorova veta";"uzavretá";"ťažká";"";"Obrázok: Štvoruholník rozdelený uhlopriečkou na dva pravouhlé trojuholníky. Dolný má odvesny 16 cm (dole) a 12 cm (vpravo) a pravý uhol medzi nimi. Horný má pravý uhol pri pravom hornom vrchole dolného trojuholníka, jeho odvesnami sú spoločná uhlopriečka a strana 15 cm; jeho prepona je strana x.
+
+Štvoruholník na obrázku je zložený z dvoch pravouhlých trojuholníkov. Aká dlhá je strana x?";"A) 25 cm
+B) 20 cm
+C) 35 cm
+D) 43 cm";"25 cm";"";"Spoločná strana oboch trojuholníkov je preponou dolného trojuholníka: √(16² + 12²) = √400 = 20 cm. V hornom trojuholníku je odvesnou, druhá odvesna má 15 cm a strana x je prepona: x = √(20² + 15²) = √625 = 25 cm.";"20 cm je dĺžka spoločnej strany – to je len prvý krok. Strana x je preponou druhého trojuholníka.";"draft"
 "zadanie-cyklotrasa-1:open:101";"Matematika";"Vzťahy, tabuľky, diagramy – Závislosti z praxe: tarify, cestovné poriadky";"otvorená";"stredná";"";"Zadanie Cyklotrasa
 Žiaci 9. A boli na cyklistickom výlete. Trasu si rozdelili na tri úseky. V tabuľke je dĺžka každého úseku a čas, ktorý na ňom strávili jazdou.
 Úsek | Dĺžka | Čas jazdy

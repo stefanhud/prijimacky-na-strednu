@@ -46,6 +46,8 @@ interface TaskBase {
   grid?: GridFigure;
   /** A number line with marked points (math: reading a point, properties of a number). */
   numberLine?: NumberLine;
+  /** A drawn geometric figure with labelled sides or angles. */
+  figure?: Figure;
   /** Math: the „zadanie“ this task shares with one or two other tasks (shown above the prompt). */
   stimulus?: Stimulus;
   reviewStatus: ReviewStatus;
@@ -112,6 +114,46 @@ export interface GridFigure {
   labels?: { cell: GridCell; text: string }[];
   /** Named grid points [x, y] (corners on a cube net), drawn as dots with their letter. */
   points?: { at: [number, number]; label: string }[];
+}
+
+/** A point of a drawn figure in the figure's own units: x to the right, y downwards. */
+export type FigurePoint = [number, number];
+
+/**
+ * A shaded area of a figure. 'paper' has the colour of the background: drawn after a 'shade' it
+ * cuts a hole into it (a circle in a shaded square). `clip` keeps only the part of a circle inside
+ * a rectangle (a half or a quarter of it).
+ */
+export type FigureFill =
+  | { shape: 'rect'; from: FigurePoint; to: FigurePoint; tone: 'shade' | 'paper' }
+  | { shape: 'circle'; center: FigurePoint; r: number; tone: 'shade' | 'paper'; clip?: { from: FigurePoint; to: FigurePoint } };
+
+/**
+ * A geometric figure drawn with lines, circles and labels: a triangle with its sides labelled, a
+ * trapezoid with its height, a circle in a square, angles between lines. It is drawn to scale from
+ * the task's own numbers (src/content/math/figure.ts), so the tests can measure it. Everything is
+ * drawn with plain views (src/ui/figure-drawing.tsx) – no drawing library in the app.
+ */
+export interface Figure {
+  /** Size of the picture in figure units; the width is always the same, so labels keep their size. */
+  width: number;
+  height: number;
+  /** Shaded areas, drawn first and in this order. */
+  fills?: FigureFill[];
+  /** Closed outlines, vertices in order. */
+  polygons?: FigurePoint[][];
+  /** Single segments: a height, a diagonal, a line that goes on beyond a vertex. `thin`: a dimension line beside the shape. */
+  lines?: { from: FigurePoint; to: FigurePoint; dashed?: boolean; thin?: boolean }[];
+  /** Circles and parts of them. Angles in degrees, 0 = to the right, counter-clockwise; without them a whole circle. */
+  arcs?: { center: FigurePoint; r: number; from?: number; to?: number; dashed?: boolean }[];
+  /** Right-angle marks: a small square in the corner `at` between the sides towards `a` and `b`. */
+  rightAngles?: { at: FigurePoint; a: FigurePoint; b: FigurePoint }[];
+  /** Angle marks: a small arc in the corner `at` between the sides towards `a` and `b`. */
+  angles?: { at: FigurePoint; a: FigurePoint; b: FigurePoint }[];
+  /** Text centred at `at`: a length beside a side, the name of a point, the size of an angle. `unknown`: what the task asks for (x, in red). */
+  labels: { at: FigurePoint; text: string; unknown?: boolean }[];
+  /** The figure in words – for screen readers and the review sheets. */
+  description: string;
 }
 
 /**

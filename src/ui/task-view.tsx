@@ -9,6 +9,7 @@ import type { CheckResult } from '@/engine/check';
 import type { SessionItem } from '@/engine/session';
 
 import { Chunky, Txt } from './components';
+import { FigureDrawing } from './figure-drawing';
 import { reportTask } from './report';
 import { Icon } from './icon';
 import { PenCheck, PenCross, PenStrike } from './notebook';
@@ -45,6 +46,7 @@ export function TaskView({ item, answer, onChange, revealed, result, onSubmitEdi
       {task.chart && <BarChart chart={task.chart} subject={task.subject} />}
       {task.grid && <GridDrawing grid={task.grid} subject={task.subject} revealed={revealed} />}
       {task.numberLine && <NumberLineDrawing line={task.numberLine} subject={task.subject} />}
+      {task.figure && <FigureDrawing figure={task.figure} subject={task.subject} />}
       {task.type === 'mc' ? (
         <McOptions options={item.options ?? task.options} task={task} answer={answer} onChange={onChange} revealed={revealed} />
       ) : (

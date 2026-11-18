@@ -1,5 +1,5 @@
 import { topicArea } from '../topics';
-import type { AnswerKind, Difficulty, GridFigure, NumberLine, Stimulus, Subject, Task, TaskType, TextChart, TextTable } from '../types';
+import type { AnswerKind, Difficulty, Figure, GridFigure, NumberLine, Stimulus, Subject, Task, TaskType, TextChart, TextTable } from '../types';
 import { createRng, type Rng } from './rng';
 
 export interface Variant {
@@ -31,6 +31,7 @@ export interface Generated {
   chart?: TextChart;
   grid?: GridFigure;
   numberLine?: NumberLine;
+  figure?: Figure;
   /** The list entry the task is built from (a snippet, a genre). A drill uses each entry only once. */
   item?: string;
   /** A task of a set: the shared „zadanie“ and the id of its set (the seed is added by generateTask). */
@@ -110,6 +111,7 @@ export function generateTask(template: MathTemplate, type: TaskType, seed: numbe
     ...(g.chart ? { chart: g.chart } : null),
     ...(g.grid ? { grid: g.grid } : null),
     ...(g.numberLine ? { numberLine: g.numberLine } : null),
+    ...(g.figure ? { figure: g.figure } : null),
     ...(g.stimulus ? { stimulus: stimulusOf(g.stimulus, seed) } : null),
   };
   if (type === 'mc') {

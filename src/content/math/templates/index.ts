@@ -65,6 +65,10 @@ import { slovneUlohyViac } from './slovne-ulohy-viac';
 import { suradniceUtvary } from './suradnice-utvary';
 import { celeCislaUvahy } from './cele-cisla-uvahy';
 import { delitelnostVPraxi } from './delitelnost-v-praxi';
+import { utvaryZObrazka } from './utvary-z-obrazka';
+import { kruhZObrazka } from './kruh-z-obrazka';
+import { uhlyZObrazka } from './uhly-z-obrazka';
+import { pytagorasZObrazka } from './pytagoras-z-obrazka';
 
 /**
  * Generator templates. The first 10 are the ones listed in docs/obsah-matematika.md; the next 14
@@ -144,4 +148,9 @@ export const MATH_TEMPLATES: MathTemplate[] = [
   suradniceUtvary,
   celeCislaUvahy,
   delitelnostVPraxi,
+  // Tasks whose numbers are only in a drawn figure (2026-11-17).
+  utvaryZObrazka,
+  kruhZObrazka,
+  uhlyZObrazka,
+  pytagorasZObrazka,
 ];

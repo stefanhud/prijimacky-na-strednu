@@ -1,7 +1,7 @@
 import { findText } from '../src/content';
 import { findTopic, areasOf } from '../src/content/topics';
 import { fmtNum } from '../src/content/format';
-import type { GridFigure, NumberLine, Stimulus, Task, TextChart, TextTable } from '../src/content/types';
+import type { Figure, GridFigure, NumberLine, Stimulus, Task, TextChart, TextTable } from '../src/content/types';
 
 export const LETTERS = ['A', 'B', 'C', 'D'];
 export const DIFFICULTY = { 1: 'ľahká', 2: 'stredná', 3: 'ťažká' } as const;
@@ -48,7 +48,7 @@ export function numberLineText(line: NumberLine): string {
 }
 
 /** A table or chart shown with a task or a reading text, as Markdown. */
-export function dataMarkdown(data: { table?: TextTable; chart?: TextChart; grid?: GridFigure; numberLine?: NumberLine }): string[] {
+export function dataMarkdown(data: { table?: TextTable; chart?: TextChart; grid?: GridFigure; numberLine?: NumberLine; figure?: Figure }): string[] {
   const row = (cells: string[]) => `| ${cells.join(' | ')} |`;
   const out: string[] = [];
   if (data.table) out.push(row(data.table.header), row(data.table.header.map(() => '---')), ...data.table.rows.map(row), '');
@@ -56,6 +56,8 @@ export function dataMarkdown(data: { table?: TextTable; chart?: TextChart; grid?
     out.push(`**Graf: ${data.chart.title}**`, '', '| | počet |', '| --- | --- |', ...data.chart.bars.map((b) => `| ${b.label} | ${b.value} |`), '');
   }
   if (data.numberLine) out.push(`**Číselná os:** ${numberLineText(data.numberLine)}`, '');
+  // A drawn figure in words: what it shows and every number written in it.
+  if (data.figure) out.push(`**Obrázok:** ${data.figure.description}`, '');
   if (data.grid?.polygon) {
     out.push('**Obrázok:**', '', ...gridLines(data.grid), '');
   } else if (data.grid) {
@@ -68,8 +70,9 @@ export function dataMarkdown(data: { table?: TextTable; chart?: TextChart; grid?
 }
 
 /** The same data as plain text (for the CSV). */
-export function dataText(data: { table?: TextTable; chart?: TextChart; grid?: GridFigure; numberLine?: NumberLine }): string {
+export function dataText(data: { table?: TextTable; chart?: TextChart; grid?: GridFigure; numberLine?: NumberLine; figure?: Figure }): string {
   if (data.numberLine) return numberLineText(data.numberLine);
+  if (data.figure) return `Obrázok: ${data.figure.description}`;
   if (data.grid) return gridLines(data.grid).join('\n');
   if (data.table) return [data.table.header, ...data.table.rows].map((r) => r.join(' | ')).join('\n');
   if (data.chart) return [data.chart.title, ...data.chart.bars.map((b) => `${b.label}: ${b.value}`)].join('\n');
