@@ -1,6 +1,6 @@
 # Matematika – úlohy na kontrolu
 
-_Vygenerované 17. 11. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
+_Vygenerované 29. 11. 2026. Neoficiálna cvičná aplikácia, nie je spojená s NIVaM._
 
 Pri každej úlohe použite kontrolný zoznam z obsahového plánu. Pripomienky píšte s kódom úlohy (napr. `m-ukazka-3` alebo `rovnica:mc:404`) – ten istý kód vidíte aj v aplikácii pod každou úlohou.
 
@@ -5815,8 +5815,8 @@ A) 40 m · B) 130 m · C) 170 m · D) 70 m
 ### Pomer v praxi: tri časti, známy rozdiel, celok z časti, zmena pomeru, pomer strán a uhlov · `pomer-v-praxi`
 
 - **Parametre:** betón: pomery ako 1 : 2 : 4, 60–800 kg; odmena: pomer a : b z čísel 2–9 s rozdielom aspoň 2 dielov, diel 5–40 €; oriešky: pomer z čísel 2–7, diel 10–50 g; nápoj: 1 : 3 až 1 : 6, sirupu 50–250 ml; obdĺžnik: pomer z čísel 1–7, diel 2–9 cm; uhly: 15 pomerov, ktorých súčet delí 180
-- **Obmedzenia:** všetky diely vychádzajú celé; pri odmene sa časti líšia aspoň o 2 diely (rozdiel nie je jeden diel); pri uhloch je najväčší aj najmenší uhol jediný
-- **Nesprávne možnosti z typických chýb:** betón: iná zložka, jeden diel, tretina; odmena: rozdiel braný ako jeden diel, časť jednej sestry; oriešky: len arašidy, mandle vynásobené počtom dielov; nápoj: všetka voda namiesto doliatej, rozdiel pomerov bez sirupu; obdĺžnik: celý obvod namiesto polovice, súčet strán; uhly: iný uhol, jeden diel, súčet 360°
+- **Obmedzenia:** všetky diely vychádzajú celé; pri odmene sa časti líšia aspoň o 2 diely (rozdiel nie je jeden diel); pri uhloch je najväčší aj najmenší uhol jediný, pomer 1 : … sa pýta na najväčší uhol a nesprávne možnosti sú na oboch stranách správnej
+- **Nesprávne možnosti z typických chýb:** betón: iná zložka, jeden diel, tretina; odmena: rozdiel braný ako jeden diel, časť jednej sestry; oriešky: len arašidy, mandle vynásobené počtom dielov; nápoj: všetka voda namiesto doliatej, rozdiel pomerov bez sirupu; obdĺžnik: celý obvod namiesto polovice, súčet strán; uhly: iný uhol, jeden diel, súčet 360°, o diel viac
 
 **Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
 
@@ -5889,7 +5889,7 @@ uzavretá · Čísla a počtové výkony – Pomer, mierka mapy · náročnosť:
 
 Veľkosti vnútorných uhlov trojuholníka sú v pomere 5 : 6 : 4. Akú veľkosť má najmenší z nich?
 
-A) 48° · B) 60° · C) 72° · D) 12°
+A) 48° · B) 12° · C) 96° · D) 60°
 
 **Správna odpoveď:** A) 48°  
 **Vysvetlenie:** Súčet vnútorných uhlov trojuholníka je 180°. Počet dielov: 5 + 6 + 4 = 15, jeden diel je 180° : 15 = 12°. Najmenší uhol má 4 diely: 4 · 12° = 48°.  
@@ -5899,14 +5899,14 @@ A) 48° · B) 60° · C) 72° · D) 12°
 
 - **Parametre:** vstupenky: 60–200 kusov, dospelý 4–8 €, dieťa 2–4 €; skupiny: prvá 20–80 kg, rozdiel 5–30 kg, tretia dvakrát alebo trikrát toľko; myslené číslo 3–30, násobenie 2–6, delenie 2–5; čísla po sebe: prostredné 10–60; traktory: 3–30 hodín; vek: dcéra 5–16 rokov, otec o 20–32 rokov starší
 - **Obmedzenia:** všetky výsledky sú celé čísla; pri vstupenkách sa predalo aspoň 20 vstupeniek každého druhu; spoločný čas traktorov vychádza v celých hodinách; otec bude dvakrát (trikrát) starší najskôr o 2 roky
-- **Nesprávne možnosti z typických chýb:** vstupenky: počet vstupeniek pre dospelých, tržba vydelená jednou cenou; skupiny: množstvo inej skupiny, tretina súčtu; myslené číslo: kroky v pôvodnom poradí, nesprávne obrátené sčítanie; čísla po sebe: prostredné číslo, krok 1 pri párnych a nepárnych číslach; traktory: priemer alebo súčet časov; vek: dnešný rozdiel vekov, rovnica bez pripočítania rokov dcére
+- **Nesprávne možnosti z typických chýb:** vstupenky: počet vstupeniek pre dospelých, tržba vydelená jednou cenou; skupiny: množstvo inej skupiny, tretina súčtu; myslené číslo: kroky v pôvodnom poradí, nesprávne obrátené sčítanie; čísla po sebe: prostredné číslo, krok 1 pri párnych a nepárnych číslach, tretina súčtu braná ako najmenšie (najväčšie) číslo – nesprávne možnosti sú na oboch stranách správnej; traktory: priemer alebo súčet časov; vek: dnešný rozdiel vekov, rovnica bez pripočítania rokov dcére
 
 **Znenia situácií** (v {zátvorkách} sú miesta pre čísla):
 
 1. Na školské divadelné predstavenie sa predalo {n} vstupeniek spolu za {total}. Vstupenka pre dospelého stála {p1}, pre dieťa {p2}. Koľko detských vstupeniek sa predalo?
 2. Na brigáde v sade nazbierali tri skupiny spolu {total} jabĺk. Druhá skupina nazbierala o {d} viac ako prvá a tretia {times} toľko ako prvá. Koľko kilogramov jabĺk nazbierala {which} skupina?
 3. Myslím si číslo. Keď ho vynásobím číslom {a}, {step} a výsledok vydelím číslom {c}, dostanem {r}. Ktoré číslo si myslím?
-4. Súčet troch po sebe idúcich {numbers} čísel je {sum}. Ktoré z týchto čísel je {which}?
+4. Súčet troch po sebe idúcich {numbers} čísel je {sum}. Ktoré z týchto troch čísel je {which}?
 5. Starší traktor by celé pole zoral za {a}, novší za {b}. Za koľko hodín zorú pole, ak budú pracovať oba traktory naraz?
 6. Otec má {a} a jeho dcéra {b}. O koľko rokov bude otec {times} starší ako dcéra?
 

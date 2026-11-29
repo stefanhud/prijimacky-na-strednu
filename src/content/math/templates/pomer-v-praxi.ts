@@ -89,9 +89,9 @@ export const pomerVPraxi: MathTemplate = {
   topic: 'pomer',
   params:
     'betón: pomery ako 1 : 2 : 4, 60–800 kg; odmena: pomer a : b z čísel 2–9 s rozdielom aspoň 2 dielov, diel 5–40 €; oriešky: pomer z čísel 2–7, diel 10–50 g; nápoj: 1 : 3 až 1 : 6, sirupu 50–250 ml; obdĺžnik: pomer z čísel 1–7, diel 2–9 cm; uhly: 15 pomerov, ktorých súčet delí 180',
-  constraints: 'všetky diely vychádzajú celé; pri odmene sa časti líšia aspoň o 2 diely (rozdiel nie je jeden diel); pri uhloch je najväčší aj najmenší uhol jediný',
+  constraints: 'všetky diely vychádzajú celé; pri odmene sa časti líšia aspoň o 2 diely (rozdiel nie je jeden diel); pri uhloch je najväčší aj najmenší uhol jediný, pomer 1 : … sa pýta na najväčší uhol a nesprávne možnosti sú na oboch stranách správnej',
   mistakes:
-    'betón: iná zložka, jeden diel, tretina; odmena: rozdiel braný ako jeden diel, časť jednej sestry; oriešky: len arašidy, mandle vynásobené počtom dielov; nápoj: všetka voda namiesto doliatej, rozdiel pomerov bez sirupu; obdĺžnik: celý obvod namiesto polovice, súčet strán; uhly: iný uhol, jeden diel, súčet 360°',
+    'betón: iná zložka, jeden diel, tretina; odmena: rozdiel braný ako jeden diel, časť jednej sestry; oriešky: len arašidy, mandle vynásobené počtom dielov; nápoj: všetka voda namiesto doliatej, rozdiel pomerov bez sirupu; obdĺžnik: celý obvod namiesto polovice, súčet strán; uhly: iný uhol, jeden diel, súčet 360°, o diel viac',
   variants: VARIANTS,
   generate(rng, type) {
     const variant = rng.pick(variantsFor(VARIANTS, type));
@@ -204,14 +204,22 @@ export const pomerVPraxi: MathTemplate = {
         const ratio = rng.pick(ANGLE_RATIOS);
         const sum = ratio[0] + ratio[1] + ratio[2];
         const unit = 180 / sum;
-        const largest = rng.chance(0.6);
+        // With a ratio 1 : … the smallest angle is one part and no wrong option would be smaller than
+        // it, so such ratios ask for the largest angle. (The random draws stay as they were.)
+        const largest = rng.chance(0.6) || ratio[0] === 1;
         const shown = rng.shuffle(ratio);
         const part = largest ? ratio[2] : ratio[0];
         const answer = part * unit;
+        const [small, middle, large] = ratio.map((r) => r * unit);
+        // Wrong options on both sides of the answer, so that it is not simply the largest (smallest)
+        // option, as it was in about two tasks of three (2026-11-29): beyond the largest angle the sum
+        // taken as 360° or one part too many, below the smallest angle one part.
+        const beyond = [2 * answer, (360 / sum) * ratio[1], answer + unit].find((x) => x > answer && x < 180);
         return {
           prompt: fill(variant.text, { a: shown[0], b: shown[1], c: shown[2], which: largest ? 'najväčší' : 'najmenší' }),
           correct: deg(answer),
-          distractors: [...ratio.filter((r) => r !== part).map((r) => r * unit), unit, 2 * answer, (360 / sum) * ratio[1], answer + unit]
+          distractors: (largest ? [beyond ?? answer, middle, unit, small] : [unit, 2 * answer, middle, large])
+            .concat([(360 / sum) * ratio[1], answer + unit])
             .filter((x) => Number.isInteger(x) && x !== answer && x < 180)
             .map(deg),
           explanation: `Súčet vnútorných uhlov trojuholníka je 180°. Počet dielov: ${shown.join(' + ')} = ${sum}, jeden diel je 180° : ${sum} = ${deg(unit)}. ${largest ? 'Najväčší' : 'Najmenší'} uhol má ${parts(part)}: ${part} · ${deg(unit)} = ${deg(answer)}.`,

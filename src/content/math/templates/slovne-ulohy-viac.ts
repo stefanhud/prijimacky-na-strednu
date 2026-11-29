@@ -33,7 +33,7 @@ const VARIANTS: WordVariant[] = [
   {
     id: 'po-sebe',
     kind: 'po-sebe',
-    text: 'Súčet troch po sebe idúcich {numbers} čísel je {sum}. Ktoré z týchto čísel je {which}?',
+    text: 'Súčet troch po sebe idúcich {numbers} čísel je {sum}. Ktoré z týchto troch čísel je {which}?',
   },
   {
     id: 'praca',
@@ -81,7 +81,7 @@ export const slovneUlohyViac: MathTemplate = {
   constraints:
     'všetky výsledky sú celé čísla; pri vstupenkách sa predalo aspoň 20 vstupeniek každého druhu; spoločný čas traktorov vychádza v celých hodinách; otec bude dvakrát (trikrát) starší najskôr o 2 roky',
   mistakes:
-    'vstupenky: počet vstupeniek pre dospelých, tržba vydelená jednou cenou; skupiny: množstvo inej skupiny, tretina súčtu; myslené číslo: kroky v pôvodnom poradí, nesprávne obrátené sčítanie; čísla po sebe: prostredné číslo, krok 1 pri párnych a nepárnych číslach; traktory: priemer alebo súčet časov; vek: dnešný rozdiel vekov, rovnica bez pripočítania rokov dcére',
+    'vstupenky: počet vstupeniek pre dospelých, tržba vydelená jednou cenou; skupiny: množstvo inej skupiny, tretina súčtu; myslené číslo: kroky v pôvodnom poradí, nesprávne obrátené sčítanie; čísla po sebe: prostredné číslo, krok 1 pri párnych a nepárnych číslach, tretina súčtu braná ako najmenšie (najväčšie) číslo – nesprávne možnosti sú na oboch stranách správnej; traktory: priemer alebo súčet časov; vek: dnešný rozdiel vekov, rovnica bez pripočítania rokov dcére',
   variants: VARIANTS,
   generate(rng, type) {
     const variant = rng.pick(variantsFor(VARIANTS, type));
@@ -167,10 +167,14 @@ export const slovneUlohyViac: MathTemplate = {
         const largest = rng.chance(0.6);
         const answer = middle + (largest ? row.step : -row.step);
         const sum = 3 * middle;
+        // Wrong options on both sides of the answer – the middle number, a step of 1 instead of 2 and a
+        // third of the sum taken as the smallest (largest) number – so that the answer is not simply
+        // the largest (smallest) option. With even numbers it always was (a pupil's report, 2026-11-29).
+        const dir = largest ? 1 : -1;
         return {
           prompt: fill(variant.text, { numbers: row.word, sum, which: largest ? 'najväčšie' : 'najmenšie' }),
           correct: num(answer),
-          distractors: [middle, middle + (largest ? -row.step : row.step), middle + (largest ? 3 - row.step : row.step - 3), answer + (largest ? row.step : -row.step), sum - middle]
+          distractors: [middle, ...(row.step === 2 ? [middle + dir] : []), answer + dir * row.step, middle - dir * row.step, sum - middle]
             .filter((v) => v > 0 && v !== answer)
             .map(num),
           explanation:
@@ -178,7 +182,7 @@ export const slovneUlohyViac: MathTemplate = {
             `Čísla sú ${middle - row.step}, ${middle} a ${middle + row.step}; ${largest ? 'najväčšie' : 'najmenšie'} z nich je ${answer}.`,
           commonMistake:
             row.step === 2
-              ? `Po sebe idúce ${row.word === 'párnych' ? 'párne' : 'nepárne'} čísla sa líšia o 2, nie o 1. A ${middle} je prostredné číslo, nie ${largest ? 'najväčšie' : 'najmenšie'}.`
+              ? `Po sebe idúce ${row.word === 'párnych' ? 'párne' : 'nepárne'} čísla sa líšia o 2, nie o 1. A ${middle} je prostredné číslo, nie najmenšie ani najväčšie.`
               : `${middle} je prostredné číslo (tretina súčtu). Otázka sa pýta na ${largest ? 'najväčšie' : 'najmenšie'} z troch čísel.`,
           difficulty: 2,
         };

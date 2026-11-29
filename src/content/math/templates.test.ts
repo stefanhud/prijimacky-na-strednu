@@ -104,6 +104,47 @@ describe('all templates', () => {
   }
 });
 
+/**
+ * „Súčet troch po sebe idúcich párnych čísel je 90. Ktoré z týchto čísel je najväčšie?“ had 32 as the
+ * largest option in every task – it could be answered without solving (a pupil's report,
+ * 2026-11-29). A question for the largest or smallest value must have wrong options on both sides
+ * of the answer most of the time. Comparing the numbers in the prompt („Ktoré z čísel −14, 8, −9 a −4
+ * je najmenšie?“) is the task itself and is left out, as are options in different units.
+ */
+describe('a question for the largest or smallest value', () => {
+  const UP = /najväčš|najviac|najdlhš|najvyšš|najďalej|najdrahš|najstarš/i;
+  const DOWN = /najmenš|najmenej|najkratš|najnižš|najbližš|najlacnejš|najmladš/i;
+  const unitOf = (o: string) => plain(o).replace(/^[−-]?[\d ,/]+/, '').trim();
+  for (const template of ALL_TEMPLATES) {
+    test(`${template.id}: the answer is not simply the largest or smallest option`, () => {
+      const counts = new Map<string, { asked: number; extreme: number; example: string }>();
+      for (const seed of SEEDS) {
+        const task = generateTask(template, 'mc', seed);
+        if (task.type !== 'mc') continue;
+        const question = task.prompt.split(/(?<=[.?!])\s+/).filter((s) => s.endsWith('?')).pop();
+        if (!question || UP.test(question) === DOWN.test(question)) continue;
+        if (task.options.every((o) => task.prompt.includes(o)) || new Set(task.options.map(unitOf)).size > 1) continue;
+        const values = task.options.map((o) => (o.includes('/') ? fractionValue(o) : parseNumber(o)));
+        if (values.some((v) => v === null)) continue;
+        const answer = values[task.options.indexOf(task.correct)]!;
+        const others = values.filter((v) => v !== answer) as number[];
+        const up = UP.test(question);
+        const key = up ? 'najväčšie' : 'najmenšie';
+        const c = counts.get(key) ?? { asked: 0, extreme: 0, example: '' };
+        c.asked++;
+        if (others.every((v) => (up ? v < answer : v > answer))) {
+          c.extreme++;
+          c.example ||= `${task.id}: ${question} [${task.options.join(' | ')}]`;
+        }
+        counts.set(key, c);
+      }
+      for (const [key, c] of counts) {
+        assert.ok(c.asked < 10 || c.extreme <= 0.4 * c.asked, `${key}: the answer is the extreme option in ${c.extreme} of ${c.asked}, e.g. ${c.example}`);
+      }
+    });
+  }
+});
+
 function fractionValue(s: string): number | null {
   const f = parseFraction(s);
   return f ? f.num / f.den : null;
