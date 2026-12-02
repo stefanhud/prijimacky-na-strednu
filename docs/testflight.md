@@ -49,9 +49,9 @@ Content and JavaScript changes (new tasks, text fixes, screens) do not need a ne
 npm run update
 ```
 
-This publishes the current code to the `production` channel, which TestFlight builds and the Android APK both read. The app checks on every launch and whenever it returns to the foreground (at most every 30 minutes), downloads quietly and switches to the new version on the next launch – never in the middle of a test. „O aplikácii“ and the error e-mails then show e.g. „0.1.0 · aktualizácia 1a2b3c4d“.
+This publishes the current code to the `production` channel, which TestFlight builds and the Android APK both read. The app checks on every launch and whenever it returns to the foreground (at most every 30 minutes), downloads quietly and switches to the new version on the next launch – never in the middle of a test. Since 1.0.2 it also switches when the app comes back to the foreground after at least a minute with no drill or mock test open (about a second on a paper-coloured screen; `src/update-policy.ts`), because phones rarely launch an app afresh. „O aplikácii“ and the error e-mails then show e.g. „0.1.0 · aktualizácia 1a2b3c4d“.
 
-An update only reaches builds with the same `runtimeVersion`. Until 1.0.0 it followed `version` (policy `appVersion`); since 1.0.1 it is the fixed string `"1.0.0"` in `app.json`, so builds 1.0.0 and 1.0.1 share every update. After a **native** change – a new package with native code, `npx expo install` of an Expo module, changes to `app.json` (icon, name, plugins, permissions) or an Expo SDK upgrade – raise `version` **and** set `runtimeVersion` to the same new value, then make new builds (`npm run build:ios -- --auto-submit`, `npm run build:android`). Otherwise an update with incompatible JS could reach an old binary. A `version` bump without native changes (a new App Store version only for the store page, like 1.0.1) keeps `runtimeVersion`. Exception: a new icon or splash (images and colours only) or Info.plist strings (like the Slovak localization in 1.0.1) change nothing the JS relies on – make new builds to show them, but keep `runtimeVersion`, so old builds keep getting updates.
+An update only reaches builds with the same `runtimeVersion`. Until 1.0.0 it followed `version` (policy `appVersion`); since 1.0.1 it is the fixed string `"1.0.0"` in `app.json`, so builds 1.0.0, 1.0.1 and 1.0.2 share every update. After a **native** change – a new package with native code, `npx expo install` of an Expo module, changes to `app.json` (icon, name, plugins, permissions) or an Expo SDK upgrade – raise `version` **and** set `runtimeVersion` to the same new value, then make new builds (`npm run build:ios -- --auto-submit`, `npm run build:android`). Otherwise an update with incompatible JS could reach an old binary. A `version` bump without native changes (a new App Store version only for the store page, like 1.0.1) keeps `runtimeVersion`. Exception: a new icon or splash (images and colours only) or Info.plist strings (like the Slovak localization in 1.0.1) and build settings (like R8 for Android via `expo-build-properties` in 1.0.2 – a config plugin without native code of its own) change nothing the JS relies on – make new builds to show them, but keep `runtimeVersion`, so old builds keep getting updates.
 
 TestFlight build 1 and the first APK were made before expo-updates was added and never receive updates; build 2 and later (still version 0.1.0, so no new Beta App Review) do. Version 1.0.0 (2026-10-12: the rename, tips and the rating dialog are native changes) is a new runtime: updates published from then on reach only 1.0 builds – testers on 0.1.0 builds keep the last 0.1.0 update until they install 1.0. In App Store Connect the version on the version page must be **1.0.0** too (a new app starts with „1.0“ – change it, or the build won't attach).
 
@@ -77,6 +77,49 @@ What's New (Slovak):
 > Nové úlohy z matematiky na priestorovú predstavivosť: siete kocky, stavby z kociek, hranoly a povrch zložených telies. Úlohy rovnakého druhu už v cvičení nejdú hneď po sebe a náročnosť úloh zo slovenčiny je presnejšia. V časti O aplikácii vidíš, z ktorého dňa je obsah. Drobné opravy.
 
 Android needs nothing now: the closed test stays on 1.0.0 (7), and the next Android build is 1.0.1 by itself (`version` in `app.json`).
+
+## Version 1.0.2: today's content built in, updates applied sooner, R8 for Android (prepared 2026-12-02)
+
+A pupil's error report on 2026-12-02 said „obsah z 26. 10. 2026“ without „aktualizácia“: the phone was still running the content built into 1.0.1, five weeks and a dozen updates later. A new install starts on the built-in content, downloads the newest update in the background and switched to it only when the app was launched afresh – which iPhones rarely do. 1.0.2 fixes both ends:
+
+- **Today's content built in:** a new install starts on the current content.
+- **Updates applied sooner** (also for 1.0.0 / 1.0.1 phones once they run an update with this code): when the app comes back to the foreground after at least a minute and no drill or mock test is open, it restarts into a downloaded update (`shouldApplyUpdate` in `src/update-policy.ts`, `useUpdatesOnReturn` in `src/updates.ts`).
+- **Android: R8** (`expo-build-properties`: `enableMinifyInReleaseBuilds`, `enableShrinkResourcesInReleaseBuilds`) for Play's warning „Optimalizácia kódu DEX je pod naším prahom“ (deadline February 2027).
+
+`runtimeVersion` stays `"1.0.0"`: no new native module, so 1.0.0, 1.0.1 and 1.0.2 keep sharing every update.
+
+Order: **builds first, the over-the-air update after them** – an update published before a build is older than the build's own content and would never be used by it, and the update is what the reload test below needs.
+
+1. **iOS build and upload:**
+
+   ```bash
+   npm run build:ios -- --auto-submit
+   ```
+
+2. **Android test file with R8** (R8 removes code it thinks is unused, so test the whole app once before Play gets it):
+
+   ```bash
+   npm run build:android-apk
+   ```
+
+   Install it on an Android phone (uninstall a Play copy first – different signing key, the progress on that phone is lost) and go through: a drill with an answer right and wrong, „Skús podobnú“, a mock test to the results, the formula sheet, a task with a drawn figure and with a chart, „Nahlásiť chybu“ (opens the e-mail app), the reminders switch, „Podporiť projekt“ (the dialog opens; the purchase itself only works from Play) and O aplikácii.
+
+3. **Publish the update** (the same code, so 1.0.0 / 1.0.1 phones get the new reload too):
+
+   ```bash
+   npm run update -- --message "Aktualizácie sa použijú hneď po návrate do aplikácie"
+   ```
+
+4. **Test the reload** on the TestFlight build 1.0.2 (and the APK):
+   1. Close the app completely (swipe it away) and open it – O aplikácii says „1.0.2 · obsah z 2. 12. 2026“ without „aktualizácia“; in the background it downloads the update from step 3.
+   2. Open a drill, switch to another app for over a minute, come back: still in the drill, nothing restarts.
+   3. Go back to the home screen, switch away for over a minute, come back: a short paper-coloured screen with a spinner, then the home screen. O aplikácii now shows „· aktualizácia …“.
+5. **App Store Connect:** next to „iOS App“ the **+** → version **1.0.2**; on its page **What's New** (below), under **Build** the 1.0.2 build; **Add for Review → Submit**.
+6. **Google Play:** `npm run build:android`, then upload the `.aab` as for 1.0.1 (Production → Create new release), release notes = What's New below (under 500 characters). Play reads the R8 mapping file from the `.aab` (App bundle explorer → the release → **Downloads** should list a deobfuscation file; if not, the build's `mapping.txt` can be uploaded there), so crash reports stay readable. After the release the DEX warning on the release dashboard should be gone.
+
+What's New (Slovak, both stores):
+
+> Úlohy sú bližšie skutočnému Testovaniu 9. Matematika: viac úloh z praxe na niekoľko krokov, zadania s viacerými úlohami k tabuľke, grafu či plánu a úlohy s nakresleným obrázkom – trojuholníky, kruhy a uhly. Slovenčina: dlhšie ukážky, jazykové úlohy priamo k textom a básne klasikov (Kráľ, Sládkovič, Chalupka, Kuzmány, Jesenský). Cvičné testy majú náročnosť podobnú skutočnému testu. Nový obsah sa v aplikácii objaví rýchlejšie. Drobné opravy.
 
 ## Screenshots (needed for the App Store release, not for TestFlight)
 

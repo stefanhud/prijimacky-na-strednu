@@ -2,7 +2,7 @@
   "expo": {
     "name": "Deviatak",
     "slug": "prijimacky-na-strednu",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "prijimacky",
@@ -56,7 +56,16 @@
         }
       ],
       "expo-mail-composer",
-      "expo-iap"
+      "expo-iap",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableMinifyInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true
+          }
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true,

@@ -25,6 +25,7 @@ Mobile app that prepares Slovak 9th graders for Testovanie 9 (17 March 2027) and
 - Math notation as plain Unicode text (·, −, ², √, fractions as a/b) unless LaTeX becomes necessary.
 - The developer knows Next.js/React; briefly explain Expo- and iOS-specific steps when they come up.
 - Node ≥ 22.13 is required by Expo SDK 57 (see `.node-version`).
+- Android release builds are shrunk with R8 since 1.0.2 (`expo-build-properties` in app.json: `enableMinifyInReleaseBuilds`, `enableShrinkResourcesInReleaseBuilds`) – Play warned about unoptimized DEX code; test an `.apk` (`npm run build:android-apk`) after adding a native package. Steps for 1.0.2 in `docs/testflight.md`.
 
 ## Exam format (official NIVaM specifications)
 
@@ -88,7 +89,7 @@ Mock tests (`MOCK_AREAS` in `src/engine/session.ts`): math 30 tasks as čísla 1
 - `npm run task -- <task-id>` – prints one task (e.g. the id a reviewer reported)
 - `npm run profile:math` – the share of easy / medium / hard tasks of every math generator and what a mock test is made of (difficulties, tasks per topic, how often each generator appears); run after adding or relabelling generators
 - `npm run check:seeds -- <generator-id> …` – generates the given generators – math, math sets or SJL – (or all: 15–30 minutes) for every seed the app can draw and reports seeds for which one throws; run before publishing a new or changed generator
-- `npm run update` – publishes JS/content changes over the air (EAS Update, channel `production`) to installed builds with the same `runtimeVersion` (fixed `"1.0.0"` in app.json, shared by builds 1.0.0 and 1.0.1); native changes (new native module, app.json icon/name/plugins, SDK upgrade) need a new `version` and `runtimeVersion` and new builds instead – see `docs/testflight.md`
+- `npm run update` – publishes JS/content changes over the air (EAS Update, channel `production`) to installed builds with the same `runtimeVersion` (fixed `"1.0.0"` in app.json, shared by builds 1.0.0, 1.0.1 and 1.0.2; a downloaded update is applied at the next launch or – `src/update-policy.ts`, since 2026-12-02 – when the app returns to the foreground after at least a minute with no drill or mock test open); native changes (new native module, app.json icon/name/plugins, SDK upgrade) need a new `version` and `runtimeVersion` and new builds instead – see `docs/testflight.md`
 - `npm run export:sjl-docx` – after `export:review`: two Word documents for the SJL teacher reviewer (`review/SJL-1-ukazky-a-ulohy.docx`, `review/SJL-2-zoznamy-a-cvicenia.docx`; the math sheets stay Markdown, the developer reviews math)
 - `website/deploy.sh` – publishes the website (landing page + privacy policy) to the Unraid server; live at https://test9.stevoserver.work via the Cloudflare tunnel (see `website/README.md`)
 - `npm run build:ios` / `npm run submit:ios` – EAS cloud build for the App Store / TestFlight and upload to App Store Connect (steps and store texts in `docs/testflight.md`); `npm run build:android-apk` – an installable Android file
