@@ -9,7 +9,7 @@ Android build config, store graphics and texts are prepared. You create the acco
 - `npm run submit:android` uploads the latest build to the **internal** track as a draft (`eas.json`). It only works from the second upload on (see step 6).
 - Store graphics: `store/google-play/icon-512.png` and `feature-graphic.png`, made by `scripts/make-icons.js`.
 - EAS Update: Play builds use the `production` channel too, so `npm run update` reaches them like the TestFlight builds.
-- Permissions: Expo adds storage (READ/WRITE_EXTERNAL_STORAGE) and „draw over other apps“ (SYSTEM_ALERT_WINDOW) by default; the app uses neither, and Play listed them as „Fotky, médiá, súbory“, so `android.blockedPermissions` removes them (from build 1.0.1 (8), 2026-11-08). What remains: internet and network state (over-the-air updates), vibration (haptics), notifications with start at boot and wake lock (reminders survive a restart), the Firebase receive permission that comes with expo-notifications (no push is used), billing (tips) and Play's licence check, added by one of Google's libraries. Check the list on the Play page after each new build.
+- Permissions: Expo adds storage (READ/WRITE_EXTERNAL_STORAGE) and „draw over other apps“ (SYSTEM_ALERT_WINDOW) by default; the app uses neither, and Play listed them as „Fotky, médiá, súbory“, so `android.blockedPermissions` removes them (from build 1.0.1 (8), 2026-11-08). What remains: internet and network state (over-the-air updates), vibration (haptics), notifications with start at boot and wake lock (reminders survive a restart), the Firebase receive permission that comes with expo-notifications (no push is used), billing (tips) and Play's licence check, added by one of Google's libraries. Check a build's own list in App bundle explorer → the version → Podrobnosti after each new build: the public store page shows the permissions of all versions („Zobrazujú sa povolenia pre všetky verzie tejto aplikácie“), so in December 2026 it still listed 1.0.0's storage and draw-over-apps permissions.
 
 ## Steps
 
@@ -68,13 +68,13 @@ Deviatak – Test9 ti pomôže pripraviť sa na Testovanie 9 a prijímacie skú�
 Je to neoficiálna cvičná aplikácia – nie je spojená s NIVaM a neobsahuje úlohy z jeho testov. Všetky úlohy a vlastné texty sú pôvodné.
 
 ČO V APLIKÁCII NÁJDEŠ
-• Cvičenia podľa tém s okamžitou kontrolou a vysvetlením riešenia
-• Cvičné testy v rozsahu skutočného testu: 30 úloh, časomiera a výsledok podľa tém
-• Matematiku v 26 témach – od zlomkov a percent cez rovnice a geometriu po pravdepodobnosť a logiku; úlohy sa generujú stále nové
-• Slovenčinu v 26 témach – pravopis, gramatika, sloh, literatúra a čítanie s porozumením na 53 ukážkach vrátane úryvkov z diel Dobšinského, Podjavorinskej, Bottu, Chalupku, Hviezdoslava, Kukučína, Timravy, Jesenského a Tajovského
-• Prehľad vzorcov a teórie literatúry a jazyka
-• Moje chyby – zopakuj si úlohy, ktoré ti nevyšli
-• Cestu k testu: hviezdy za témy, pripravenosť na test a odpočítavanie dní
+• Cvičenia podľa tém s okamžitou kontrolou a vysvetlením riešenia; po chybe si hneď vyskúšaš podobnú úlohu
+• Cvičné testy v rozsahu skutočného testu – 30 úloh s časomierou, s podobnou náročnosťou a s výsledkom podľa tém
+• Matematiku v 26 témach – od zlomkov a percent cez rovnice a geometriu po pravdepodobnosť a logiku. Úlohy sa generujú stále nové, aj úlohy z praxe na niekoľko krokov, zadania s viacerými úlohami k tabuľke, grafu či plánu a úlohy s nakresleným obrázkom
+• Slovenčinu v 26 témach – pravopis, gramatika, sloh, literatúra a čítanie s porozumením na 59 ukážkach: vlastné príbehy, články, oznamy, tabuľky a grafy aj diela klasikov (Dobšinský, Podjavorinská, Botto, Chalupka, Kráľ, Sládkovič, Kuzmány, Hviezdoslav, Kukučín, Timrava, Jesenský, Tajovský)
+• Prehľad vzorcov a teórie literatúry a jazyka s príkladmi
+• Moje chyby – úlohy, ktoré ti nevyšli, sa vrátia o deň, potom o 3 a o 7 dní, kým ich nezvládneš
+• Hviezdy za témy, pripravenosť na test, týždenný plán a odpočítavanie dní do testu
 • Sériu, denný cieľ a odznaky za pravidelné učenie
 • Nepovinnú pripomienku raz denne
 
